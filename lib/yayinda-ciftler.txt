@@ -311,6 +311,7 @@ p15|rz14	apple-airpods-5-ve-kablosuz-sarj-k-vs-razer-hammerhead-v3-96607713313f.
 p14|p19	apple-airpods-5-vs-jabra-evolve2-85-usb-a-bbd790c8e613.html
 p14|ss02	apple-airpods-5-vs-steelseries-arctis-nova-pro-omni-0d1fd4230775.html
 y44|y45	apple-ipad-10-nesil-vs-apple-ipad-mini-7-nesil-7bc629d72f69.html
+t21|t55	apple-ipad-11-a16-vs-google-pixel-tablet-0d8cce898a21.html
 t21|t50	apple-ipad-11-a16-vs-honor-pad-9-5b45b38c4e36.html
 t21|t40	apple-ipad-11-a16-vs-samsung-galaxy-tab-s9-05eafdb7d040.html
 t21|t41	apple-ipad-11-a16-vs-samsung-galaxy-tab-s9-21287b45882d.html
@@ -331,6 +332,7 @@ app_ipad9|sam_s7fe	apple-ipad-9-nesil-vs-samsung-galaxy-tab-s7-fe-ef1fe48ec5de.h
 app_ipad9|t40	apple-ipad-9-nesil-vs-samsung-galaxy-tab-s9-60b67ba82198.html
 app_ipad9|t41	apple-ipad-9-nesil-vs-samsung-galaxy-tab-s9-dc463ca28dbf.html
 app_air11m2|y44	apple-ipad-air-11-m2-vs-apple-ipad-10-nesil-e4a9ecbe7a83.html
+app_air11m2|t21	apple-ipad-air-11-m2-vs-apple-ipad-11-a16-c922bedcc59a.html
 app_air11m2|h23	apple-ipad-air-11-m2-vs-apple-ipad-air-4-nesil-83d911b7a74f.html
 app_air11m2|t55	apple-ipad-air-11-m2-vs-google-pixel-tablet-5b09b86dc297.html
 app_air11m2|n9	apple-ipad-air-11-m2-vs-honor-magicpad-4-44db924346e1.html
@@ -1964,6 +1966,7 @@ huawei-matepad-10-4-2020|huawei-matepad-pro-10-8-2021	huawei-matepad-10-4-2020-v
 huawei-matepad-10-4-2020|huawei-matepad-pro-12-6-2021	huawei-matepad-10-4-2020-vs-huawei-matepad-pro-12-6-2021-588bf6aa06de.html
 huawei-matepad-10-4-2020|huawei-mediapad-m5-lite	huawei-matepad-10-4-2020-vs-huawei-mediapad-m5-lite-3440f147171b.html
 huawei-matepad-10-4-2020|sam_s12plus	huawei-matepad-10-4-2020-vs-samsung-galaxy-tab-s12-067762db4579.html
+hua_m104_2022|t21	huawei-matepad-10-4-2022-vs-apple-ipad-11-a16-1547b545bef4.html
 hua_m104_2022|y45	huawei-matepad-10-4-2022-vs-apple-ipad-mini-7-nesil-ee1c93b6278b.html
 hua_m104_2022|t55	huawei-matepad-10-4-2022-vs-google-pixel-tablet-c3d21386a31c.html
 hua12x12|hua_m104_2022	huawei-matepad-10-4-2022-vs-huawei-matepad-12-x-papermatte-edi-e16a3ecef474.html
@@ -1997,6 +2000,7 @@ hua_m11|tr_samsung_tab_a11_plus	huawei-matepad-11-vs-samsung-galaxy-tab-a11-plus
 hua_m11|x6	huawei-matepad-11-vs-xiaomi-pad-6-9b7ddbb54dc5.html
 hua_m11|xia_6spro	huawei-matepad-11-vs-xiaomi-pad-6s-pro-12-4-000c00e230a2.html
 hua_m11|t47	huawei-matepad-11-vs-xiaomi-redmi-pad-2-1d100920a329.html
+hua12x12|t21	huawei-matepad-12-x-papermatte-edi-vs-apple-ipad-11-a16-0785730d1464.html
 hua12x12|y45	huawei-matepad-12-x-papermatte-edi-vs-apple-ipad-mini-7-nesil-0ace79a969d4.html
 hua12x12|t55	huawei-matepad-12-x-papermatte-edi-vs-google-pixel-tablet-6a52ee6a6081.html
 hua12x12|huawei-pro122-2025	huawei-matepad-12-x-papermatte-edi-vs-huawei-matepad-pro-12-2-2025-21606e906264.html
@@ -4739,6 +4743,7 @@ sam_active5pro|sam_s7fe	samsung-galaxy-tab-active5-pro-5g-vs-samsung-galaxy-tab-
 n10|t21	samsung-galaxy-tab-s10-fe-vs-apple-ipad-11-a16-bc5daa121ba3.html
 n11|t21	samsung-galaxy-tab-s10-fe-vs-apple-ipad-11-a16-f658d17c61d8.html
 n11|t44	samsung-galaxy-tab-s10-fe-vs-apple-ipad-air-11-m4-db4a42262ad2.html
+n11|t50	samsung-galaxy-tab-s10-fe-vs-honor-pad-9-9e02a67fe502.html
 n10|t33	samsung-galaxy-tab-s10-fe-vs-honor-pad-v9-7825f705ee31.html
 n10|t34	samsung-galaxy-tab-s10-fe-vs-huawei-matepad-11-5-s-2026-949f4262e1de.html
 n11|x30	samsung-galaxy-tab-s10-fe-vs-lenovo-tab-m10-plus-8c6183953d63.html

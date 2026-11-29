@@ -96,6 +96,7 @@ laptop_20260924_006|trend_2026090558	acer-predator-helios-neo-16-ai-phn-vs-hp-om
 laptop_20260924_006|y18	acer-predator-helios-neo-16-ai-phn-vs-lenovo-thinkpad-e14-gen-5-21jk0005-fe902de00433.html
 laptop_20260924_006|monster_20260904	acer-predator-helios-neo-16-ai-phn-vs-monster-tulpar-t7-v26-5-4-04e1b08b8b47.html
 laptop_20260924_006|monster_20260907	acer-predator-helios-neo-16-ai-phn-vs-monster-tulpar-t7-v26-5-8f0ce03a8350.html
+laptop_20260924_006|trend_2026090511	acer-predator-helios-neo-16-ai-phn-vs-msi-thin-15-b13ve-dc08adc9aca9.html
 n43|p16	air-pro-4-vs-earfun-air-pro-4i-19f8cc1273d7.html
 n43|n52	air-pro-4-vs-huawei-freebuds-se-3-d438103d1ca0.html
 n43|p06	air-pro-4-vs-jbl-tune-730bt-2547cfa5ce5c.html
@@ -508,6 +509,7 @@ y21|y26	apple-macbook-pro-16-m3-pro-vs-hp-elitebook-840-g10-33e7780b452f.html
 amazon_20260924_007|laptop_20260924_017	apple-macbook-pro-laptop-m5-pro-ci-vs-asus-rog-strix-g18-g815lr-tt341w-54e5ca79e17f.html
 amazon_20260924_007|laptop_20260924_019	apple-macbook-pro-laptop-m5-pro-ci-vs-casper-excalibur-g915-356h-en60a-c-5b3fad511de4.html
 amazon_20260924_007|laptop_20260924_020	apple-macbook-pro-laptop-m5-pro-ci-vs-casper-excalibur-g915-356h-ex60a-c-f5ffef39eaf8.html
+amazon_20260924_007|trend_2026090551	apple-macbook-pro-laptop-m5-pro-ci-vs-lenovo-thinkbook-16p-g6-iax-21r000-8532dc9d2aa2.html
 amazon_20260924_007|trend_2026090550	apple-macbook-pro-laptop-m5-pro-ci-vs-lenovo-thinkbook-16p-g6-iax-21r000-e5df23620e87.html
 amazon_20260924_007|trend_2026090537	apple-macbook-pro-laptop-m5-pro-ci-vs-msi-stealth-18-hx-ai-a2wi-081tr-69d44e5993c1.html
 p_apple_2015_apple_watch_1_nesil|p_apple_2020_apple_watch_se_1_nesil	apple-watch-1-nesil-vs-apple-watch-se-1-nesil-d9057fb22f8e.html
@@ -711,9 +713,11 @@ amazon_20260924_latest_024|trend_2026090544	asus-rog-strix-g16-g614pr-rv052-vs-m
 trend_2026090512|trend_2026090520	asus-rog-strix-g16-g615jh-rv052-vs-lenovo-loq-essential-15irx11-83sc0-8caf6c8c0702.html
 x13|y26	asus-rog-strix-g16-vs-hp-elitebook-840-g10-7827d06e0998.html
 trend_2026090513|trend_2026090542	asus-rog-strix-g18-g814pp-vs-casper-excalibur-g915-356h-en70a-c-f0ec3cfc3027.html
+trend_2026090513|trend_2026090555	asus-rog-strix-g18-g814pp-vs-hp-omen-gaming-16-ap00014nta60-66678079cc9d.html
 laptop_20260924_017|laptop_20260924_019	asus-rog-strix-g18-g815lr-tt341w-vs-casper-excalibur-g915-356h-en60a-c-0819fee2c831.html
 laptop_20260924_017|y26	asus-rog-strix-g18-g815lr-tt341w-vs-hp-elitebook-840-g10-db1b14ecb9f2.html
 laptop_20260924_017|trend_2026090550	asus-rog-strix-g18-g815lr-tt341w-vs-lenovo-thinkbook-16p-g6-iax-21r000-f6eb9491a814.html
+laptop_20260924_017|trend_2026090537	asus-rog-strix-g18-g815lr-tt341w-vs-msi-stealth-18-hx-ai-a2wi-081tr-d3440e5f972f.html
 laptop_20260924_011|laptop_20260924_014	asus-rog-strix-scar-18-g835lxg-tq3-vs-asus-rog-strix-scar-18-g835lxg-tq5-3db6bcfb243d.html
 laptop_20260924_011|laptop_20260924_013	asus-rog-strix-scar-18-g835lxg-tq3-vs-asus-rog-strix-scar-18-g835lxg-tq5-52bcf6f734c0.html
 laptop_20260924_011|laptop_20260924_018	asus-rog-strix-scar-18-g835lxg-tq3-vs-asus-rog-zephyrus-g16-gu606ax-tb04-e89e1f8760ff.html
@@ -732,7 +736,9 @@ laptop_20260924_005|trend_2026090539	asus-rog-zephyrus-g16-gu606ar-tb04-vs-msi-r
 laptop_20260924_008|trend_2026090546	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq5-acb35285009f.html
 laptop_20260924_008|trend_2026090545	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq5-b58c447ec3aa.html
 laptop_20260924_008|trend_2026090553	asus-rog-zephyrus-g16-gu606aw-tb02-vs-dell-pro-max-18-plus-64gb-4tb-71a4d996f7eb.html
+laptop_20260924_008|laptop_20260924_015	asus-rog-zephyrus-g16-gu606aw-tb02-vs-erazer-beast-16-x10-md600093-2a957659094a.html
 laptop_20260924_008|monster_20260914	asus-rog-zephyrus-g16-gu606aw-tb02-vs-monster-semruk-s8-v1-2-5-256dbe420575.html
+laptop_20260924_008|trend_2026090533	asus-rog-zephyrus-g16-gu606aw-tb02-vs-msi-titan-18-hx-dragon-edition-dra-866f64a2d7a2.html
 trend_2026090540|trend_2026090547	asus-rog-zephyrus-g16-gu606ax-tb04-vs-asus-rog-strix-scar-18-g835lxg-tq3-51ecc96ce642.html
 trend_2026090540|trend_2026090572	asus-rog-zephyrus-g16-gu606ax-tb04-vs-msi-raider-18-max-hx-a2wi-1040trp4-4bb0c25509d5.html
 trend_2026090503|trend_2026090509	asus-tuf-gaming-a16-2025-fa608um-vs-dell-inspiron-3530-i35301018tu-ff72ca766782.html
@@ -1020,12 +1026,14 @@ amazon_20260924_latest_014|x38	casper-excalibur-g870-1362-cf60a-c-vs-msi-katana-
 amazon_20260924_latest_014|amazon_20260924_latest_035	casper-excalibur-g870-1362-cf60a-c-vs-msi-katana-17-hx-b14wfk-216xtr-7f7fc1cacc48.html
 amazon_20260924_latest_014|amazon_20260924_latest_028	casper-excalibur-g870-1362-cf60a-c-vs-msi-vector-16-hx-ai-a2xwhg-091xtr-cc795bbc47de.html
 laptop_20260924_009|p_2026090501	casper-excalibur-g915-356h-ef60a-c-vs-apple-macbook-pro-14-m5-46d24ec320ef.html
+laptop_20260924_009|trend_2026090501	casper-excalibur-g915-356h-ef60a-c-vs-asus-rog-strix-g16-g614pr-rv052-4cf8eb58b4b9.html
 laptop_20260924_009|trend_2026090556	casper-excalibur-g915-356h-ef60a-c-vs-hp-omen-gaming-16-ap00014nta36-73e2f93010a1.html
 laptop_20260924_009|trend_2026090567	casper-excalibur-g915-356h-ef60a-c-vs-lenovo-legion-pro-5-83f3008btr-979956cc74ca.html
 laptop_20260924_009|x16	casper-excalibur-g915-356h-ef60a-c-vs-monster-abra-a5-v21-6-45a2637c0c9f.html
 laptop_20260924_019|y26	casper-excalibur-g915-356h-en60a-c-vs-hp-elitebook-840-g10-244adb6cc457.html
 laptop_20260924_019|trend_2026090555	casper-excalibur-g915-356h-en60a-c-vs-hp-omen-gaming-16-ap00014nta60-62946557dcfb.html
 laptop_20260924_019|trend_2026090569	casper-excalibur-g915-356h-en60a-c-vs-msi-cyborg-17-b13wfkga94-092xtra94-8cefbf17ce76.html
+trend_2026090542|trend_2026090555	casper-excalibur-g915-356h-en70a-c-vs-hp-omen-gaming-16-ap00014nta60-2e6fb2f89570.html
 trend_2026090542|trend_2026090552	casper-excalibur-g915-356h-en70a-c-vs-lenovo-thinkbook-16p-g6-21u00013tx-5dfa3dc3051e.html
 trend_2026090542|trend_2026090566	casper-excalibur-g915-356h-en70a-c-vs-msi-katana-17-hx-b14wgk-048xtr-fr3-7e7505f0106c.html
 laptop_20260924_020|trend_2026090501	casper-excalibur-g915-356h-ex60a-c-vs-asus-rog-strix-g16-g614pr-rv052-3ce907e9e924.html
@@ -1219,6 +1227,7 @@ n37|x5	ear-3-vs-redmi-buds-5-3e6af3327077.html
 p16|x21	earfun-air-pro-4i-vs-tune-510bt-11f014160874.html
 laptop_20260924_015|trend_2026090547	erazer-beast-16-x10-md600093-vs-asus-rog-strix-scar-18-g835lxg-tq3-a8039a1f7435.html
 laptop_20260924_015|trend_2026090546	erazer-beast-16-x10-md600093-vs-asus-rog-strix-scar-18-g835lxg-tq5-86032147d82d.html
+laptop_20260924_015|trend_2026090540	erazer-beast-16-x10-md600093-vs-asus-rog-zephyrus-g16-gu606ax-tb04-48a7420f804f.html
 laptop_20260924_015|trend_2026090572	erazer-beast-16-x10-md600093-vs-msi-raider-18-max-hx-a2wi-1040trp4-887cb896b3b4.html
 laptop_20260924_015|trend_2026090533	erazer-beast-16-x10-md600093-vs-msi-titan-18-hx-dragon-edition-dra-b7f3bd65bac8.html
 laptop_20260924_016|trend_2026090541	erazer-beast-16-x10-md600094-vs-asus-rog-strix-scar-18-g835lxg-tq5-58ca51673bb2.html
@@ -2781,6 +2790,7 @@ trend_2026090510|trend_2026090548	lenovo-ideapad-slim-3-15irh10-vs-lenovo-thinkb
 amazon_20260924_006|amazon_20260924_023	lenovo-ideapad-slim-3-15irh10-vs-lenovo-yoga-7-2-in-1-14akp10-e7a25524368c.html
 amazon_20260924_006|monster_20260908	lenovo-ideapad-slim-3-15irh10-vs-monster-tulpar-t7-v26-4-3-4ccb77865887.html
 amazon_20260924_006|amazon_20260924_latest_019	lenovo-ideapad-slim-3-15irh10-vs-msi-cyborg-15-b13wfkg-489tr-221a9de19b4e.html
+trend_2026090510|trend_2026090570	lenovo-ideapad-slim-3-15irh10-vs-msi-cyborg-17-b13wfkg-091xtr-k34-4bfb7ff8a18e.html
 trend_2026090510|trend_2026090536	lenovo-ideapad-slim-3-15irh10-vs-msi-raider-18-max-hx-a2wi-1040tr-357c15e7de01.html
 trend_2026090510|trend_2026090544	lenovo-ideapad-slim-3-15irh10-vs-msi-stealth-a16-ai-b3wi-003tr-95116bf8ae1c.html
 lenovo-ideapad-slim-3-15irh10-vs-msi-vector-16-hx-ai-a2xwhg-091xtr-e0eb437afc78.html
@@ -2839,11 +2849,13 @@ amazon_20260924_latest_030|h12	lenovo-ideapad-slim-3-vs-macbook-air-m3-0f6a7fa86
 amazon_20260924_011|y25	lenovo-ideapad-slim-3-vs-monster-tulpar-t5-v22-1-784d10dc985d.html
 amazon_20260924_011|amazon_20260924_latest_005	lenovo-ideapad-slim-3-vs-msi-cyborg-15-a13ve-1479xtr-902d1729204f.html
 laptop_20260924_004|laptop_20260924_009	lenovo-legion-5-15iph11-83rw0004tr-vs-casper-excalibur-g915-356h-ef60a-c-60e346a0e83c.html
+laptop_20260924_004|laptop_20260924_020	lenovo-legion-5-15iph11-83rw0004tr-vs-casper-excalibur-g915-356h-ex60a-c-9422ebe919f6.html
 laptop_20260924_004|trend_2026090573	lenovo-legion-5-15iph11-83rw0004tr-vs-hp-omen-gaming-16-ap00014nta64-af91e1bd9b2b.html
 y17|y23	lenovo-legion-5-pro-vs-lg-gram-16-c42603cac3d0.html
 p_2026090507|trend_2026090531	lenovo-legion-pro-5-16adr10-83lt00-vs-acer-nitro-v-15-anv15-52a7-f12c91607e1e.html
 p_2026090507|trend_2026090575	lenovo-legion-pro-5-16adr10-83lt00-vs-acer-predator-helios-neo-16-ai-phn-d48622349e48.html
 p_2026090507|trend_2026090557	lenovo-legion-pro-5-16adr10-83lt00-vs-hp-omen-gaming-16-ap00014nta40-e5f4dea4ff98.html
+p_2026090507|y18	lenovo-legion-pro-5-16adr10-83lt00-vs-lenovo-thinkpad-e14-gen-5-21jk0005-653b8b380593.html
 p_2026090507|trend_2026090511	lenovo-legion-pro-5-16adr10-83lt00-vs-msi-thin-15-b13ve-efdf1f633578.html
 amazon_20260924_016|comp_20260924_18	lenovo-legion-pro-5-16adr10-vs-asus-rog-flow-z13-gz302ea-ru004w-acecc4872ad6.html
 amazon_20260924_016|trend_2026090555	lenovo-legion-pro-5-16adr10-vs-hp-omen-gaming-16-ap00014nta60-b8c4e8796dc9.html
@@ -2851,6 +2863,7 @@ amazon_20260924_016|amazon_20260924_latest_016	lenovo-legion-pro-5-16adr10-vs-le
 amazon_20260924_016|monster_20260905	lenovo-legion-pro-5-16adr10-vs-monster-tulpar-t7-v26-5-2-26ea375900f8.html
 amazon_20260924_016|amazon_20260924_latest_015	lenovo-legion-pro-5-16adr10-vs-msi-crosshair-a16-hx-e8wgk-011xtr-23c4effe4f46.html
 amazon_20260924_016|amazon_20260924_021	lenovo-legion-pro-5-16adr10-vs-msi-cyborg-15-b13wfkg-494xtr-65fad8492bf5.html
+amazon_20260924_016|trend_2026090566	lenovo-legion-pro-5-16adr10-vs-msi-katana-17-hx-b14wgk-048xtr-fr3-b5cd5dad16cf.html
 amazon_20260924_016|trend_2026090515	lenovo-legion-pro-5-16adr10-vs-msi-thin-15-b13ve-2884tr-5089f172a4fb.html
 trend_2026090563|x12	lenovo-loq-15ahp10-83jg00bmtr-vs-asus-vivobook-15-x1504va-nj009w-277f2e58d78d.html
 trend_2026090563|y22	lenovo-loq-15ahp10-83jg00bmtr-vs-samsung-galaxy-book4-15-6-np750xgj-462c353381d8.html
@@ -2971,6 +2984,7 @@ amazon_20260924_012|amazon_20260924_030	lenovo-thinkpad-l13-2in1-21lm0037t-vs-as
 amazon_20260924_012|trend_2026090513	lenovo-thinkpad-l13-2in1-21lm0037t-vs-asus-rog-strix-g18-g814pp-f39035810c18.html
 amazon_20260924_012|laptop_20260924_009	lenovo-thinkpad-l13-2in1-21lm0037t-vs-casper-excalibur-g915-356h-ef60a-c-e101f524bef2.html
 amazon_20260924_012|trend_2026090542	lenovo-thinkpad-l13-2in1-21lm0037t-vs-casper-excalibur-g915-356h-en70a-c-459f88f78f96.html
+amazon_20260924_012|trend_2026090555	lenovo-thinkpad-l13-2in1-21lm0037t-vs-hp-omen-gaming-16-ap00014nta60-75e88213361c.html
 amazon_20260924_012|laptop_20260924_004	lenovo-thinkpad-l13-2in1-21lm0037t-vs-lenovo-legion-5-15iph11-83rw0004tr-53c993fd1938.html
 amazon_20260924_012|amazon_20260924_016	lenovo-thinkpad-l13-2in1-21lm0037t-vs-lenovo-legion-pro-5-16adr10-5637fa974fe5.html
 amazon_20260924_012|amazon_20260924_latest_033	lenovo-thinkpad-l13-2in1-21lm0037t-vs-msi-katana-17-hx-b14wgk-048xtr-7cdae0e5540c.html
@@ -2994,6 +3008,7 @@ amazon_20260924_latest_016|amazon_20260924_latest_017	lenovo-yoga-slim-7-83hm005
 amazon_20260924_latest_016|trend_2026090555	lenovo-yoga-slim-7-83hm005mtrp302-vs-hp-omen-gaming-16-ap00014nta60-2454da253c4b.html
 amazon_20260924_latest_016|trend_2026090510	lenovo-yoga-slim-7-83hm005mtrp302-vs-lenovo-ideapad-slim-3-15irh10-24bc821f441a.html
 amazon_20260924_latest_016|amazon_20260924_latest_031	lenovo-yoga-slim-7-83hm005mtrp302-vs-lenovo-thinkpad-e16-21sr006rtx-50c774201bc5.html
+amazon_20260924_latest_016|monster_20260903	lenovo-yoga-slim-7-83hm005mtrp302-vs-monster-tulpar-t7-v26-5-5-48b07f349b01.html
 amazon_20260924_latest_016|trend_2026090566	lenovo-yoga-slim-7-83hm005mtrp302-vs-msi-katana-17-hx-b14wgk-048xtr-fr3-106fb5f8dc38.html
 amazon_20260924_latest_016|trend_2026090515	lenovo-yoga-slim-7-83hm005mtrp302-vs-msi-thin-15-b13ve-2884tr-ff4a0769f8ee.html
 len_yoga_tab_plus_g2|samsung-galaxy-tab-s6	lenovo-yoga-tab-plus-gen-2-vs-samsung-galaxy-tab-s6-062caac3e83f.html
@@ -3327,6 +3342,7 @@ monster_20260913|trend_2026090511	monster-semruk-s8-v1-2-4-vs-msi-thin-15-b13ve-
 monster_20260914|trend_2026090545	monster-semruk-s8-v1-2-5-vs-asus-rog-strix-scar-18-g835lxg-tq5-029beda744da.html
 monster_20260914|trend_2026090541	monster-semruk-s8-v1-2-5-vs-asus-rog-strix-scar-18-g835lxg-tq5-c856de0b15e2.html
 monster_20260914|trend_2026090553	monster-semruk-s8-v1-2-5-vs-dell-pro-max-18-plus-64gb-4tb-7f6efe499198.html
+monster_20260914|trend_2026090533	monster-semruk-s8-v1-2-5-vs-msi-titan-18-hx-dragon-edition-dra-a8166e944fa4.html
 monster_20260910|trend_2026090564	monster-tulpar-t7-v26-2-2-vs-game-garaj-slayer-r9m3d-xl-5070-c3-d2ae179e8011.html
 monster_20260910|trend_2026090528	monster-tulpar-t7-v26-2-2-vs-game-garaj-slayer-r9t-5070ti-c2-75bb72ceef3a.html
 monster_20260910|trend_2026090505	monster-tulpar-t7-v26-2-2-vs-lenovo-loq-15irx10-83je00k1tr-c5acdf7e6758.html
@@ -3342,6 +3358,7 @@ monster_20260908|trend_2026090552	monster-tulpar-t7-v26-4-3-vs-lenovo-thinkbook-
 monster_20260906|trend_2026090575	monster-tulpar-t7-v26-5-1-vs-acer-predator-helios-neo-16-ai-phn-8ce3c721867c.html
 monster_20260906|trend_2026090557	monster-tulpar-t7-v26-5-1-vs-hp-omen-gaming-16-ap00014nta40-986c3a7fe849.html
 monster_20260906|p_2026090507	monster-tulpar-t7-v26-5-1-vs-lenovo-legion-pro-5-16adr10-83lt00-de9ce67621e8.html
+monster_20260906|trend_2026090511	monster-tulpar-t7-v26-5-1-vs-msi-thin-15-b13ve-9ae07331be57.html
 monster_20260905|trend_2026090575	monster-tulpar-t7-v26-5-2-vs-acer-predator-helios-neo-16-ai-phn-f395dca6119d.html
 monster_20260905|monster_20260908	monster-tulpar-t7-v26-5-2-vs-monster-tulpar-t7-v26-4-3-a88f34db3a44.html
 monster_20260905|monster_20260906	monster-tulpar-t7-v26-5-2-vs-monster-tulpar-t7-v26-5-1-bb7c904a53d0.html
@@ -3435,6 +3452,7 @@ amazon_20260924_latest_003|trend_2026090509	msi-cyborg-17-b13wfkg-092xtr-vs-dell
 trend_2026090569|y26	msi-cyborg-17-b13wfkga94-092xtra94-vs-hp-elitebook-840-g10-8bd920b654f2.html
 amazon_20260924_027|trend_2026090501	msi-katana-15-hx-b14wfk-448xtr-vs-asus-rog-strix-g16-g614pr-rv052-9b61b684f3ff.html
 amazon_20260924_027|laptop_20260924_020	msi-katana-15-hx-b14wfk-448xtr-vs-casper-excalibur-g915-356h-ex60a-c-f2667b928225.html
+amazon_20260924_027|amazon_20260924_latest_017	msi-katana-15-hx-b14wfk-448xtr-vs-gigabyte-gaming-a18-pro-slim-gamin-d82ac000a573.html
 amazon_20260924_027|trend_2026090573	msi-katana-15-hx-b14wfk-448xtr-vs-hp-omen-gaming-16-ap00014nta64-ad3b4cf9b3f4.html
 amazon_20260924_027|laptop_20260924_004	msi-katana-15-hx-b14wfk-448xtr-vs-lenovo-legion-5-15iph11-83rw0004tr-6da5ccc0b42f.html
 x38|y16	msi-katana-15-vs-dell-xps-13-9340-a5bad29481b2.html
@@ -3452,6 +3470,8 @@ amazon_20260924_latest_034|amazon_20260924_latest_035	msi-katana-17-hx-b14wfk-24
 amazon_20260924_latest_033|trend_2026090513	msi-katana-17-hx-b14wgk-048xtr-vs-asus-rog-strix-g18-g814pp-abebbe1e299c.html
 amazon_20260924_latest_033|laptop_20260924_009	msi-katana-17-hx-b14wgk-048xtr-vs-casper-excalibur-g915-356h-ef60a-c-ed863f28d579.html
 amazon_20260924_latest_033|trend_2026090556	msi-katana-17-hx-b14wgk-048xtr-vs-hp-omen-gaming-16-ap00014nta36-22a7c9029615.html
+amazon_20260924_latest_033|trend_2026090555	msi-katana-17-hx-b14wgk-048xtr-vs-hp-omen-gaming-16-ap00014nta60-22ed44fe6388.html
+amazon_20260924_latest_033|trend_2026090567	msi-katana-17-hx-b14wgk-048xtr-vs-lenovo-legion-pro-5-83f3008btr-9987c10575f6.html
 y19|y23	msi-modern-14-vs-lg-gram-16-08155c33aa49.html
 amazon_20260924_019|s1	msi-prestige-16-ai-c3mg-039tr-vs-apple-macbook-air-m5-22d8db129d3d.html
 amazon_20260924_019|amazon_20260924_latest_010	msi-prestige-16-ai-c3mg-039tr-vs-asus-zenbook-a14-ux3407na-qd165w-1e9b42ac4b48.html
@@ -3466,23 +3486,28 @@ trend_2026090538|trend_2026090571	msi-raider-16-max-hx-b2wj-022tr-vs-msi-cyborg-
 trend_2026090538|trend_2026090570	msi-raider-16-max-hx-b2wj-022tr-vs-msi-cyborg-17-b13wfkg-091xtr-k34-b1495040f88d.html
 trend_2026090536|trend_2026090548	msi-raider-18-max-hx-a2wi-1040tr-vs-lenovo-thinkbook-16p-g6-iax-21r000-721871a0a079.html
 trend_2026090536|trend_2026090570	msi-raider-18-max-hx-a2wi-1040tr-vs-msi-cyborg-17-b13wfkg-091xtr-k34-a1372044636c.html
+trend_2026090536|trend_2026090538	msi-raider-18-max-hx-a2wi-1040tr-vs-msi-raider-16-max-hx-b2wj-022tr-7bd0cea6314c.html
 trend_2026090536|trend_2026090544	msi-raider-18-max-hx-a2wi-1040tr-vs-msi-stealth-a16-ai-b3wi-003tr-038b3330d048.html
 trend_2026090534|trend_2026090574	msi-raider-18-max-hx-a2wj-1059tr-vs-asus-rog-strix-g16-g615pr-27664b879c38.html
 trend_2026090534|trend_2026090535	msi-raider-18-max-hx-a2wj-1059tr-vs-msi-raider-a18-hx-a9wig-092tr-2e805806bfcc.html
 trend_2026090535|trend_2026090571	msi-raider-a18-hx-a9wig-092tr-vs-msi-cyborg-17-b13wfkg-091xtr-k33-d728d4a99bbe.html
 trend_2026090535|trend_2026090538	msi-raider-a18-hx-a9wig-092tr-vs-msi-raider-16-max-hx-b2wj-022tr-8ee13e44012f.html
+trend_2026090535|trend_2026090536	msi-raider-a18-hx-a9wig-092tr-vs-msi-raider-18-max-hx-a2wi-1040tr-b7209dc172e7.html
 trend_2026090537|trend_2026090554	msi-stealth-18-hx-ai-a2wi-081tr-vs-hp-omen-gaming-16-ap00014nta56-c5333053d622.html
 trend_2026090537|trend_2026090555	msi-stealth-18-hx-ai-a2wi-081tr-vs-hp-omen-gaming-16-ap00014nta60-cde13d8cba33.html
+trend_2026090537|trend_2026090568	msi-stealth-18-hx-ai-a2wi-081tr-vs-lenovo-legion-5-15iax10-83f0008btr-54b3872647bd.html
 trend_2026090537|trend_2026090567	msi-stealth-18-hx-ai-a2wi-081tr-vs-lenovo-legion-pro-5-83f3008btr-79f781bf1893.html
 trend_2026090537|trend_2026090551	msi-stealth-18-hx-ai-a2wi-081tr-vs-lenovo-thinkbook-16p-g6-iax-21r000-a015129f8bff.html
 trend_2026090537|trend_2026090550	msi-stealth-18-hx-ai-a2wi-081tr-vs-lenovo-thinkbook-16p-g6-iax-21r000-c92a48917e94.html
 trend_2026090544|trend_2026090568	msi-stealth-a16-ai-b3wi-003tr-vs-lenovo-legion-5-15iax10-83f0008btr-9333846e8d2a.html
+trend_2026090544|trend_2026090570	msi-stealth-a16-ai-b3wi-003tr-vs-msi-cyborg-17-b13wfkg-091xtr-k34-f5f5102f833f.html
 trend_2026090515|trend_2026090575	msi-thin-15-b13ve-2884tr-vs-acer-predator-helios-neo-16-ai-phn-1546ffc505ce.html
 trend_2026090511|trend_2026090558	msi-thin-15-b13ve-vs-hp-omen-gaming-16-ap00014nta16-ce9dfeb66642.html
 trend_2026090511|trend_2026090557	msi-thin-15-b13ve-vs-hp-omen-gaming-16-ap00014nta40-b4506fa64134.html
 trend_2026090511|trend_2026090554	msi-thin-15-b13ve-vs-hp-omen-gaming-16-ap00014nta56-2a7db2f286f3.html
 trend_2026090511|trend_2026090550	msi-thin-15-b13ve-vs-lenovo-thinkbook-16p-g6-iax-21r000-ea56fd1045a1.html
 trend_2026090511|y18	msi-thin-15-b13ve-vs-lenovo-thinkpad-e14-gen-5-21jk0005-96368923bb4b.html
+trend_2026090533|trend_2026090547	msi-titan-18-hx-dragon-edition-dra-vs-asus-rog-strix-scar-18-g835lxg-tq3-910926cce0f5.html
 trend_2026090533|trend_2026090545	msi-titan-18-hx-dragon-edition-dra-vs-asus-rog-strix-scar-18-g835lxg-tq5-0cc684f979b9.html
 trend_2026090533|trend_2026090546	msi-titan-18-hx-dragon-edition-dra-vs-asus-rog-strix-scar-18-g835lxg-tq5-b476c0db0ace.html
 trend_2026090533|trend_2026090572	msi-titan-18-hx-dragon-edition-dra-vs-msi-raider-18-max-hx-a2wi-1040trp4-aceecf466473.html

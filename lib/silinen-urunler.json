@@ -630,6 +630,42 @@
    "yerine_ad": "Huawei MatePad Pro 12 (2026)",
    "tarih": "2026-11-26",
    "neden": "çift kayıt (beklenenler listesi)"
+  },
+  {
+   "id": "n30",
+   "name": "BlackShark V3",
+   "cat": "Kulaklık",
+   "yerine": "g06",
+   "yerine_ad": "Razer BlackShark V3",
+   "tarih": "2026-11-29",
+   "neden": "çift kayıt (markasız ad, Search Console verisi düşük)"
+  },
+  {
+   "id": "n31",
+   "name": "Arctis Nova 5 Wireless",
+   "cat": "Kulaklık",
+   "yerine": "g03",
+   "yerine_ad": "SteelSeries Arctis Nova 5 Wireless",
+   "tarih": "2026-11-29",
+   "neden": "çift kayıt (markasız ad, Search Console verisi düşük)"
+  },
+  {
+   "id": "n33",
+   "name": "G Pro X 2 Lightspeed",
+   "cat": "Kulaklık",
+   "yerine": "g08",
+   "yerine_ad": "Logitech G PRO X 2 LIGHTSPEED",
+   "tarih": "2026-11-29",
+   "neden": "çift kayıt (markasız ad, Search Console verisi düşük)"
+  },
+  {
+   "id": "n32",
+   "name": "Cloud III Wireless",
+   "cat": "Kulaklık",
+   "yerine": "g10",
+   "yerine_ad": "HyperX Cloud III Wireless",
+   "tarih": "2026-11-29",
+   "neden": "çift kayıt (markasız ad, Search Console verisi düşük)"
   }
  ]
 }

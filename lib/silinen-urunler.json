@@ -666,6 +666,105 @@
    "yerine_ad": "HyperX Cloud III Wireless",
    "tarih": "2026-11-29",
    "neden": "çift kayıt (markasız ad, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090557",
+   "name": "HP OMEN Gaming 16-ap00014nta40",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090555",
+   "yerine_ad": "HP OMEN Gaming 16-ap00014nta60",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090554",
+   "name": "HP OMEN Gaming 16-ap00014nta56",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090555",
+   "yerine_ad": "HP OMEN Gaming 16-ap00014nta60",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090558",
+   "name": "HP OMEN Gaming 16-ap00014nta16",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090555",
+   "yerine_ad": "HP OMEN Gaming 16-ap00014nta60",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090573",
+   "name": "HP OMEN Gaming 16-ap00014nta64",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090555",
+   "yerine_ad": "HP OMEN Gaming 16-ap00014nta60",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090556",
+   "name": "HP OMEN Gaming 16-ap00014nta36",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090555",
+   "yerine_ad": "HP OMEN Gaming 16-ap00014nta60",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090550",
+   "name": "Lenovo ThinkBook 16p G6 IAX 21R0001JTXAT60",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090551",
+   "yerine_ad": "Lenovo ThinkBook 16p G6 IAX 21R0001JTXAT30",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090548",
+   "name": "Lenovo ThinkBook 16p G6 IAX 21R0001JTXF27",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090551",
+   "yerine_ad": "Lenovo ThinkBook 16p G6 IAX 21R0001JTXAT30",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090546",
+   "name": "ASUS ROG Strix SCAR 18 G835LXG-TQ549",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090547",
+   "yerine_ad": "ASUS ROG Strix SCAR 18 G835LXG-TQ378W",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090545",
+   "name": "ASUS ROG Strix SCAR 18 G835LXG-TQ547",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090547",
+   "yerine_ad": "ASUS ROG Strix SCAR 18 G835LXG-TQ378W",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090571",
+   "name": "MSI Cyborg 17 B13WFKG-091XTR K33",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090570",
+   "yerine_ad": "MSI Cyborg 17 B13WFKG-091XTR K34",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "trend_2026090572",
+   "name": "MSI Raider 18 Max HX A2WI-1040TRP447",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090536",
+   "yerine_ad": "MSI Raider 18 Max HX A2WI-1040TR",
+   "tarih": "2026-11-29",
+   "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
   }
  ]
 }

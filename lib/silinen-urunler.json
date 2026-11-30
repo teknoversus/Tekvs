@@ -765,6 +765,24 @@
    "yerine_ad": "MSI Raider 18 Max HX A2WI-1040TR",
    "tarih": "2026-11-29",
    "neden": "aynı modelin satıcı paketi (çift kayıt, Search Console verisi düşük)"
+  },
+  {
+   "id": "s15",
+   "name": "Sony Alpha 7 V",
+   "cat": "Kamera",
+   "yerine": "trend14",
+   "yerine_ad": "Sony A7 V",
+   "tarih": "2026-11-30",
+   "neden": "aynı kameranın çift kaydı (Search Console verisi düşük, teknik veriler trend14'e aktarıldı)"
+  },
+  {
+   "id": "trend05",
+   "name": "DJI Osmo Pocket 4 Creator Combo",
+   "cat": "Kamera",
+   "yerine": "trend04",
+   "yerine_ad": "DJI Osmo Pocket 4",
+   "tarih": "2026-11-30",
+   "neden": "aynı kameranın aksesuar paketi (çift kayıt)"
   }
  ]
 }

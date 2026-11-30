@@ -2350,9 +2350,13 @@ huawei-p40|redmi-note-17-4g	huawei-p40-vs-redmi-note-17-4g-1aa74851633d.html
 huawei-p40|p_mid_01	huawei-p40-vs-samsung-galaxy-a56-5g-fc61f8ba280d.html
 huawei-p40|xiaomi-11t-pro	huawei-p40-vs-xiaomi-11t-pro-dc498c55ddd4.html
 huawei-pura-80-pro|z2	huawei-pura-80-pro-vs-honor-600-pro-48a29333f135.html
+huawei-pura-80-pro|p_1787680633621_70	huawei-pura-80-pro-vs-honor-magic7-pro-07f0bd78e706.html
 huawei-pura-80-pro|huawei-pura-80-ultra	huawei-pura-80-pro-vs-huawei-pura-80-ultra-f55a8b04a484.html
+huawei-pura-80-pro|z15	huawei-pura-80-pro-vs-nubia-red-magic-10-pro-d02ddea4a2c1.html
 huawei-pura-80-pro|z13	huawei-pura-80-pro-vs-nubia-z80-ultra-7cc7204a6070.html
+huawei-pura-80-pro|poco_x8	huawei-pura-80-pro-vs-poco-x8-fe1867239be4.html
 huawei-pura-80-pro|samsung-galaxy-z-flip8	huawei-pura-80-pro-vs-samsung-galaxy-z-flip8-53174bb57abe.html
+huawei-pura-80-pro|xiaomi-15t-pro-2025	huawei-pura-80-pro-vs-xiaomi-15t-pro-7118e572951f.html
 huawei-pura-80-ultra|z1	huawei-pura-80-ultra-vs-honor-magic8-pro-083dcdc6c975.html
 huawei-pura-80-ultra|n2	huawei-pura-80-ultra-vs-iphone-13-533fb6b00765.html
 huawei-pura-80-ultra|samsung-galaxy-note-20-ultra	huawei-pura-80-ultra-vs-samsung-galaxy-note-20-ultra-cf66b744f273.html
@@ -5143,6 +5147,7 @@ h3|h8	samsung-galaxy-s24-ultra-vs-iphone-13-pro-45a2d30ac062.html
 h3|h6	samsung-galaxy-s24-ultra-vs-iphone-14-pro-47c731a11c5b.html
 h3|h4	samsung-galaxy-s24-ultra-vs-iphone-15-pro-ee1d99b69540.html
 h3|z15	samsung-galaxy-s24-ultra-vs-nubia-red-magic-10-pro-14f90914bf50.html
+h3|z13	samsung-galaxy-s24-ultra-vs-nubia-z80-ultra-ee441814b36d.html
 h3|h7	samsung-galaxy-s24-ultra-vs-samsung-galaxy-s22-ultra-3b74fa3e9b26.html
 h3|h5	samsung-galaxy-s24-ultra-vs-samsung-galaxy-s23-ultra-e892e1e2797c.html
 h3|s7	samsung-galaxy-s24-ultra-vs-samsung-galaxy-s24-c90a77acd66c.html
@@ -5161,6 +5166,7 @@ samsung-galaxy-s25-fe|xiaomi-15t-pro-2025	samsung-galaxy-s25-fe-vs-xiaomi-15t-pr
 samsung-galaxy-s25-fe|x_17t	samsung-galaxy-s25-fe-vs-xiaomi-17t-df00d48b08a5.html
 h2|s4	samsung-galaxy-s25-ultra-vs-apple-iphone-17-pro-max-244d15480d90.html
 h2|p_1787680633621_68	samsung-galaxy-s25-ultra-vs-google-pixel-9-02df08415126.html
+h2|z2	samsung-galaxy-s25-ultra-vs-honor-600-pro-7635cb7c1cce.html
 h2|huawei-pura-80-pro	samsung-galaxy-s25-ultra-vs-huawei-pura-80-pro-0bf8af37a62e.html
 h2|n2	samsung-galaxy-s25-ultra-vs-iphone-13-4f62a5e6c295.html
 h2|n5	samsung-galaxy-s25-ultra-vs-iphone-16-664ceddb0b21.html

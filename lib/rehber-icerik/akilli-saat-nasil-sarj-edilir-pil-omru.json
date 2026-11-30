@@ -113,6 +113,57 @@
     "Bazı belirtiler kullanıcı ayarlarıyla düzeltilemez ve güvenlik riski taşıyabilir. Saatin arka kapağı veya ekranı kabarıyor, gövdeden ayrılıyorsa batarya şişmiş olabilir. Bu durumda saati şarja takmayın, kullanmayı bırakın ve yetkili servise başvurun. Saati kendiniz açmaya çalışmak hem garantiyi geçersiz kılabilir hem de şişmiş bataryanın delinmesi gibi ciddi riskler doğurur.",
     "Şarj sırasında saatin elle tutulamayacak kadar ısınması, yanık kokusu, tüm adımlara rağmen hiç şarj olmaması ya da pilin birkaç saatte bitmesi de servis gerektiren durumlardır. Servise giderken fatura veya garanti belgenizi yanınızda bulundurun."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki saatlerde pil süresi ve şarj tipi",
+   "p": [
+    "Akıllı saatlerde pil süresi iki gruba ayrılıyor. Apple Watch, Pixel Watch ve Galaxy Watch gibi tam akıllı saatler genellikle bir iki günde bir şarj istiyor. Garmin, COROS ve Suunto gibi spor odaklı modeller ise bir iki haftaya kadar dayanabiliyor. Neredeyse hepsi markaya özel bir şarj kablosu ya da standı kullanıyor; yedek kablo alırken orijinal ya da sertifikalı ürün seçin."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Üreticinin verdiği pil süresi",
+     "Şarj tipi"
+    ],
+    "rows": [
+     {
+      "id": "p_new_032",
+      "cells": [
+       "18 saate kadar",
+       "Manyetik hızlı şarj, USB-C kablo"
+      ]
+     },
+     {
+      "id": "p_new_001",
+      "cells": [
+       "Yaklaşık 1,5 gün",
+       "Markaya özel şarj standı"
+      ]
+     },
+     {
+      "id": "p_new_020",
+      "cells": [
+       "13 güne kadar (akıllı saat modu)",
+       "Garmin şarj kablosu"
+      ]
+     },
+     {
+      "id": "p_new_035",
+      "cells": [
+       "14 güne kadar (akıllı saat modu)",
+       "Garmin şarj kablosu"
+      ]
+     },
+     {
+      "id": "p_new_038",
+      "cells": [
+       "36 güne kadar (akıllı saat modu)",
+       "Garmin şarj kablosu; güneş şarjıyla daha uzun"
+      ]
+     }
+    ],
+    "aciklama": "Üreticilerin verdiği süreler varsayılan ayarlarla ölçülür. Sürekli açık ekran, GPS ve sık bildirim gerçek süreyi belirgin şekilde kısaltır."
+   }
   }
  ],
  "faq": [
@@ -150,5 +201,6 @@
    "t": "Samsung Destek: Galaxy Watch şarj sorunları için ipuçları",
    "u": "https://www.samsung.com/ca/support/mobile-devices/slow-or-interrupted-charging-issues-samsung-galaxy-watch/"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

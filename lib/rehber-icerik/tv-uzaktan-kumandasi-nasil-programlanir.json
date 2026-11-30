@@ -111,6 +111,50 @@
    "p": [
     "TV'ye HDMI ile bağlı soundbar, oyun konsolu veya medya oynatıcıyı ayrıca programlamadan TV kumandasıyla yönetmenin yolu HDMI-CEC'tir. Bu özellik Samsung'da Anynet+, LG'de SIMPLINK, Sony'de BRAVIA Sync gibi farklı adlarla geçer ve genellikle TV'nin genel ya da harici cihaz ayarlarından açılır. Açıldığında TV'yi açınca soundbar da açılır, ses tuşu doğrudan soundbar'ı kontrol eder."
    ]
+  },
+  {
+   "h": "Akıllı TV kumandasını markaya göre yeniden eşleştirme",
+   "p": [
+    "Bluetooth'lu orijinal kumanda televizyonla bağlantısını kaybettiğinde çoğu zaman kısa bir tuş kombinasyonu yeterli oluyor. Kombinasyon işletim sistemine göre değişiyor. Kataloğumuzdaki modeller üzerinden en yaygın yöntemleri derledik; işe yaramazsa kumandanın pillerini değiştirip tekrar deneyin."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "İşletim sistemi",
+     "Yeniden eşleştirme"
+    ],
+    "rows": [
+     {
+      "id": "tv65m80h",
+      "cells": [
+       "Tizen",
+       "Kumandayı TV'ye doğrultup Geri ve Oynat/Duraklat tuşlarına 3 saniyeden uzun basılı tutun."
+      ]
+     },
+     {
+      "id": "tv109",
+      "cells": [
+       "webOS",
+       "Ev ve Geri tuşlarına 5 saniye basılı tutup sıfırlayın, ardından TV'ye doğrultup tekerleğe (OK) basın."
+      ]
+     },
+     {
+      "id": "tr_tcl_50c6k",
+      "cells": [
+       "Google TV",
+       "Ayarlar > Uzaktan Kumandalar ve Aksesuarlar > Eşleştir; ekrandaki talimattaki tuş kombinasyonunu uygulayın."
+      ]
+     },
+     {
+      "id": "tvpop028",
+      "cells": [
+       "Titan OS",
+       "Kumanda eşleştirme adımları için kullanım kılavuzundaki 'Uzaktan kumanda' bölümüne bakın."
+      ]
+     }
+    ],
+    "aciklama": "Tuş kombinasyonları kumanda modeline göre farklılık gösterebilir. Kumanda kızılötesi (IR) ise eşleştirme gerekmez; sorun çoğunlukla pil ya da sensörün önündeki engeldir."
+   }
   }
  ],
  "faq": [
@@ -148,5 +192,6 @@
    "t": "LG - Magic Remote kayıt adımları",
    "u": "https://www.lg.com/au/tv-accessories/lg-akb76036504"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

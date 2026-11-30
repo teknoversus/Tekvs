@@ -129,6 +129,64 @@
    "p": [
     "Bu alışkanlıkları düzeltmek yıpranmış bir pili geri getirmez, ancak yeni ya da az kullanılmış bir pilin sağlıklı kalacağı süreyi uzatır."
    ]
+  },
+  {
+   "h": "Markaya göre şarj sınırlama aracı nerede?",
+   "p": [
+    "Pil sağlığını korumanın en etkili yolu, dizüstü sürekli prizdeyken şarjı yüzde 80 civarında durdurmak. Bu ayar Windows'un kendisinde değil, üreticinin yazılımında ya da BIOS'unda bulunuyor ve her markada adı farklı. Kataloğumuzdaki popüler modeller üzerinden nereye bakmanız gerektiğini özetledik."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Uygulama",
+     "Ayarın adı"
+    ],
+    "rows": [
+     {
+      "id": "amazon_20260924_003",
+      "cells": [
+       "Lenovo Vantage",
+       "Koruma modu (Conservation Mode)"
+      ]
+     },
+     {
+      "id": "trend_2026090502",
+      "cells": [
+       "MyASUS",
+       "Pil Sağlığı Şarjı (Battery Health Charging)"
+      ]
+     },
+     {
+      "id": "y22",
+      "cells": [
+       "Samsung Settings",
+       "Pili koru (şarjı %85'te durdurur)"
+      ]
+     },
+     {
+      "id": "tr_huawei_matebook_d16",
+      "cells": [
+       "PC Manager",
+       "Akıllı şarj"
+      ]
+     },
+     {
+      "id": "amazon_20260924_008",
+      "cells": [
+       "MSI Center",
+       "Battery Master / pil sağlığı seçeneği"
+      ]
+     },
+     {
+      "id": "trend_2026090529",
+      "cells": [
+       "macOS Ayarları",
+       "Pil > Optimize Edilmiş Pil Şarjı"
+      ]
+     }
+    ],
+    "aciklama": "Uygulama ve menü adları yazılım güncellemeleriyle değişebilir. Ayarı bulamazsanız üreticinin destek sayfasında model numaranızla arama yapın."
+   }
   }
  ],
  "faq": [
@@ -166,5 +224,6 @@
    "t": "Apple Destek: Mac dizüstüde Servis Önerilir uyarısı",
    "u": "https://support.apple.com/en-au/108376"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

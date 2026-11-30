@@ -100,6 +100,64 @@
     "Konum takibini tek güvenlik önlemi saymak; çocukla güvenli bölge, yabancılarla konuşma ve SOS tuşunun ne zaman kullanılacağı konuşulmalı.",
     "Ucuz ama markası belirsiz modellerde uygulamanın kim tarafından yönetildiğini sorgulamamak."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki çocuk saatlerinde neye bakmalı?",
+   "p": [
+    "Sitemizde 30'dan fazla akıllı çocuk saati listeleniyor ve neredeyse hepsi SIM kart ile 4G bağlantı destekliyor. Yani modelleri ayıran şey artık 'arama yapabiliyor mu' sorusu değil, konumun hangi kaynaklarla hesaplandığı, suya dayanıklılık ve pilin bir okul gününü çıkarıp çıkarmadığı.",
+    "Aşağıdaki tabloda farklı fiyat seviyelerinden birkaç modeli üreticilerin açıkladığı verilerle bir araya getirdik. Konum kaynağı olarak yalnızca GPS yazan modellerde kapalı alanda (okul binası, AVM) doğruluk düşebilir; GPS'e ek olarak Wi-Fi ve baz istasyonu (LBS) kullanan saatler içeride de daha tutarlı sonuç verir."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Bağlantı",
+     "Konum kaynağı",
+     "Not"
+    ],
+    "rows": [
+     {
+      "id": "p_tcl_003",
+      "cells": [
+       "4G, SIM",
+       "GPS, A-GPS, GLONASS, Wi-Fi, LBS",
+       "IP68 suya dayanıklılık; üretici pil süresini yaklaşık 2 gün olarak veriyor."
+      ]
+     },
+     {
+      "id": "p_huawei_2026_huawei_watch_kids_x1",
+      "cells": [
+       "4G, SIM",
+       "GPS",
+       "Kataloğumuzdaki en pahalı çocuk saatlerinden; Huawei'nin ebeveyn uygulamasıyla çalışıyor."
+      ]
+     },
+     {
+      "id": "p_child_007",
+      "cells": [
+       "4G, SIM",
+       "GPS",
+       "Operatör uyumluluğunu satın almadan önce satıcıya teyit ettirin."
+      ]
+     },
+     {
+      "id": "p_child_024",
+      "cells": [
+       "4G, SIM",
+       "GPS",
+       "Mibro, Xiaomi ekosisteminde satılan çocuk saati markası."
+      ]
+     },
+     {
+      "id": "p_child_025",
+      "cells": [
+       "4G, SIM",
+       "GPS",
+       "Listedeki en uygun fiyatlı seçeneklerden; giriş seviyesi için yeterli."
+      ]
+     }
+    ],
+    "aciklama": "Tablodaki bilgiler üretici sayfalarından derlendi. Model sayfalarında güncel fiyatı ve diğer teknik özellikleri görebilirsiniz."
+   }
   }
  ],
  "faq": [
@@ -133,5 +191,6 @@
    "t": "Apple Destek: Aile üyesi için Apple Watch kurulumu",
    "u": "https://support.apple.com/en-la/109036"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

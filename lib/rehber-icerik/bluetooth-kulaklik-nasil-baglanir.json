@@ -83,6 +83,71 @@
     "Eşleştirme sırasında telefonla kulaklık arasına duvar veya metal yüzey koymak.",
     "Yalnızca bir kulaklığı kutudan çıkarıp eşleştirmeye çalışmak; bazı modellerde ilk kurulumda ikisinin birden kutudan çıkarılması gerekir."
    ]
+  },
+  {
+   "h": "Markaların eşlik uygulamaları",
+   "p": [
+    "Kulaklığı telefonun Bluetooth menüsünden eşleştirmek temel bağlantı için yeterli. Ama gürültü engelleme ayarları, dokunmatik kontrollerin değiştirilmesi, ekolayzır ve yazılım güncellemeleri için markanın kendi uygulaması gerekiyor. Bağlantı sorunlarının bir kısmı da bu uygulamadan yapılan bir güncellemeyle çözülüyor."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Bluetooth sürümü",
+     "Uygulama"
+    ],
+    "rows": [
+     {
+      "id": "s5",
+      "cells": [
+       "5.3",
+       "Ayrı uygulama yok; iPhone'da Ayarlar'a, Android'de sınırlı özelliklerle bağlanır"
+      ]
+     },
+     {
+      "id": "n46",
+      "cells": [
+       "5.4",
+       "Galaxy Wearable (Samsung telefonlarda yerleşik ayarlar)"
+      ]
+     },
+     {
+      "id": "n29",
+      "cells": [
+       "5.3",
+       "Sony Sound Connect"
+      ]
+     },
+     {
+      "id": "n59",
+      "cells": [
+       "5.3",
+       "JBL Headphones"
+      ]
+     },
+     {
+      "id": "n09",
+      "cells": [
+       "5.4",
+       "soundcore"
+      ]
+     },
+     {
+      "id": "n14",
+      "cells": [
+       "5.4",
+       "HUAWEI AI Life"
+      ]
+     },
+     {
+      "id": "n56",
+      "cells": [
+       "5.4",
+       "Pixel telefonlarda yerleşik, diğer Android'lerde Pixel Buds uygulaması"
+      ]
+     }
+    ],
+    "aciklama": "Bluetooth sürümü üretici verisidir. Daha yeni sürüm tek başına daha iyi ses anlamına gelmez; bağlantı kararlılığı ve enerji verimliliği iyileşir."
+   }
   }
  ],
  "faq": [
@@ -120,5 +185,6 @@
    "t": "Google Android Yardım: Yakındaki Bluetooth cihazlarını bulma ve kurma",
    "u": "https://support.google.com/android/answer/9417604?hl=en"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

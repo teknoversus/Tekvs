@@ -95,6 +95,64 @@
     "Su geçirmez saat, su hasarından garantiyle korunur: Çoğu üretici sıvı temasıyla oluşan hasarı garanti dışında sayabilir. Garanti belgenizi ve üreticinin koşullarını okuyun.",
     "Bir kez su direnci olan saat hep öyle kalır: Contalar yaşlanır; düşme ve darbe korumayı azaltır."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki saatlerde su direnci",
+   "p": [
+    "Sitemizdeki akıllı saatlerin büyük çoğunluğu 5 ATM sınıfında. Bu, havuzda yüzmek ve duş için yeterli. 10 ATM ve üstü daha çok outdoor ve dalış odaklı modellerde görülüyor. Yalnızca IP68 yazan saatlerde ise yüzme için üreticinin ayrıca izin verip vermediğine bakmak gerekiyor."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Su direnci",
+     "Ne için uygun?"
+    ],
+    "rows": [
+     {
+      "id": "p_new_016",
+      "cells": [
+       "20 ATM + IP68 + IP69",
+       "Yüzme ve serbest dalışa kadar geniş kullanım."
+      ]
+     },
+     {
+      "id": "p_1787255590831",
+      "cells": [
+       "100 m (EN13319)",
+       "Yüzme ve eğlence amaçlı dalış (40 m'ye kadar)."
+      ]
+     },
+     {
+      "id": "p_new_012",
+      "cells": [
+       "10 ATM + IP68 + IP69K",
+       "Yüzme, su sporları; toz ve basınçlı suya karşı ek koruma."
+      ]
+     },
+     {
+      "id": "p_new_035",
+      "cells": [
+       "5 ATM",
+       "Havuzda ve açık suda yüzme, duş."
+      ]
+     },
+     {
+      "id": "p_new_001",
+      "cells": [
+       "5 ATM + IP68",
+       "Yüzme ve duş; toza karşı tam koruma."
+      ]
+     },
+     {
+      "id": "p_new_066",
+      "cells": [
+       "IP68",
+       "Yağmur ve el yıkama; üretici yüzmeyi desteklenen kullanım olarak belirtmiyor."
+      ]
+     }
+    ],
+    "aciklama": "Su direnci kasa contalarına bağlıdır ve zamanla azalır. Sıcak su, sauna ve sabunlu su contalara zarar verebilir."
+   }
   }
  ],
  "faq": [
@@ -132,5 +190,6 @@
    "t": "Apple Destek: Apple Watch'ın suya dayanıklılığı",
    "u": "https://support.apple.com/en-gb/109522"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

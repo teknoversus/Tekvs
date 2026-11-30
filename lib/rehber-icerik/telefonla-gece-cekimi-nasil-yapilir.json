@@ -73,6 +73,57 @@
     "Hareketli özneyi gece moduyla çekmek: Uzun çekim süresi boyunca yürüyen insanlar ya da geçen araçlar iz bırakır. Hareketli sahnede gece modunu kapatmak veya çekim süresini en aza indirmek daha iyi sonuç verebilir.",
     "Yalnızca bir kare çekmek: Gece çekimleri tutarsızdır; birkaç deneme yapmak neredeyse hiç maliyetsizdir."
    ]
+  },
+  {
+   "h": "Gece modu hangi telefonda nerede?",
+   "p": [
+    "Gece modunun adı ve yeri markaya göre değişiyor. Bazı telefonlarda ayrı bir mod olarak seçmeniz gerekiyor, bazılarında ise kamera ortam karanlıklaştığında kendiliğinden devreye giriyor. Kataloğumuzdaki popüler modellerden örneklerle özetledik."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Nerede?",
+     "Not"
+    ],
+    "rows": [
+     {
+      "id": "apple-iphone-16e",
+      "cells": [
+       "Otomatik",
+       "Işık azaldığında üstte ay simgesi sarıya döner; simgeye dokunup pozlama süresini ayarlayabilirsiniz."
+      ]
+     },
+     {
+      "id": "samsung-galaxy-s25",
+      "cells": [
+       "Kamera > Daha fazla > Gece",
+       "Fotoğraf modunda da karanlıkta otomatik iyileştirme yapılır; Gece modu daha uzun pozlama kullanır."
+      ]
+     },
+     {
+      "id": "xiaomi-15t-pro-2025",
+      "cells": [
+       "Kamera > Daha fazla > Gece",
+       "Xiaomi, Redmi ve POCO'da menü aynı mantıkta; Pro mod da aynı menüde."
+      ]
+     },
+     {
+      "id": "huawei-mate-x7",
+      "cells": [
+       "Kamera > Daha fazla > Gece",
+       "Gece modunda telefonu birkaç saniye sabit tutmanız istenir."
+      ]
+     },
+     {
+      "id": "p_1787680633621_67",
+      "cells": [
+       "Otomatik (Fotoğraf modunda)",
+       "Karanlık ortamı algılayınca gece işleme kendiliğinden devreye girer."
+      ]
+     }
+    ],
+    "aciklama": "Menü adları arayüz sürümüne göre küçük farklılıklar gösterebilir."
+   }
   }
  ],
  "faq": [
@@ -106,5 +157,6 @@
    "t": "Pixel Kamera Yardımı: Düşük ışıkta veya gece fotoğraf çekme",
    "u": "https://support.google.com/pixelcamera/answer/9708795?hl=en"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

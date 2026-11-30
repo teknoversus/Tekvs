@@ -1,0 +1,17 @@
+# Elle noindex yapılan sayfalar (site köküne göre yol). trafik-noindex.js okur:
+# bu sayfalar her koşulda "noindex, follow" olur ve sitemap'ten çıkar.
+# 30 Kasım 2026 — Search Console "Tarandı - şu anda dizine eklenmiş değil" listesi:
+# kimsenin aramadığı eşleşmeler (yeni giriş seviyesi model vs. yıllar önceki amiral gemisi,
+# farklı ekran boyutlu TV'ler) ve teknik verisi olmayan ürün karşılaştırması.
+karsilastir/redmi-17-5g-vs-samsung-galaxy-s10-8f14b0781014.html
+karsilastir/redmi-17-5g-vs-samsung-galaxy-s21-a66161db1f97.html
+karsilastir/huawei-p30-pro-vs-redmi-17-767c81c4d9d9.html
+karsilastir/huawei-p40-vs-redmi-17-c520011291f9.html
+karsilastir/redmi-a7-pro-vs-samsung-galaxy-a72-5dc5ea5a1c3a.html
+karsilastir/redmi-a7-pro-vs-samsung-galaxy-a12-fbd312cb0ac7.html
+karsilastir/redmi-a7-pro-vs-redmi-note-13-3d8bfe3884d0.html
+karsilastir/redmi-a7-pro-vs-redmi-note-17-5g-2d051aedc1ca.html
+karsilastir/tcl-75c6k-vs-tcl-55p8l-6025c94007c8.html
+karsilastir/tcl-75c6k-vs-arcelik-a-1065-c-ai-9fc1b147364b.html
+karsilastir/samsung-65m80h-vs-tcl-55c655-4440aa3f908d.html
+karsilastir/tcl-50c6k-vs-iffalcon-65u75a-c79d8f767d51.html

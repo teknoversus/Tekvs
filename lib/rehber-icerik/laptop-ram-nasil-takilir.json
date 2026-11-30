@@ -122,6 +122,65 @@
    "p": [
     "Bu hataların çoğu, işe başlamadan önce servis kılavuzunu açıp model numaranıza göre doğru modülü seçerek önlenebilir."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki dizüstülerde RAM yükseltilebilir mi?",
+   "p": [
+    "Teknik tablolarda 'RAM türü' satırı yükseltme konusunda iyi bir ipucu veriyor. LPDDR4X, LPDDR5 ve LPDDR5X bellek anakarta lehimli gelir ve sonradan artırılamaz. Apple Silicon'lu Mac'lerde bellek zaten işlemciyle aynı pakette. DDR4 ve DDR5 yazan modellerde ise bellek genellikle SO-DIMM yuvasında durur, ama bazı modellerde belleğin bir kısmı lehimli, bir kısmı yuvada olabiliyor.",
+    "Bu yüzden 'ileride RAM eklerim' diye düşünüyorsanız, satın almadan önce RAM türüne bakın. Lehimli bellekli bir modeli alıyorsanız ihtiyacınızdan bir kademe fazla RAM'li paketi seçin."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "RAM türü",
+     "Yükseltme"
+    ],
+    "rows": [
+     {
+      "id": "y22",
+      "cells": [
+       "8 GB LPDDR4X",
+       "Mümkün değil (lehimli)"
+      ]
+     },
+     {
+      "id": "trend_2026090529",
+      "cells": [
+       "16 GB birleşik bellek",
+       "Mümkün değil (işlemciyle aynı pakette)"
+      ]
+     },
+     {
+      "id": "trend_2026090527",
+      "cells": [
+       "16 GB LPDDR5X",
+       "Mümkün değil (lehimli)"
+      ]
+     },
+     {
+      "id": "amazon_20260924_017",
+      "cells": [
+       "16 GB LPDDR5",
+       "Mümkün değil (lehimli)"
+      ]
+     },
+     {
+      "id": "amazon_20260924_003",
+      "cells": [
+       "16 GB DDR5",
+       "Kılavuzdan yuva sayısını doğrulayın"
+      ]
+     },
+     {
+      "id": "amazon_20260924_021",
+      "cells": [
+       "16 GB DDR5",
+       "Oyun serisinde genellikle iki SO-DIMM yuvası bulunur; kılavuzdan doğrulayın"
+      ]
+     }
+    ],
+    "aciklama": "RAM türü bilgisi üretici ve satıcı sayfalarından alındı. Aynı modelin farklı paketlerinde bellek yapısı değişebilir."
+   }
   }
  ],
  "faq": [
@@ -155,5 +214,6 @@
    "t": "Wikipedia: CAMM bellek modülü",
    "u": "https://en.wikipedia.org/wiki/CAMM_(memory_module)"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

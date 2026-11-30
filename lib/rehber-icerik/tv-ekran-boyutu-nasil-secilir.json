@@ -119,6 +119,64 @@
     "Netflix, YouTube veya diğer dijital platformlarda 4K içerik izliyor, film ve belgesel seviyorsanız ya da oyun oynuyorsanız tablonun yakın sütunu size uygundur. Bu içeriklerde büyük ekranın sağladığı detay ve sürükleyicilik fark yaratır.",
     "Çocuk odası ve yatak odası gibi yakın mesafeli kullanımlarda ekran boyutunu küçük tutmak göz sağlığı açısından da mantıklıdır. Yakın mesafede aşırı büyük ekranda gözün sürekli yatayda tarama yapması yorgunluk yaratabilir."
    ]
+  },
+  {
+   "h": "Kataloğumuzdan boyutlara göre örnekler",
+   "p": [
+    "Sitemizdeki televizyonların büyük çoğunluğu 55 ve 65 inç; bu iki boy Türkiye'deki salonların çoğu için doğru aralıkta. Aşağıda yukarıdaki mesafe tablosunu kataloğumuzdaki gerçek modellerle eşleştirdik. Mesafeler, tablodaki 40° (sinema hissi) ve 30° (rahat izleme) değerlerinden alındı."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Boyut ve panel",
+     "Önerilen izleme mesafesi"
+    ],
+    "rows": [
+     {
+      "id": "tr_tcl_50c6k",
+      "cells": [
+       "50 inç Mini LED",
+       "1,5 – 2,1 m"
+      ]
+     },
+     {
+      "id": "tvpop030",
+      "cells": [
+       "55 inç LED",
+       "1,7 – 2,3 m"
+      ]
+     },
+     {
+      "id": "tv65m80h",
+      "cells": [
+       "65 inç Mini LED",
+       "2,0 – 2,7 m"
+      ]
+     },
+     {
+      "id": "tr_samsung_65s90h",
+      "cells": [
+       "65 inç OLED",
+       "2,0 – 2,7 m"
+      ]
+     },
+     {
+      "id": "tr_tcl_75c6k",
+      "cells": [
+       "75 inç Mini LED",
+       "2,3 – 3,1 m"
+      ]
+     },
+     {
+      "id": "tr_tcl_85p8l",
+      "cells": [
+       "85 inç QD-Mini LED",
+       "2,6 – 3,5 m"
+      ]
+     }
+    ],
+    "aciklama": "Aynı serinin farklı boyları da sitemizde listeleniyor; model sayfasındaki benzer ürünler bölümünden diğer boylara geçebilirsiniz."
+   }
   }
  ],
  "faq": [
@@ -144,5 +202,6 @@
    "t": "Audioholics: How to Find the Right Size TV",
    "u": "https://www.audioholics.com/hdtv-formats/how-to-find-the-right-size-tv"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

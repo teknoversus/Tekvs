@@ -101,6 +101,55 @@
     "Uzun yansıtmada telefonu şarja takmamak: Sürekli görüntü kodlama pili belirgin şekilde tüketir.",
     "Oyun için kablosuz yansıtmaya güvenmek: Gecikme hissedilir; mümkünse kablolu bağlantı kullanın."
    ]
+  },
+  {
+   "h": "Televizyonunuz hangi yansıtma yöntemini destekliyor?",
+   "p": [
+    "Telefondan televizyona görüntü göndermenin yolu, televizyonun işletim sistemine bağlı. Google TV ve Android TV'lerde Chromecast (Google Cast) yerleşik geliyor. Samsung ve LG televizyonlar ise Miracast tabanlı ekran yansıtmanın yanı sıra iPhone için AirPlay de destekliyor. Kataloğumuzdan örneklerle özetledik."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "İşletim sistemi",
+     "Android'den",
+     "iPhone'dan"
+    ],
+    "rows": [
+     {
+      "id": "tr_tcl_50c6k",
+      "cells": [
+       "Google TV",
+       "Google Cast (Yayınla düğmesi)",
+       "AirPlay desteği modele göre değişir; uygulama içi Google Cast çalışır"
+      ]
+     },
+     {
+      "id": "tv65m80h",
+      "cells": [
+       "Tizen",
+       "Smart View / ekran yansıtma",
+       "AirPlay"
+      ]
+     },
+     {
+      "id": "tv109",
+      "cells": [
+       "webOS",
+       "Ekran Paylaşımı (Miracast)",
+       "AirPlay"
+      ]
+     },
+     {
+      "id": "tvpop028",
+      "cells": [
+       "Titan OS",
+       "Kullanım kılavuzundan kontrol edin",
+       "Kullanım kılavuzundan kontrol edin"
+      ]
+     }
+    ],
+    "aciklama": "Yansıtma desteği aynı markanın farklı yıllarındaki modellerde değişebilir. Satın almadan önce ürün sayfasındaki teknik özelliklerde 'Chromecast' ve 'AirPlay' ifadelerini arayın."
+   }
   }
  ],
  "faq": [
@@ -130,5 +179,6 @@
    "t": "Apple Destek - AirPlay ile video aktarma veya ekran yansıtma",
    "u": "https://support.apple.com/102661"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

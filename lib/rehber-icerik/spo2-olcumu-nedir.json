@@ -103,6 +103,65 @@
     "Saat ne gösterirse göstersin, bedeninizin verdiği sinyaller önceliklidir. FDA da evde oksimetre kullananların yalnızca cihaz okumasına güvenmemesini, nefes darlığı ile yüzde, dudaklarda veya tırnaklarda morarma gibi belirtileri izlemesini önerir.",
     "Nefes darlığı, göğüs ağrısı, dudaklarda morarma, bilinç bulanıklığı veya ani başlayan baş ağrısı ve bulantı (özellikle soba ya da şofben kullanılan bir ortamda) varsa beklemeden 112'yi arayın. Belirti olmadan tekrar eden düşük değerler görüyorsanız, saatin ekran görüntüleriyle birlikte aile hekiminize veya bir göğüs hastalıkları uzmanına başvurun."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki saatlerde SpO2 ve yanındaki sensörler",
+   "p": [
+    "Sitemizdeki akıllı saatlerin büyük kısmı kan oksijeni (SpO2) ölçebiliyor. Garmin bu özelliğe Pulse Ox diyor, Apple ve Samsung ise Kan Oksijeni adını kullanıyor. Ölçüm yöntemi hepsinde aynı: bileğe ışık gönderip yansıyan ışığı okuyan optik sensör.",
+    "Tabloda bazı modellerin SpO2'nin yanında EKG ve cilt sıcaklığı sensörü de sunduğunu görüyorsunuz. Bu sensörlerin hiçbiri tıbbi cihaz yerine geçmez. Ama gece boyunca alınan ölçümlerin eğilimini izlemek için faydalılar."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "SpO2 özelliğinin adı",
+     "Ek sağlık sensörleri"
+    ],
+    "rows": [
+     {
+      "id": "p_new_035",
+      "cells": [
+       "Pulse Ox",
+       "EKG, cilt sıcaklığı"
+      ]
+     },
+     {
+      "id": "p_new_032",
+      "cells": [
+       "Kan Oksijeni",
+       "EKG, cilt sıcaklığı"
+      ]
+     },
+     {
+      "id": "p_new_012",
+      "cells": [
+       "Kan oksijeni",
+       "EKG, BIA (vücut kompozisyonu), cilt sıcaklığı"
+      ]
+     },
+     {
+      "id": "p_new_001",
+      "cells": [
+       "SpO2",
+       "EKG, cilt sıcaklığı, cEDA (stres)"
+      ]
+     },
+     {
+      "id": "p_new_072",
+      "cells": [
+       "SpO2",
+       "EKG, cilt sıcaklığı"
+      ]
+     },
+     {
+      "id": "x33",
+      "cells": [
+       "Pulse Ox (uyku sırasında)",
+       "—"
+      ]
+     }
+    ],
+    "aciklama": "Sağlık özelliklerinin bazıları ülkeye ve yazılım sürümüne göre kapalı olabilir. Ölçümlerle ilgili bir endişeniz varsa doktorunuza danışın."
+   }
   }
  ],
  "faq": [
@@ -140,5 +199,6 @@
    "t": "Apple — Apple Watch'ta Kan Oksijeni uygulaması",
    "u": "https://support.apple.com/en-me/guide/watch/apdaf17aa5ef/watchos"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

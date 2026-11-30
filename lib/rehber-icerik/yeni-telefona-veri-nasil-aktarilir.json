@@ -125,6 +125,50 @@
     "Kimlik doğrulayıcı kodlarını taşımadan eski telefonu silmek.",
     "Eski bir WhatsApp yedeğine güvenip son haftaların mesajlarını kaybetmek."
    ]
+  },
+  {
+   "h": "Markaya göre aktarım aracı",
+   "p": [
+    "Android'den Android'e geçişte Google'ın kurulum sihirbazı çoğu veriyi taşıyor. Ama üreticilerin kendi araçları genellikle daha fazlasını, örneğin uygulama verilerini, sistem ayarlarını ve markaya özel uygulamaların içeriğini aktarıyor. Yeni telefonunuzun markasına göre hangi aracı kullanmanız gerektiğini kataloğumuzdan örneklerle özetledik."
+   ],
+   "urunler": {
+    "head": [
+     "Yeni telefon (örnek)",
+     "Önerilen araç",
+     "Not"
+    ],
+    "rows": [
+     {
+      "id": "samsung-galaxy-s25",
+      "cells": [
+       "Smart Switch",
+       "Android'den, iPhone'dan ve eski Samsung'dan kabloyla ya da kablosuz aktarım yapar."
+      ]
+     },
+     {
+      "id": "huawei-mate-x7",
+      "cells": [
+       "Phone Clone",
+       "Google servisleri olmadığı için Google yedeğinden geri yükleme yapılamaz; eski telefona da Phone Clone kurulmalı."
+      ]
+     },
+     {
+      "id": "poco_x8",
+      "cells": [
+       "Google kurulum sihirbazı",
+       "İlk açılışta 'Uygulamaları ve verileri kopyala' adımını seçin."
+      ]
+     },
+     {
+      "id": "apple-iphone-16e",
+      "cells": [
+       "Hızlı Başlangıç / iOS'a Taşı",
+       "iPhone'dan geçişte Hızlı Başlangıç, Android'den geçişte eski telefona kurulan iOS'a Taşı uygulaması kullanılır."
+      ]
+     }
+    ],
+    "aciklama": "WhatsApp sohbetleri için yukarıdaki WhatsApp bölümündeki adımları ayrıca uygulayın; aktarım araçları her zaman sohbet geçmişini taşımaz."
+   }
   }
  ],
  "faq": [
@@ -162,5 +206,6 @@
    "t": "Samsung Destek: Smart Switch ile veri aktarma ve yedekleme",
    "u": "https://www.samsung.com/ae/support/apps-services/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

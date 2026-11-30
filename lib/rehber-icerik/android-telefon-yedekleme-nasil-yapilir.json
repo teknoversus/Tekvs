@@ -125,6 +125,50 @@
     "Tüm verileri tek bir bulut hesabında tutup bilgisayara hiç kopya almamak.",
     "Telefonu satmadan önce yedeğin tamamlandığını doğrulamadan sıfırlamak."
    ]
+  },
+  {
+   "h": "Markaya göre yedekleme seçenekleri",
+   "p": [
+    "Google yedeği Google servisleri olan her Android telefonda çalışıyor ve 15 GB ücretsiz alan sunuyor; bu alanı Gmail ve Google Fotoğraflar ile paylaşıyor. Bazı üreticiler bunun yanında kendi bulut ve yerel yedekleme araçlarını da sunuyor. Huawei'nin Google servisleri olmayan modellerinde ise tek seçenek markanın kendi araçları."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Google yedeği",
+     "Markanın aracı"
+    ],
+    "rows": [
+     {
+      "id": "samsung-galaxy-s25",
+      "cells": [
+       "Var",
+       "Samsung Cloud (ayarlar ve bazı uygulamalar) ve bilgisayara Smart Switch yedeği"
+      ]
+     },
+     {
+      "id": "xiaomi-15t-pro-2025",
+      "cells": [
+       "Var",
+       "Xiaomi Cloud ve Ayarlar > Yedekleme ile yerel yedek"
+      ]
+     },
+     {
+      "id": "huawei-mate-x7",
+      "cells": [
+       "Yok",
+       "Huawei Cloud ve Yedekleme uygulaması (hafıza kartı, USB bellek ya da bilgisayara)"
+      ]
+     },
+     {
+      "id": "p_1787680633621_67",
+      "cells": [
+       "Var",
+       "Google yedeği yeterli; ek araç gerekmez"
+      ]
+     }
+    ],
+    "aciklama": "Hangi yöntemi kullanırsanız kullanın, yedeğin gerçekten tamamlandığını ayarlardaki son yedekleme tarihinden kontrol edin."
+   }
   }
  ],
  "faq": [
@@ -158,5 +202,6 @@
    "t": "Samsung Destek: Smart Switch ile veri aktarma ve yedekleme",
    "u": "https://www.samsung.com/ae/support/apps-services/how-to-transfer-and-backup-data-using-smart-switch-on-a-galaxy-phone/"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

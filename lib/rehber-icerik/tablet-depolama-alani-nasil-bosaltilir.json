@@ -100,6 +100,57 @@
     "Depolamayı tamamen doldurmak: Neredeyse dolu bir tablet güncelleme yükleyemez ve yavaşlar; bir miktar boş alan bırakın."
    ],
    "note": "Tüm adımlardan sonra depolama hâlâ dolu görünüyorsa, tableti yeniden başlatıp birkaç saat bekleyin; sistem geçici dosyaları sonradan temizleyebilir. Sorun sürerse yedek alıp fabrika ayarlarına sıfırlamak son çaredir. Tablet açılmıyor, sürekli yeniden başlıyor veya depolama hatası veriyorsa yetkili servise başvurun."
+  },
+  {
+   "h": "Tabletinizde yer açma aracı nerede?",
+   "p": [
+    "Her üretici depolama ekranını farklı bir menüye koyuyor. Kataloğumuzdaki popüler tabletlerden örneklerle nereye bakmanız gerektiğini özetledik. Bu ekranlar size hangi uygulamanın ve hangi dosya türünün ne kadar yer kapladığını gösteriyor; silme kararını vermeden önce mutlaka buradan başlayın."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Depolama",
+     "Menü yolu"
+    ],
+    "rows": [
+     {
+      "id": "tr_samsung_tab_a11_plus",
+      "cells": [
+       "128 GB",
+       "Ayarlar > Pil ve cihaz bakımı > Depolama"
+      ]
+     },
+     {
+      "id": "apple-ipad-pro-11-2-nesil",
+      "cells": [
+       "128 GB",
+       "Ayarlar > Genel > iPad Saklama Alanı"
+      ]
+     },
+     {
+      "id": "hon_pad20",
+      "cells": [
+       "128 GB",
+       "Ayarlar > Depolama (Temizleyici önerileriyle)"
+      ]
+     },
+     {
+      "id": "huawei-pro122-2025",
+      "cells": [
+       "512 GB",
+       "Optimizer (Telefon Yöneticisi) > Temizleyici"
+      ]
+     },
+     {
+      "id": "lenovo-m11",
+      "cells": [
+       "128 GB",
+       "Ayarlar > Depolama veya Files by Google > Temizle"
+      ]
+     }
+    ],
+    "aciklama": "Menü adları yazılım sürümüne göre değişebilir. iPad'lerde hafıza kartı yuvası yoktur; Android tabletlerde kart desteğini ürün sayfasından kontrol edin."
+   }
   }
  ],
  "faq": [
@@ -141,5 +192,6 @@
    "t": "Google — Files uygulamasında gereksiz dosyaları temizleme",
    "u": "https://support.google.com/files/answer/9713869?hl=en"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

@@ -109,6 +109,57 @@
     "IMEI numarasını hiç not etmemiş olmak.",
     "Telefon bulunduktan sonra şifreleri değiştirmeyi ihmal etmek."
    ]
+  },
+  {
+   "h": "Telefonunuzun markası hangi bulma servisini kullanıyor?",
+   "p": [
+    "Google'ın Find Hub servisi Google Play Hizmetleri olan her Android telefonda çalışır. Bazı markaların ise kendi servisleri var ve bunlar ek özellikler sunuyor. Huawei'nin Google servisleri olmayan modellerinde ise Find Hub hiç çalışmaz, yalnızca Huawei'nin kendi servisi kullanılabilir. Telefonu kaybetmeden önce hangi servisin açık olduğunu kontrol etmek bu yüzden önemli."
+   ],
+   "urunler": {
+    "head": [
+     "Örnek model",
+     "Google Find Hub",
+     "Markanın kendi servisi"
+    ],
+    "rows": [
+     {
+      "id": "samsung-galaxy-s25",
+      "cells": [
+       "Var",
+       "SmartThings Find (Samsung hesabıyla, çevrimdışı bulma desteği)"
+      ]
+     },
+     {
+      "id": "poco_x8",
+      "cells": [
+       "Var",
+       "Xiaomi Cloud üzerinden cihazı bulma"
+      ]
+     },
+     {
+      "id": "huawei-mate-x7",
+      "cells": [
+       "Yok (Google servisleri yok)",
+       "Huawei Cihazımı Bul (Huawei ID ile, cloud.huawei.com)"
+      ]
+     },
+     {
+      "id": "p_1787680633621_67",
+      "cells": [
+       "Var",
+       "Find Hub yeterli; ek servis gerekmez"
+      ]
+     },
+     {
+      "id": "apple-iphone-16e",
+      "cells": [
+       "Yok (iPhone)",
+       "Apple Bul uygulaması (iCloud.com/find)"
+      ]
+     }
+    ],
+    "aciklama": "Huawei'nin Google servisleri olmayan modellerinde Find Hub'ı kurmak mümkün değil; Huawei hesabında Cihazımı Bul özelliğinin açık olduğundan emin olun."
+   }
   }
  ],
  "faq": [
@@ -138,5 +189,6 @@
    "t": "Google Android Yardım: Kayıp bir Android cihazı bulma, kilitleme veya silme",
    "u": "https://support.google.com/android/answer/6160491?hl=en-GB"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

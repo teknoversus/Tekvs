@@ -110,6 +110,72 @@
     "Tabletler ve dizüstüler: Çoğunda IP sınıfı yoktur. Bu, dökülen bir sıvının ciddi hasar verebileceği anlamına gelir.",
     "Teknik özellik sayfasında IP sınıfının yanında derinlik ve süre bilgisi verilip verilmediğine bakın; IP68 için bu bilgi asıl farkı gösterir."
    ]
+  },
+  {
+   "h": "Kataloğumuzdaki telefonlarda IP sınıfları",
+   "p": [
+    "Sitemizdeki telefonlardan IP sınıfı açıklanan modellerin yarısından fazlası IP68 sertifikalı. Ama giriş ve orta segmentte IP54, IP64 ya da IP65 gibi daha düşük sınıflar hâlâ yaygın. Aynı fiyat bandındaki iki telefon arasında bu fark, yağmurda kullanmakla suya düşürmek arasındaki farkı belirliyor.",
+    "IP69 ise yüksek basınçlı ve sıcak su püskürtmesine karşı test edildiğini gösteriyor; günlük kullanımda IP68'e ek bir güvence. Suya batırma testi ayrıca IP68 ile kanıtlanır, bu yüzden bazı telefonlarda iki sınıf birlikte yazılır."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "IP sınıfı",
+     "Pratikte ne anlama geliyor?"
+    ],
+    "rows": [
+     {
+      "id": "p_1787680633621_67",
+      "cells": [
+       "IP68 / IP69",
+       "Suya batırma ve basınçlı sıcak su püskürtmesine karşı test edilmiş."
+      ]
+     },
+     {
+      "id": "poco_x8",
+      "cells": [
+       "IP68",
+       "Üreticinin belirttiği derinlik ve sürede suya batırmaya dayanıklı."
+      ]
+     },
+     {
+      "id": "p_a26_5g",
+      "cells": [
+       "IP67",
+       "1 metre derinlikte 30 dakikaya kadar suya batırmaya dayanıklı."
+      ]
+     },
+     {
+      "id": "honor-400",
+      "cells": [
+       "IP65",
+       "Her yönden gelen su püskürtmesine dayanıklı; batırmaya karşı garanti yok."
+      ]
+     },
+     {
+      "id": "redmi-17",
+      "cells": [
+       "IP64",
+       "Sıçrayan suya ve toza karşı korumalı; yağmurda kullanım için uygun."
+      ]
+     },
+     {
+      "id": "samsung-galaxy-a07-5g",
+      "cells": [
+       "IP54",
+       "Hafif sıçramaya karşı sınırlı koruma."
+      ]
+     },
+     {
+      "id": "z11",
+      "cells": [
+       "Yok",
+       "Resmi bir su ve toz sertifikası açıklanmamış."
+      ]
+     }
+    ],
+    "aciklama": "IP sertifikası laboratuvar koşullarında, temiz suyla yapılan testi gösterir. Deniz suyu, havuz suyu ve sıcak su garantinin dışında kalabilir."
+   }
   }
  ],
  "faq": [
@@ -139,5 +205,6 @@
    "t": "Wikipedia: IP code (IEC 60529)",
    "u": "https://en.wikipedia.org/wiki/IP_code"
   }
- ]
+ ],
+ "updated": "2026-11-30"
 }

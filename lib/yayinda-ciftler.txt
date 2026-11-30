@@ -1078,6 +1078,7 @@ add34|c16	canon-eos-r3-vs-canon-eos-r1-07405ec00186.html
 add34|finaladd02	canon-eos-r3-vs-panasonic-lumix-gh7-ec799bda81d1.html
 add34|s16	canon-eos-r3-vs-sony-alpha-1-ii-be158736ce8b.html
 add34|s17	canon-eos-r3-vs-sony-alpha-9-iii-a643ff4b870d.html
+finaladd06|h31	canon-eos-r5-c-vs-canon-eos-r6-mark-ii-eb6234f2961e.html
 finaladd06|trend04	canon-eos-r5-c-vs-dji-osmo-pocket-4-70d55e0fe3b9.html
 finaladd06|trend05	canon-eos-r5-c-vs-dji-osmo-pocket-4-creator-combo-88eb0a3e7dc7.html
 c15|y40	canon-eos-r5-mark-ii-vs-canon-powershot-g7x-mark-iii-d743555fc743.html
@@ -1102,6 +1103,7 @@ h31|h32	canon-eos-r6-mark-ii-vs-sony-a7-iv-53dda92a1a46.html
 c17|f18	canon-eos-r6-mark-iii-vs-fujifilm-gfx100rf-88cece4a8d49.html
 c17|y41	canon-eos-r6-mark-iii-vs-nikon-z6-iii-9055bde3c13b.html
 c17|o15	canon-eos-r6-mark-iii-vs-om-system-om-3-98b4af5ada18.html
+c17|trend14	canon-eos-r6-mark-iii-vs-sony-a7-v-342863ee82cd.html
 c17|s15	canon-eos-r6-mark-iii-vs-sony-alpha-7-v-02a684d27c5e.html
 trend07|trend08	canon-eos-r6-v-vs-sony-a7r-vi-5ba565e7a900.html
 add02|h31	canon-eos-r7-vs-canon-eos-r6-mark-ii-b59c43956322.html
@@ -1447,6 +1449,7 @@ add15|finaladd04	fujifilm-x-h2-vs-sony-a7c-ii-080ae69f839f.html
 add15|add33	fujifilm-x-h2-vs-sony-a7cr-cb1511d7e85b.html
 add16|c17	fujifilm-x-h2s-vs-canon-eos-r6-mark-iii-8d73d8901a71.html
 add16|final02	fujifilm-x-h2s-vs-dji-osmo-pocket-4p-05597ea69529.html
+add16|o15	fujifilm-x-h2s-vs-om-system-om-3-b88df061ac7c.html
 add16|trend14	fujifilm-x-h2s-vs-sony-a7-v-15a1935545ec.html
 add16|s15	fujifilm-x-h2s-vs-sony-alpha-7-v-da07264f088a.html
 f15|retro02	fujifilm-x-m5-vs-canon-powershot-sx740-hs-0e5f0b4a092c.html
@@ -2790,6 +2793,7 @@ final01|y40	insta360-luna-ultra-vs-canon-powershot-g7x-mark-iii-3f15def1177c.htm
 final01|trend05	insta360-luna-ultra-vs-dji-osmo-pocket-4-creator-combo-f4d79c301255.html
 final01|trend02	insta360-luna-ultra-vs-insta360-x6-bf04fe2f2652.html
 final01|h32	insta360-luna-ultra-vs-sony-a7-iv-2680c65e2170.html
+final01|finaladd04	insta360-luna-ultra-vs-sony-a7c-ii-98bb75165eee.html
 trend03|trend14	insta360-x4-air-vs-sony-a7-v-e7e385ade51a.html
 trend03|trend08	insta360-x4-air-vs-sony-a7r-vi-f46482fb7412.html
 act05|trend11	insta360-x5-vs-akaso-360-standart-084591183959.html

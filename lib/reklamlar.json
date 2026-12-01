@@ -1,0 +1,23 @@
+{
+  "_aciklama": "Doğrudan satılan reklamların tek ayar dosyası. 'aktif' false iken sitede hiçbir reklam alanı, boşluk ya da stil üretilmez. Bir kampanyayı yayına almak için: kampanyayı 'kampanyalar' listesine ekle, gorseli assets/reklam/ altına koy, kampanyanın 'aktif' alanını ve en üstteki 'aktif' alanını true yap. Ayrıntılar: docs/reklam-altyapisi.md",
+  "aktif": false,
+  "kampanyalar": [
+    {
+      "id": "ornek-kampanya",
+      "aktif": false,
+      "marka": "Örnek Marka",
+      "baslangic": "2027-01-01",
+      "bitis": "2027-01-31",
+      "alanlar": ["haberler-ust", "haberler-akis", "haber-ici", "yakinda-ust", "urun-vitrin"],
+      "url": "https://example.com/",
+      "baslik": "Kampanya başlığı",
+      "metin": "Bir iki cümlelik kampanya metni.",
+      "cta": "İncele",
+      "gorsel": "assets/reklam/ornek-1200x630.jpg",
+      "gorselAlt": "Kampanya görseli",
+      "vitrinMarkasi": "örnek marka",
+      "vitrinMetni": "Bu modelin resmi görselleri ve güncel fiyatı marka tarafından sağlanır. Teknik puanlar ve karşılaştırma sonuçları TeknoVersus'a aittir.",
+      "vitrinCta": "Resmi mağazada gör"
+    }
+  ]
+}

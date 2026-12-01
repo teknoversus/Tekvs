@@ -37,7 +37,7 @@ const { writeDeletedProductRedirects } = require('./lib/deleted-redirects');
 const { writeDirIndexRedirects } = require('./lib/dir-redirects');
 const { writeLegacyPageRedirects } = require('./lib/legacy-pages');
 const { splitSitemap } = require('./lib/split-sitemap');
-const { applySocialLinks } = require('./lib/social-links');
+const { applySocialLinks, applyAdLink } = require('./lib/social-links');
 const { applySiteQuality } = require('./lib/site-quality');
 const { applyTrafficNoindex } = require('./lib/trafik-noindex');
 const { applyContentLastmod } = require('./lib/sitemap-lastmod');
@@ -286,6 +286,7 @@ async function main(){
   await applyContentLastmod({ rootDir });
 
   applySocialLinks({ rootDir });
+  applyAdLink({ rootDir });
 
   console.log('→ sitemap.xml parçalara bölünüyor (hosting WAF limiti için)...');
   splitSitemap({ rootDir });

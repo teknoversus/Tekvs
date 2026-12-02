@@ -1177,5 +1177,19 @@
     "file": "monster-t7-v26-5.jpg",
     "credit": "Monster Notebook",
     "trim": true
+  },
+  "h32": {
+    "file": "sony-a7-iv.jpg",
+    "credit": "Sony"
+  },
+  "y22": {
+    "file": "samsung-galaxy-book4-15.jpg",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "add21": {
+    "file": "akaso-brave-4.jpg",
+    "credit": "AKASO",
+    "trim": true
   }
 }

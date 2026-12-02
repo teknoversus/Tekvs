@@ -1,0 +1,31 @@
+name: Görsel yoklama (tek seferlik)
+on:
+  workflow_dispatch: {}
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Aday görselleri indir
+        run: |
+          mkdir -p out
+          H=https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air
+          S="https://m.samsungsem.com/files/imageView.do?key="
+          i=0
+          for u in \
+            "$H/list/black.png" \
+            "$H/images/hero/huawei-watch-air-highlight-01.png" "$H/images/hero/huawei-watch-air-highlight-01-2x.png" \
+            "$H/images/hero/huawei-watch-air-highlight-03.jpg" "$H/images/hero/huawei-watch-air-highlight-03-2x.jpg" \
+            "$H/images/hero/huawei-watch-air-highlight-05.jpg" "$H/images/hero/huawei-watch-air-highlight-05-2x.jpg" \
+            "$H/images/design/huawei-watch-air-thin-bg.jpg" "$H/images/design/huawei-watch-air-thin-bg-2x.jpg" \
+            "$H/images/colour/huawei-watch-air-colour-1-1.jpg" "$H/images/colour/huawei-watch-air-colour-1-1-2x.jpg" \
+            "$H/images/hero/huawei-watch-air-highlight-03-thumb.jpg" \
+            "${S}9a5befe2-0813-4646-a15f-17fc6259dd2b" "${S}d3d8d1d7-418e-48be-ac85-199f11c36560" "${S}b25908d2-34d1-4fe7-b947-63bdb3ec173a" ; do
+            i=$((i+1))
+            code=$(curl -sL -A "Mozilla/5.0" -o "out/$i.bin" -w '%{http_code} %{content_type}' --max-time 40 "$u" || echo ERR)
+            dim=$(identify -format '%wx%h' "out/$i.bin" 2>/dev/null | head -c 20)
+            echo "$i | $code | $(stat -c%s out/$i.bin 2>/dev/null) | $dim | $u" | tee -a out/rapor.txt
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adaylar
+          path: out

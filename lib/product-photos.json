@@ -1035,5 +1035,89 @@
   "add29": {
     "url": "https://ricohgr.eu/cdn/shop/files/gr-30-anniversary-product-page.png?v=1789559502",
     "credit": "Ricoh Imaging"
+  },
+  "p_new_004": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt6/list46mm-green.png",
+    "credit": "Huawei"
+  },
+  "p_new_014": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit5-pro/specs-black.png",
+    "credit": "Huawei"
+  },
+  "n51": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freebuds-se-4-anc/specs-white.png",
+    "credit": "Huawei"
+  },
+  "z13": {
+    "url": "https://cdn.shopify.com/s/files/1/0055/5548/6806/files/Z80_Ultra-black-01.png",
+    "credit": "nubia"
+  },
+  "poco-f9-ultra-2026": {
+    "url": "https://i02.appmifile.com/545_operator_sg/15/08/2026/66a9735335fd7a6b04318ac96e917565.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-a7-pro": {
+    "url": "https://i02.appmifile.com/921_operator_sg/19/03/2026/77d128348edb05c1f5579036a442f610.png",
+    "credit": "Xiaomi"
+  },
+  "z5": {
+    "url": "https://assets.generalmobile.com/images/menu/mobilephone/gmfenixiipro5g-menu.png",
+    "credit": "General Mobile"
+  },
+  "trend_2026090566": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17453875563e17f33fdf5d6848a9796baf44abb506.webp",
+    "credit": "MSI"
+  },
+  "x13": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/592283F1-E2E5-4946-A1B9-F67E9CFCFA1E",
+    "credit": "ASUS ROG"
+  },
+  "n34": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/7B1D87D2-A41F-445F-8802-BD7D52E0BB45",
+    "credit": "ASUS ROG"
+  },
+  "h21": {
+    "url": "https://www.apple.com/newsroom/images/product/ipad/standard/Apple-iPad-Pro-Magic-Keyboard-M2-hero-2up-221018.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "g03": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/3DnpXsoaEmcIqzQpCGkQd7/9cca4ae72a4c9dc08108748e0e653596/arctis_nova_5_wl_pdp_img_buy_01.png__1920x1080_crop-fit_optimize_subsampling-2-3253.png?w=1200&h=600&fit=fill&fm=jpg&q=85",
+    "credit": "SteelSeries"
+  },
+  "t32": {
+    "url": "https://www.honor.com/content/dam/honor/global/products/tablets/honor-pad-10/assets/pad10-share.png",
+    "credit": "HONOR"
+  },
+  "hon_pad20_pro_paper": {
+    "url": "https://www.honor.com/content/dam/honor/common/products/tablets/honor-pad-20-pro/imgs/share.jpg",
+    "credit": "HONOR"
+  },
+  "act01": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/ae781cd30b6dc794eb49ad3d44e26845@374*374.png",
+    "credit": "DJI"
+  },
+  "act08": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/c58213b847e85616ccfc9c7a5b57f94f@374*374.png",
+    "credit": "DJI"
+  },
+  "trend10": {
+    "url": "https://static.sjcam.com/www/uploads/2026/01/SJ30-action-camera-new-scaled.jpg",
+    "credit": "SJCAM"
+  },
+  "tv10": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png",
+    "credit": "TCL"
+  },
+  "p_child_001": {
+    "url": "https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/product/watches/mt48/id-03/1.png",
+    "credit": "TCL"
+  },
+  "p_child_003": {
+    "url": "https://static-obg.tcl.com/content/dam/brandsite/region/global/migrate/mt42/landing/img/landing_s1_watch.png",
+    "credit": "TCL"
+  },
+  "p15": {
+    "url": "https://www.apple.com/v/airpods-5/b/images/meta/airpods-5__bwo9ith0md42_og.png",
+    "credit": "Apple"
   }
 }

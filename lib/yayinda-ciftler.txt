@@ -90,6 +90,7 @@ ac02|rz14	acer-predator-galea-550-vs-razer-hammerhead-v3-d62c8c9f6164.html
 ac02|g21	acer-predator-galea-550-vs-turtle-beach-atlas-air-c38e3a548899.html
 ac01|g22	acer-predator-galea-570-vs-astro-a50-x-a5f934db22a2.html
 ac01|n64	acer-predator-galea-570-vs-beats-studio-pro-0a3666a267e1.html
+ac01|n65	acer-predator-galea-570-vs-bose-quietcomfort-headphones-aa7e06143c7b.html
 ac01|n66	acer-predator-galea-570-vs-bose-quietcomfort-ultra-headphones-e5e35d922f84.html
 ac01|p19	acer-predator-galea-570-vs-jabra-evolve2-85-usb-a-031b5c069381.html
 ac01|n67	acer-predator-galea-570-vs-philips-fidelio-l4-c73b8fb4964f.html
@@ -374,6 +375,7 @@ p15|p19	apple-airpods-5-ve-kablosuz-sarj-k-vs-jabra-evolve2-85-usb-a-66355472946
 p15|rz15	apple-airpods-5-ve-kablosuz-sarj-k-vs-razer-hammerhead-pro-hyperspeed-fe1d2c6f3699.html
 p15|rz14	apple-airpods-5-ve-kablosuz-sarj-k-vs-razer-hammerhead-v3-96607713313f.html
 p15|ss08	apple-airpods-5-ve-kablosuz-sarj-k-vs-steelseries-arctis-gamebuds-230aa83cdc53.html
+p15|ss02	apple-airpods-5-ve-kablosuz-sarj-k-vs-steelseries-arctis-nova-pro-omni-1e79a6ed78a9.html
 p14|p15	apple-airpods-5-vs-apple-airpods-5-ve-kablosuz-sarj-k-fd1c2db8d90b.html
 p14|p19	apple-airpods-5-vs-jabra-evolve2-85-usb-a-bbd790c8e613.html
 p14|rz12	apple-airpods-5-vs-razer-kaira-pro-hyperspeed-18a24d424d16.html
@@ -726,6 +728,7 @@ n31|y30	arctis-nova-5-wireless-vs-live-pro-2-701538d673cc.html
 n31|x5	arctis-nova-5-wireless-vs-redmi-buds-5-bd686e1eac7f.html
 n31|n34	arctis-nova-5-wireless-vs-rog-pelta-26e090ad2916.html
 g22|p14	astro-a50-x-vs-apple-airpods-5-dfd34ff6e58b.html
+g22|n64	astro-a50-x-vs-beats-studio-pro-a9fbc6c57b65.html
 g22|n65	astro-a50-x-vs-bose-quietcomfort-headphones-8ca630031076.html
 g22|p19	astro-a50-x-vs-jabra-evolve2-85-usb-a-d4be4b5c8953.html
 g22|n23	astro-a50-x-vs-momentum-4-wireless-se-b3bd60fb7e6d.html
@@ -1825,6 +1828,7 @@ n56|n66	google-pixel-buds-pro-2-vs-bose-quietcomfort-ultra-headphones-2aa11cfaa6
 n56|p19	google-pixel-buds-pro-2-vs-jabra-evolve2-85-usb-a-379ee01afdb4.html
 n56|rz15	google-pixel-buds-pro-2-vs-razer-hammerhead-pro-hyperspeed-c83b6b96d68a.html
 n56|ss08	google-pixel-buds-pro-2-vs-steelseries-arctis-gamebuds-6cff4d1e34de.html
+n56|ss02	google-pixel-buds-pro-2-vs-steelseries-arctis-nova-pro-omni-f4dd2ded3404.html
 n56|y27	google-pixel-buds-pro-2-vs-wf-1000xm5-043f58c0feae.html
 t55|y44	google-pixel-tablet-vs-apple-ipad-10-nesil-3bbf55bd97b3.html
 p_google_pixel_watch_003|p_google_pixel_watch_005	google-pixel-watch-3-vs-google-pixel-watch-5-d477446ae519.html
@@ -3073,6 +3077,7 @@ apple-iphone-duo|u1	iphone-duo-vs-iphone-18-pro-7b5645328933.html
 p19|rz15	jabra-evolve2-85-usb-a-vs-razer-hammerhead-pro-hyperspeed-57550d60a2e2.html
 p19|rz14	jabra-evolve2-85-usb-a-vs-razer-hammerhead-v3-f0ac518bc80d.html
 p19|ss01	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-elite-b92c56ed1093.html
+p19|ss02	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-pro-omni-48f48157e85a.html
 p11|rz02	jbl-endurance-peak-4-vs-razer-blackshark-v3-x-hyperspeed-f-0299cd49d911.html
 p11|x22	jbl-endurance-peak-4-vs-soundcore-r50i-nc-bced7e61a11e.html
 n59|y35	jbl-live-770nc-vs-indy-0dfa2faba5a1.html
@@ -4330,6 +4335,7 @@ n28|x24	openfit-pro-vs-wf-c510-80294418e466.html
 n45|p19	openrun-pro-2-vs-jabra-evolve2-85-usb-a-a2c7f45482aa.html
 n45|rz15	openrun-pro-2-vs-razer-hammerhead-pro-hyperspeed-57f731f97237.html
 n45|rz10	openrun-pro-2-vs-razer-kraken-kitty-v3-pro-90b95f1b66fc.html
+n45|ss01	openrun-pro-2-vs-steelseries-arctis-nova-elite-4df3c794ef56.html
 p_1787680633621_85|z10	oppo-a60-vs-casper-via-x40-eee46e2d82fa.html
 p_1787680633621_85|z6	oppo-a60-vs-general-mobile-gm-era-50-f2190ac02d51.html
 p_1787680633621_85|y4	oppo-a60-vs-motorola-edge-50-pro-a984666fef90.html
@@ -4796,6 +4802,8 @@ g42|rz03	razer-hammerhead-hyperspeed-tws-vs-razer-blackshark-v2-pro-2023-8a5eec4
 g42|y32	razer-hammerhead-hyperspeed-tws-vs-samsung-galaxy-buds-4-6a149fa25a52.html
 g42|n48	razer-hammerhead-hyperspeed-tws-vs-xiaomi-redmi-buds-5-pro-00032b1caacc.html
 g42|p01	razer-hammerhead-hyperspeed-tws-vs-xiaomi-redmi-buds-8-pro-5891927dc6d1.html
+rz15|ss01	razer-hammerhead-pro-hyperspeed-vs-steelseries-arctis-nova-elite-0c3bbd365c28.html
+rz15|ss02	razer-hammerhead-pro-hyperspeed-vs-steelseries-arctis-nova-pro-omni-7e91be15f589.html
 rz14|s5	razer-hammerhead-v3-vs-airpods-pro-3-8537121a4c63.html
 rz14|rz15	razer-hammerhead-v3-vs-razer-hammerhead-pro-hyperspeed-77a5cbb06f0a.html
 rz13|ss09	razer-kaira-hyperspeed-vs-steelseries-arctis-7p-wireless-63ceab1ed20f.html
@@ -6934,6 +6942,7 @@ n36|n56	wf-1000xm6-vs-google-pixel-buds-pro-2-0b465b3a5fd3.html
 n36|n45	wf-1000xm6-vs-openrun-pro-2-c71b725c4e32.html
 n36|n40	wf-1000xm6-vs-powerbeats-pro-2-5a09e60da87f.html
 n36|rz15	wf-1000xm6-vs-razer-hammerhead-pro-hyperspeed-98e8860327ef.html
+n36|ss01	wf-1000xm6-vs-steelseries-arctis-nova-elite-ed05de4fdee9.html
 n36|n39	wf-1000xm6-vs-tour-pro-3-ed9a44b4b8c9.html
 x24|y30	wf-c510-vs-live-pro-2-6c4dca1189fc.html
 h19|y35	wh-1000xm4-vs-indy-82385ba801cd.html

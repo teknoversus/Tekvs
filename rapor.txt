@@ -1,0 +1,28 @@
+0.p10-1|1605x1605|914KB|https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw87359fe0/01.JBL_Wave%20Beam%202_Product%20Image_Hero_White.png
+1.p08-1|1605x1605|1191KB|https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw91492b14/01.LS_JBL_Wave%20Buds%202_Product%20Image_Hero_Pink.png
+2.h31-1|362x320|151KB|https://asia.canon/media/image/2022/11/17/2bc46e6b65a1492a86af19c43e523e99_EOS%20R6%20Mark%20II%20Body%20Front%20Slant.png
+3.h32-1|1200x1200|36KB|https://sony.scene7.com/is/image/sonyglobalsolutions/Primary-image?wid=1200&fmt=png-alpha
+4.h32-1|1200x1200|70KB|https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image-19?wid=1200&fmt=png-alpha
+5.amazon_20260924_014-1|1200x906|40KB|https://images.acer.com/is/image/acer/acer-nitro-v-15-anv15-51-non-fingerprint-with-backlit-on-wp-black-01-1?wid=1200&fmt=png-alpha
+6.laptop_20260924_006-1|1200x916|66KB|https://images.acer.com/is/image/acer/predator-helios-neo-16-ai-phn16-73-non-fingerprint-with-backlit-wp-abyssal-black-01?wid=1200&fmt=png-alpha
+7.trend_2026090555-1|990x1000|172KB|https://www.hp.com/content/dam/sites/omen/worldwide/laptops/2025-omen-16-intel/image-2-desktop.png
+8.trend_2026090555-1|2880x2382|1519KB|https://www.hp.com/content/dam/sites/omen/worldwide/laptops/2025-omen-16-intel/image-3.png
+9.trend_2026090555-1|2880x1638|569KB|https://www.hp.com/content/dam/sites/omen/worldwide/laptops/2025-omen-16-intel/hero-banner-updated.jpg
+10.y22-1|1440x931|198KB|https://images.samsung.com/is/image/samsung/p6pim/be/feature/165681577/be-feature-galaxy-book4-156-inch-np750xgja-521445-543930539
+11.y22-1|1440x931|198KB|https://images.samsung.com/is/image/samsung/p6pim/be/feature/165681580/be-feature-galaxy-book4-156-inch-np750xgja-521445-543930551
+12.amazon_20260924_003-1|2000x2000|1930KB|https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_16IRH8/IdeaPad_Slim_3_16IRH8_CT1_01.png
+13.amazon_20260924_003-1|2000x2000|152KB|https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_16IRH8/Compressedimage/IdeaPad_Slim_3_16IRH8_CT1_01.png
+14.h15-1|1200x630|47KB|https://www.apple.com/newsroom/images/product/mac/standard/Apple_MacBook-Pro_14-16-inch_10182021.jpg.og.jpg?202608192100
+15.p03-1|800x800|219KB|https://cdn.shopify.com/s/files/1/0639/3492/2809/files/HT08_-1_e67771a6-ff24-4132-94b9-0e574872825c.png
+16.z9-1|127x270|6KB|https://www.casper.com.tr/uploads/2024/04/casper-via-m40-telefon_op.webp
+17.z9-1|700x700|36KB|https://www.casper.com.tr/uploads/2024/04/renkler-1_op.webp
+18.z9-1|700x700|27KB|https://www.casper.com.tr/uploads/2024/04/01_op.webp
+19.add20-1|960x480|122KB|https://www.akasotech.com/images/pc/v50x/v50-x.jpg
+20.add20-1|3840x1600|204KB|https://www.akasotech.com/images/pc/v50x/v50x_banners-min.jpg
+act04-1|HATA HTTP Error 404: Not Found|https://res.insta360.com/static/a7e1e6632afa8dc15821776d712a352f/acepro&amp;ace.png
+21.act04-2|920x520|102KB|https://res.insta360.com/static/cfe1face3a6ccbf48cd0cf13703c0df8/screen-1-new.jpg
+21.act04-3|336x243|40KB|https://res.insta360.com/static/812e330c12ef628b9917535138c92395/acepro2-new.png
+22.act04-1|600x600|199KB|https://res.insta360.com/static/96c0a3e69433f02b02cf89d3d803d4d7/Ace%20Pro.png
+act04-2|HATA HTTP Error 404: Not Found|https://wassets.insta360.com/common/f4f059fc49fc4d21b9c0a4c1f5430be0/pc-acepro2-EN.png\nhttps://wassets.insta360.com/common/65a2f7c462e24722a071cf4ef0e801c0/MO-Acepro2-EN.png
+act04-3|HATA HTTP Error 404: Not Found|https://res.insta360.com/static/a7e1e6632afa8dc15821776d712a352f/acepro\u0026ace.png
+monster_20260903|SAYFA HATA HTTP Error 403: Forbidden

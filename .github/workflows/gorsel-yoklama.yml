@@ -1,0 +1,28 @@
+name: Görsel yoklama (tek seferlik)
+on:
+  workflow_dispatch: {}
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Aday görselleri indir
+        run: |
+          mkdir -p out
+          H=https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air
+          S="https://m.samsungsem.com/files/imageView.do?key="
+          i=0
+          for u in "https://cdn.shopify.com/s/files/1/0686/4263/6078/files/GR30th_001.jpg" "https://ricohgr.eu/cdn/shop/files/gr-30-anniversary-product-page.png?v=1789559502" "https://cdn.shopify.com/s/files/1/0686/4263/6078/files/GR30th_004.jpg" "https://cdn.shopify.com/s/files/1/0686/4263/6078/files/GR30th_023.jpg" ; do
+            i=$((i+1))
+            code=$(curl -sL -A "Mozilla/5.0" -o "out/$i.bin" -w '%{http_code} %{content_type}' --max-time 40 "$u" || echo ERR)
+            dim=$(identify -format '%wx%h' "out/$i.bin" 2>/dev/null | head -c 20)
+            echo "$i | $code | $(stat -c%s out/$i.bin 2>/dev/null) | $dim | $u" | tee -a out/rapor.txt
+          done
+      - name: Küçük önizlemeleri geçici dala yaz
+        run: |
+          mkdir -p onizleme
+          cp out/*.bin onizleme/
+          cp out/rapor.txt onizleme/
+          cd onizleme && git init -q && git checkout -q -b gorsel-yoklama && git add . && git -c user.name=bot -c user.email=bot@x commit -qm onizleme
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-yoklama

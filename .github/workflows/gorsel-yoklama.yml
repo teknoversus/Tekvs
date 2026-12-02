@@ -30,7 +30,7 @@ jobs:
       - name: Küçük önizlemeleri geçici dala yaz
         run: |
           mkdir -p onizleme
-          for f in out/*.bin; do b=$(basename $f .bin); convert "$f[0]" -background white -flatten -resize 700x700 -quality 80 onizleme/$b.jpg 2>/dev/null || true; identify -format "$b %wx%h\n" "$f[0]" >> onizleme/boyut.txt 2>/dev/null || true; done
+          cp out/*.bin onizleme/
           cp out/rapor.txt onizleme/
           cd onizleme && git init -q && git checkout -q -b gorsel-yoklama && git add . && git -c user.name=bot -c user.email=bot@x commit -qm onizleme
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-yoklama

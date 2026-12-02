@@ -1119,5 +1119,53 @@
   "p15": {
     "url": "https://www.apple.com/v/airpods-5/b/images/meta/airpods-5__bwo9ith0md42_og.png",
     "credit": "Apple"
+  },
+  "p10": {
+    "url": "https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw87359fe0/01.JBL_Wave%20Beam%202_Product%20Image_Hero_White.png",
+    "credit": "JBL"
+  },
+  "p08": {
+    "url": "https://global.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw91492b14/01.LS_JBL_Wave%20Buds%202_Product%20Image_Hero_Pink.png",
+    "credit": "JBL"
+  },
+  "h31": {
+    "url": "https://asia.canon/media/image/2022/11/17/2bc46e6b65a1492a86af19c43e523e99_EOS%20R6%20Mark%20II%20Body%20Front%20Slant.png",
+    "credit": "Canon"
+  },
+  "amazon_20260924_014": {
+    "url": "https://images.acer.com/is/image/acer/acer-nitro-v-15-anv15-51-non-fingerprint-with-backlit-on-wp-black-01-1?wid=1200&fmt=png-alpha",
+    "credit": "Acer"
+  },
+  "laptop_20260924_006": {
+    "url": "https://images.acer.com/is/image/acer/predator-helios-neo-16-ai-phn16-73-non-fingerprint-with-backlit-wp-abyssal-black-01?wid=1200&fmt=png-alpha",
+    "credit": "Acer"
+  },
+  "trend_2026090555": {
+    "url": "https://www.hp.com/content/dam/sites/omen/worldwide/laptops/2025-omen-16-intel/image-3.png",
+    "credit": "HP"
+  },
+  "amazon_20260924_003": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_16IRH8/Compressedimage/IdeaPad_Slim_3_16IRH8_CT1_01.png",
+    "credit": "Lenovo"
+  },
+  "h15": {
+    "url": "https://www.apple.com/newsroom/images/product/mac/standard/Apple_MacBook-Pro_14-16-inch_10182021.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "p03": {
+    "url": "https://cdn.shopify.com/s/files/1/0639/3492/2809/files/HT08_-1_e67771a6-ff24-4132-94b9-0e574872825c.png",
+    "credit": "QCY"
+  },
+  "z9": {
+    "url": "https://www.casper.com.tr/uploads/2024/04/01_op.webp",
+    "credit": "Casper"
+  },
+  "add20": {
+    "url": "https://www.akasotech.com/images/pc/v50x/v50-x.jpg",
+    "credit": "AKASO"
+  },
+  "act04": {
+    "url": "https://res.insta360.com/static/812e330c12ef628b9917535138c92395/acepro2-new.png",
+    "credit": "Insta360"
   }
 }

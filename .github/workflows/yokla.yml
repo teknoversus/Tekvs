@@ -1,0 +1,15 @@
+name: Görsel yoklama 2 (geçici)
+on:
+  push:
+    branches: [gorsel-yoklama2]
+jobs:
+  y:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow >/dev/null && python3 yokla.py
+      - run: |
+          cd out && git init -q && git checkout -q -b gorsel-sonuc2 && git add . && git -c user.name=ci -c user.email=ci@x commit -qm sonuc
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-sonuc2

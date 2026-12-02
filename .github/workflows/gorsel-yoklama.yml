@@ -1,0 +1,28 @@
+name: Görsel yoklama (tek seferlik)
+on:
+  workflow_dispatch: {}
+jobs:
+  yokla:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Aday görselleri indir
+        run: |
+          mkdir -p out
+          H=https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air
+          S="https://m.samsungsem.com/files/imageView.do?key="
+          i=0
+          for u in "https://i02.appmifile.com/502_operator_sg/08/11/2026/870fc532f271fd62835e1e14ecde252a.png" "https://i05.appmifile.com/215_item_uk/16/11/2026/2ff91a87b633e2e633073b924b8934d0.png" "https://i02.appmifile.com/988_operator_sg/08/11/2026/dc5305c47d1de0670abf9c6df3d9575c.png" "https://i02.appmifile.com/95_operatorx_operatorx_xm/12/11/2026/0576895874fc286dae472624de1ebda7.png" ; do
+            i=$((i+1))
+            code=$(curl -sL -A "Mozilla/5.0" -o "out/$i.bin" -w '%{http_code} %{content_type}' --max-time 40 "$u" || echo ERR)
+            dim=$(identify -format '%wx%h' "out/$i.bin" 2>/dev/null | head -c 20)
+            echo "$i | $code | $(stat -c%s out/$i.bin 2>/dev/null) | $dim | $u" | tee -a out/rapor.txt
+          done
+      - name: Küçük önizlemeleri geçici dala yaz
+        run: |
+          mkdir -p onizleme
+          cp out/*.bin onizleme/
+          cp out/rapor.txt onizleme/
+          cd onizleme && git init -q && git checkout -q -b gorsel-yoklama && git add . && git -c user.name=bot -c user.email=bot@x commit -qm onizleme
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-yoklama

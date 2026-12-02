@@ -1,1027 +1,1035 @@
 {
- "_aciklama": "Ürün id → üreticinin resmi basın/ürün görseli. lib/product-photos.js build sırasında indirir. Yalnızca resmi üretici görselleri; insan içeren görseller eklenmez.",
- "p_new_045": {
-  "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/PACE_3_Black_with_Silicone_Band1.png",
-  "credit": "COROS"
- },
- "p_new_046": {
-  "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/COROS_PACE_Pro_Grey1.png",
-  "credit": "COROS"
- },
- "p_new_048": {
-  "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/VERTIX_2S_Space_Nylon1.png",
-  "credit": "COROS"
- },
- "t21": {
-  "url": "https://www.apple.com/v/ipad-11/d/images/meta/ipad-11_overview__brh97xhhd8b6_og.png",
-  "credit": "Apple"
- },
- "h20": {
-  "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/tile/Apple-iPad-Pro-hero-240507.jpg.og.jpg",
-  "credit": "Apple"
- },
- "apple-iphone-air": {
-  "url": "https://www.apple.com/v/iphone-air/k/images/meta/iphone-air_overview__dwhg6l117yqa_og.png",
-  "credit": "Apple"
- },
- "n6": {
-  "url": "https://www.apple.com/v/iphone-17/k/images/meta/iphone-17_overview__cg0rlzmbhl7m_og.png",
-  "credit": "Apple"
- },
- "iphone-17e-2026": {
-  "url": "https://www.apple.com/v/iphone-17e/g/images/meta/iphone17e_overview__b9tcq8ttub9e_og.png",
-  "credit": "Apple"
- },
- "u1": {
-  "url": "https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/tile/Apple-iPhone-18-Pro-2up-260909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "apple-iphone-18-pro-max": {
-  "url": "https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/tile/Apple-iPhone-18-Pro-2up-260909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "apple-iphone-duo": {
-  "url": "https://www.apple.com/newsroom/images/2026/10/open-up-to-new-possibilities-with-iphone-duo/tile/Apple-iPhone-Duo-hero-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "sam_s12ultra": {
-  "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28123529/Samsung-Mobile-Galaxy-Tab-S12-Series_Thumb932.jpg",
-  "credit": "Samsung"
- },
- "sam_s12plus": {
-  "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28123529/Samsung-Mobile-Galaxy-Tab-S12-Series_Thumb932.jpg",
-  "credit": "Samsung"
- },
- "p_huawei_2026_mate_x8": {
-  "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/phones/mate-x8/img/hero/kv.jpg",
-  "credit": "Huawei"
- },
- "p_new_047": {
-  "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/APEX_2_Pro_Black-1.png",
-  "credit": "COROS"
- },
- "p14": {
-  "url": "https://www.apple.com/v/airpods-5/b/images/meta/airpods-5__bwo9ith0md42_og.png",
-  "credit": "Apple"
- },
- "h12": {
-  "url": "https://www.apple.com/newsroom/images/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/tile/Apple-MacBook-Air-2-up-hero-240304-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "h26": {
-  "url": "https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-3up-hero-220907.jpg.og.jpg",
-  "credit": "Apple"
- },
- "hon_magic2": {
-  "url": "https://www.honor.com/content/dam/honor/global/product-list/tablets/honor-magicpad-2/honor-magicpad-2-white-list.png",
-  "credit": "HONOR"
- },
- "t33": {
-  "url": "https://www.honor.com/content/dam/honor/global/products/tablets/honor-pad-v9/500X500.jpg",
-  "credit": "HONOR"
- },
- "n8": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tv50": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tv42": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tv35": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tv29": {
-  "url": "https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/65-85/1.png",
-  "credit": "TCL"
- },
- "tv23": {
-  "url": "https://www.lg.com/content/dam/channel/wcms/tr/ms/lgcom/2026/tv-audio-video/oled-evo/gallery-update/c6/c6-2010-update.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
-  "credit": "LG"
- },
- "tv12": {
-  "url": "https://www.lg.com/content/dam/channel/wcms/tr/ms/lgcom/2026/tv-audio-video/oled-evo/gallery-update/c6/c6-2010-update.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
-  "credit": "LG"
- },
- "t44": {
-  "url": "https://www.apple.com/v/ipad-air/ah/images/meta/ipad-air_overview__bc2fd15uec0y_og.png",
-  "credit": "Apple"
- },
- "t23": {
-  "url": "https://www.apple.com/newsroom/images/2025/03/apple-introduces-ipad-air-with-powerful-m3-chip-and-new-magic-keyboard/tile/Apple-iPad-Air-hero-250304-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "t22": {
-  "url": "https://www.apple.com/newsroom/images/2025/03/apple-introduces-ipad-air-with-powerful-m3-chip-and-new-magic-keyboard/tile/Apple-iPad-Air-hero-250304-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "h17": {
-  "url": "https://www.apple.com/newsroom/images/product/airpods/standard/Apple-AirPods-Pro-2nd-gen-hero-220907.jpg.og.jpg",
-  "credit": "Apple"
- },
- "t27": {
-  "url": "https://i02.appmifile.com/542_operatorx_operatorx_opx/02/03/2025/74faca2e3c1cad5a154a3b2aa32923a1.png",
-  "credit": "Xiaomi"
- },
- "huase11wifi8": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-se-11/images/kv/huawei-matepad-se-11-kv-2x.jpg",
-  "credit": "Huawei"
- },
- "huase11lte": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-se-11/images/kv/huawei-matepad-se-11-kv-2x.jpg",
-  "credit": "Huawei"
- },
- "hon_pad20_paper": {
-  "url": "https://www.honor.com/content/dam/honor/common/products/tablets/honor-pad-20/imgs/share.jpg",
-  "credit": "HONOR"
- },
- "poco_pad_x1": {
-  "url": "https://i02.appmifile.com/701_operatorx_operatorx_xm/24/11/2025/2d3237d98415cc6ed51068cf2f0c91f9.jpg",
-  "credit": "Xiaomi"
- },
- "t31": {
-  "url": "https://i02.appmifile.com/987_operatorx_operatorx_opx/24/09/2025/4ae5d04c45653be2c9883ab439220086.png",
-  "credit": "Xiaomi"
- },
- "n13": {
-  "url": "https://i02.appmifile.com/709_operatorx_operatorx_xm/23/09/2025/03e07b0722a5a9c435069c0c68fe0a9d.png",
-  "credit": "Xiaomi"
- },
- "p_mid_04": {
-  "url": "https://i02.appmifile.com/251_operatorx_operatorx_opx/09/01/2025/d7110ed0232cacb6c01be82fc953bd49.png",
-  "credit": "Xiaomi"
- },
- "y14": {
-  "url": "https://i02.appmifile.com/976_operatorx_operatorx_opx/23/02/2024/c4866f7bdd20c6ed7acf6082417dd340.png",
-  "credit": "Xiaomi"
- },
- "s3": {
-  "url": "https://www.apple.com/v/ipad-pro/aw/images/meta/ipad-pro_overview__bu4cql27diaa_og.png",
-  "credit": "Apple"
- },
- "t24": {
-  "url": "https://www.apple.com/v/ipad-pro/aw/images/meta/ipad-pro_overview__bu4cql27diaa_og.png",
-  "credit": "Apple"
- },
- "poco-x8-pro-2026": {
-  "url": "https://i02.appmifile.com/679_operatorx_operatorx_xm/13/03/2026/0ffb8c8e38e2f48fa86dcab9f5fc3be9.png",
-  "credit": "Xiaomi"
- },
- "y54": {
-  "url": "https://www.oneplus.com/content/dam/oasis/page/2024/global/product/almond/share-image.png",
-  "credit": "OnePlus"
- },
- "n09": {
-  "url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/soundcore-liberty-5-pro-noise-cancelling-earbuds.png",
-  "credit": "Soundcore"
- },
- "p02": {
-  "url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/Group_8_1.png",
-  "credit": "Soundcore"
- },
- "p16": {
-  "url": "https://api.myearfun.com/image/product/6283neazfkbjvziz2xr.jpg",
-  "credit": "EarFun"
- },
- "tv3": {
-  "url": "https://www.lg.com/no/images/tv/md07594931/gallery/1-1100.jpg",
-  "credit": "LG"
- },
- "tv2": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/qe55qn80fauxxu/gallery/uk-qled-qn80f-qe55qn80fauxxu-555188840?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv24": {
-  "url": "https://www.lg.com/no/images/tv/md08801464/gallery/medium01.jpg",
-  "credit": "LG"
- },
- "tv15": {
-  "url": "https://www.lg.com/no/images/tv/md08801462/gallery/medium01.jpg",
-  "credit": "LG"
- },
- "tv28": {
-  "url": "https://www.lg.com/no/images/tv/md07604960/gallery/medium01.jpg",
-  "credit": "LG"
- },
- "p_new_054": {
-  "url": "https://www.oneplus.com/content/dam/oasis/page/2024/global/product/bagel/share.jpg",
-  "credit": "OnePlus"
- },
- "tv65m80h": {
-  "url": "https://images.samsung.com/is/content/samsung/p6pim/uk/ue65m80hauxxu/gallery/uk-mini-led-m80h-ue65m80hauxxu-553427851.webp?$1164_776_PNG$",
-  "credit": "Samsung"
- },
- "tv103": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mre115mr95fxxu/gallery/uk-microrgb-115r95h-mre115mr95fxxu-549496402?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv100": {
-  "url": "https://www.lg.com/no/images/tv/md09003525/gallery/medium01.jpg",
-  "credit": "LG"
- },
- "p_new_016": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-ultimate-2/new/new/huawei-watch-ulitimate-2-kv.jpg",
-  "credit": "Huawei"
- },
- "huawei-pura-90s-pro-max": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura90s-pro-max/img/kv/kv-2x.webp",
-  "credit": "Huawei"
- },
- "n7": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "tv5": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "tv13": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "tv20": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u75a/id/75-id-1.jpg",
-  "credit": "iFFALCON"
- },
- "tvpop016": {
-  "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
-  "credit": "iFFALCON"
- },
- "tvpop017": {
-  "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
-  "credit": "iFFALCON"
- },
- "tvpop018": {
-  "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
-  "credit": "iFFALCON"
- },
- "tv16": {
-  "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u65/id/1-75.png",
-  "credit": "iFFALCON"
- },
- "tvpop019": {
-  "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u65/id/1-75.png",
-  "credit": "iFFALCON"
- },
- "tv19": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "tvpop020": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "tvpop021": {
-  "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
-  "credit": "iFFALCON"
- },
- "redmi-note-17-4g": {
-  "url": "https://i02.appmifile.com/855_operatorx_operatorx_xm/21/08/2026/9a19ea4018b8b60b2e5c0b3dd8a28d0e.png",
-  "credit": "Xiaomi"
- },
- "redmi-note-17-5g": {
-  "url": "https://i02.appmifile.com/908_operatorx_operatorx_xm/21/08/2026/e1c03c0804173504ce4751e78dd64f77.png",
-  "credit": "Xiaomi"
- },
- "redmi-note-17-pro-5g": {
-  "url": "https://i02.appmifile.com/548_item_tr/31/08/2026/f2fc07c13a1f49613a6f5f0bfdbfa54d.png",
-  "credit": "Xiaomi"
- },
- "redmi-note-17-pro-max": {
-  "url": "https://i02.appmifile.com/971_operatorx_operatorx_xm/25/08/2026/9abcec589ffdae27584fc0f82a2bad22.png",
-  "credit": "Xiaomi"
- },
- "redmi-note-15-pro-plus-5g-2026": {
-  "url": "https://i02.appmifile.com/13_item_tr/29/12/2025/08843fabf4f7716f1412efdccc9f6c52.png",
-  "credit": "Xiaomi"
- },
- "redmi-note-15-pro-5g-2026": {
-  "url": "https://i02.appmifile.com/90_item_tr/29/12/2025/8ae3676897da169eab83eb7e013447c0.png",
-  "credit": "Xiaomi"
- },
- "redmi-15-5g-2026": {
-  "url": "https://i02.appmifile.com/87_item_tr/22/04/2026/3b0bf92663677a9db1a6d2aaa09ef651.png",
-  "credit": "Xiaomi"
- },
- "redmi-15c-5g-2026": {
-  "url": "https://i02.appmifile.com/816_item_tr/22/04/2026/270548680fdb9680db9b41a341be4312.png",
-  "credit": "Xiaomi"
- },
- "t47": {
-  "url": "https://i02.appmifile.com/699_item_tr/16/06/2025/152f67891a020f856a0add8f6acc82e8.png",
-  "credit": "Xiaomi"
- },
- "redmi-17-5g": {
-  "url": "https://i02.appmifile.com/50_operatorx_operatorx_xm/04/08/2026/6661b93596b4014675eb5bb511457230.png",
-  "credit": "Xiaomi"
- },
- "redmi-17": {
-  "url": "https://i02.appmifile.com/902_operatorx_operatorx_xm/04/08/2026/930209965a91eb47d6eab7bf7c23766b.png",
-  "credit": "Xiaomi"
- },
- "p_mid_03": {
-  "url": "https://i02.appmifile.com/460_item_tr/07/01/2025/2bf3c7127b82000d62a74778f95dfeab.png",
-  "credit": "Xiaomi"
- },
- "p_1787680633621_71": {
-  "url": "https://i02.appmifile.com/452_item_tr/07/01/2025/49f223d3d10622ce01a3d5713381d89c.png",
-  "credit": "Xiaomi"
- },
- "n48": {
-  "url": "https://i02.appmifile.com/191_item_tr/22/01/2024/1d202fa9350928c763209324151a769d.png",
-  "credit": "Xiaomi"
- },
- "h4": {
-  "url": "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/tile/Apple-iPhone-15-Pro-lineup-hero-230912.jpg.og.jpg",
-  "credit": "Apple"
- },
- "n4": {
-  "url": "https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/tile/Apple-iPhone-15-lineup-hero-230912.jpg.og.jpg",
-  "credit": "Apple"
- },
- "n2": {
-  "url": "https://www.apple.com/newsroom/images/product/iphone/standard/Apple_iphone13_design_09142021.jpg.og.jpg",
-  "credit": "Apple"
- },
- "h1": {
-  "url": "https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/tile/Apple-iPhone-16-Pro-hero-240909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "n5": {
-  "url": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/tile/Apple-iPhone-16-lineup-240909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "p_apple_2026_apple_watch_series_12": {
-  "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-s12-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
-  "credit": "Apple"
- },
- "p_apple_2026_apple_watch_ultra_4": {
-  "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-ultra4-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
-  "credit": "Apple"
- },
- "p_new_031": {
-  "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-se-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
-  "credit": "Apple"
- },
- "tv4": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png",
-  "credit": "TCL"
- },
- "tv36": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/55-1.png",
-  "credit": "TCL"
- },
- "tv7": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/75-1.png",
-  "credit": "TCL"
- },
- "tv46": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8k/id/65-55-1.png",
-  "credit": "TCL"
- },
- "tv34": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p7l/id/1.png",
-  "credit": "TCL"
- },
- "tv30": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7l/id/1.png",
-  "credit": "TCL"
- },
- "tvpop009": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
-  "credit": "TCL"
- },
- "tvpop010": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
-  "credit": "TCL"
- },
- "tv134": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
-  "credit": "TCL"
- },
- "tv104": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/115c7k/id/1.png",
-  "credit": "TCL"
- },
- "tv114": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/98/1.png",
-  "credit": "TCL"
- },
- "tvpop012": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/65-85/1.png",
-  "credit": "TCL"
- },
- "tvpop011": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tvpop013": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/98c6k/id/1.png",
-  "credit": "TCL"
- },
- "tcl_11gen2": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-11-gen2/id/1.jpg",
-  "credit": "TCL"
- },
- "tcl_10l2": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-10l-gen-2/id/01.jpg",
-  "credit": "TCL"
- },
- "tcl_10gen2": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-10-gen-2/id-images/15.jpeg",
-  "credit": "TCL"
- },
- "p_tcl_30_se": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/smartphones/category-display/tcl30se-pc.png",
-  "credit": "TCL"
- },
- "tv102": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/x/x955/id/1.png",
-  "credit": "TCL"
- },
- "z12": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/smartphones/tcl-50-se/id-images/1.png",
-  "credit": "TCL"
- },
- "h2": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2501/gallery/tr-galaxy-s25-s938-sm-s938bzbhtur-544710641?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "n10": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x520nlbptur/gallery/tr-galaxy-tab-s10-fe-sm-x526-543526-sm-x520nlbptur-545772951?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "n11": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x620nlbptur/gallery/tr-galaxy-tab-s10-fe-plus-sm-x626-543498-sm-x620nlbptur-545771074?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "n12": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x930nzattur/gallery/tr-galaxy-tab-s11-ultra-sm-x930-sm-x930nzattur-548734973?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "n46": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-buds3-pro-r630-sm-r630nzaatur-542137295?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "n47": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-r400nzwatur/gallery/tr-galaxy-buds-fe-sm-r400nzwatur-538404963?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_1787255318000": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-s741blggtur/gallery/tr-galaxy-s26-fe-sm-s741-sm-s741blggtur-554383087?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_1787255725941": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-watch8-classic-l500-sm-l500nzkatur-547652247?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_a26_5g": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a266bzkbtur/gallery/tr-galaxy-a26-5g-sm-a266-sm-a266bzkbtur-545434728?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_mid_01": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a566bliatur/gallery/tr-galaxy-a56-5g-sm-a566-sm-a566bliatur-545454915?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_mid_02": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a366bzadtur/gallery/tr-galaxy-a36-5g-sm-a366-sm-a366bzadtur-545454713?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_new_002": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-watch8-l320-sm-l320nzsatur-547652901?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_zflip7": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-zflip7-f766-554713-sm-f766bdbhtur-547582781?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "p_zfold7": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-z-fold7-f966-sm-f966bdbctur-547551990?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "s2": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-ultra-s948-578307-sm-s948bzvgtur-550820765?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "s7": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2401/gallery/tr-galaxy-s24-sm-s921bzyctur-539303524?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "sam_a9plus": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x218bzaetur/gallery/tr-galaxy-tab-a9-plus-sm-x216-sm-x218bzaetur-543674763?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "sam_active5": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x308bzgatur/gallery/tr-galaxy-tab-active5-5g-sm-x308-539144-sm-x308bzgatur-549054665?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "sam_s9feplus": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x610nzsatur/gallery/tr-galaxy-tab-s9-fe-plus-sm-x610-sm-x610nzsatur-538512325?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-a57-5g-2026": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a576bdbbtur/gallery/tr-galaxy-a57-5g-sm-a576-sm-a576bdbbtur-551906095?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-a07-5g": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a076ezkbtur/gallery/tr-galaxy-a07-5g-sm-a076-sm-a076ezkbtur-551073441?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-a17-5g": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a176bzabtur/gallery/tr-galaxy-a17-5g-sm-a176-sm-a176bzabtur-548646492?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-a27-5g": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a276bzkctur/gallery/tr-galaxy-a27-5g-sm-a276-sm-a276bzkctur-553817675?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-a37-5g": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a376bdgbtur/gallery/tr-galaxy-a37-5g-sm-a376-sm-a376bdgbtur-551905149?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-s25": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2501/gallery/tr-galaxy-s25-s931-sm-s931blbdtur-544667785?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-s25-edge": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ps_2504/gallery/tr-galaxy-s25-s937-sm-s937bzsgtur-546087116?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-s25-fe": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-s731bdbgtur/gallery/tr-galaxy-s25-fe-sm-s731-sm-s731bdbgtur-548734582?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-s26": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-s942-578614-sm-s942bzvhtur-551008092?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-s26-plus": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-s947-578556-sm-s947bzvgtur-551007239?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-z-flip8": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-zflip8-f776-sm-f776bligtur-553731519?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-z-fold8": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-z-fold8-f971-sm-f971blvbtur-553726759?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "samsung-galaxy-z-fold8-ultra": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-z-fold8-ultra-f976-sm-f976bzvbtur-553721239?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t25": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x730nzaptur/gallery/tr-galaxy-tab-s11-sm-x730-sm-x730nzaptur-548735378?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t26": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x230nzaptur/gallery/tr-galaxy-tab-a11-plus-sm-x230-sm-x230nzaptur-550458720?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t36": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x135fzaetur/gallery/tr-galaxy-tab-a11-sm-x130-567009-sm-x135fzaetur-549394039?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t37": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x400nzaptur/gallery/tr-galaxy-tab-s10-lite-sm-x406-sm-x400nzaptur-548601663?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t38": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x820nzaptur/gallery/tr-galaxy-tab-s10-plus-sm-x820-sm-x820nzaptur-543481365?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "t39": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x920nzattur/gallery/tr-galaxy-tab-s10-ultra-sm-x920-sm-x920nzattur-543480355?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "x18": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a556ezkvtur/gallery/tr-galaxy-a55-5g-sm-a556-sm-a556ezkvtur-540241495?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "x31": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-watch7-l300-sm-l300nzgatur-542222061?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "y10": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-f956bzsntur/gallery/tr-galaxy-z-fold6-f956-514166-sm-f956bzsntur-542643196?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "y32": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-buds4-r540-sm-r540nzwatur-550984280?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "y9": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-f741blbhtur/gallery/tr-galaxy-zflip6-f741-513547-sm-f741blbhtur-542642315?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "h3": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2401/gallery/tr-galaxy-s24-s928-sm-s928bztqtur-539306427?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv118": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe65s95hatxtk/gallery/tr-oled-s95h-qe65s95hatxtk-554830115?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv121": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe83s90haextk/gallery/tr-oled-s90h-qe83s90haextk-554831349?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv124": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/mre85r95hatxtk/gallery/tr-microrgb-r95h-mre85r95hatxtk-554808213?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv137": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue75m80hauxtk/gallery/tr-mini-led-m80h-ue75m80hauxtk-554833383?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv41": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue50u8000fuxtk/gallery/tr-uhd-u8000-556251-ue50u8000fuxtk-547695455?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv6": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe55qn70fauxtk/gallery/tr-qled-qn70f-qe55qn70fauxtk-551926202?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv8": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe65qn70fauxtk/gallery/tr-qled-qn70f-qe65qn70fauxtk-551926353?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "tv44": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe75qn70fauxtk/gallery/tr-qled-qn70f-qe75qn70fauxtk-551926408?$720_576_JPG$",
-  "credit": "Samsung"
- },
- "apple-iphone-17-pro": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-colors.png",
-  "credit": "Apple"
- },
- "s4": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-max-colors.png",
-  "credit": "Apple"
- },
- "apple-iphone-16e": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16e/iphone-16e-colors.png",
-  "credit": "Apple"
- },
- "n3": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-colors-spring-2023.png",
-  "credit": "Apple"
- },
- "h6": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-colors.png",
-  "credit": "Apple"
- },
- "h8": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-colors.png",
-  "credit": "Apple"
- },
- "h10": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-colors.png",
-  "credit": "Apple"
- },
- "n1": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11-colors.jpg",
-  "credit": "Apple"
- },
- "y1": {
-  "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se-3rd-gen-colors.png",
-  "credit": "Apple"
- },
- "p_amazfit_040": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20231025-134615.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_043": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/black.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_041": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20231025-134559.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_044": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_Image_2_4c317774-f604-43e3-8d3c-26bc7ee5ad62.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_046": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/PDP_Balance_Beauty_Features_Gallery_1080x1080Amazfit_Balance_SideView_44f9784e-7dab-4ccf-9288-43f80607f191.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_048": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/MainImage-1.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_049": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/update_image.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_060": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/Black-1.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_028": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/7_7c8e4955-7b2e-423a-8566-fe3ed5a70ba3.png",
-  "credit": "Amazfit"
- },
- "p_amazfit_029": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/7_4101e9c7-2b40-4ae4-bf78-4f44f71f0275.png",
-  "credit": "Amazfit"
- },
- "p_amazfit_030": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230725-155359.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_050": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230620-110741.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_052": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_image_with_hycridcharge_e67ed706-172a-467a-831d-c4c61d0e572f.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_053": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/20260512_update_1.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_054": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/4_7e029c0c-d91f-4b34-a25a-499e17b888de.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_011": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/3e73a5d17e565bbdba35f1e33fc583b5.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_012": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/427256d861bcfa6dd7483af0567cace7.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_014": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/1280X1280_1.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_020": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/3_718e016c-1f58-4ae2-98cd-b30c955b7532.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_035": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/a6662dc0ec0d19048e100cf2b1d6fa2e.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_037": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/P1_T-Rex3_GalleryBox_1080x1080_b62d7718-34a8-4ac5-91a4-40f8a4b65a0a.jpg",
-  "credit": "Amazfit"
- },
- "p_amazfit_034": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/RexPro______2.jpg",
-  "credit": "Amazfit"
- },
- "p_new_022": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/5b0a5ddff4b566c9be47d7d36961a699_c47e96ea-41fd-47b5-a20d-5cb965492df6.jpg",
-  "credit": "Amazfit"
- },
- "p_new_076": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/PP-Black.png",
-  "credit": "Amazfit"
- },
- "p_new_006": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_Image_3.jpg",
-  "credit": "Amazfit"
- },
- "p_new_023": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Pamir_45_b21d2a6c-d7bf-4d0f-9cd8-99fdd5de9731.png",
-  "credit": "Amazfit"
- },
- "p_new_067": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230620-110737.jpg",
-  "credit": "Amazfit"
- },
- "p_new_069": {
-  "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/8b9cc7c9808a81fc8db0eaf67a4d79d7.jpg",
-  "credit": "Amazfit"
- },
- "p_new_021": {
-  "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/2_37665803-87bd-41be-8f37-e5ff29eb9441.jpg",
-  "credit": "Amazfit"
- },
- "p_new_015": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit5/list-purple.png",
-  "credit": "Huawei"
- },
- "p_new_013": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt6-pro/list-black.png",
-  "credit": "Huawei"
- },
- "p_huawei_2025_huawei_watch_gt_7_pro": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt7-pro/list-yellow.png",
-  "credit": "Huawei"
- },
- "p_huawei_2025_huawei_watch_fit_4_pro": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit4-pro/list-green.png",
-  "credit": "Huawei"
- },
- "p_new_035": {
-  "url": "https://res.garmin.com/en/products/010-02784-01/v/cf-lg.jpg",
-  "credit": "Garmin"
- },
- "p_new_036": {
-  "url": "https://res.garmin.com/en/products/010-02985-01/v/cf-lg.jpg",
-  "credit": "Garmin"
- },
- "p_new_042": {
-  "url": "https://www.suunto.com/globalassets/productimages/suunto-race-s/titanium-graphite/suunto_race_s_titanium-graphite-ss051039000-front-c12_watchface_white_en-2.png",
-  "credit": "Suunto"
- },
- "p_new_052": {
-  "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-5/en/watch-5-id-black.png",
-  "credit": "HONOR"
- },
- "p_honor_014": {
-  "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-6/watch-6-id-black.png",
-  "credit": "HONOR"
- },
- "p_honor_015": {
-  "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-x5i/honor-watch-x5i-b.png",
-  "credit": "HONOR"
- },
- "p_honor_002": {
-  "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/magicwatch2/global/magicwatch2-list-pc-black-46.png",
-  "credit": "HONOR"
- },
- "p_garmin_004": {
-  "url": "https://res.garmin.com/en/products/010-04307-00/v/cf-lg.jpg",
-  "credit": "Garmin"
- },
- "p_huawei_2025_huawei_band_10": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/wearables/band10/list/green.png",
-  "credit": "Huawei"
- },
- "hua12x8": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-12-x-2025/list-green.png",
-  "credit": "Huawei",
-  "trim": true
- },
- "huawei-pro122-2025": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-12/list-space-gray.png",
-  "credit": "Huawei",
-  "trim": true
- },
- "huawei_matepad_pro_max_132": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-max/list-blue.png",
-  "credit": "Huawei",
-  "trim": true
- },
- "huawei_matepad_air12_2026": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-air-new/list-white.png",
-  "credit": "Huawei",
-  "trim": true
- },
- "xiaomi-15t-pro-2025": {
-  "url": "https://i02.appmifile.com/866_operatorx_operatorx_xm/19/09/2025/f25258b1fe293171376412a95b902263.png",
-  "credit": "Xiaomi"
- },
- "p_xiaomi_011": {
-  "url": "https://i02.appmifile.com/450_operatorx_operatorx_xm/16/09/2025/3dde321016a79f6316c16d8bb93e4409.png",
-  "credit": "Xiaomi"
- },
- "poco_f8_pro": {
-  "url": "https://i02.appmifile.com/860_operatorx_operatorx_xm/25/11/2025/356733a8fd8d4688a01d07cb5df12459.png",
-  "credit": "POCO"
- },
- "poco_pad_m1": {
-  "url": "https://i02.appmifile.com/708_operatorx_operatorx_xm/20/11/2025/df065334baf186b46713095499ea485d.png",
-  "credit": "POCO"
- },
- "p_huawei_2025_huawei_watch_fit_4": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit4/list-purple.png",
-  "credit": "Huawei"
- },
- "p_huawei_2025_huawei_watch_gt_7": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt7/list-46mm-black.png",
-  "credit": "Huawei"
- },
- "g02": {
-  "url": "https://images.ctfassets.net/w5r1fvmogo3f/3llphQqI8bKEhpprVT5TRq/64d4105c210ac4b1382c8078738bfaaa/arctis_nova_7_wl_gen_2_blog_headers_1.jpg?fit=fill&w=1200&h=630&q=80",
-  "credit": "SteelSeries"
- },
- "g05": {
-  "url": "https://assets2.razerzone.com/images/pnx.assets/cfe78783c16e99fd73ae2d1864d7d3b4/razer-blackshark-v3-pro-og-image.webp",
-  "credit": "Razer"
- },
- "p_1787255590831": {
-  "url": "https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/tile/Apple-Watch-Ultra-3-hero-250909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "h24": {
-  "url": "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/tile/Apple-Watch-Series-10-hero-240909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "p_new_032": {
-  "url": "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/tile/Apple-Watch-Series-10-hero-240909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "app_air11m2": {
-  "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/tile/Apple-iPad-Air-hero-240507-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "app_air13m2": {
-  "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/tile/Apple-iPad-Air-hero-240507-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "p_new_012": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch-ultra2-l710-sm-l710nzsatur-thumb-553717533?$720_576_PNG$",
-  "credit": "Samsung"
- },
- "h25": {
-  "url": "https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/tile/Apple-Watch-S9-hero-230912.jpg.og.jpg",
-  "credit": "Apple"
- },
- "p_new_033": {
-  "url": "https://www.apple.com/newsroom/images/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/tile/Apple-Watch-Ultra-2-hero-240909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "s6": {
-  "url": "https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/tile/Apple-Watch-Series-11-hero-250909-lp.jpg.og.jpg",
-  "credit": "Apple"
- },
- "n50": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freeclip2/list-purple.png",
-  "credit": "Huawei"
- },
- "n56": {
-  "url": "https://lh3.googleusercontent.com/MP4ymmRItYWpJsY0cjGQfkR38WYCvrqGWv8PF-sOJQwK0A9oM2u0sr-BKD2kq_SxImwincyudgTwJRiNF5UofQwXT0IljAXKq-Zm=rw-e365-w1200-rj-sc0xffffffff",
-  "credit": "Google"
- },
- "n66": {
-  "url": "https://assets.bosecreative.com/transform/739c40d2-12f4-41bb-932e-4c47a39eaeb4/FY27_QCUHIILE27-OlvGrn_CREA-1174_PDP_EcomGal1_Silo_1500x1120?format=jpg&quality=95&io=width:816,height:667,transform:fit",
-  "credit": "Bose"
- },
- "p_new_011": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch9-l340-sm-l340nzeatur-thumb-553765721?$720_576_PNG$",
-  "credit": "Samsung"
- },
- "p_recent_2026_003": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch9-l340-sm-l340nzeatur-thumb-553765721?$720_576_PNG$",
-  "credit": "Samsung"
- },
- "p_samsung_2023_samsung_galaxy_watch6_classic": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2307/gallery/tr-galaxy-watch6-classic-r955-sm-r950nzsatur-thumb-537416667?$720_576_PNG$",
-  "credit": "Samsung"
- },
- "c16": {
-  "url": "https://asia.canon/media/image/2024/07/16/f2f3f08189034a76848544428717bb43_EOS%20R1%20Body%20Front.png",
-  "credit": "Canon"
- },
- "s16": {
-  "url": "https://www.sony.co.in/image/6c5b1b963315cb73b32f88b18f5de2be?fmt=pjpeg&bgcolor=FFFFFF&wid=1200",
-  "credit": "Sony"
- },
- "n59": {
-  "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc208cb0c/01.JBL_Live_770NC_Product%20Image_Hero_Black.png?sw=1200",
-  "credit": "JBL"
- },
- "tr_samsung_65s90h": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/hu/qe65s90haexxh/gallery/hu-oled-s90h-qe65s90haexxh-553123246",
-  "credit": "Samsung"
- },
- "tr_samsung_tab_a11_plus": {
-  "url": "https://images.samsung.com/is/image/samsung/p6pim/za/sm-x230nzaaafa/gallery/za-galaxy-tab-a11-plus-sm-x230-572120-sm-x230nzaaafa-thumb-550210557?$720_576_PNG$",
-  "credit": "Samsung",
-  "trim": true
- },
- "tr_acer_aspire_go_16": {
-  "url": "https://images.acer.com/is/image/acer/acer-aspire-go-16-ag16-71p-ag16-71pt-non-fingerprint-non-backlit-wp-copilot-pure-silver-01?wid=1200&fmt=png-alpha",
-  "credit": "Acer",
-  "trim": true
- },
- "tr_huawei_matebook_d16": {
-  "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/pc/matebook-d-16-2024/cee-nordics/images/kv/huawei-matebook-d-16-2024-kv-2x.webp",
-  "credit": "Huawei",
-  "trim": true
- },
- "add10": {
-  "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_Image-3?wid=1200&fmt=png-alpha",
-  "credit": "Sony",
-  "trim": true
- },
- "tr_tcl_75c6k": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tr_tcl_50c6k": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
-  "credit": "TCL"
- },
- "tr_tcl_65c7l": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7l/id/1.png",
-  "credit": "TCL"
- },
- "tr_tcl_85p8l": {
-  "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png",
-  "credit": "TCL"
- }
+  "_aciklama": "Ürün id → üreticinin resmi basın/ürün görseli. lib/product-photos.js build sırasında indirir. Yalnızca resmi üretici görselleri; insan içeren görseller eklenmez.",
+  "p_new_045": {
+    "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/PACE_3_Black_with_Silicone_Band1.png",
+    "credit": "COROS"
+  },
+  "p_new_046": {
+    "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/COROS_PACE_Pro_Grey1.png",
+    "credit": "COROS"
+  },
+  "p_new_048": {
+    "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/VERTIX_2S_Space_Nylon1.png",
+    "credit": "COROS"
+  },
+  "t21": {
+    "url": "https://www.apple.com/v/ipad-11/d/images/meta/ipad-11_overview__brh97xhhd8b6_og.png",
+    "credit": "Apple"
+  },
+  "h20": {
+    "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/tile/Apple-iPad-Pro-hero-240507.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "apple-iphone-air": {
+    "url": "https://www.apple.com/v/iphone-air/k/images/meta/iphone-air_overview__dwhg6l117yqa_og.png",
+    "credit": "Apple"
+  },
+  "n6": {
+    "url": "https://www.apple.com/v/iphone-17/k/images/meta/iphone-17_overview__cg0rlzmbhl7m_og.png",
+    "credit": "Apple"
+  },
+  "iphone-17e-2026": {
+    "url": "https://www.apple.com/v/iphone-17e/g/images/meta/iphone17e_overview__b9tcq8ttub9e_og.png",
+    "credit": "Apple"
+  },
+  "u1": {
+    "url": "https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/tile/Apple-iPhone-18-Pro-2up-260909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "apple-iphone-18-pro-max": {
+    "url": "https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/tile/Apple-iPhone-18-Pro-2up-260909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "apple-iphone-duo": {
+    "url": "https://www.apple.com/newsroom/images/2026/10/open-up-to-new-possibilities-with-iphone-duo/tile/Apple-iPhone-Duo-hero-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "sam_s12ultra": {
+    "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28123529/Samsung-Mobile-Galaxy-Tab-S12-Series_Thumb932.jpg",
+    "credit": "Samsung"
+  },
+  "sam_s12plus": {
+    "url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/09/28123529/Samsung-Mobile-Galaxy-Tab-S12-Series_Thumb932.jpg",
+    "credit": "Samsung"
+  },
+  "p_huawei_2026_mate_x8": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/phones/mate-x8/img/hero/kv.jpg",
+    "credit": "Huawei"
+  },
+  "p_new_047": {
+    "url": "https://cdn.shopify.com/s/files/1/1672/6075/files/APEX_2_Pro_Black-1.png",
+    "credit": "COROS"
+  },
+  "p14": {
+    "url": "https://www.apple.com/v/airpods-5/b/images/meta/airpods-5__bwo9ith0md42_og.png",
+    "credit": "Apple"
+  },
+  "h12": {
+    "url": "https://www.apple.com/newsroom/images/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/tile/Apple-MacBook-Air-2-up-hero-240304-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "h26": {
+    "url": "https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-3up-hero-220907.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "hon_magic2": {
+    "url": "https://www.honor.com/content/dam/honor/global/product-list/tablets/honor-magicpad-2/honor-magicpad-2-white-list.png",
+    "credit": "HONOR"
+  },
+  "t33": {
+    "url": "https://www.honor.com/content/dam/honor/global/products/tablets/honor-pad-v9/500X500.jpg",
+    "credit": "HONOR"
+  },
+  "n8": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tv50": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tv42": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tv35": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tv29": {
+    "url": "https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/65-85/1.png",
+    "credit": "TCL"
+  },
+  "tv23": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/tr/ms/lgcom/2026/tv-audio-video/oled-evo/gallery-update/c6/c6-2010-update.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
+    "credit": "LG"
+  },
+  "tv12": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/tr/ms/lgcom/2026/tv-audio-video/oled-evo/gallery-update/c6/c6-2010-update.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
+    "credit": "LG"
+  },
+  "t44": {
+    "url": "https://www.apple.com/v/ipad-air/ah/images/meta/ipad-air_overview__bc2fd15uec0y_og.png",
+    "credit": "Apple"
+  },
+  "t23": {
+    "url": "https://www.apple.com/newsroom/images/2025/03/apple-introduces-ipad-air-with-powerful-m3-chip-and-new-magic-keyboard/tile/Apple-iPad-Air-hero-250304-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "t22": {
+    "url": "https://www.apple.com/newsroom/images/2025/03/apple-introduces-ipad-air-with-powerful-m3-chip-and-new-magic-keyboard/tile/Apple-iPad-Air-hero-250304-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "h17": {
+    "url": "https://www.apple.com/newsroom/images/product/airpods/standard/Apple-AirPods-Pro-2nd-gen-hero-220907.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "t27": {
+    "url": "https://i02.appmifile.com/542_operatorx_operatorx_opx/02/03/2025/74faca2e3c1cad5a154a3b2aa32923a1.png",
+    "credit": "Xiaomi"
+  },
+  "huase11wifi8": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-se-11/images/kv/huawei-matepad-se-11-kv-2x.jpg",
+    "credit": "Huawei"
+  },
+  "huase11lte": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-se-11/images/kv/huawei-matepad-se-11-kv-2x.jpg",
+    "credit": "Huawei"
+  },
+  "hon_pad20_paper": {
+    "url": "https://www.honor.com/content/dam/honor/common/products/tablets/honor-pad-20/imgs/share.jpg",
+    "credit": "HONOR"
+  },
+  "poco_pad_x1": {
+    "url": "https://i02.appmifile.com/701_operatorx_operatorx_xm/24/11/2025/2d3237d98415cc6ed51068cf2f0c91f9.jpg",
+    "credit": "Xiaomi"
+  },
+  "t31": {
+    "url": "https://i02.appmifile.com/987_operatorx_operatorx_opx/24/09/2025/4ae5d04c45653be2c9883ab439220086.png",
+    "credit": "Xiaomi"
+  },
+  "n13": {
+    "url": "https://i02.appmifile.com/709_operatorx_operatorx_xm/23/09/2025/03e07b0722a5a9c435069c0c68fe0a9d.png",
+    "credit": "Xiaomi"
+  },
+  "p_mid_04": {
+    "url": "https://i02.appmifile.com/251_operatorx_operatorx_opx/09/01/2025/d7110ed0232cacb6c01be82fc953bd49.png",
+    "credit": "Xiaomi"
+  },
+  "y14": {
+    "url": "https://i02.appmifile.com/976_operatorx_operatorx_opx/23/02/2024/c4866f7bdd20c6ed7acf6082417dd340.png",
+    "credit": "Xiaomi"
+  },
+  "s3": {
+    "url": "https://www.apple.com/v/ipad-pro/aw/images/meta/ipad-pro_overview__bu4cql27diaa_og.png",
+    "credit": "Apple"
+  },
+  "t24": {
+    "url": "https://www.apple.com/v/ipad-pro/aw/images/meta/ipad-pro_overview__bu4cql27diaa_og.png",
+    "credit": "Apple"
+  },
+  "poco-x8-pro-2026": {
+    "url": "https://i02.appmifile.com/679_operatorx_operatorx_xm/13/03/2026/0ffb8c8e38e2f48fa86dcab9f5fc3be9.png",
+    "credit": "Xiaomi"
+  },
+  "y54": {
+    "url": "https://www.oneplus.com/content/dam/oasis/page/2024/global/product/almond/share-image.png",
+    "credit": "OnePlus"
+  },
+  "n09": {
+    "url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/soundcore-liberty-5-pro-noise-cancelling-earbuds.png",
+    "credit": "Soundcore"
+  },
+  "p02": {
+    "url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/Group_8_1.png",
+    "credit": "Soundcore"
+  },
+  "p16": {
+    "url": "https://api.myearfun.com/image/product/6283neazfkbjvziz2xr.jpg",
+    "credit": "EarFun"
+  },
+  "tv3": {
+    "url": "https://www.lg.com/no/images/tv/md07594931/gallery/1-1100.jpg",
+    "credit": "LG"
+  },
+  "tv2": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/qe55qn80fauxxu/gallery/uk-qled-qn80f-qe55qn80fauxxu-555188840?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv24": {
+    "url": "https://www.lg.com/no/images/tv/md08801464/gallery/medium01.jpg",
+    "credit": "LG"
+  },
+  "tv15": {
+    "url": "https://www.lg.com/no/images/tv/md08801462/gallery/medium01.jpg",
+    "credit": "LG"
+  },
+  "tv28": {
+    "url": "https://www.lg.com/no/images/tv/md07604960/gallery/medium01.jpg",
+    "credit": "LG"
+  },
+  "p_new_054": {
+    "url": "https://www.oneplus.com/content/dam/oasis/page/2024/global/product/bagel/share.jpg",
+    "credit": "OnePlus"
+  },
+  "tv65m80h": {
+    "url": "https://images.samsung.com/is/content/samsung/p6pim/uk/ue65m80hauxxu/gallery/uk-mini-led-m80h-ue65m80hauxxu-553427851.webp?$1164_776_PNG$",
+    "credit": "Samsung"
+  },
+  "tv103": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/mre115mr95fxxu/gallery/uk-microrgb-115r95h-mre115mr95fxxu-549496402?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv100": {
+    "url": "https://www.lg.com/no/images/tv/md09003525/gallery/medium01.jpg",
+    "credit": "LG"
+  },
+  "p_new_016": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-ultimate-2/new/new/huawei-watch-ulitimate-2-kv.jpg",
+    "credit": "Huawei"
+  },
+  "huawei-pura-90s-pro-max": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura90s-pro-max/img/kv/kv-2x.webp",
+    "credit": "Huawei"
+  },
+  "n7": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "tv5": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "tv13": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "tv20": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u75a/id/75-id-1.jpg",
+    "credit": "iFFALCON"
+  },
+  "tvpop016": {
+    "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
+    "credit": "iFFALCON"
+  },
+  "tvpop017": {
+    "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
+    "credit": "iFFALCON"
+  },
+  "tvpop018": {
+    "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u85a/98/id/85-1.png",
+    "credit": "iFFALCON"
+  },
+  "tv16": {
+    "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u65/id/1-75.png",
+    "credit": "iFFALCON"
+  },
+  "tvpop019": {
+    "url": "https://aws-obg-image-lb-3.tcl.com/content/dam/iffalcon/global/products/tv/u-series/u65/id/1-75.png",
+    "credit": "iFFALCON"
+  },
+  "tv19": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "tvpop020": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "tvpop021": {
+    "url": "https://aws-obg-image-lb-2.tcl.com/content/dam/iffalcon/tr/product/tvs/u95a/id/85-55/1.png",
+    "credit": "iFFALCON"
+  },
+  "redmi-note-17-4g": {
+    "url": "https://i02.appmifile.com/855_operatorx_operatorx_xm/21/08/2026/9a19ea4018b8b60b2e5c0b3dd8a28d0e.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-note-17-5g": {
+    "url": "https://i02.appmifile.com/908_operatorx_operatorx_xm/21/08/2026/e1c03c0804173504ce4751e78dd64f77.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-note-17-pro-5g": {
+    "url": "https://i02.appmifile.com/548_item_tr/31/08/2026/f2fc07c13a1f49613a6f5f0bfdbfa54d.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-note-17-pro-max": {
+    "url": "https://i02.appmifile.com/971_operatorx_operatorx_xm/25/08/2026/9abcec589ffdae27584fc0f82a2bad22.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-note-15-pro-plus-5g-2026": {
+    "url": "https://i02.appmifile.com/13_item_tr/29/12/2025/08843fabf4f7716f1412efdccc9f6c52.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-note-15-pro-5g-2026": {
+    "url": "https://i02.appmifile.com/90_item_tr/29/12/2025/8ae3676897da169eab83eb7e013447c0.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-15-5g-2026": {
+    "url": "https://i02.appmifile.com/87_item_tr/22/04/2026/3b0bf92663677a9db1a6d2aaa09ef651.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-15c-5g-2026": {
+    "url": "https://i02.appmifile.com/816_item_tr/22/04/2026/270548680fdb9680db9b41a341be4312.png",
+    "credit": "Xiaomi"
+  },
+  "t47": {
+    "url": "https://i02.appmifile.com/699_item_tr/16/06/2025/152f67891a020f856a0add8f6acc82e8.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-17-5g": {
+    "url": "https://i02.appmifile.com/50_operatorx_operatorx_xm/04/08/2026/6661b93596b4014675eb5bb511457230.png",
+    "credit": "Xiaomi"
+  },
+  "redmi-17": {
+    "url": "https://i02.appmifile.com/902_operatorx_operatorx_xm/04/08/2026/930209965a91eb47d6eab7bf7c23766b.png",
+    "credit": "Xiaomi"
+  },
+  "p_mid_03": {
+    "url": "https://i02.appmifile.com/460_item_tr/07/01/2025/2bf3c7127b82000d62a74778f95dfeab.png",
+    "credit": "Xiaomi"
+  },
+  "p_1787680633621_71": {
+    "url": "https://i02.appmifile.com/452_item_tr/07/01/2025/49f223d3d10622ce01a3d5713381d89c.png",
+    "credit": "Xiaomi"
+  },
+  "n48": {
+    "url": "https://i02.appmifile.com/191_item_tr/22/01/2024/1d202fa9350928c763209324151a769d.png",
+    "credit": "Xiaomi"
+  },
+  "h4": {
+    "url": "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/tile/Apple-iPhone-15-Pro-lineup-hero-230912.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "n4": {
+    "url": "https://www.apple.com/newsroom/images/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/tile/Apple-iPhone-15-lineup-hero-230912.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "n2": {
+    "url": "https://www.apple.com/newsroom/images/product/iphone/standard/Apple_iphone13_design_09142021.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "h1": {
+    "url": "https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/tile/Apple-iPhone-16-Pro-hero-240909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "n5": {
+    "url": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/tile/Apple-iPhone-16-lineup-240909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "p_apple_2026_apple_watch_series_12": {
+    "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-s12-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "credit": "Apple"
+  },
+  "p_apple_2026_apple_watch_ultra_4": {
+    "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-ultra4-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "credit": "Apple"
+  },
+  "p_new_031": {
+    "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-card-40-se-202609_GEO_TR?wid=800&hei=800&fmt=jpeg&qlt=90",
+    "credit": "Apple"
+  },
+  "tv4": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png",
+    "credit": "TCL"
+  },
+  "tv36": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/55-1.png",
+    "credit": "TCL"
+  },
+  "tv7": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/75-1.png",
+    "credit": "TCL"
+  },
+  "tv46": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8k/id/65-55-1.png",
+    "credit": "TCL"
+  },
+  "tv34": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p7l/id/1.png",
+    "credit": "TCL"
+  },
+  "tv30": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7l/id/1.png",
+    "credit": "TCL"
+  },
+  "tvpop009": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
+    "credit": "TCL"
+  },
+  "tvpop010": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
+    "credit": "TCL"
+  },
+  "tv134": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7k/id/1.png",
+    "credit": "TCL"
+  },
+  "tv104": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/115c7k/id/1.png",
+    "credit": "TCL"
+  },
+  "tv114": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/98/1.png",
+    "credit": "TCL"
+  },
+  "tvpop012": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c8l/id/65-85/1.png",
+    "credit": "TCL"
+  },
+  "tvpop011": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tvpop013": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/98c6k/id/1.png",
+    "credit": "TCL"
+  },
+  "tcl_11gen2": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-11-gen2/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tcl_10l2": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-10l-gen-2/id/01.jpg",
+    "credit": "TCL"
+  },
+  "tcl_10gen2": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/tablets/tcl-tab-10-gen-2/id-images/15.jpeg",
+    "credit": "TCL"
+  },
+  "p_tcl_30_se": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/smartphones/category-display/tcl30se-pc.png",
+    "credit": "TCL"
+  },
+  "tv102": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/x/x955/id/1.png",
+    "credit": "TCL"
+  },
+  "z12": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/region/global/products/smartphones/tcl-50-se/id-images/1.png",
+    "credit": "TCL"
+  },
+  "h2": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2501/gallery/tr-galaxy-s25-s938-sm-s938bzbhtur-544710641?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "n10": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x520nlbptur/gallery/tr-galaxy-tab-s10-fe-sm-x526-543526-sm-x520nlbptur-545772951?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "n11": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x620nlbptur/gallery/tr-galaxy-tab-s10-fe-plus-sm-x626-543498-sm-x620nlbptur-545771074?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "n12": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x930nzattur/gallery/tr-galaxy-tab-s11-ultra-sm-x930-sm-x930nzattur-548734973?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "n46": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-buds3-pro-r630-sm-r630nzaatur-542137295?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "n47": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-r400nzwatur/gallery/tr-galaxy-buds-fe-sm-r400nzwatur-538404963?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_1787255318000": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-s741blggtur/gallery/tr-galaxy-s26-fe-sm-s741-sm-s741blggtur-554383087?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_1787255725941": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-watch8-classic-l500-sm-l500nzkatur-547652247?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_a26_5g": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a266bzkbtur/gallery/tr-galaxy-a26-5g-sm-a266-sm-a266bzkbtur-545434728?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_mid_01": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a566bliatur/gallery/tr-galaxy-a56-5g-sm-a566-sm-a566bliatur-545454915?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_mid_02": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a366bzadtur/gallery/tr-galaxy-a36-5g-sm-a366-sm-a366bzadtur-545454713?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_new_002": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-watch8-l320-sm-l320nzsatur-547652901?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_zflip7": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-zflip7-f766-554713-sm-f766bdbhtur-547582781?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "p_zfold7": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2507/gallery/tr-galaxy-z-fold7-f966-sm-f966bdbctur-547551990?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "s2": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-ultra-s948-578307-sm-s948bzvgtur-550820765?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "s7": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2401/gallery/tr-galaxy-s24-sm-s921bzyctur-539303524?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "sam_a9plus": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x218bzaetur/gallery/tr-galaxy-tab-a9-plus-sm-x216-sm-x218bzaetur-543674763?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "sam_active5": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x308bzgatur/gallery/tr-galaxy-tab-active5-5g-sm-x308-539144-sm-x308bzgatur-549054665?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "sam_s9feplus": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x610nzsatur/gallery/tr-galaxy-tab-s9-fe-plus-sm-x610-sm-x610nzsatur-538512325?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-a57-5g-2026": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a576bdbbtur/gallery/tr-galaxy-a57-5g-sm-a576-sm-a576bdbbtur-551906095?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-a07-5g": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a076ezkbtur/gallery/tr-galaxy-a07-5g-sm-a076-sm-a076ezkbtur-551073441?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-a17-5g": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a176bzabtur/gallery/tr-galaxy-a17-5g-sm-a176-sm-a176bzabtur-548646492?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-a27-5g": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a276bzkctur/gallery/tr-galaxy-a27-5g-sm-a276-sm-a276bzkctur-553817675?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-a37-5g": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a376bdgbtur/gallery/tr-galaxy-a37-5g-sm-a376-sm-a376bdgbtur-551905149?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-s25": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2501/gallery/tr-galaxy-s25-s931-sm-s931blbdtur-544667785?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-s25-edge": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ps_2504/gallery/tr-galaxy-s25-s937-sm-s937bzsgtur-546087116?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-s25-fe": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-s731bdbgtur/gallery/tr-galaxy-s25-fe-sm-s731-sm-s731bdbgtur-548734582?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-s26": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-s942-578614-sm-s942bzvhtur-551008092?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-s26-plus": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-s26-s947-578556-sm-s947bzvgtur-551007239?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-z-flip8": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-zflip8-f776-sm-f776bligtur-553731519?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-z-fold8": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-z-fold8-f971-sm-f971blvbtur-553726759?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "samsung-galaxy-z-fold8-ultra": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-z-fold8-ultra-f976-sm-f976bzvbtur-553721239?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t25": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x730nzaptur/gallery/tr-galaxy-tab-s11-sm-x730-sm-x730nzaptur-548735378?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t26": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x230nzaptur/gallery/tr-galaxy-tab-a11-plus-sm-x230-sm-x230nzaptur-550458720?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t36": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x135fzaetur/gallery/tr-galaxy-tab-a11-sm-x130-567009-sm-x135fzaetur-549394039?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t37": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x400nzaptur/gallery/tr-galaxy-tab-s10-lite-sm-x406-sm-x400nzaptur-548601663?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t38": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x820nzaptur/gallery/tr-galaxy-tab-s10-plus-sm-x820-sm-x820nzaptur-543481365?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "t39": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-x920nzattur/gallery/tr-galaxy-tab-s10-ultra-sm-x920-sm-x920nzattur-543480355?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "x18": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-a556ezkvtur/gallery/tr-galaxy-a55-5g-sm-a556-sm-a556ezkvtur-540241495?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "x31": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-watch7-l300-sm-l300nzgatur-542222061?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "y10": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-f956bzsntur/gallery/tr-galaxy-z-fold6-f956-514166-sm-f956bzsntur-542643196?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "y32": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-buds4-r540-sm-r540nzwatur-550984280?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "y9": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-f741blbhtur/gallery/tr-galaxy-zflip6-f741-513547-sm-f741blbhtur-542642315?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "h3": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2401/gallery/tr-galaxy-s24-s928-sm-s928bztqtur-539306427?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv118": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe65s95hatxtk/gallery/tr-oled-s95h-qe65s95hatxtk-554830115?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv121": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe83s90haextk/gallery/tr-oled-s90h-qe83s90haextk-554831349?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv124": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/mre85r95hatxtk/gallery/tr-microrgb-r95h-mre85r95hatxtk-554808213?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv137": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue75m80hauxtk/gallery/tr-mini-led-m80h-ue75m80hauxtk-554833383?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv41": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue50u8000fuxtk/gallery/tr-uhd-u8000-556251-ue50u8000fuxtk-547695455?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv6": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe55qn70fauxtk/gallery/tr-qled-qn70f-qe55qn70fauxtk-551926202?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv8": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe65qn70fauxtk/gallery/tr-qled-qn70f-qe65qn70fauxtk-551926353?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "tv44": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/qe75qn70fauxtk/gallery/tr-qled-qn70f-qe75qn70fauxtk-551926408?$720_576_JPG$",
+    "credit": "Samsung"
+  },
+  "apple-iphone-17-pro": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-colors.png",
+    "credit": "Apple"
+  },
+  "s4": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-max-colors.png",
+    "credit": "Apple"
+  },
+  "apple-iphone-16e": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16e/iphone-16e-colors.png",
+    "credit": "Apple"
+  },
+  "n3": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-colors-spring-2023.png",
+    "credit": "Apple"
+  },
+  "h6": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-colors.png",
+    "credit": "Apple"
+  },
+  "h8": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-colors.png",
+    "credit": "Apple"
+  },
+  "h10": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-colors.png",
+    "credit": "Apple"
+  },
+  "n1": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11-colors.jpg",
+    "credit": "Apple"
+  },
+  "y1": {
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se-3rd-gen-colors.png",
+    "credit": "Apple"
+  },
+  "p_amazfit_040": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20231025-134615.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_043": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/black.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_041": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20231025-134559.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_044": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_Image_2_4c317774-f604-43e3-8d3c-26bc7ee5ad62.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_046": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/PDP_Balance_Beauty_Features_Gallery_1080x1080Amazfit_Balance_SideView_44f9784e-7dab-4ccf-9288-43f80607f191.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_048": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/MainImage-1.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_049": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/update_image.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_060": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/Black-1.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_028": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/7_7c8e4955-7b2e-423a-8566-fe3ed5a70ba3.png",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_029": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/7_4101e9c7-2b40-4ae4-bf78-4f44f71f0275.png",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_030": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230725-155359.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_050": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230620-110741.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_052": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_image_with_hycridcharge_e67ed706-172a-467a-831d-c4c61d0e572f.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_053": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/20260512_update_1.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_054": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/4_7e029c0c-d91f-4b34-a25a-499e17b888de.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_011": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/3e73a5d17e565bbdba35f1e33fc583b5.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_012": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/427256d861bcfa6dd7483af0567cace7.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_014": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/1280X1280_1.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_020": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/3_718e016c-1f58-4ae2-98cd-b30c955b7532.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_035": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/a6662dc0ec0d19048e100cf2b1d6fa2e.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_037": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/P1_T-Rex3_GalleryBox_1080x1080_b62d7718-34a8-4ac5-91a4-40f8a4b65a0a.jpg",
+    "credit": "Amazfit"
+  },
+  "p_amazfit_034": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/RexPro______2.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_022": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/5b0a5ddff4b566c9be47d7d36961a699_c47e96ea-41fd-47b5-a20d-5cb965492df6.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_076": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/PP-Black.png",
+    "credit": "Amazfit"
+  },
+  "p_new_006": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Main_Image_3.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_023": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/Pamir_45_b21d2a6c-d7bf-4d0f-9cd8-99fdd5de9731.png",
+    "credit": "Amazfit"
+  },
+  "p_new_067": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/files/20230620-110737.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_069": {
+    "url": "https://cdn.shopify.com/s/files/1/0692/7397/7136/products/8b9cc7c9808a81fc8db0eaf67a4d79d7.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_021": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/2_37665803-87bd-41be-8f37-e5ff29eb9441.jpg",
+    "credit": "Amazfit"
+  },
+  "p_new_015": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit5/list-purple.png",
+    "credit": "Huawei"
+  },
+  "p_new_013": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt6-pro/list-black.png",
+    "credit": "Huawei"
+  },
+  "p_huawei_2025_huawei_watch_gt_7_pro": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt7-pro/list-yellow.png",
+    "credit": "Huawei"
+  },
+  "p_huawei_2025_huawei_watch_fit_4_pro": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit4-pro/list-green.png",
+    "credit": "Huawei"
+  },
+  "p_new_035": {
+    "url": "https://res.garmin.com/en/products/010-02784-01/v/cf-lg.jpg",
+    "credit": "Garmin"
+  },
+  "p_new_036": {
+    "url": "https://res.garmin.com/en/products/010-02985-01/v/cf-lg.jpg",
+    "credit": "Garmin"
+  },
+  "p_new_042": {
+    "url": "https://www.suunto.com/globalassets/productimages/suunto-race-s/titanium-graphite/suunto_race_s_titanium-graphite-ss051039000-front-c12_watchface_white_en-2.png",
+    "credit": "Suunto"
+  },
+  "p_new_052": {
+    "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-5/en/watch-5-id-black.png",
+    "credit": "HONOR"
+  },
+  "p_honor_014": {
+    "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-6/watch-6-id-black.png",
+    "credit": "HONOR"
+  },
+  "p_honor_015": {
+    "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/honor-watch-x5i/honor-watch-x5i-b.png",
+    "credit": "HONOR"
+  },
+  "p_honor_002": {
+    "url": "https://www-file.honor.com/content/dam/honor/common/product-list/wearables/product-series/magicwatch2/global/magicwatch2-list-pc-black-46.png",
+    "credit": "HONOR"
+  },
+  "p_garmin_004": {
+    "url": "https://res.garmin.com/en/products/010-04307-00/v/cf-lg.jpg",
+    "credit": "Garmin"
+  },
+  "p_huawei_2025_huawei_band_10": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/wearables/band10/list/green.png",
+    "credit": "Huawei"
+  },
+  "hua12x8": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-12-x-2025/list-green.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-pro122-2025": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-12/list-space-gray.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei_matepad_pro_max_132": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-max/list-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei_matepad_air12_2026": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-air-new/list-white.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "xiaomi-15t-pro-2025": {
+    "url": "https://i02.appmifile.com/866_operatorx_operatorx_xm/19/09/2025/f25258b1fe293171376412a95b902263.png",
+    "credit": "Xiaomi"
+  },
+  "p_xiaomi_011": {
+    "url": "https://i02.appmifile.com/450_operatorx_operatorx_xm/16/09/2025/3dde321016a79f6316c16d8bb93e4409.png",
+    "credit": "Xiaomi"
+  },
+  "poco_f8_pro": {
+    "url": "https://i02.appmifile.com/860_operatorx_operatorx_xm/25/11/2025/356733a8fd8d4688a01d07cb5df12459.png",
+    "credit": "POCO"
+  },
+  "poco_pad_m1": {
+    "url": "https://i02.appmifile.com/708_operatorx_operatorx_xm/20/11/2025/df065334baf186b46713095499ea485d.png",
+    "credit": "POCO"
+  },
+  "p_huawei_2025_huawei_watch_fit_4": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit4/list-purple.png",
+    "credit": "Huawei"
+  },
+  "p_huawei_2025_huawei_watch_gt_7": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt7/list-46mm-black.png",
+    "credit": "Huawei"
+  },
+  "g02": {
+    "url": "https://images.ctfassets.net/w5r1fvmogo3f/3llphQqI8bKEhpprVT5TRq/64d4105c210ac4b1382c8078738bfaaa/arctis_nova_7_wl_gen_2_blog_headers_1.jpg?fit=fill&w=1200&h=630&q=80",
+    "credit": "SteelSeries"
+  },
+  "g05": {
+    "url": "https://assets2.razerzone.com/images/pnx.assets/cfe78783c16e99fd73ae2d1864d7d3b4/razer-blackshark-v3-pro-og-image.webp",
+    "credit": "Razer"
+  },
+  "p_1787255590831": {
+    "url": "https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/tile/Apple-Watch-Ultra-3-hero-250909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "h24": {
+    "url": "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/tile/Apple-Watch-Series-10-hero-240909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "p_new_032": {
+    "url": "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/tile/Apple-Watch-Series-10-hero-240909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "app_air11m2": {
+    "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/tile/Apple-iPad-Air-hero-240507-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "app_air13m2": {
+    "url": "https://www.apple.com/newsroom/images/2024/05/apple-unveils-the-redesigned-11-inch-and-all-new-13-inch-ipad-air-with-m2/tile/Apple-iPad-Air-hero-240507-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "p_new_012": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch-ultra2-l710-sm-l710nzsatur-thumb-553717533?$720_576_PNG$",
+    "credit": "Samsung"
+  },
+  "h25": {
+    "url": "https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/tile/Apple-Watch-S9-hero-230912.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "p_new_033": {
+    "url": "https://www.apple.com/newsroom/images/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/tile/Apple-Watch-Ultra-2-hero-240909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "s6": {
+    "url": "https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/tile/Apple-Watch-Series-11-hero-250909-lp.jpg.og.jpg",
+    "credit": "Apple"
+  },
+  "n50": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freeclip2/list-purple.png",
+    "credit": "Huawei"
+  },
+  "n56": {
+    "url": "https://lh3.googleusercontent.com/MP4ymmRItYWpJsY0cjGQfkR38WYCvrqGWv8PF-sOJQwK0A9oM2u0sr-BKD2kq_SxImwincyudgTwJRiNF5UofQwXT0IljAXKq-Zm=rw-e365-w1200-rj-sc0xffffffff",
+    "credit": "Google"
+  },
+  "n66": {
+    "url": "https://assets.bosecreative.com/transform/739c40d2-12f4-41bb-932e-4c47a39eaeb4/FY27_QCUHIILE27-OlvGrn_CREA-1174_PDP_EcomGal1_Silo_1500x1120?format=jpg&quality=95&io=width:816,height:667,transform:fit",
+    "credit": "Bose"
+  },
+  "p_new_011": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch9-l340-sm-l340nzeatur-thumb-553765721?$720_576_PNG$",
+    "credit": "Samsung"
+  },
+  "p_recent_2026_003": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/f2607/gallery/tr-galaxy-watch9-l340-sm-l340nzeatur-thumb-553765721?$720_576_PNG$",
+    "credit": "Samsung"
+  },
+  "p_samsung_2023_samsung_galaxy_watch6_classic": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2307/gallery/tr-galaxy-watch6-classic-r955-sm-r950nzsatur-thumb-537416667?$720_576_PNG$",
+    "credit": "Samsung"
+  },
+  "c16": {
+    "url": "https://asia.canon/media/image/2024/07/16/f2f3f08189034a76848544428717bb43_EOS%20R1%20Body%20Front.png",
+    "credit": "Canon"
+  },
+  "s16": {
+    "url": "https://www.sony.co.in/image/6c5b1b963315cb73b32f88b18f5de2be?fmt=pjpeg&bgcolor=FFFFFF&wid=1200",
+    "credit": "Sony"
+  },
+  "n59": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc208cb0c/01.JBL_Live_770NC_Product%20Image_Hero_Black.png?sw=1200",
+    "credit": "JBL"
+  },
+  "tr_samsung_65s90h": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/hu/qe65s90haexxh/gallery/hu-oled-s90h-qe65s90haexxh-553123246",
+    "credit": "Samsung"
+  },
+  "tr_samsung_tab_a11_plus": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/za/sm-x230nzaaafa/gallery/za-galaxy-tab-a11-plus-sm-x230-572120-sm-x230nzaaafa-thumb-550210557?$720_576_PNG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "tr_acer_aspire_go_16": {
+    "url": "https://images.acer.com/is/image/acer/acer-aspire-go-16-ag16-71p-ag16-71pt-non-fingerprint-non-backlit-wp-copilot-pure-silver-01?wid=1200&fmt=png-alpha",
+    "credit": "Acer",
+    "trim": true
+  },
+  "tr_huawei_matebook_d16": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/pc/matebook-d-16-2024/cee-nordics/images/kv/huawei-matebook-d-16-2024-kv-2x.webp",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "add10": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_Image-3?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "tr_tcl_75c6k": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tr_tcl_50c6k": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c6k/id/1.jpg",
+    "credit": "TCL"
+  },
+  "tr_tcl_65c7l": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/c/c7l/id/1.png",
+    "credit": "TCL"
+  },
+  "tr_tcl_85p8l": {
+    "url": "https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png",
+    "credit": "TCL"
+  },
+  "xiaomi-18-pro": {
+    "url": "https://i05.appmifile.com/215_item_uk/16/11/2026/2ff91a87b633e2e633073b924b8934d0.png",
+    "credit": "Xiaomi"
+  },
+  "xiaomi-18-pro-max": {
+    "url": "https://i02.appmifile.com/95_operatorx_operatorx_xm/12/11/2026/0576895874fc286dae472624de1ebda7.png",
+    "credit": "Xiaomi"
+  }
 }

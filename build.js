@@ -117,7 +117,13 @@ async function fetchProductsFromSupabase(){
   return rows.map(rowToProduct);
 }
 
+// Admin'e erişilemediğinde elle verilen kapak görselleri (lib/haber-gorsel-ek.json).
+// Supabase'deki image_url her zaman önceliklidir.
+let HABER_GORSEL_EK = {};
+try{ HABER_GORSEL_EK = JSON.parse(fs.readFileSync(path.join(__dirname, 'lib', 'haber-gorsel-ek.json'), 'utf8')); }catch(e){}
 function rowToNews(row){
+  const ek = (!row.image_url && HABER_GORSEL_EK[row.id]) || null;
+  if(ek) row = Object.assign({}, row, { image_url: ek.url, image_alt: ek.alt || '', image_credit: ek.credit || '' });
   return {
     id: row.id, title: row.title, cat: row.cat || 'Telefon',
     date: row.date, summary: row.summary || '',

@@ -1,0 +1,13 @@
+{
+  "_aciklama": "Admin paneline erişilemediğinde haber kapak görseli buradan verilir. Anahtar: haber id'si. Supabase'de image_url doluysa O kullanılır; bu dosya yalnızca boş olanları doldurur. Yalnızca markanın resmi görselleri, insan içermeyen, markaya atıflı.",
+  "huawei-watch-air-turkiye-16-aralik-6-9-mm-titanyum": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-air/images/hero/huawei-watch-air-highlight-01-2x.png",
+    "alt": "Huawei Watch Air, titanyum kasa ve Milano örgü kordonla yandan görünüm",
+    "credit": "Huawei"
+  },
+  "samsung-elektro-mekanik-apple-mlcc-indirim-talebini-reddetti": {
+    "url": "https://m.samsungsem.com/files/imageView.do?key=91cb577f-0a34-4fd9-abd2-7312253902b3",
+    "alt": "Samsung Electro-Mechanics'in Suwon'daki tesisinin havadan görünümü",
+    "credit": "Samsung Electro-Mechanics"
+  }
+}

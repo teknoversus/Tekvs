@@ -1,0 +1,40 @@
+p_new_004-1|756x960|631KB|https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt6/list46mm-green.png
+p_new_014-1|1160x1600|805KB|https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-fit5-pro/specs-black.png
+n51-1|378x480|52KB|https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freebuds-se-4-anc/specs-white.png
+p_child_001-1|HATA cannot identify image file <_io.BytesIO object at 0x7f2a7b44e070>|https://aws-obg-image-lb-4.tcl.com/content/dam/brandsite/product/watches/mt48/id-03/1.png
+p_child_003-1|HATA cannot identify image file <_io.BytesIO object at 0x7f2a7b242b10>|https://static-obg.tcl.com/content/dam/brandsite/region/global/migrate/mt42/landing/img/landing_s1_watch.png
+tv10-1|HATA cannot identify image file <_io.BytesIO object at 0x7f2a7b242ca0>|https://aws-obg-image-lb-1.tcl.com/content/dam/brandsite/product/tv/p/p8l/id/65-1.png
+z13-1|4000x4000|8753KB|https://cdn.shopify.com/s/files/1/0055/5548/6806/files/Z80_Ultra-black-01.png
+poco-f9-ultra-2026-1|1200x600|503KB|https://i02.appmifile.com/545_operator_sg/15/08/2026/66a9735335fd7a6b04318ac96e917565.png
+redmi-a7-pro-1|1200x600|575KB|https://i02.appmifile.com/921_operator_sg/19/03/2026/77d128348edb05c1f5579036a442f610.png
+z5-1|427x600|256KB|https://assets.generalmobile.com/images/menu/mobilephone/gmfenixiipro5g-menu.png
+trend_2026090566-1|1000x800|34KB|https://storage-asset.msi.com/global/picture/product/product_17453875563e17f33fdf5d6848a9796baf44abb506.webp
+y22-1|500x500|10KB|https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/logo-square-letter.png
+y22-2|330x330|72KB|https://images.samsung.com/is/image/samsung/p6pim/uk/np755xsb-kg1uk/gallery/uk-galaxy-book6-edge-5g-np755xsba-np755xsb-kg1uk-thumb-555421117
+y22-3|330x330|71KB|https://images.samsung.com/is/image/samsung/p6pim/uk/np960xjg-kg3uk/gallery/uk-galaxy-book6-pro-16-inch-np960xjge-np960xjg-kg3uk-thumb-551053658
+amazon_20260924_014|SAYFA HATA The read operation timed out
+laptop_20260924_006|SAYFA HATA The read operation timed out
+trend_2026090555-1|1200x627|25KB|https://www.hp.com/content/dam/sites/worldwide/dems/hp_og_image.jpg
+x13-1|2400x2400|907KB|https://dlcdnwebimgs.asus.com/gain/592283F1-E2E5-4946-A1B9-F67E9CFCFA1E
+n34-1|800x800|223KB|https://dlcdnwebimgs.asus.com/gain/7B1D87D2-A41F-445F-8802-BD7D52E0BB45
+h15|SAYFA HATA HTTP Error 404: Not Found
+h21-1|1200x630|109KB|https://www.apple.com/newsroom/images/product/ipad/standard/Apple-iPad-Pro-Magic-Keyboard-M2-hero-2up-221018.jpg.og.jpg?202608191720
+p10|SAYFA HATA HTTP Error 403: Forbidden
+p08|SAYFA HATA HTTP Error 403: Forbidden
+g03-1|1200x600|47KB|https://images.ctfassets.net/hmm5mo4qf4mf/3DnpXsoaEmcIqzQpCGkQd7/9cca4ae72a4c9dc08108748e0e653596/arctis_nova_5_wl_pdp_img_buy_01.png__1920x1080_crop-fit_optimize_subsampling-2-3253.png?w=1200&h=600&fit=fill&fm=jpg&q=85
+p03|SAYFA HATA HTTP Error 404: Not Found
+t32-1|500x500|81KB|https://www.honor.com/content/dam/honor/global/products/tablets/honor-pad-10/assets/pad10-share.png
+hon_pad20_pro_paper-1|500x500|24KB|https://www.honor.com/content/dam/honor/common/products/tablets/honor-pad-20-pro/imgs/share.jpg
+h31|SAYFA HATA HTTP Error 403: Forbidden
+h32|SAYFA HATA HTTP Error 403: Forbidden
+act01-1|374x374|17KB|https://www-cdn.djiits.com/cms/uploads/ae781cd30b6dc794eb49ad3d44e26845@374*374.png
+act08-1|374x374|17KB|https://www-cdn.djiits.com/cms/uploads/c58213b847e85616ccfc9c7a5b57f94f@374*374.png
+act08-2|1386x1200|510KB|https://www-cdn.djiits.com/dps/4c4f6a88a720b02713d470317334ede3.png
+act08-3|HATA cannot identify image file <_io.BytesIO object at 0x7f2a7b2436a0>|https://www-cdn.djiits.com/dps/ac63e29c973f3501b4df0f02c22018a0.svg
+act04-1|560x560|121KB|https://res.insta360.com/static/9ef2f64d73ec34bcb3ab116cad7438c2/opengraph-logo.png
+trend10-1|2560x2560|416KB|https://static.sjcam.com/www/uploads/2026/01/SJ30-action-camera-new-scaled.jpg
+add21|SAYFA HATA HTTP Error 404: Not Found
+add20-1|1200x1200|47KB|https://www.akasotech.com/images/pc/home-second/akaso_logo_image.jpg
+z9|SAYFA HATA HTTP Error 404: Not Found
+monster_20260903|SAYFA HATA HTTP Error 403: Forbidden
+monster_20260907|SAYFA HATA HTTP Error 403: Forbidden

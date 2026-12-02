@@ -26,6 +26,7 @@ sitemap-*.xml
 haberler.xml
 karsilastirmalar.html
 karsilastirmalar-*.html
+assets/cizim/
 yakinda-cikacak.html
 
 # --- Bağımlılıklar / yerel ---

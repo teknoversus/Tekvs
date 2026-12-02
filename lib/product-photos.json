@@ -1167,5 +1167,15 @@
   "act04": {
     "url": "https://res.insta360.com/static/812e330c12ef628b9917535138c92395/acepro2-new.png",
     "credit": "Insta360"
+  },
+  "monster_20260903": {
+    "file": "monster-t7-v26-5-5.jpg",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260907": {
+    "file": "monster-t7-v26-5.jpg",
+    "credit": "Monster Notebook",
+    "trim": true
   }
 }

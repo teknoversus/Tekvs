@@ -1,0 +1,14 @@
+name: Görsel yoklama (tek seferlik)
+on:
+  workflow_dispatch: {}
+jobs:
+  y:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow >/dev/null && cd gecici-yokla && python3 yokla.py
+      - run: |
+          cd gecici-yokla/out && git init -q && git checkout -q -b gorsel-yoklama && git add . && git -c user.name=ci -c user.email=ci@x commit -qm sonuc
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-yoklama

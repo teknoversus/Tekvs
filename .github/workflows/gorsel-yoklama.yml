@@ -4,6 +4,8 @@ on:
 jobs:
   yokla:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Aday görselleri indir
         run: |
@@ -25,7 +27,10 @@ jobs:
             dim=$(identify -format '%wx%h' "out/$i.bin" 2>/dev/null | head -c 20)
             echo "$i | $code | $(stat -c%s out/$i.bin 2>/dev/null) | $dim | $u" | tee -a out/rapor.txt
           done
-      - uses: actions/upload-artifact@v4
-        with:
-          name: adaylar
-          path: out
+      - name: Küçük önizlemeleri geçici dala yaz
+        run: |
+          mkdir -p onizleme
+          for f in out/*.bin; do b=$(basename $f .bin); convert "$f[0]" -background white -flatten -resize 700x700 -quality 80 onizleme/$b.jpg 2>/dev/null || true; identify -format "$b %wx%h\n" "$f[0]" >> onizleme/boyut.txt 2>/dev/null || true; done
+          cp out/rapor.txt onizleme/
+          cd onizleme && git init -q && git checkout -q -b gorsel-yoklama && git add . && git -c user.name=bot -c user.email=bot@x commit -qm onizleme
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gorsel-yoklama

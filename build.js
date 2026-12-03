@@ -83,6 +83,7 @@ function rowToProduct(row){
   return {
     id: row.id, name: row.name, cat: row.cat, blurb: row.blurb || '',
     addedAt: row.added_at, link: row.link || '', upcoming: !!row.upcoming,
+    updatedAt: row.updated_at || null,
     specs: row.specs || {},
     // GSC hızlı-kazanç pilotu: bu iki alan Supabase'den select=* ile
     // geliyordu ama burada hiç çıkarılmadığı için generate-site.js'e

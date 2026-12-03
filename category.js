@@ -554,7 +554,7 @@ async function openDetail(id){
     <div class="detail-head">
       <div class="detail-icon" style="background:${color}22;color:${color};"><svg width="30" height="30" viewBox="0 0 24 24">${ICONS[p.cat]||''}</svg></div>
       <div>
-        <div class="detail-meta">${p.cat} · Çıkış: ${fmtDate(p.addedAt)} · ${viewCounts[id]||0} görüntülenme</div>
+        <div class="detail-meta">${p.cat}${releaseLabel(p.addedAt) ? ' · ' + releaseLabel(p.addedAt) : ''} · ${viewCounts[id]||0} görüntülenme</div>
         <h3 style="font-size:20px;">${p.name}</h3>
         ${s!=null ? `<span class="score-pill" style="background:${scoreColor(s)}22;color:${scoreColor(s)};margin-top:6px;">Fiyat/Performans Skoru: ${s}</span>` : ''}
       </div>

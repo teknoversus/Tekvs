@@ -1163,6 +1163,16 @@ function colorFor(cat){
   return PALETTE[idx >= 0 ? idx % PALETTE.length : 0];
 }
 
+// "Çıkış: …" etiketi — lib/release-label.js ile AYNI kural (3 Aralık 2026).
+// added_at, Ağustos 2026'dan sonraki toplu içe aktarımlarda kataloğa eklenme günü
+// olarak doldu; bu değerler çıkış tarihi diye gösterilmez. "-01-01" = yalnızca yıl.
+function releaseLabel(iso){
+  const s = String(iso || '').slice(0, 10);
+  const m = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(!m || s >= '2026-08-01') return '';
+  if(m[2] === '01' && m[3] === '01') return 'Çıkış yılı: ' + m[1];
+  return 'Çıkış: ' + fmtDate(s);
+}
 function fmtDate(iso){
   try{ return new Date(iso).toLocaleDateString('tr-TR', {day:'numeric', month:'long', year:'numeric'}); }
   catch(e){ return ''; }
@@ -1435,7 +1445,7 @@ function cardHTML(p, opts){
     <div class="card-icon" style="background:${color}22;color:${color};">
       <svg width="24" height="24" viewBox="0 0 24 24">${ICONS[p.cat]||''}</svg>
     </div>
-    <div class="card-cat">${p.cat} · Çıkış: ${fmtDate(p.addedAt)}</div>
+    <div class="card-cat">${p.cat}${releaseLabel(p.addedAt) ? ' · ' + releaseLabel(p.addedAt) : ''}</div>
     <a class="card-name" href="${productUrl(p)}">${p.name}</a>
     <div class="card-score-price">
       ${s!=null ? `<span class="card-score" style="color:${scoreColor(s)};">${s}<small>/100</small></span>` : `<span class="card-score card-score-empty">—</span>`}

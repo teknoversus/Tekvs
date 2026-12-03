@@ -14,5 +14,10 @@
     "url": "local:amazon-ergo.jpg",
     "alt": "Amazon Ergo yazısı ve markanın renkli blok görselleri, siyah zeminde",
     "credit": "Amazon"
+  },
+  "claude-apple-watch-uygulamasi-sesli-sohbet-tum-planlarda": {
+    "url": "local:claude-apple-watch.jpg",
+    "alt": "Apple Watch ekranında Claude uygulaması, \"Yeni sohbet\" düğmesi ve son konuşmalar listesi (temsili görsel)",
+    "credit": "Temsili görsel"
   }
 }

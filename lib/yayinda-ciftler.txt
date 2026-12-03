@@ -1151,6 +1151,7 @@ add12|x26	canon-eos-r50-v-vs-nikon-z50-ae38e9e77a7f.html
 x8|y40	canon-eos-r50-vs-canon-powershot-g7x-mark-iii-d4612e75c9c3.html
 x8|y37	canon-eos-r50-vs-sony-zv-e10-de9506672da5.html
 h31|trend05	canon-eos-r6-mark-ii-vs-dji-osmo-pocket-4-creator-combo-47fc8fd8375f.html
+h31|trend04	canon-eos-r6-mark-ii-vs-dji-osmo-pocket-4-d74ab0e1a2dd.html
 h31|o15	canon-eos-r6-mark-ii-vs-om-system-om-3-c08ce0fbdc6b.html
 h31|h32	canon-eos-r6-mark-ii-vs-sony-a7-iv-53dda92a1a46.html
 c17|f18	canon-eos-r6-mark-iii-vs-fujifilm-gfx100rf-88cece4a8d49.html
@@ -1515,6 +1516,7 @@ add38|final05	fujifilm-instax-mini-13-kamera-vs-yashica-tank-cd5ab9501d69.html
 f17|n15	fujifilm-x-e5-vs-nikon-z5-ii-ccb5b2dd0ae3.html
 f17|n18	fujifilm-x-e5-vs-nikon-zr-25ffd232bdf9.html
 f17|r15	fujifilm-x-e5-vs-ricoh-gr-iv-d73998f300c5.html
+add15|finaladd06	fujifilm-x-h2-vs-canon-eos-r5-c-b1aeaeb34e78.html
 add15|add19	fujifilm-x-h2-vs-dji-osmo-nano-d20fa9188b02.html
 add15|trend05	fujifilm-x-h2-vs-dji-osmo-pocket-4-creator-combo-f741db60284f.html
 add15|trend04	fujifilm-x-h2-vs-dji-osmo-pocket-4-e51051757c68.html
@@ -2943,6 +2945,7 @@ add30|finaladd01	insta360-luna-pro-vs-panasonic-lumix-s1rii-1ea6a7b70f93.html
 final01|finaladd06	insta360-luna-ultra-vs-canon-eos-r5-c-08f8a28274a9.html
 final01|h31	insta360-luna-ultra-vs-canon-eos-r6-mark-ii-d644df82499f.html
 final01|y40	insta360-luna-ultra-vs-canon-powershot-g7x-mark-iii-3f15def1177c.html
+final01|trend04	insta360-luna-ultra-vs-dji-osmo-pocket-4-81234782a0f9.html
 final01|trend05	insta360-luna-ultra-vs-dji-osmo-pocket-4-creator-combo-f4d79c301255.html
 final01|trend02	insta360-luna-ultra-vs-insta360-x6-bf04fe2f2652.html
 final01|h32	insta360-luna-ultra-vs-sony-a7-iv-2680c65e2170.html
@@ -6137,6 +6140,7 @@ finaladd04|finaladd06	sony-a7c-ii-vs-canon-eos-r5-c-4e4fcce3a2ee.html
 finaladd04|y42	sony-a7c-ii-vs-dji-osmo-pocket-3-479b57b0faf6.html
 finaladd04|trend04	sony-a7c-ii-vs-dji-osmo-pocket-4-6a0dde822a8c.html
 finaladd04|trend05	sony-a7c-ii-vs-dji-osmo-pocket-4-creator-combo-a746f2d957c4.html
+finaladd04|y38	sony-a7c-ii-vs-fujifilm-x-t5-e1b62a873aad.html
 add33|y40	sony-a7cr-vs-canon-powershot-g7x-mark-iii-a4ef177b9522.html
 add33|y38	sony-a7cr-vs-fujifilm-x-t5-72fd92d810d3.html
 add33|x27	sony-a7cr-vs-gopro-hero12-black-1d6f71da4978.html

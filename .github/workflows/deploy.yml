@@ -144,6 +144,10 @@ jobs:
 
       - name: FTP ile hosting'e yükle
         id: ftp
+        # 3 Aralık 2026: FTP adımı iki kez saatlerce asılı kaldı (bir sonraki
+        # deploy'u kuyrukta bekletti). Normal yükleme birkaç dakika sürüyor;
+        # 40 dakikayı aşan asılı bağlantı artık run'ı düşürür, kuyruk tıkanmaz.
+        timeout-minutes: 40
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}

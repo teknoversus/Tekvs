@@ -5,9 +5,9 @@
 
 alter table products add column if not exists updated_at timestamptz;
 
--- Mevcut kayıtlar için başlangıç değeri: kaydın oluşturulma zamanı
--- (bilinen en eski gerçek zaman; uydurma tarih yazılmaz).
-update products set updated_at = created_at where updated_at is null;
+-- Canlı tabloda created_at sütunu YOK; mevcut kayıtların updated_at'i bilerek boş
+-- bırakılır (uydurma tarih yazılmaz). Kayıt ilk değiştiğinde tetikleyici doldurur.
+-- 3 Aralık 2026'da Supabase'de bu haliyle çalıştırıldı.
 
 alter table products alter column updated_at set default now();
 

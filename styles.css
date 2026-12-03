@@ -338,3 +338,12 @@
     .hero-grid{flex-direction:column;align-items:stretch;gap:28px;}
     .hero-duel{flex:0 0 auto;width:100%;}
   }
+
+/* Sayfa içi hızlı geçiş, farklı özellik düğmesi, veri tarihi (3 Aralık 2026) */
+.jump-nav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px;}
+.jump-nav a{font-size:12.5px;font-weight:500;border:1px solid var(--line-strong);border-radius:16px;padding:5px 12px;color:var(--ink-soft);text-decoration:none;background:var(--surface);}
+.jump-nav a:hover,.jump-nav a:focus-visible{color:var(--ink);border-color:var(--ink-soft);}
+.diff-toggle{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);cursor:pointer;margin:2px 0 0;}
+.detail-specs-table.only-diff tr.same{display:none;}
+.data-date{font-size:12px;color:var(--ink-soft);margin:6px 0 14px;line-height:1.6;}
+[id="ozet"],[id="teknik"],[id="degerlendirme"],[id="sss"],[id="ozellikler"],[id="kimicin"],[id="yorumlar"]{scroll-margin-top:80px;}

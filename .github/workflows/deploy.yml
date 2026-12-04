@@ -40,6 +40,10 @@ concurrency:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    # 4 Aralık 2026: FTP yüklemesi ~3 saat sürebiliyor; adım bazlı süre sınırı
+    # kaldırıldı. GitHub'ın barındırdığı runner'larda bir job en fazla 6 saat
+    # (360 dk) çalışabilir — bu, platformun kendi üst sınırı, daha fazlası olmaz.
+    timeout-minutes: 360
     # contents: write — yalnızca deploy sonrası lib/yayinda-ciftler.txt'i geri yazmak için.
     permissions:
       contents: write
@@ -144,10 +148,6 @@ jobs:
 
       - name: FTP ile hosting'e yükle
         id: ftp
-        # 3 Aralık 2026: FTP adımı iki kez saatlerce asılı kaldı (bir sonraki
-        # deploy'u kuyrukta bekletti). Yüklemeler genelde 90 dakikayı aşabiliyor;
-        # 3 saati aşan asılı bağlantı run'ı düşürür, kuyruk saatlerce tıkanmaz.
-        timeout-minutes: 180
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}

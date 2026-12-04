@@ -137,7 +137,7 @@ async function initRatings(p){
 
     box.innerHTML = `
       <h2 style="font-size:15px;margin:22px 0 6px;">Kullanıcı değerlendirmeleri</h2>
-      <p style="font-size:11px;color:var(--ink-soft);margin:-4px 0 10px;">Yorumlar yayınlanmadan önce incelenir.</p>
+      <p style="font-size:12px;color:var(--ink-soft);margin:-4px 0 10px;">Yorumlar yayınlanmadan önce incelenir.</p>
       ${summaryHTML}
       <div class="rating-form">
         <div class="star-input" id="starInput">${[1,2,3,4,5].map(i=>`<span data-v="${i}">★</span>`).join('')}</div>

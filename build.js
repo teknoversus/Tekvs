@@ -42,6 +42,8 @@ const { applySiteQuality } = require('./lib/site-quality');
 const { applyTrafficNoindex } = require('./lib/trafik-noindex');
 const { applyContentLastmod } = require('./lib/sitemap-lastmod');
 const { applySiteChrome } = require('./lib/site-chrome');
+const { applySocialTags } = require('./lib/social-tags');
+const { applyTableHeaders } = require('./lib/table-headers');
 
 // Faz 2/3 hedef ürün listeleri artık main() içinde, o an gelen canlı
 // ürün verisine göre dinamik hesaplanıyor (bkz. aşağıda).
@@ -281,6 +283,8 @@ async function main(){
   writeDirIndexRedirects({ rootDir });
 
   applySiteChrome({ rootDir });
+  applySocialTags({ rootDir });
+  applyTableHeaders({ rootDir });
   injectPwaTags({ rootDir });
 
   // ---- Trafik almayan otomatik sayfalar: noindex + sitemap dışı (lib/trafik-noindex.js) ----

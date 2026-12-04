@@ -55,7 +55,7 @@
 
   .section{padding:22px 0;}
   .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap;}
-  .section-label{font-family:'Inter',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;}
+  .section-label{font-family:'Inter',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;}
   .section-title{font-size:22px;}
 
   .tabbar{display:flex;gap:6px;margin-bottom:18px;border-bottom:1.5px solid var(--line);}
@@ -81,23 +81,23 @@
   .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--c4),var(--c1));transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease);}
   .card:hover{box-shadow:var(--shadow-md);transform:translateY(-4px);border-color:var(--line-strong);}
   .card:hover::before{transform:scaleX(1);}
-  .badge-new{position:absolute;top:12px;right:44px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:20px;box-shadow:0 2px 8px rgba(31,122,108,.35);}
+  .badge-new{position:absolute;top:12px;right:44px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;padding:3px 8px;border-radius:20px;box-shadow:0 2px 8px rgba(31,122,108,.35);}
   .fav-btn{position:absolute;top:10px;right:10px;background:none;border:none;cursor:pointer;padding:4px;line-height:0;z-index:2;transition:transform .15s var(--ease);}
   .fav-btn:hover{transform:scale(1.15);}
   .fav-btn svg{width:20px;height:20px;}
   .card-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;transition:transform .2s var(--ease);}
   .card:hover .card-icon{transform:scale(1.06) rotate(-3deg);}
-  .card-cat{font-family:'Inter',sans-serif;font-weight:600;font-size:10.5px;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;}
+  .card-cat{font-family:'Inter',sans-serif;font-weight:600;font-size:12px;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;}
   .card-name{font-size:16px;font-weight:700;display:block;text-decoration:none;color:inherit;}
   .card-name:hover{color:var(--c1);}
   .card-blurb{font-size:13px;color:var(--ink-soft);flex:1;}
-  .card-specs{display:flex;flex-wrap:wrap;gap:6px;font-size:11.5px;}
+  .card-specs{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;}
   .spec-pill{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 7px;color:var(--ink-soft);}
 
   /* Faz 11D — skor/fiyat, diğer specs'ten görsel olarak ayrışan öncelikli satır */
   .card-score-price{display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-2);padding:var(--sp-2) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
   .card-score{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.02em;font-weight:700;font-size:22px;line-height:1;}
-  .card-score small{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:var(--ink-soft);margin-left:2px;}
+  .card-score small{font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--ink-soft);margin-left:2px;}
   .card-score-empty{color:var(--ink-soft);}
   .card-price{font-family:'Inter',sans-serif;font-weight:600;font-weight:600;font-size:14px;color:var(--ink);text-align:right;}
   .card-price-empty{font-family:'Inter',sans-serif;font-weight:500;font-size:12.5px;color:var(--ink-soft);}
@@ -109,15 +109,15 @@
     .card-price{font-size:12.5px;}
   }
   .card-reasons{background:var(--good, #E8F5E9)22;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:2px;}
-  .card-reasons-title{font-size:11px;font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px;}
+  .card-reasons-title{font-size:12px;font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px;}
   .card-reason-item{font-size:12.5px;color:var(--ink);line-height:1.5;}
-  .score-pill{font-family:'Inter',sans-serif;font-weight:600;font-size:11px;font-weight:600;border-radius:6px;padding:3px 8px;display:inline-flex;align-items:center;gap:4px;width:fit-content;}
+  .score-pill{font-family:'Inter',sans-serif;font-weight:600;font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;display:inline-flex;align-items:center;gap:4px;width:fit-content;}
   .card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:4px;}
   .compare-check{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;cursor:pointer;color:var(--ink-soft);}
   .compare-check input{width:15px;height:15px;accent-color:var(--c4);}
   .buy-link{font-size:12px;font-weight:700;color:var(--c4);text-decoration:none;}
   .buy-link:hover{text-decoration:underline;}
-  .view-count{font-size:11px;color:var(--ink-soft);font-family:'Inter',sans-serif;font-weight:600;}
+  .view-count{font-size:12px;color:var(--ink-soft);font-family:'Inter',sans-serif;font-weight:600;}
 
   .search-box{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}
   .search-box input{flex:1;min-width:220px;font-family:'Inter',sans-serif;border:1.5px solid var(--line-strong);border-radius:8px;padding:12px 14px;font-size:14.5px;outline:none;background:var(--surface);}
@@ -144,7 +144,7 @@
   .cmp-winner .trophy{font-size:22px;flex-shrink:0;}
   .cmp-winner .txt{font-size:13.5px;line-height:1.4;}
   .cmp-winner .txt b{font-size:14.5px;}
-  .cmp-winner .note{font-size:11px;color:var(--ink-soft);margin-top:2px;display:block;}
+  .cmp-winner .note{font-size:12px;color:var(--ink-soft);margin-top:2px;display:block;}
   .dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
 
   .detail-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:6px;}
@@ -157,17 +157,17 @@
     .detail-specs-table, .detail-specs-table tbody, .detail-specs-table tr, .detail-specs-table td{display:block;width:100%;}
     .detail-specs-table tr{padding:8px 0;border-bottom:1px solid var(--line);}
     .detail-specs-table td{border-bottom:none;padding:1px 0;}
-    .detail-specs-table td:first-child{width:100%;font-size:11.5px;}
+    .detail-specs-table td:first-child{width:100%;font-size:12px;}
     .detail-specs-table td:last-child{font-size:14px;}
   }
   .chart-wrap{position:relative;margin:18px 0;background:var(--bg);border-radius:12px;padding:14px;height:150px;box-sizing:border-box;border:1px solid var(--line);}
   .chart-wrap canvas{max-height:100px !important;}
-  .chart-note{font-size:11px;color:var(--ink-soft);margin-top:6px;}
+  .chart-note{font-size:12px;color:var(--ink-soft);margin-top:6px;}
   .similar-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:10px;}
   .similar-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;cursor:pointer;display:block;text-decoration:none;color:inherit;}
   .similar-card:hover{border-color:var(--line-strong);}
   .similar-card .n{font-size:12.5px;font-weight:700;margin-bottom:3px;}
-  .similar-card .s{font-size:11px;color:var(--ink-soft);}
+  .similar-card .s{font-size:12px;color:var(--ink-soft);}
 
   /* Ürün detay sayfası (urun/*.html) */
   .detail-wrap{max-width:760px;margin:0 auto;padding:28px 20px 70px;}
@@ -194,7 +194,7 @@
   .cat-nav .icon-wrap{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .2s var(--ease);}
   .cat-nav a:hover .icon-wrap{transform:scale(1.1);}
   .cat-nav .icon-wrap svg{width:22px;height:22px;}
-  .cat-nav .lbl{font-size:11px;font-weight:700;line-height:1.25;}
+  .cat-nav .lbl{font-size:12px;font-weight:700;line-height:1.25;}
   @media(max-width:760px){ .cat-nav{justify-content:flex-start;} .cat-nav a{width:76px;padding:10px 6px;} .cat-nav .icon-wrap{width:40px;height:40px;} .cat-nav .icon-wrap svg{width:19px;height:19px;} }
 
   /* Büyük ürün görseli (stilize, gerçek fotoğraf değil — telif hakkı nedeniyle) */
@@ -224,7 +224,7 @@
 
   /* Son gezilenler şeridi */
   .recent-strip{display:flex;gap:10px;overflow-x:auto;padding:4px 0 8px;margin-bottom:6px;}
-  .recent-strip a{flex:0 0 auto;width:120px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;text-decoration:none;color:inherit;font-size:11.5px;}
+  .recent-strip a{flex:0 0 auto;width:120px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;text-decoration:none;color:inherit;font-size:12px;}
   .recent-strip a:hover{border-color:var(--line-strong);}
 
   /* Bulucu (quiz) */
@@ -249,9 +249,9 @@
   .cat-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
   .cat-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg, var(--ink) 0%, rgba(28,25,23,.55) 45%, rgba(28,25,23,.05) 100%);}
   .cat-banner .txt{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 28px;color:#fff;max-width:420px;}
-  .cat-banner .txt small{font-family:'Inter',sans-serif;font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;}
+  .cat-banner .txt small{font-family:'Inter',sans-serif;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;}
   .cat-banner .txt strong{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.02em;font-weight:600;font-size:22px;display:block;margin-top:4px;line-height:1.25;}
-  .cat-banner .credit{position:absolute;bottom:6px;right:10px;font-size:10px;color:rgba(255,255,255,.7);z-index:1;}
+  .cat-banner .credit{position:absolute;bottom:6px;right:10px;font-size:12px;color:rgba(255,255,255,.7);z-index:1;}
   @media(max-width:600px){ .cat-banner{height:140px;} .cat-banner .txt strong{font-size:18px;} .cat-banner .txt{padding:0 18px;} }
 
   .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(6px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:9px;font-size:13px;z-index:100;opacity:0;box-shadow:var(--shadow-md);transition:opacity .2s ease, transform .2s var(--ease);pointer-events:none;}
@@ -321,7 +321,7 @@
   .duel-side{flex:1;min-width:0;background:#26221f;border:1px solid #44403c;padding:22px 18px;}
   .duel-a{border-radius:18px 0 0 18px;}
   .duel-b{border-left:0;border-radius:0 18px 18px 0;text-align:right;}
-  .duel-cat{font-family:'Inter',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.12em;color:#a8a29e;}
+  .duel-cat{font-family:'Inter',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;color:#a8a29e;}
   .duel-name{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:20px;line-height:1.15;margin:8px 0 12px;overflow-wrap:anywhere;}
   .duel-score{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:56px;line-height:1;color:#a8a29e;}
   .duel-win .duel-score{color:#fb923c;}
@@ -347,3 +347,13 @@
 .detail-specs-table.only-diff tr.same{display:none;}
 .data-date{font-size:12px;color:var(--ink-soft);margin:6px 0 14px;line-height:1.6;}
 [id="ozet"],[id="teknik"],[id="degerlendirme"],[id="sss"],[id="ozellikler"],[id="kimicin"],[id="yorumlar"]{scroll-margin-top:80px;}
+
+/* Tablo başlıkları <th> oldu (4 Aralık 2026): görünüm eskisiyle aynı kalsın */
+th[scope="row"]{font-weight:inherit;text-align:left;}
+.detail-specs-table th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;font-weight:600;}
+.detail-specs-table th[scope="row"]{color:var(--ink-soft);width:45%;}
+.detail-specs-table thead th{font-weight:700;}
+@media (max-width:600px){
+  .detail-specs-table th{display:block;width:100%;border-bottom:none;padding:1px 0;}
+  .detail-specs-table th[scope="row"]{font-size:12px;}
+}

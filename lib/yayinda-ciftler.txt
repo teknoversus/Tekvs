@@ -12,6 +12,7 @@ trend_2026090504|trend_2026090561	acer-nitro-16-an16-51-596g-vs-acer-nitro-v-16-
 trend_2026090504|y16	acer-nitro-16-an16-51-596g-vs-dell-xps-13-9340-63856292f6f6.html
 trend_2026090504|trend_2026090530	acer-nitro-16-an16-51-596g-vs-lenovo-thinkbook-16p-g6-21u00014tx-b5035d08748b.html
 trend_2026090504|x38	acer-nitro-16-an16-51-596g-vs-msi-katana-15-f8868e47b318.html
+ac10|n75	acer-nitro-gaming-headset-ii-nhw20-vs-anker-soundcore-k20i-2746700e40bf.html
 ac10|g49	acer-nitro-gaming-headset-ii-nhw20-vs-asus-tuf-gaming-h3-4560b1b3a7bc.html
 ac10|p20	acer-nitro-gaming-headset-ii-nhw20-vs-havit-h652bt-2e353bb78545.html
 ac10|g45	acer-nitro-gaming-headset-ii-nhw20-vs-jbl-quantum-100m2-5218fb969bf2.html
@@ -77,6 +78,7 @@ ac05|n01	acer-predator-galea-365-vs-galaxy-buds-4-pro-7cd75053ce82.html
 ac05|g37	acer-predator-galea-365-vs-havit-gamenote-fuxi-h3-8e8ec7920fc9.html
 ac05|g33	acer-predator-galea-365-vs-jbl-quantum-360-wireless-ae9bda13fa4b.html
 ac05|g24	acer-predator-galea-365-vs-jbl-quantum-810-wireless-622cc3be412b.html
+ac05|n63	acer-predator-galea-365-vs-marshall-major-v-7f030886faec.html
 ac05|n70	acer-predator-galea-365-vs-soundpeats-capsule3-pro-936b4132352b.html
 ac05|g28	acer-predator-galea-365-vs-steelseries-arctis-nova-3p-wireles-cf6439933bc9.html
 ac05|g03	acer-predator-galea-365-vs-steelseries-arctis-nova-5-wireless-4267fa447e71.html
@@ -84,6 +86,7 @@ ac05|n35	acer-predator-galea-365-vs-wave-beam-2-b7f4c0d47fee.html
 ac04|p24	acer-predator-galea-370-vs-anker-soundcore-p40i-d42a5d5d0c9a.html
 ac04|g37	acer-predator-galea-370-vs-havit-gamenote-fuxi-h3-d1468f05ff5d.html
 ac04|g27	acer-predator-galea-370-vs-razer-barracuda-x-4aafbdb75c19.html
+ac04|rz02	acer-predator-galea-370-vs-razer-blackshark-v3-x-hyperspeed-f-061f67d12dba.html
 ac04|rz11	acer-predator-galea-370-vs-razer-kraken-kitty-v3-x-b7c335e56088.html
 ac04|rz09	acer-predator-galea-370-vs-razer-kraken-v4-x-3a4b320aec1e.html
 ac04|n62	acer-predator-galea-370-vs-soundcore-life-q30-e7829eed6798.html
@@ -103,6 +106,7 @@ ac02|n59	acer-predator-galea-550-vs-jbl-live-770nc-eb11c5ceb6ff.html
 ac02|g23	acer-predator-galea-550-vs-jbl-quantum-910-wireless-30725ac3152a.html
 ac02|p12	acer-predator-galea-550-vs-jbl-soundgear-clips-09aa226b5696.html
 ac02|rz14	acer-predator-galea-550-vs-razer-hammerhead-v3-d62c8c9f6164.html
+ac02|g07	acer-predator-galea-550-vs-razer-kraken-v4-pro-ea4f92abb784.html
 ac02|ss08	acer-predator-galea-550-vs-steelseries-arctis-gamebuds-c77a76ab8943.html
 ac02|g21	acer-predator-galea-550-vs-turtle-beach-atlas-air-c38e3a548899.html
 ac01|g22	acer-predator-galea-570-vs-astro-a50-x-a5f934db22a2.html
@@ -794,7 +798,9 @@ p_2026090508|s1	asus-proart-p16-h7606wp-vs-apple-macbook-air-m5-b4120d50223f.htm
 p_2026090508|trend_2026090564	asus-proart-p16-h7606wp-vs-game-garaj-slayer-r9m3d-xl-5070-c3-e81a2279a3d5.html
 g16|g18	asus-rog-delta-ii-vs-corsair-virtuoso-max-wireless-d100ec3e514d.html
 g16|n54	asus-rog-delta-ii-vs-nothing-ear-anc-7a5026ed9860.html
+g16|rz03	asus-rog-delta-ii-vs-razer-blackshark-v2-pro-2023-39cc165f0aa9.html
 g16|rz13	asus-rog-delta-ii-vs-razer-kaira-hyperspeed-f7c9a78bc5de.html
+g16|x5	asus-rog-delta-ii-vs-redmi-buds-5-db0d7bd635bf.html
 comp_20260924_18|trend_2026090568	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-legion-5-15iax10-83f0008btr-e679ed1736c5.html
 comp_20260924_18|laptop_20260924_004	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-legion-5-15iph11-83rw0004tr-69859c68e22f.html
 comp_20260924_18|trend_2026090551	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-thinkbook-16p-g6-iax-21r000-8819a24bf224.html
@@ -1034,6 +1040,7 @@ g39|n21	baseus-z1-aequr-gh02-vs-bass-bp1-pro-dc1138470460.html
 g39|p16	baseus-z1-aequr-gh02-vs-earfun-air-pro-4i-a4b9b6b27613.html
 g39|n52	baseus-z1-aequr-gh02-vs-huawei-freebuds-se-3-e77e40b39526.html
 g39|n51	baseus-z1-aequr-gh02-vs-huawei-freebuds-se-4-anc-c9a3d14e7a43.html
+g39|p04	baseus-z1-aequr-gh02-vs-jbl-tune-530bt-d7835212d566.html
 g39|p06	baseus-z1-aequr-gh02-vs-jbl-tune-730bt-5545af9d8682.html
 g39|n72	baseus-z1-aequr-gh02-vs-jbl-wave-flex-e96bac4cd813.html
 g39|g47	baseus-z1-aequr-gh02-vs-steelseries-tusq-c93b5217b45a.html
@@ -1149,6 +1156,7 @@ n44|n54	buds-pro-2-vs-nothing-ear-anc-a9bca41dae4d.html
 n44|rz01	buds-pro-2-vs-razer-blackshark-v3-x-hyperspeed-630dede9d1ef.html
 n44|n47	buds-pro-2-vs-samsung-galaxy-buds-fe-51e124405937.html
 n44|n60	buds-pro-2-vs-soundcore-space-one-c8e53dac3776.html
+n44|n70	buds-pro-2-vs-soundpeats-capsule3-pro-f5b8ac54e99a.html
 n44|p01	buds-pro-2-vs-xiaomi-redmi-buds-8-pro-e341b91adf1a.html
 c16|finaladd07	canon-eos-r1-vs-om-system-om-1-mark-ii-865e99c1cec2.html
 c16|s16	canon-eos-r1-vs-sony-alpha-1-ii-65585a3cfc6d.html
@@ -1355,6 +1363,7 @@ g19|g24	corsair-hs80-max-wireless-vs-jbl-quantum-810-wireless-0733adab931d.html
 g19|g23	corsair-hs80-max-wireless-vs-jbl-quantum-910-wireless-5bee10f55acb.html
 g19|p07	corsair-hs80-max-wireless-vs-jbl-tune-680bt-nc-4d7f0a297259.html
 g19|g27	corsair-hs80-max-wireless-vs-razer-barracuda-x-7d476d5fa08c.html
+g19|ss06	corsair-hs80-max-wireless-vs-steelseries-arctis-nova-1-b470e8252075.html
 g19|g21	corsair-hs80-max-wireless-vs-turtle-beach-atlas-air-00f7495fb0df.html
 g19|g25	corsair-hs80-max-wireless-vs-turtle-beach-stealth-600-gen-3-1778f1b42bec.html
 g19|g20	corsair-hs80-max-wireless-vs-turtle-beach-stealth-700-gen-3-933a6a33f501.html
@@ -2049,6 +2058,7 @@ tv43|tv50	grundig-65-gq-950a-vs-tcl-55c6k-768fce1e905d.html
 tv43|y59	grundig-65-gq-950a-vs-tcl-65c655-8b7d87a3eb70.html
 tv43|tvbrand013	grundig-65-gq-950a-vs-toshiba-55ql5d63dt-28c88b69a546.html
 tv40|tvsearch009	grundig-75-gq-850a-vs-arcelik-a-975-c-ai-14ee5af1f5d6.html
+tv40|tvbrand003	grundig-75-gq-850a-vs-beko-b55-e-895-a-f30304af5e14.html
 tv40|tvbrand008	grundig-75-gq-850a-vs-grundig-55-gjq-9100-c636d90802c3.html
 tv40|tv43	grundig-75-gq-850a-vs-grundig-65-gq-950a-629cca9260ca.html
 tv40|y60	grundig-75-gq-850a-vs-hisense-55u7-f77bfd48e103.html
@@ -2059,22 +2069,26 @@ tv40|x9	grundig-75-gq-850a-vs-xiaomi-tv-a-pro-55-3b3e44caa5b9.html
 g37|p24	havit-gamenote-fuxi-h3-vs-anker-soundcore-p40i-6c2dbeefb25d.html
 g37|n01	havit-gamenote-fuxi-h3-vs-galaxy-buds-4-pro-484615243f01.html
 g37|g45	havit-gamenote-fuxi-h3-vs-jbl-quantum-100m2-a42c3eaf9e7b.html
+g37|n71	havit-gamenote-fuxi-h3-vs-jbl-tune-520bt-20dff32ad124.html
 g37|n73	havit-gamenote-fuxi-h3-vs-qcy-buds-anc-ht15-46efe9f4969a.html
 g37|rz11	havit-gamenote-fuxi-h3-vs-razer-kraken-kitty-v3-x-259cc726266c.html
 g37|n62	havit-gamenote-fuxi-h3-vs-soundcore-life-q30-46e57a61c6de.html
 g37|n19	havit-gamenote-fuxi-h3-vs-t13-anc-6ab3d4c99522.html
 g37|n20	havit-gamenote-fuxi-h3-vs-t13-pro-edc0194bb483.html
 g43|p24	havit-gamenote-fuxi-h7-vs-anker-soundcore-p40i-882596081b76.html
+g43|g49	havit-gamenote-fuxi-h7-vs-asus-tuf-gaming-h3-c1f4daac7501.html
 g43|n21	havit-gamenote-fuxi-h7-vs-bass-bp1-pro-f15b4c9bdf40.html
 g43|n42	havit-gamenote-fuxi-h7-vs-buds-2-76f16291b56e.html
 g43|p17	havit-gamenote-fuxi-h7-vs-honor-choice-earbuds-x7-43cce2c8201e.html
 g43|n63	havit-gamenote-fuxi-h7-vs-marshall-major-v-6ec602b2f03f.html
 g43|n53	havit-gamenote-fuxi-h7-vs-nothing-ear-a-1f935e14281b.html
+g43|p22	havit-gamenote-fuxi-h7-vs-qcy-t13-anc-2-109bd9bd9459.html
 g43|n62	havit-gamenote-fuxi-h7-vs-soundcore-life-q30-bd49cb64bbf5.html
 g43|y36	havit-gamenote-fuxi-h7-vs-x3-a7f1bf6132fa.html
 g36|n44	havit-gamenote-h2015-pro-vs-buds-pro-2-c0cfc1f2a1e9.html
 g36|n04	havit-gamenote-h2015-pro-vs-galaxy-buds-core-4a6cee725e46.html
 g36|p25	havit-gamenote-h2015-pro-vs-jbl-tune-660nc-565303042aca.html
+g36|p07	havit-gamenote-h2015-pro-vs-jbl-tune-680bt-nc-36778fd17cce.html
 g36|p09	havit-gamenote-h2015-pro-vs-jbl-tune-beam-2-ebd3d5a683a1.html
 g36|n54	havit-gamenote-h2015-pro-vs-nothing-ear-anc-905c56c3970f.html
 g36|rz04	havit-gamenote-h2015-pro-vs-razer-blackshark-v2-hyperspeed-fccd7ac550bc.html
@@ -2538,6 +2552,7 @@ p_huawei_2023_huawei_band_8|p_huawei_2024_huawei_band_9	huawei-band-8-vs-huawei-
 p_huawei_2024_huawei_band_9|p_huawei_2026_huawei_band_11_pro	huawei-band-9-vs-huawei-band-11-pro-c288ba6a80fd.html
 n74|p17	huawei-freebuds-se-2-vs-honor-choice-earbuds-x7-1f0ffdb91fb7.html
 n74|p05	huawei-freebuds-se-2-vs-jbl-tune-525bt-19e70cd7b223.html
+n74|p08	huawei-freebuds-se-2-vs-jbl-wave-buds-2-055ff994b628.html
 n74|p22	huawei-freebuds-se-2-vs-qcy-t13-anc-2-def79de652d6.html
 n74|p23	huawei-freebuds-se-2-vs-qcy-t20-ailypods-dd31b79c6788.html
 n74|x21	huawei-freebuds-se-2-vs-tune-510bt-132c34908dad.html
@@ -2934,6 +2949,8 @@ p_huawei_2015_huawei_watch|p_huawei_2018_huawei_watch_magic	huawei-watch-vs-huaw
 g12|g16	hyperx-cloud-alpha-2-wireless-vs-asus-rog-delta-ii-f92ed9341c5c.html
 g12|g19	hyperx-cloud-alpha-2-wireless-vs-corsair-hs80-max-wireless-727262a87db0.html
 g12|g18	hyperx-cloud-alpha-2-wireless-vs-corsair-virtuoso-max-wireless-81e41dc74042.html
+g12|n03	hyperx-cloud-alpha-2-wireless-vs-galaxy-buds-3-fe-1949fe2d5140.html
+g12|p18	hyperx-cloud-alpha-2-wireless-vs-honor-choice-earbuds-clip-2-pro-405a973fe6e0.html
 g12|n53	hyperx-cloud-alpha-2-wireless-vs-nothing-ear-a-b2e6f41fdbd6.html
 g12|rz04	hyperx-cloud-alpha-2-wireless-vs-razer-blackshark-v2-hyperspeed-c0731f83cc54.html
 g12|g14	hyperx-cloud-alpha-2-wireless-vs-sony-inzone-h9-ii-fcb20f6ed40d.html
@@ -2947,7 +2964,10 @@ g48|p13	hyperx-cloud-earbuds-iii-s-vs-sony-wh-ch520-682c7f21c70a.html
 g48|ss06	hyperx-cloud-earbuds-iii-s-vs-steelseries-arctis-nova-1-f00d554ecdaf.html
 g11|n43	hyperx-cloud-iii-s-wireless-vs-air-pro-4-58882581a692.html
 g11|g17	hyperx-cloud-iii-s-wireless-vs-asus-rog-pelta-2f5baac09ce2.html
+g11|g19	hyperx-cloud-iii-s-wireless-vs-corsair-hs80-max-wireless-6d73a43a5328.html
+g11|g48	hyperx-cloud-iii-s-wireless-vs-hyperx-cloud-earbuds-iii-s-d8425c2800fb.html
 g11|g33	hyperx-cloud-iii-s-wireless-vs-jbl-quantum-360-wireless-28a04d9b4331.html
+g11|g27	hyperx-cloud-iii-s-wireless-vs-razer-barracuda-x-e87051529b51.html
 g11|g47	hyperx-cloud-iii-s-wireless-vs-steelseries-tusq-0b7492a098f8.html
 g11|x21	hyperx-cloud-iii-s-wireless-vs-tune-510bt-20dfc84e69de.html
 g11|g21	hyperx-cloud-iii-s-wireless-vs-turtle-beach-atlas-air-3c7dd94b7670.html
@@ -2958,12 +2978,14 @@ g10|n14	hyperx-cloud-iii-wireless-vs-freebuds-pro-5-a1974f60ab8a.html
 g10|g38	hyperx-cloud-iii-wireless-vs-gamepower-aero-ultra-7-1-d2284fbc7e9e.html
 g10|p18	hyperx-cloud-iii-wireless-vs-honor-choice-earbuds-clip-2-pro-39909168a4fe.html
 g10|g11	hyperx-cloud-iii-wireless-vs-hyperx-cloud-iii-s-wireless-1e2a541812d4.html
+g10|g23	hyperx-cloud-iii-wireless-vs-jbl-quantum-910-wireless-02b601b5110e.html
 g10|p12	hyperx-cloud-iii-wireless-vs-jbl-soundgear-clips-4d5051dd6d1d.html
 g10|g40	hyperx-cloud-iii-wireless-vs-mchose-x9-mc-x9-0f3c3ab05159.html
 g10|rz07	hyperx-cloud-iii-wireless-vs-razer-barracuda-a49155a16d9f.html
 g10|rz04	hyperx-cloud-iii-wireless-vs-razer-blackshark-v2-hyperspeed-e749bc2200ec.html
 g10|rz03	hyperx-cloud-iii-wireless-vs-razer-blackshark-v2-pro-2023-22369e45e40f.html
 g10|y32	hyperx-cloud-iii-wireless-vs-samsung-galaxy-buds-4-a1582f9962b4.html
+g10|g29	hyperx-cloud-iii-wireless-vs-steelseries-arctis-nova-3x-wireles-197ec9c27e5c.html
 g10|g20	hyperx-cloud-iii-wireless-vs-turtle-beach-stealth-700-gen-3-4c5e1686f1ca.html
 g10|n48	hyperx-cloud-iii-wireless-vs-xiaomi-redmi-buds-5-pro-22f5ef81db19.html
 g32|g36	hyperx-cloud-jet-vs-havit-gamenote-h2015-pro-d97f6a22aa45.html
@@ -3072,6 +3094,7 @@ tv13|tv41	iffalcon-75u95a-vs-samsung-50u8000f-3d9659c0a0ea.html
 tv13|tv65m80h	iffalcon-75u95a-vs-samsung-65m80h-6ad91581325c.html
 tv13|tv47	iffalcon-75u95a-vs-tcl-65t61c-5e891127fa30.html
 tv13|tv7	iffalcon-75u95a-vs-tcl-75p8l-4ae999911ea9.html
+tv13|tvbrand016	iffalcon-75u95a-vs-xiaomi-tv-a-pro-75-2026-61c05f8c6cb0.html
 tv13|tvsearch060	iffalcon-75u95a-vs-xiaomi-tv-max-85-2025-a586ed6a7c39.html
 tv13|tvsearch059	iffalcon-75u95a-vs-xiaomi-tv-s-pro-mini-led-75-2026-d2141b1cfa95.html
 tvpop021|tvsearch017	iffalcon-85u95a-vs-beko-b65-oled-d-975-a-bdd189b496fd.html
@@ -3247,6 +3270,7 @@ p19|rz15	jabra-evolve2-85-usb-a-vs-razer-hammerhead-pro-hyperspeed-57550d60a2e2.
 p19|rz14	jabra-evolve2-85-usb-a-vs-razer-hammerhead-v3-f0ac518bc80d.html
 p19|ss01	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-elite-b92c56ed1093.html
 p19|ss02	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-pro-omni-48f48157e85a.html
+p11|rz04	jbl-endurance-peak-4-vs-razer-blackshark-v2-hyperspeed-72297461c6e6.html
 p11|rz02	jbl-endurance-peak-4-vs-razer-blackshark-v3-x-hyperspeed-f-0299cd49d911.html
 p11|x22	jbl-endurance-peak-4-vs-soundcore-r50i-nc-bced7e61a11e.html
 n59|y35	jbl-live-770nc-vs-indy-0dfa2faba5a1.html
@@ -3264,9 +3288,12 @@ g45|p05	jbl-quantum-100m2-vs-jbl-tune-525bt-27ef9f070170.html
 g45|p04	jbl-quantum-100m2-vs-jbl-tune-530bt-633b2ae49739.html
 g45|n73	jbl-quantum-100m2-vs-qcy-buds-anc-ht15-90bffa5706c8.html
 g45|n20	jbl-quantum-100m2-vs-t13-pro-3d66edaa74a7.html
+g33|n43	jbl-quantum-360-wireless-vs-air-pro-4-7c569805cac2.html
 g33|p02	jbl-quantum-360-wireless-vs-anker-soundcore-p31i-r60i-285f6c5e609f.html
 g33|n42	jbl-quantum-360-wireless-vs-buds-2-f09631f32e31.html
+g33|p16	jbl-quantum-360-wireless-vs-earfun-air-pro-4i-bb5a8176b706.html
 g33|g43	jbl-quantum-360-wireless-vs-havit-gamenote-fuxi-h7-65a58f647f36.html
+g33|n52	jbl-quantum-360-wireless-vs-huawei-freebuds-se-3-f572cfbd32c4.html
 g33|p08	jbl-quantum-360-wireless-vs-jbl-wave-buds-2-c287b0a34292.html
 g33|n63	jbl-quantum-360-wireless-vs-marshall-major-v-387534ad3ded.html
 g33|rz09	jbl-quantum-360-wireless-vs-razer-kraken-v4-x-330fc81672e4.html
@@ -3278,12 +3305,15 @@ g46|p20	jbl-quantum-50-type-c-vs-havit-h652bt-66bd5d16b92f.html
 g46|n73	jbl-quantum-50-type-c-vs-qcy-buds-anc-ht15-2f4b8eadc64e.html
 g46|n19	jbl-quantum-50-type-c-vs-t13-anc-2fcedd49894e.html
 g46|n20	jbl-quantum-50-type-c-vs-t13-pro-131f3f2b830f.html
+g24|n63	jbl-quantum-810-wireless-vs-marshall-major-v-70220b48696a.html
 g24|g28	jbl-quantum-810-wireless-vs-steelseries-arctis-nova-3p-wireles-4c2ab3b46ef4.html
+g24|x21	jbl-quantum-810-wireless-vs-tune-510bt-55e57876e814.html
 g24|g25	jbl-quantum-810-wireless-vs-turtle-beach-stealth-600-gen-3-d3ab69bf6908.html
 g23|p24	jbl-quantum-910-wireless-vs-anker-soundcore-p40i-7719ee86b65a.html
 g23|n66	jbl-quantum-910-wireless-vs-bose-quietcomfort-ultra-headphones-eeeff28bc88b.html
 g23|n42	jbl-quantum-910-wireless-vs-buds-2-73c5dc19cbb8.html
 g23|g40	jbl-quantum-910-wireless-vs-mchose-x9-mc-x9-a74d83bced1b.html
+g23|n62	jbl-quantum-910-wireless-vs-soundcore-life-q30-b0d8c7be3416.html
 p12|rz06	jbl-soundgear-clips-vs-razer-barracuda-pro-68de6fb3b653.html
 p12|rz13	jbl-soundgear-clips-vs-razer-kaira-hyperspeed-716e3fa31720.html
 p12|ss10	jbl-soundgear-clips-vs-steelseries-arctis-7x-wireless-9cd80e845041.html
@@ -3294,6 +3324,7 @@ n71|p20	jbl-tune-520bt-vs-havit-h652bt-2798280fddbd.html
 n71|p04	jbl-tune-520bt-vs-jbl-tune-530bt-a30307c6df0a.html
 p05|p17	jbl-tune-525bt-vs-honor-choice-earbuds-x7-657cc75e10b9.html
 p05|p22	jbl-tune-525bt-vs-qcy-t13-anc-2-973d9c006be0.html
+p05|p23	jbl-tune-525bt-vs-qcy-t20-ailypods-b81197fd45f9.html
 p05|x21	jbl-tune-525bt-vs-tune-510bt-7008281fea93.html
 p05|y36	jbl-tune-525bt-vs-x3-41a14599afd0.html
 p04|p20	jbl-tune-530bt-vs-havit-h652bt-aedcf709b997.html
@@ -3305,6 +3336,7 @@ p07|p25	jbl-tune-680bt-nc-vs-jbl-tune-660nc-5f5988fc05f3.html
 p07|p08	jbl-tune-680bt-nc-vs-jbl-wave-buds-2-1b42d3479e9f.html
 p07|ss06	jbl-tune-680bt-nc-vs-steelseries-arctis-nova-1-f5029c6f2e6b.html
 p06|y36	jbl-tune-730bt-vs-x3-8814d23c2256.html
+n58|p09	jbl-tune-770nc-vs-jbl-tune-beam-2-0af277749d9a.html
 n58|rz05	jbl-tune-770nc-vs-razer-barracuda-x-chroma-8c12b4b588b0.html
 n58|rz04	jbl-tune-770nc-vs-razer-blackshark-v2-hyperspeed-2513c36ae4af.html
 n58|x5	jbl-tune-770nc-vs-redmi-buds-5-4fcc11711ae2.html
@@ -3313,7 +3345,10 @@ n58|ss07	jbl-tune-770nc-vs-steelseries-arctis-nova-5-wireless-be3225957e00.html
 p09|rz07	jbl-tune-beam-2-vs-razer-barracuda-96f38430a541.html
 p09|rz03	jbl-tune-beam-2-vs-razer-blackshark-v2-pro-2023-f6b61a0f815b.html
 p09|rz02	jbl-tune-beam-2-vs-razer-blackshark-v3-x-hyperspeed-f-47eddb7ace3c.html
+p09|rz13	jbl-tune-beam-2-vs-razer-kaira-hyperspeed-0e0e4bb76aef.html
 p09|rz08	jbl-tune-beam-2-vs-razer-kraken-v4-7ee190e3134d.html
+p09|ss10	jbl-tune-beam-2-vs-steelseries-arctis-7x-wireless-2e099b422551.html
+p09|ss07	jbl-tune-beam-2-vs-steelseries-arctis-nova-5-wireless-cf96637fcdeb.html
 n49|p21	jbl-tune-buds-2-vs-baseus-bowie-ma10-5163e7f77d00.html
 n49|p16	jbl-tune-buds-2-vs-earfun-air-pro-4i-fc5f9326a7f8.html
 n49|n52	jbl-tune-buds-2-vs-huawei-freebuds-se-3-d285c5da48eb.html
@@ -3741,6 +3776,7 @@ tv24|tv29	lg-65qned87b6a-vs-tcl-65c8l-524a3647c4f5.html
 tv24|tv30	lg-65qned87b6a-vs-tcl-75c7l-cbae3ad3a8dc.html
 tv24|tv7	lg-65qned87b6a-vs-tcl-75p8l-184c37584572.html
 tv24|tvpop011	lg-65qned87b6a-vs-tcl-85c6k-adde75d0b838.html
+tv28|tvsearch009	lg-65qned93a6a-vs-arcelik-a-975-c-ai-57d54fa8fbfd.html
 tv28|tvsearch042	lg-65qned93a6a-vs-grundig-65-ggo-9900-b-935601472228.html
 tv28|tvpop018	lg-65qned93a6a-vs-iffalcon-75u85a-f2bdb53c7ff8.html
 tv28|tv38	lg-65qned93a6a-vs-philips-55oled760-01e3e359a44e.html
@@ -3754,6 +3790,7 @@ tv3|tvbrand003	lg-oled55b4-oled55b46la-vs-beko-b55-e-895-a-382d54f869e7.html
 tv3|tvbrand037	lg-oled55b4-oled55b46la-vs-blaupunkt-bl55u845g-51f4da8f612a.html
 tv3|tvbrand008	lg-oled55b4-oled55b46la-vs-grundig-55-gjq-9100-631f3d71f23e.html
 tv3|y61	lg-oled55b4-oled55b46la-vs-grundig-55-gua-9200-b4e468dbf4d2.html
+tv3|y60	lg-oled55b4-oled55b46la-vs-hisense-55u7-653ea83ba3a7.html
 tv3|y58	lg-oled55b4-oled55b46la-vs-lg-43ur78-8b3455d9dddd.html
 tv3|tv8	lg-oled55b4-oled55b46la-vs-samsung-65qn70f-4764fa4f2fef.html
 tv3|tv36	lg-oled55b4-oled55b46la-vs-tcl-55p8l-ee26b211a82b.html
@@ -3928,6 +3965,7 @@ g30|p09	logitech-g733-lightspeed-vs-jbl-tune-beam-2-e7726e2ad465.html
 g30|n41	logitech-g733-lightspeed-vs-liberty-4-pro-b8925a010891.html
 g30|rz07	logitech-g733-lightspeed-vs-razer-barracuda-29cd7593dffb.html
 g30|rz06	logitech-g733-lightspeed-vs-razer-barracuda-pro-060a56854e1c.html
+g30|rz05	logitech-g733-lightspeed-vs-razer-barracuda-x-chroma-4021ee54b719.html
 g30|rz13	logitech-g733-lightspeed-vs-razer-kaira-hyperspeed-b96605b95573.html
 g30|rz12	logitech-g733-lightspeed-vs-razer-kaira-pro-hyperspeed-a661e8287040.html
 g30|rz10	logitech-g733-lightspeed-vs-razer-kraken-kitty-v3-pro-6168d429ddc6.html
@@ -3980,6 +4018,7 @@ n63|p02	marshall-major-v-vs-anker-soundcore-p31i-r60i-c64a2cf71d54.html
 n63|p25	marshall-major-v-vs-jbl-tune-660nc-69323bc36a8a.html
 n63|rz11	marshall-major-v-vs-razer-kraken-kitty-v3-x-1cb2e4b34fde.html
 n63|p13	marshall-major-v-vs-sony-wh-ch520-a9fc15e2d236.html
+n63|x21	marshall-major-v-vs-tune-510bt-0f3bbb08e689.html
 g40|p24	mchose-x9-mc-x9-vs-anker-soundcore-p40i-2235caf1429d.html
 g40|g43	mchose-x9-mc-x9-vs-havit-gamenote-fuxi-h7-153387636378.html
 g40|p18	mchose-x9-mc-x9-vs-honor-choice-earbuds-clip-2-pro-5e305c78fab5.html
@@ -4419,6 +4458,7 @@ n53|rz09	nothing-ear-a-vs-razer-kraken-v4-x-e3e0c1f03f79.html
 n53|x22	nothing-ear-a-vs-soundcore-r50i-nc-804992c054f2.html
 n53|n60	nothing-ear-a-vs-soundcore-space-one-ceaaf97d502e.html
 n53|n70	nothing-ear-a-vs-soundpeats-capsule3-pro-d9a7450a5a66.html
+n53|ss04	nothing-ear-a-vs-steelseries-arctis-nova-3-wireless-58e07a6f9162.html
 n54|n58	nothing-ear-anc-vs-jbl-tune-770nc-d9f8b936c953.html
 n54|p09	nothing-ear-anc-vs-jbl-tune-beam-2-e924877e56fb.html
 n54|rz05	nothing-ear-anc-vs-razer-barracuda-x-chroma-0848ff64f519.html
@@ -4627,6 +4667,7 @@ tvpop033|tvsearch058	philips-50pus9000-vs-xiaomi-tv-max-100-2025-6de66ddb1c0a.ht
 tvpop035|tvsearch047	philips-55mled810-vs-regal-43a11750-b3e98daac33d.html
 tvpop035|x34	philips-55mled810-vs-tcl-55c655-c651c56fc600.html
 tvpop035|tvsearch059	philips-55mled810-vs-xiaomi-tv-s-pro-mini-led-75-2026-3ba7d5edc119.html
+tv38|tvsearch009	philips-55oled760-vs-arcelik-a-975-c-ai-32ff321a4354.html
 tv38|tvsearch041	philips-55oled760-vs-grundig-55-go-990a-834c87665d4d.html
 tv38|tvsearch042	philips-55oled760-vs-grundig-65-ggo-9900-b-85a33260552b.html
 tv38|tvpop035	philips-55oled760-vs-philips-55mled810-ce5deb36d7d1.html
@@ -4994,6 +5035,7 @@ g27|n62	razer-barracuda-x-vs-soundcore-life-q30-dd418be50cc0.html
 g27|n70	razer-barracuda-x-vs-soundpeats-capsule3-pro-6ab4d62ea7fa.html
 rz04|ss04	razer-blackshark-v2-hyperspeed-vs-steelseries-arctis-nova-3-wireless-4f0afe3fb263.html
 rz03|rz07	razer-blackshark-v2-pro-2023-vs-razer-barracuda-232a0f3a694c.html
+rz03|rz05	razer-blackshark-v2-pro-2023-vs-razer-barracuda-x-chroma-270e0dfa3f91.html
 rz03|rz13	razer-blackshark-v2-pro-2023-vs-razer-kaira-hyperspeed-cdc008f35b06.html
 g26|n43	razer-blackshark-v2-x-vs-air-pro-4-feccfc33d3d8.html
 g26|n75	razer-blackshark-v2-x-vs-anker-soundcore-k20i-cda0a99ef8d2.html
@@ -5008,15 +5050,19 @@ g26|g47	razer-blackshark-v2-x-vs-steelseries-tusq-4049192dd034.html
 g05|g13	razer-blackshark-v3-pro-vs-audeze-maxwell-2-aee008d07acc.html
 g05|n44	razer-blackshark-v3-pro-vs-buds-pro-2-8585d45924df.html
 g05|p11	razer-blackshark-v3-pro-vs-jbl-endurance-peak-4-708ae52c7178.html
+g05|rz04	razer-blackshark-v3-pro-vs-razer-blackshark-v2-hyperspeed-7bbfe91a3b37.html
 g05|g07	razer-blackshark-v3-pro-vs-razer-kraken-v4-pro-43ab66893708.html
 g05|g35	razer-blackshark-v3-pro-vs-sony-pulse-3d-d8514e93575f.html
+g05|n70	razer-blackshark-v3-pro-vs-soundpeats-capsule3-pro-a167f4685ef8.html
 g05|p01	razer-blackshark-v3-pro-vs-xiaomi-redmi-buds-8-pro-0cd77d7d3093.html
 g06|g16	razer-blackshark-v3-vs-asus-rog-delta-ii-e924eccf75dc.html
 g06|g18	razer-blackshark-v3-vs-corsair-virtuoso-max-wireless-be7a62a09f32.html
+g06|n03	razer-blackshark-v3-vs-galaxy-buds-3-fe-cb0ff62d8efc.html
 g06|g38	razer-blackshark-v3-vs-gamepower-aero-ultra-7-1-c802428321bd.html
 g06|p18	razer-blackshark-v3-vs-honor-choice-earbuds-clip-2-pro-0bfb53785650.html
 g06|g12	razer-blackshark-v3-vs-hyperx-cloud-alpha-2-wireless-c39b7dd5bac1.html
 g06|g10	razer-blackshark-v3-vs-hyperx-cloud-iii-wireless-3c4e9f8c77b6.html
+g06|p11	razer-blackshark-v3-vs-jbl-endurance-peak-4-2a3754ddce38.html
 g06|g23	razer-blackshark-v3-vs-jbl-quantum-910-wireless-d1428c8031a3.html
 g06|n41	razer-blackshark-v3-vs-liberty-4-pro-6d26322eb922.html
 g06|g40	razer-blackshark-v3-vs-mchose-x9-mc-x9-fdc0871f68a6.html
@@ -5024,6 +5070,7 @@ g06|n45	razer-blackshark-v3-vs-openrun-pro-2-9e634630da24.html
 g06|g14	razer-blackshark-v3-vs-sony-inzone-h9-ii-0742c8a2415f.html
 g06|g35	razer-blackshark-v3-vs-sony-pulse-3d-f11166283a12.html
 g06|n57	razer-blackshark-v3-vs-sony-wh-ch720n-fd95dfe598bc.html
+g06|n60	razer-blackshark-v3-vs-soundcore-space-one-eb3d9f94e06c.html
 g06|n61	razer-blackshark-v3-vs-soundcore-space-q45-c0cc66e2c6a4.html
 g06|ss03	razer-blackshark-v3-vs-steelseries-arctis-nova-pro-73e6e3801901.html
 rz02|rz08	razer-blackshark-v3-x-hyperspeed-f-vs-razer-kraken-v4-f3a7fc3753fb.html
@@ -5038,6 +5085,7 @@ g42|y32	razer-hammerhead-hyperspeed-tws-vs-buds-4-6a149fa25a52.html
 g42|n44	razer-hammerhead-hyperspeed-tws-vs-buds-pro-2-66c7a113811c.html
 g42|n37	razer-hammerhead-hyperspeed-tws-vs-ear-3-87f71c6755aa.html
 g42|p11	razer-hammerhead-hyperspeed-tws-vs-jbl-endurance-peak-4-7d7507355801.html
+g42|p25	razer-hammerhead-hyperspeed-tws-vs-jbl-tune-660nc-d3647aa46bc6.html
 g42|n58	razer-hammerhead-hyperspeed-tws-vs-jbl-tune-770nc-5f2447e9472e.html
 g42|p09	razer-hammerhead-hyperspeed-tws-vs-jbl-tune-beam-2-3a8c5aa8c572.html
 g42|n63	razer-hammerhead-hyperspeed-tws-vs-marshall-major-v-9859075cf5ad.html
@@ -5064,9 +5112,12 @@ rz10|ss02	razer-kraken-kitty-v3-pro-vs-steelseries-arctis-nova-pro-omni-0730fb3a
 rz11|x22	razer-kraken-kitty-v3-x-vs-soundcore-r50i-nc-778ac59adf3f.html
 g07|g16	razer-kraken-v4-pro-vs-asus-rog-delta-ii-7041b739d496.html
 g07|g13	razer-kraken-v4-pro-vs-audeze-maxwell-2-823238ce16f8.html
+g07|n50	razer-kraken-v4-pro-vs-huawei-freeclip-2-184a63f93e95.html
+g07|n59	razer-kraken-v4-pro-vs-jbl-live-770nc-5f5717da98a3.html
 g07|n54	razer-kraken-v4-pro-vs-nothing-ear-anc-4b91b4239ef8.html
 g07|rz13	razer-kraken-v4-pro-vs-razer-kaira-hyperspeed-f446170a74f7.html
 g07|x5	razer-kraken-v4-pro-vs-redmi-buds-5-9f6c3fcfc70c.html
+g07|ss08	razer-kraken-v4-pro-vs-steelseries-arctis-gamebuds-5e9bb18863ed.html
 rz08|y32	razer-kraken-v4-vs-buds-4-a0989c00c9fe.html
 rz08|y32	razer-kraken-v4-vs-samsung-galaxy-buds-4-a0989c00c9fe.html
 rz08|ss04	razer-kraken-v4-vs-steelseries-arctis-nova-3-wireless-485e72ca8406.html
@@ -6467,6 +6518,7 @@ g35|n41	sony-pulse-3d-vs-liberty-4-pro-075dc36c8eb1.html
 g35|n45	sony-pulse-3d-vs-openrun-pro-2-72fa308cb607.html
 g35|rz06	sony-pulse-3d-vs-razer-barracuda-pro-2b6ee92b7bd2.html
 g35|rz05	sony-pulse-3d-vs-razer-barracuda-x-chroma-4b428e048cea.html
+g35|rz04	sony-pulse-3d-vs-razer-blackshark-v2-hyperspeed-0f82a2823424.html
 g35|rz13	sony-pulse-3d-vs-razer-kaira-hyperspeed-7dc685769db4.html
 g35|rz10	sony-pulse-3d-vs-razer-kraken-kitty-v3-pro-d48f57dd3183.html
 g35|n60	sony-pulse-3d-vs-soundcore-space-one-6cfb65891ad2.html
@@ -6533,9 +6585,11 @@ n07|p11	soundcore-liberty-5-vs-jbl-endurance-peak-4-a6dbda5f17f8.html
 n07|n53	soundcore-liberty-5-vs-nothing-ear-a-d8b992f96c46.html
 n07|rz01	soundcore-liberty-5-vs-razer-blackshark-v3-x-hyperspeed-2d6e244ddd09.html
 n07|rz09	soundcore-liberty-5-vs-razer-kraken-v4-x-bccd99096bcf.html
+n07|n62	soundcore-liberty-5-vs-soundcore-life-q30-d82632c0ea45.html
 n07|x22	soundcore-liberty-5-vs-soundcore-r50i-nc-ca5bb537a57c.html
 n07|n60	soundcore-liberty-5-vs-soundcore-space-one-dbb79e1e2b14.html
 n07|p01	soundcore-liberty-5-vs-xiaomi-redmi-buds-8-pro-2d1fc68386c8.html
+n62|p24	soundcore-life-q30-vs-anker-soundcore-p40i-b3e8e4a5052e.html
 n62|n63	soundcore-life-q30-vs-marshall-major-v-1566e0a9496e.html
 n62|rz02	soundcore-life-q30-vs-razer-blackshark-v3-x-hyperspeed-f-aa96447aa2cb.html
 n60|p11	soundcore-space-one-vs-jbl-endurance-peak-4-016881ed63ca.html
@@ -6553,7 +6607,9 @@ n61|ss04	soundcore-space-q45-vs-steelseries-arctis-nova-3-wireless-134e968be839.
 n61|ss07	soundcore-space-q45-vs-steelseries-arctis-nova-5-wireless-b7b4dd21af9e.html
 n70|p24	soundpeats-capsule3-pro-vs-anker-soundcore-p40i-60d0598c8d73.html
 n70|p18	soundpeats-capsule3-pro-vs-honor-choice-earbuds-clip-2-pro-564c4096a725.html
+n70|rz04	soundpeats-capsule3-pro-vs-razer-blackshark-v2-hyperspeed-2709e8bd19e1.html
 n70|ss04	soundpeats-capsule3-pro-vs-steelseries-arctis-nova-3-wireless-aba0fa1a8d29.html
+n70|p01	soundpeats-capsule3-pro-vs-xiaomi-redmi-buds-8-pro-a32f6ca6119d.html
 ss09|ss10	steelseries-arctis-7p-wireless-vs-steelseries-arctis-7x-wireless-296bd8c57597.html
 ss04|y32	steelseries-arctis-nova-3-wireless-vs-buds-4-0d6f67bb38d3.html
 ss04|x5	steelseries-arctis-nova-3-wireless-vs-redmi-buds-5-b351fe0f2c79.html
@@ -6564,16 +6620,20 @@ g28|n03	steelseries-arctis-nova-3p-wireles-vs-galaxy-buds-3-fe-f9f20a72a409.html
 g28|p18	steelseries-arctis-nova-3p-wireles-vs-honor-choice-earbuds-clip-2-pro-25b3242d7ed1.html
 g28|p11	steelseries-arctis-nova-3p-wireles-vs-jbl-endurance-peak-4-e3fcacc631e5.html
 g28|p09	steelseries-arctis-nova-3p-wireles-vs-jbl-tune-beam-2-4dcaaba168b6.html
+g28|n63	steelseries-arctis-nova-3p-wireles-vs-marshall-major-v-86efe3f8d525.html
 g28|rz02	steelseries-arctis-nova-3p-wireles-vs-razer-blackshark-v3-x-hyperspeed-f-791bd8201ec9.html
 g28|g42	steelseries-arctis-nova-3p-wireles-vs-razer-hammerhead-hyperspeed-tws-6ab5f35c2a26.html
 g28|rz08	steelseries-arctis-nova-3p-wireles-vs-razer-kraken-v4-8d785860099d.html
 g28|n47	steelseries-arctis-nova-3p-wireles-vs-samsung-galaxy-buds-fe-f61920e9c55a.html
 g28|x22	steelseries-arctis-nova-3p-wireles-vs-soundcore-r50i-nc-190ef48fb1de.html
+g28|x21	steelseries-arctis-nova-3p-wireles-vs-tune-510bt-203030e33e97.html
 g28|p01	steelseries-arctis-nova-3p-wireles-vs-xiaomi-redmi-buds-8-pro-65c11fde41b3.html
 g29|n44	steelseries-arctis-nova-3x-wireles-vs-buds-pro-2-8473fc36e2d9.html
 g29|g36	steelseries-arctis-nova-3x-wireles-vs-havit-gamenote-h2015-pro-2a930d77bfec.html
+g29|p18	steelseries-arctis-nova-3x-wireles-vs-honor-choice-earbuds-clip-2-pro-4086d3012101.html
 g29|n58	steelseries-arctis-nova-3x-wireles-vs-jbl-tune-770nc-e0efb87e0927.html
 g29|g31	steelseries-arctis-nova-3x-wireles-vs-logitech-g321-lightspeed-076a5c0a43dc.html
+g29|g40	steelseries-arctis-nova-3x-wireles-vs-mchose-x9-mc-x9-265fae794226.html
 g29|n54	steelseries-arctis-nova-3x-wireles-vs-nothing-ear-anc-2cd2c109532a.html
 g29|rz05	steelseries-arctis-nova-3x-wireles-vs-razer-barracuda-x-chroma-7d98fc1a0bd1.html
 g29|rz04	steelseries-arctis-nova-3x-wireles-vs-razer-blackshark-v2-hyperspeed-45df61d78e73.html
@@ -6608,6 +6668,7 @@ g04|g27	steelseries-arctis-nova-5x-wireles-vs-razer-barracuda-x-b448808fd722.htm
 g04|g20	steelseries-arctis-nova-5x-wireles-vs-turtle-beach-stealth-700-gen-3-ed06a81e835a.html
 g02|n01	steelseries-arctis-nova-7-wireless-vs-galaxy-buds-4-pro-563205f9c79a.html
 g02|g05	steelseries-arctis-nova-7-wireless-vs-razer-blackshark-v3-pro-a58d1765c3b5.html
+g02|rz02	steelseries-arctis-nova-7-wireless-vs-razer-blackshark-v3-x-hyperspeed-f-65d889dc977f.html
 g02|rz08	steelseries-arctis-nova-7-wireless-vs-razer-kraken-v4-84bb4067a34d.html
 g02|g07	steelseries-arctis-nova-7-wireless-vs-razer-kraken-v4-pro-696a1e328fe3.html
 g02|n62	steelseries-arctis-nova-7-wireless-vs-soundcore-life-q30-fd9248e61411.html
@@ -6622,6 +6683,8 @@ g01|g11	steelseries-arctis-nova-pro-wirele-vs-hyperx-cloud-iii-s-wireless-adc3dc
 g01|g10	steelseries-arctis-nova-pro-wirele-vs-hyperx-cloud-iii-wireless-6e9e13a24e55.html
 g01|g24	steelseries-arctis-nova-pro-wirele-vs-jbl-quantum-810-wireless-8a0aba93c4a4.html
 g01|p09	steelseries-arctis-nova-pro-wirele-vs-jbl-tune-beam-2-49620b190b5a.html
+g01|n54	steelseries-arctis-nova-pro-wirele-vs-nothing-ear-anc-ed27f6e232d1.html
+g01|rz05	steelseries-arctis-nova-pro-wirele-vs-razer-barracuda-x-chroma-0e885619acb0.html
 g01|rz03	steelseries-arctis-nova-pro-wirele-vs-razer-blackshark-v2-pro-2023-ce003e706810.html
 g01|rz13	steelseries-arctis-nova-pro-wirele-vs-razer-kaira-hyperspeed-a7715a2e7c76.html
 g01|g04	steelseries-arctis-nova-pro-wirele-vs-steelseries-arctis-nova-5x-wireles-3e195fe03e67.html
@@ -6992,6 +7055,7 @@ tvpop012|tvpop029	tcl-75c8l-vs-philips-75mled810-876909e2ffc5.html
 tvpop012|tvpop027	tcl-75c8l-vs-philips-75mled910-75173e7abf07.html
 tvpop012|tvsearch025	tcl-75c8l-vs-toshiba-70qa5d63dt-62b464f4d48a.html
 tvpop012|tvsearch058	tcl-75c8l-vs-xiaomi-tv-max-100-2025-46cd9bf8475d.html
+tv7|tvsearch009	tcl-75p8l-vs-arcelik-a-975-c-ai-be15c20b61bb.html
 tv7|tvpop035	tcl-75p8l-vs-philips-55mled810-286c696f62a8.html
 tv7|tvpop032	tcl-75p8l-vs-philips-65mled810-f9aa5a14ddfa.html
 tv7|tv8	tcl-75p8l-vs-samsung-65qn70f-d30dae8780bc.html
@@ -7000,6 +7064,7 @@ tv7|x9	tcl-75p8l-vs-xiaomi-tv-a-pro-55-33858aa1c604.html
 tv7|tvbrand016	tcl-75p8l-vs-xiaomi-tv-a-pro-75-2026-28cd0acff6f8.html
 tv7|tvsearch060	tcl-75p8l-vs-xiaomi-tv-max-85-2025-c122f1241aef.html
 tv7|tvsearch059	tcl-75p8l-vs-xiaomi-tv-s-pro-mini-led-75-2026-10745c18bed6.html
+tvpop011|tvsearch009	tcl-85c6k-vs-arcelik-a-975-c-ai-69a24b7ed239.html
 tvpop011|tvsearch041	tcl-85c6k-vs-grundig-55-go-990a-b44d2f7c6875.html
 tvpop011|tvsearch042	tcl-85c6k-vs-grundig-65-ggo-9900-b-cb3cfff1ca6e.html
 tvpop011|tvpop032	tcl-85c6k-vs-philips-65mled810-c56f35ec172e.html
@@ -7190,11 +7255,14 @@ g21|g24	turtle-beach-atlas-air-vs-jbl-quantum-810-wireless-1086f76af4e4.html
 g21|g23	turtle-beach-atlas-air-vs-jbl-quantum-910-wireless-c945f7e1023a.html
 g21|rz08	turtle-beach-atlas-air-vs-razer-kraken-v4-b988b90502de.html
 g21|g28	turtle-beach-atlas-air-vs-steelseries-arctis-nova-3p-wireles-5edd001d8069.html
+g21|x21	turtle-beach-atlas-air-vs-tune-510bt-f1042cf97a2d.html
 g25|p21	turtle-beach-stealth-600-gen-3-vs-baseus-bowie-ma10-6a89bb5ea09f.html
 g25|n49	turtle-beach-stealth-600-gen-3-vs-jbl-tune-buds-2-123d6efffee8.html
 g25|g31	turtle-beach-stealth-600-gen-3-vs-logitech-g321-lightspeed-dfe1f32734d3.html
+g20|n01	turtle-beach-stealth-700-gen-3-vs-galaxy-buds-4-pro-95e1d74e6259.html
 g20|g23	turtle-beach-stealth-700-gen-3-vs-jbl-quantum-910-wireless-d8f1edcfc60b.html
 g20|rz02	turtle-beach-stealth-700-gen-3-vs-razer-blackshark-v3-x-hyperspeed-f-9e786a701dde.html
+g20|rz11	turtle-beach-stealth-700-gen-3-vs-razer-kraken-kitty-v3-x-a20d3f0c6a25.html
 g20|n62	turtle-beach-stealth-700-gen-3-vs-soundcore-life-q30-2751514eac57.html
 g20|g29	turtle-beach-stealth-700-gen-3-vs-steelseries-arctis-nova-3x-wireles-9bfb31a901c8.html
 g20|g21	turtle-beach-stealth-700-gen-3-vs-turtle-beach-atlas-air-10875ed52b0a.html
@@ -7511,6 +7579,7 @@ tvsearch062|tvsearch074	xiaomi-tv-a-pro-65-2026-vs-sunny-sn65leds-w03m-87562859b
 tvbrand016|y60	xiaomi-tv-a-pro-75-2026-vs-hisense-55u7-15a52dd153cb.html
 tvbrand016|tvpop016	xiaomi-tv-a-pro-75-2026-vs-iffalcon-55u85a-015c3f794a5b.html
 tvbrand016|tvpop017	xiaomi-tv-a-pro-75-2026-vs-iffalcon-65u85a-abfbbd37c0df.html
+tvbrand016|tvsearch047	xiaomi-tv-a-pro-75-2026-vs-regal-43a11750-8a2e87068201.html
 tvbrand016|x34	xiaomi-tv-a-pro-75-2026-vs-tcl-55c655-b7f416488e47.html
 tvbrand016|y59	xiaomi-tv-a-pro-75-2026-vs-tcl-65c655-2789cccf7988.html
 tvbrand016|x9	xiaomi-tv-a-pro-75-2026-vs-xiaomi-tv-a-pro-55-c4cb23d87d0d.html

@@ -44,6 +44,7 @@ const { applyContentLastmod } = require('./lib/sitemap-lastmod');
 const { applySiteChrome } = require('./lib/site-chrome');
 const { applySocialTags } = require('./lib/social-tags');
 const { applyTableHeaders } = require('./lib/table-headers');
+const { applyA11y } = require('./lib/a11y-pass');
 
 // Faz 2/3 hedef ürün listeleri artık main() içinde, o an gelen canlı
 // ürün verisine göre dinamik hesaplanıyor (bkz. aşağıda).
@@ -291,6 +292,7 @@ async function main(){
   applySiteChrome({ rootDir });
   applySocialTags({ rootDir });
   applyTableHeaders({ rootDir });
+  applyA11y({ rootDir });
   injectPwaTags({ rootDir });
 
   // ---- Trafik almayan otomatik sayfalar: noindex + sitemap dışı (lib/trafik-noindex.js) ----

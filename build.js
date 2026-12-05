@@ -143,6 +143,10 @@ function rowToNews(row){
     imageCredit: row.image_credit || '',
     publishedAt: row.published_at || row.created_at || null,
     updatedAt: row.updated_at || null,
+    // Doğruluk durumu + kaynaklar (migration_news_claim_sources.sql). Migration
+    // çalıştırılmadıysa undefined gelir; haber sayfası rozetsiz/kaynaksız çıkar.
+    claimStatus: row.claim_status || '',
+    sources: Array.isArray(row.sources) ? row.sources : [],
   };
 }
 
@@ -208,8 +212,12 @@ async function main(){
   console.log('→ Onaylanmış yorum özeti çekiliyor (AggregateRating için)...');
   const ratingsSummary = await fetchRatingsSummary();
   setProductPhotos(await buildProductPhotos({ products, rootDir }));
+  // Haberler, Yakında Çıkacak sayfasındaki "ilgili haberler" bağlantıları için
+  // ürün sayfalarından ÖNCE çekilir (sayfaların kendisi yine aşağıda üretilir).
+  console.log('→ Supabase\'den haber verisi çekiliyor...');
+  const news = await fetchNewsFromSupabase();
   generateSite({ products, ...helpers, rootDir,
-    reviewedIds: new Set(FAZ3_TARGET_IDS), guidedIds: new Set(FAZ2_TARGET_IDS), subcatMap, ratingsSummary });
+    reviewedIds: new Set(FAZ3_TARGET_IDS), guidedIds: new Set(FAZ2_TARGET_IDS), subcatMap, ratingsSummary, news: news || [] });
   // Not: helpers içinde prosConsFor zaten var (loadHelpers'ta çıkarılıyor),
   // spread ile generateSite'a otomatik geçiyor.
 
@@ -227,8 +235,6 @@ async function main(){
   writeRegistry({ rootDir, resolved: pairPlan.resolved, generatedPairs: lastGeneratedPairs });
   linkHeroComparisons({ rootDir });
 
-  console.log('→ Supabase\'den haber verisi çekiliyor...');
-  const news = await fetchNewsFromSupabase();
   if(news !== null){
     console.log(`→ ${news.length} haber bulundu.`);
     await generateNews({ news, products, productSlug: helpers.productSlug, rootDir });

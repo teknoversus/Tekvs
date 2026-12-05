@@ -357,3 +357,22 @@ th[scope="row"]{font-weight:inherit;text-align:left;}
   .detail-specs-table th{display:block;width:100%;border-bottom:none;padding:1px 0;}
   .detail-specs-table th[scope="row"]{font-size:12px;}
 }
+
+/* Haber: doğruluk rozeti, uyarı kutusu, yakında çıkacak ürün kutusu, kaynaklar (Aralık 2026) */
+.claim-badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;text-transform:none;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:1px;border:1px solid;}
+.claim-badge.ok{color:#166534;background:#f0fdf4;border-color:#bbf7d0;}
+.claim-badge.info{color:#1e40af;background:#eff6ff;border-color:#bfdbfe;}
+.claim-badge.wait{color:#9a3412;background:#fff7ed;border-color:#fed7aa;}
+.claim-note{font-size:14px;line-height:1.6;background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #ea580c;border-radius:8px;padding:12px 14px;margin:0 0 20px;color:#431407;}
+.news-upcoming{margin:22px 0;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;background:var(--surface,#fff);display:flex;flex-direction:column;gap:6px;}
+.news-upcoming-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.news-upcoming-kicker{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);}
+.news-upcoming-top .claim-badge{margin-left:0;}
+.news-upcoming-name{font-size:18px;font-weight:700;}
+.news-upcoming-note{margin:0;font-size:14px;line-height:1.55;color:var(--ink-soft);}
+.news-upcoming-links{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;margin-top:4px;}
+.news-upcoming-links a{color:var(--accent-dark);font-weight:600;text-decoration:none;}
+.news-upcoming-links a:hover{text-decoration:underline;}
+.news-sources{margin:0 0 8px;padding-left:18px;font-size:14px;line-height:1.7;}
+.news-sources a{color:var(--accent-dark);font-weight:600;overflow-wrap:anywhere;}
+.news-sources span{color:var(--ink-soft);font-size:12.5px;}

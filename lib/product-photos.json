@@ -1207,5 +1207,21 @@
   "h30": {
     "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2024/02/stjw_x100vi_thum.jpg",
     "credit": "Fujifilm"
+  },
+  "oppo-find-x10-pro-max": {
+    "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x10-series-en/navigation/find-x10-pro-max/440-440-white.png",
+    "credit": "OPPO"
+  },
+  "oppo-find-x10": {
+    "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x10-series-en/navigation/find-x10/440-440-blue.png",
+    "credit": "OPPO"
+  },
+  "oppo-reno16-pro-5g": {
+    "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-reno16-series-en/navigation/reno16-pro/440-440-white.png",
+    "credit": "OPPO"
+  },
+  "oppo-find-n6": {
+    "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-n6-en/navigation/440-440-orange.png",
+    "credit": "OPPO"
   }
 }

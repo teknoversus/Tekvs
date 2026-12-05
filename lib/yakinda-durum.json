@@ -1,6 +1,6 @@
 {
   "_aciklama": "Yakında Çıkacak sayfasındaki durum rozetleri ve tarih metinleri. Anahtar: ürün id'si. durum = rozet metni; ton = ok (yeşil) | info (mavi) | wait (turuncu); turkiye = Türkiye'ye dair kısa not; tarihMetni = kesin gün yerine gösterilecek ifade; belirsiz = true ise ürün 'Türkiye tarihi belli değil' grubunda listelenir; alternatif = 'Türkiye'de en yakın model' için elle seçilen ürün id'si. Kaydı olmayan ürünlerde tarih geçmişse 'Tarih güncelleniyor' gösterilir.",
-  "_guncelleme": "2026-12-01",
+  "_guncelleme": "2026-12-05",
   "xiaomi-18-pro": { "durum": "Global tanıtıldı", "ton": "ok", "turkiye": "Türkiye ön satışı 10 Aralık'ta" },
   "xiaomi-18-pro-max": { "durum": "Global tanıtıldı", "ton": "ok", "turkiye": "Türkiye ön satışı 10 Aralık'ta" },
   "honor-700": { "durum": "Çin'de tanıtıldı", "ton": "info", "turkiye": "Global çıkış 2027 başında bekleniyor", "tarihMetni": "2027 başı (global)" },
@@ -14,5 +14,6 @@
   "u2": { "durum": "Sızıntı", "ton": "wait", "turkiye": "Tanıtımın Ocak 2027'de yapılacağı iddia ediliyor", "tarihMetni": "Ocak 2027 (iddia)" },
   "apple-iphone-18": { "durum": "Söylenti", "ton": "wait", "turkiye": "Apple tarih açıklamadı", "tarihMetni": "Mart 2027 (iddia)" },
   "apple-iphone-18e": { "durum": "Söylenti", "ton": "wait", "turkiye": "Apple tarih açıklamadı", "tarihMetni": "Mart 2027 (iddia)" },
+  "oppo-find-x10-pro-max": { "durum": "Global tanıtıldı", "ton": "ok", "turkiye": "OPPO Türkiye ürün sayfası yayında; fiyat ve satış tarihi henüz açıklanmadı", "belirsiz": true },
   "apple-iphone-air-2": { "durum": "Sızıntı", "ton": "wait", "turkiye": "Maketler 20 Kasım'da ortaya çıktı", "tarihMetni": "Mart 2027 (iddia)" }
 }

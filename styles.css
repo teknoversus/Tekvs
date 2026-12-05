@@ -382,3 +382,12 @@ th[scope="row"]{font-weight:inherit;text-align:left;}
 .skip-link:focus{top:12px;}
 .burger{min-width:44px;min-height:44px;}
 main:focus{outline:none;}
+
+/* Satıştan kalkan ürün: uyarı ve "yerine bakabileceğin güncel modeller" (Aralık 2026) */
+.disc-notice{background:#fff7ed;border-color:#fed7aa;border-left:4px solid #ea580c;color:#431407;margin:0 0 14px;}
+.disc-notice a{color:#9a3412;font-weight:600;}
+.alt-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;}
+.alt-item{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--surface,#fff);min-height:44px;}
+.alt-item:hover{border-color:var(--accent-dark);}
+.alt-name{font-weight:700;font-size:14.5px;}
+.alt-meta{font-size:13px;color:var(--ink-soft);}

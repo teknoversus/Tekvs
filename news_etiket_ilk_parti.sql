@@ -46,6 +46,24 @@ from (values
 ) as v(id, sources)
 where n.id = v.id;
 
+-- Yakında çıkacak ürünlerle ilgili olup "İlgili ürün" alanı boş kalmış 10 habere ürün bağlantısı.
+-- Böylece bu haberler Yakında Çıkacak sayfasında ürün kartının altında listelenir.
+update news as n
+set related_product_id = v.pid
+from (values
+  ('huawei-mate-x8-tanitildi-fiyat-ozellikler','p_huawei_2026_mate_x8'),
+  ('huawei-mate-x8-24-kasimda-tanitiliyor-bilinenler','p_huawei_2026_mate_x8'),
+  ('iphone-air-2-cift-kamera-maket-mart-2027','apple-iphone-air-2'),
+  ('iphone-18-ne-zaman-cikacak-standart-model-ve-iphone-18e-2027-ye-kaldi','apple-iphone-18'),
+  ('honor-700-serisi-tanitildi-arka-ekran-9000-mah','honor-700'),
+  ('galaxy-s27-pro-islemci-exynos-2700-mi-snapdragon-mi','p_s27_pro'),
+  ('galaxy-s27-ne-zaman-cikacak-ocak-2027-iddiasi-ve-su-ana-kadar-bilinenler','p_s27'),
+  ('xiaomi-18-pro-ve-18-pro-max-global-pazarda-arka-ekran-200-mp-kameralar-ve-avrupa-fiyatlari','xiaomi-18-pro'),
+  ('xiaomi-18-pro-ve-18-pro-max-yarin-kuresel-pazara-aciliyor-arka-ekran-ve-leica-kameralar-one-cikiyor','xiaomi-18-pro'),
+  ('motorola-signature-27-bugun-tanitiliyor-200-mp-periskop-kamera-ve-yeni-snapdragon-islemci','motorola-signature-27')
+) as v(id, pid)
+where n.id = v.id and n.related_product_id is null;
+
 -- Kontrol: 13 satır etiketli, 2 satır kaynaklı görünmeli.
 select count(*) filter (where claim_status is not null) as etiketli,
        count(*) filter (where jsonb_array_length(coalesce(sources,'[]'::jsonb)) > 0) as kaynakli

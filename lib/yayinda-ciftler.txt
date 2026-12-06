@@ -2000,7 +2000,6 @@ p_1787680633621_69|z1	google-pixel-9-pro-vs-honor-magic8-pro-bb079b3ff500.html
 p_1787680633621_69|p_1787680633621_83	google-pixel-9-pro-vs-oppo-find-x7-ultra-32b359ef6a18.html
 p_1787680633621_69|poco_f8_pro	google-pixel-9-pro-vs-poco-f8-pro-807d954e5eba.html
 p_1787680633621_69|poco-f9-ultra-2026	google-pixel-9-pro-vs-poco-f9-ultra-da0f96a422ad.html
-p_1787680633621_69|samsung-galaxy-s26-plus	google-pixel-9-pro-vs-samsung-galaxy-s26-722b6a4b5e0b.html
 p_1787680633621_69|p_zflip7	google-pixel-9-pro-vs-samsung-galaxy-z-flip7-2e02c6356d6c.html
 p_1787680633621_69|p_zfold7	google-pixel-9-pro-vs-samsung-galaxy-z-fold7-15899b776d40.html
 p_1787680633621_69|p_1787680633621_79	google-pixel-9-pro-vs-xiaomi-14-ultra-815574a7ebc1.html
@@ -2344,6 +2343,7 @@ honor-400|samsung-galaxy-s	honor-400-vs-samsung-galaxy-s-e2b5a935c327.html
 honor-400|redmi-15-5g-2026	honor-400-vs-xiaomi-redmi-15-5g-a7ae6031908d.html
 honor-400|redmi-note-15-5g-2026	honor-400-vs-xiaomi-redmi-note-15-5g-50c64e0ce8bc.html
 honor-400|redmi-note-15-pro-plus-5g-2026	honor-400-vs-xiaomi-redmi-note-15-pro-5g-5bbf9f232364.html
+honor-600-lite|z4	honor-600-lite-vs-general-mobile-gm-26-pro-5g-d9a32e228f6b.html
 honor-600-lite|z5	honor-600-lite-vs-general-mobile-gm-fenix-ii-pro-5g-93ba63677d4c.html
 honor-600-lite|poco-f9-pro-2026	honor-600-lite-vs-poco-f9-pro-e472773240b2.html
 honor-600-lite|poco-m7-pro-5g	honor-600-lite-vs-poco-m7-pro-5g-9605ec66c3ac.html
@@ -2364,6 +2364,7 @@ honor-600|poco-m8-pro-5g	honor-600-vs-poco-m8-pro-5g-1575bf0f4f7f.html
 honor-600|poco-x6-5g	honor-600-vs-poco-x6-5g-247bbc11ed02.html
 honor-600|poco-x8-pro-2026	honor-600-vs-poco-x8-pro-22a14c05dc80.html
 honor-600|p_1787680633621_80	honor-600-vs-redmi-note-13-pro-8528001c6eba.html
+honor-600|redmi-note-17-4g	honor-600-vs-redmi-note-17-4g-3ca339d2ed7a.html
 honor-600|redmi-note-17-5g	honor-600-vs-redmi-note-17-5g-0cc616e54d45.html
 honor-600|redmi-note-17-pro-5g	honor-600-vs-redmi-note-17-pro-5g-91e91fa6cfef.html
 honor-600|redmi-note-17-pro-max	honor-600-vs-redmi-note-17-pro-max-5f21d80524a9.html
@@ -2371,6 +2372,7 @@ honor-600|samsung-galaxy-j4-plus	honor-600-vs-samsung-galaxy-j4-plus-4795d7c5423
 honor-600|samsung-galaxy-note-20	honor-600-vs-samsung-galaxy-note-20-3a87d010ce1e.html
 honor-600|samsung-galaxy-s25	honor-600-vs-samsung-galaxy-s25-534444ce7b1a.html
 honor-600|samsung-galaxy-s25-fe	honor-600-vs-samsung-galaxy-s25-fe-c0524de871d4.html
+honor-600|redmi-15-5g-2026	honor-600-vs-xiaomi-redmi-15-5g-4776935223d5.html
 honor-600|redmi-note-15-5g-2026	honor-600-vs-xiaomi-redmi-note-15-5g-7dee594701e8.html
 p18|rz04	honor-choice-earbuds-clip-2-pro-vs-razer-blackshark-v2-hyperspeed-03687582bb21.html
 p18|rz01	honor-choice-earbuds-clip-2-pro-vs-razer-blackshark-v3-x-hyperspeed-80f1127b08d8.html
@@ -2481,7 +2483,6 @@ hon_pad_x9b_max|t29	honor-pad-x9b-max-vs-xiaomi-pad-8-dd136b1c7cf6.html
 hon_pad_x9b_max|n13	honor-pad-x9b-max-vs-xiaomi-redmi-pad-2-pro-03af3fd9d174.html
 hon_pad_x9b_max|xia_redmise87	honor-pad-x9b-max-vs-xiaomi-redmi-pad-se-8-7-4a071bafd36d.html
 honor-turbo|poco-c81-pro	honor-turbo-vs-poco-c81-pro-06f10959f3c8.html
-honor-turbo|poco-x7	honor-turbo-vs-poco-x7-b94d6271c72a.html
 honor-turbo|poco_x8	honor-turbo-vs-poco-x8-098de9018890.html
 honor-turbo|poco-x8-pro-2026	honor-turbo-vs-poco-x8-pro-fabddf1450fb.html
 honor-turbo|redmi-17	honor-turbo-vs-redmi-17-3bcd17f0bd82.html
@@ -2841,12 +2842,15 @@ huawei-nova-11|x19	huawei-nova-11-vs-huawei-nova-12-8f99487545f5.html
 huawei-nova-11|huawei-nova-12s	huawei-nova-11-vs-huawei-nova-12s-3ca3f14970c4.html
 huawei-nova-11|poco-m6-pro	huawei-nova-11-vs-poco-m6-pro-6bf14adcecfa.html
 huawei-nova-11|poco-x5-pro-5g	huawei-nova-11-vs-poco-x5-pro-5g-590d71250876.html
+huawei-nova-11|x20	huawei-nova-11-vs-realme-12-pro-750f788be1ec.html
 huawei-nova-11|redmi-12c	huawei-nova-11-vs-redmi-12c-257eebb83daf.html
 huawei-nova-11|redmi-note-11-pro	huawei-nova-11-vs-redmi-note-11-pro-ce1637accb24.html
 huawei-nova-11|samsung-galaxy-a32	huawei-nova-11-vs-samsung-galaxy-a32-78cf7ffe5cbc.html
 x19|y3	huawei-nova-12-vs-oneplus-12-03f2faa7ece7.html
 x19|x20	huawei-nova-12-vs-realme-12-pro-55ee8d203d06.html
 x19|x3	huawei-nova-12-vs-reeder-p13-blue-max-7e1bdfa779b9.html
+huawei-nova-12s|p_casper_via_a40	huawei-nova-12s-vs-casper-via-a40-47f6e1703ce1.html
+huawei-nova-12s|x19	huawei-nova-12s-vs-huawei-nova-12-b0238eb8d4e2.html
 huawei-nova-12s|y4	huawei-nova-12s-vs-motorola-edge-50-pro-d9b568e5e9f3.html
 huawei-nova-12s|poco-m6-pro	huawei-nova-12s-vs-poco-m6-pro-2c3770d049cf.html
 huawei-nova-12s|x20	huawei-nova-12s-vs-realme-12-pro-2706c6079055.html
@@ -2909,7 +2913,9 @@ huawei-pura-80-pro|p_1787680633621_70	huawei-pura-80-pro-vs-honor-magic7-pro-07f
 huawei-pura-80-pro|huawei-pura-80-ultra	huawei-pura-80-pro-vs-huawei-pura-80-ultra-f55a8b04a484.html
 huawei-pura-80-pro|z15	huawei-pura-80-pro-vs-nubia-red-magic-10-pro-d02ddea4a2c1.html
 huawei-pura-80-pro|z13	huawei-pura-80-pro-vs-nubia-z80-ultra-7cc7204a6070.html
+huawei-pura-80-pro|poco_f8_pro	huawei-pura-80-pro-vs-poco-f8-pro-64b56ae81f74.html
 huawei-pura-80-pro|poco_x8	huawei-pura-80-pro-vs-poco-x8-fe1867239be4.html
+huawei-pura-80-pro|s7	huawei-pura-80-pro-vs-samsung-galaxy-s24-1f4bd815acfa.html
 huawei-pura-80-pro|samsung-galaxy-z-flip8	huawei-pura-80-pro-vs-samsung-galaxy-z-flip8-53174bb57abe.html
 huawei-pura-80-pro|p_1787680633621_66	huawei-pura-80-pro-vs-xiaomi-15-pro-653ad01b4a28.html
 huawei-pura-80-pro|xiaomi-15t-pro-2025	huawei-pura-80-pro-vs-xiaomi-15t-pro-7118e572951f.html
@@ -4737,7 +4743,6 @@ y5|y8	nothing-phone-2-vs-huawei-p60-pro-4196def942a4.html
 p_1787680633621_74|x19	nothing-phone-2a-vs-huawei-nova-12-96cdd5c92fa7.html
 p_1787680633621_74|p_1787680633621_84	nothing-phone-2a-vs-oppo-reno-12-pro-a2d38ecf6822.html
 p_1787680633621_74|poco-x6-5g	nothing-phone-2a-vs-poco-x6-5g-3609b5ad3085.html
-p_1787680633621_74|redmi-note-17-4g	nothing-phone-2a-vs-redmi-note-17-4g-0acaa7d06103.html
 p_1787680633621_74|redmi-note-17-5g	nothing-phone-2a-vs-redmi-note-17-5g-1a9d61ba1c7b.html
 p_1787680633621_74|p_a26_5g	nothing-phone-2a-vs-samsung-galaxy-a26-5g-95c8b463ea22.html
 p_1787680633621_74|samsung-galaxy-a37-5g	nothing-phone-2a-vs-samsung-galaxy-a37-5g-adbfbad963c3.html
@@ -4873,6 +4878,7 @@ p_1787680633621_85|z4	oppo-a60-vs-general-mobile-gm-26-pro-5g-7a970cc410a5.html
 p_1787680633621_85|z6	oppo-a60-vs-general-mobile-gm-era-50-f2190ac02d51.html
 p_1787680633621_85|y4	oppo-a60-vs-motorola-edge-50-pro-a984666fef90.html
 p_1787680633621_85|poco-x7	oppo-a60-vs-poco-x7-b3c588a0b75e.html
+p_1787680633621_85|samsung-galaxy-a27-5g	oppo-a60-vs-samsung-galaxy-a27-5g-87048e9af1c0.html
 p_1787680633621_85|samsung-galaxy-j5-prime	oppo-a60-vs-samsung-galaxy-j5-prime-d750ed319a81.html
 p_1787680633621_85|samsung-galaxy-s	oppo-a60-vs-samsung-galaxy-s-601e5ad6b2d0.html
 p_1787680633621_85|redmi-note-15-pro-plus-5g-2026	oppo-a60-vs-xiaomi-redmi-note-15-pro-5g-a692cd318299.html
@@ -4882,13 +4888,10 @@ oppo-find-x10|y1	oppo-find-x10-vs-apple-iphone-se-2022-0273485aa075.html
 p_1787680633621_83|z2	oppo-find-x7-ultra-vs-honor-600-pro-4b6aff747da1.html
 p_1787680633621_83|z1	oppo-find-x7-ultra-vs-honor-magic8-pro-ef29b15cd326.html
 p_1787680633621_83|z13	oppo-find-x7-ultra-vs-nubia-z80-ultra-293bc563fc55.html
-p_1787680633621_83|poco-f9-ultra-2026	oppo-find-x7-ultra-vs-poco-f9-ultra-2bd39079f1fe.html
-p_1787680633621_84|z4	oppo-reno-12-pro-vs-general-mobile-gm-26-pro-5g-477e87d45da0.html
 p_1787680633621_84|p_1787680633621_85	oppo-reno-12-pro-vs-oppo-a60-fe095178752c.html
 p_1787680633621_84|p_1787680633621_90	oppo-reno-12-pro-vs-poco-f6-pro-16e5f174392a.html
 p_1787680633621_84|p_mid_05	oppo-reno-12-pro-vs-realme-14-pro-a370f60444ac.html
 p_1787680633621_84|samsung-galaxy-s	oppo-reno-12-pro-vs-samsung-galaxy-s-2836ee4cfe18.html
-p_1787680633621_84|redmi-note-15-pro-plus-5g-2026	oppo-reno-12-pro-vs-xiaomi-redmi-note-15-pro-5g-603e37d99996.html
 p_1787680633621_84|z14	oppo-reno-12-pro-vs-zte-red-magic-11-air-1230876f3ad2.html
 y7|z9	oppo-reno11-vs-casper-via-m40-2a1a2b3da7a2.html
 oppo-reno16-pro-5g|samsung-galaxy-note-10-lite	oppo-reno16-pro-5g-vs-samsung-galaxy-note-10-lite-c3ded470cc45.html
@@ -5033,6 +5036,7 @@ poco-c81-pro|samsung-galaxy-a27-5g	poco-c81-pro-vs-samsung-galaxy-a27-5g-0dd8e27
 poco-c81-pro|samsung-galaxy-s3	poco-c81-pro-vs-samsung-galaxy-s-iii-53c62b821f91.html
 poco-c81-pro|z11	poco-c81-pro-vs-tcl-40-nxtpaper-5g-5ac08c50ba1b.html
 poco-c81-pro|y11	poco-c81-pro-vs-xiaomi-redmi-13c-a3ef0d7fb685.html
+poco-c81-pro|xiaomi-redmi-9	poco-c81-pro-vs-xiaomi-redmi-9-bcbf53b53265.html
 poco-f2-pro|poco-x3-pro	poco-f2-pro-vs-poco-x3-pro-80259bbcfd65.html
 poco-f2-pro|redmi-a7-pro	poco-f2-pro-vs-redmi-a7-pro-329a9cb7b49e.html
 poco-f2-pro|redmi-note-10-pro	poco-f2-pro-vs-redmi-note-10-pro-679860cfd584.html
@@ -5071,7 +5075,6 @@ poco-f5|poco-x6-5g	poco-f5-vs-poco-x6-5g-863bcddc7b8b.html
 poco-f5|xiaomi-11t-pro	poco-f5-vs-xiaomi-11t-pro-72aee63b1aa7.html
 p_1787680633621_90|p_mid_06	poco-f6-pro-vs-honor-200-pro-a19c4e6aabcf.html
 p_1787680633621_90|z3	poco-f6-pro-vs-honor-magic8-lite-94877273f0f1.html
-p_1787680633621_90|poco-x7	poco-f6-pro-vs-poco-x7-27e70f46fa5a.html
 p_1787680633621_90|p_mid_04	poco-f6-pro-vs-poco-x7-pro-55a645b45af7.html
 p_1787680633621_90|p_mid_03	poco-f6-pro-vs-xiaomi-redmi-note-14-pro-81bcca29d342.html
 p_1787680633621_90|z14	poco-f6-pro-vs-zte-red-magic-11-air-fcf577678339.html
@@ -5085,6 +5088,7 @@ poco-f9-pro-2026|samsung-galaxy-s25	poco-f9-pro-vs-samsung-galaxy-s25-958bb9c50e
 poco-f9-pro-2026|samsung-galaxy-s25-edge	poco-f9-pro-vs-samsung-galaxy-s25-edge-6c2ef0f81df5.html
 poco-f9-pro-2026|xiaomi-15t-pro-2025	poco-f9-pro-vs-xiaomi-15t-pro-08a2613febf9.html
 poco-f9-pro-2026|x_17t_pro	poco-f9-pro-vs-xiaomi-17t-pro-3bd6d161edbe.html
+poco-f9-ultra-2026|z1	poco-f9-ultra-vs-honor-magic8-pro-39c72c255740.html
 poco-f9-ultra-2026|z13	poco-f9-ultra-vs-nubia-z80-ultra-4c4f55a7c27c.html
 poco-f9-ultra-2026|samsung-galaxy-s25-edge	poco-f9-ultra-vs-samsung-galaxy-s25-edge-5d056fa4321e.html
 poco-f9-ultra-2026|samsung-galaxy-s26	poco-f9-ultra-vs-samsung-galaxy-s26-c881694f04de.html
@@ -5126,7 +5130,6 @@ poco-m6-pro|x19	poco-m6-pro-vs-huawei-nova-12-540f439df8ef.html
 poco-m6-pro|x20	poco-m6-pro-vs-realme-12-pro-485d02323f91.html
 poco-m6-pro|samsung-galaxy-s10	poco-m6-pro-vs-samsung-galaxy-s10-5ac23926ac9c.html
 poco-m6-pro|x1	poco-m6-pro-vs-xiaomi-redmi-note-13-pro-990caf5620ff.html
-poco-m7-pro-5g|poco-m8-pro-5g	poco-m7-pro-5g-vs-poco-m8-pro-5g-ec6d5adb33de.html
 poco-m7-pro-5g|poco-x6-5g	poco-m7-pro-5g-vs-poco-x6-5g-fafd0cc38d88.html
 poco-m7-pro-5g|x2	poco-m7-pro-5g-vs-poco-x6-pro-5328f9c8f920.html
 poco-m7-pro-5g|poco-x7	poco-m7-pro-5g-vs-poco-x7-304f59b91eec.html
@@ -5216,7 +5219,9 @@ p_mid_04|z3	poco-x7-pro-vs-honor-magic8-lite-c4928a2f1c69.html
 p_mid_04|p_mid_05	poco-x7-pro-vs-realme-14-pro-a21058b07266.html
 p_mid_04|redmi-note-15-pro-plus-5g-2026	poco-x7-pro-vs-xiaomi-redmi-note-15-pro-5g-2429cc410b9c.html
 poco-x7|x2	poco-x7-vs-poco-x6-pro-c7c96d804587.html
+poco-x7|poco-x8-pro-2026	poco-x7-vs-poco-x8-pro-d5b5199252d9.html
 poco-x7|redmi-17-5g	poco-x7-vs-redmi-17-5g-7c45b7c5e9df.html
+poco-x7|redmi-17	poco-x7-vs-redmi-17-f2bdb0cb65d0.html
 poco-x7|redmi-note-17-4g	poco-x7-vs-redmi-note-17-4g-4a32e3f66429.html
 poco-x7|redmi-note-17-5g	poco-x7-vs-redmi-note-17-5g-36895b90f3a6.html
 poco-x7|samsung-galaxy-a37-5g	poco-x7-vs-samsung-galaxy-a37-5g-954fc2ce8e95.html
@@ -5439,19 +5444,19 @@ rz09|x22	razer-kraken-v4-x-vs-soundcore-r50i-nc-7c0fc5efc37d.html
 x20|z10	realme-12-pro-vs-casper-via-x40-0a8b0d7c597f.html
 x20|y4	realme-12-pro-vs-motorola-edge-50-pro-50e545fcc7a1.html
 x20|x3	realme-12-pro-vs-reeder-p13-blue-max-671763cc57be.html
+x20|y13	realme-12-pro-vs-tecno-camon-30-8ff103d2bd1e.html
 x20|y6	realme-12-pro-vs-vivo-v29-bb8f3b5e34f5.html
 p_1787680633621_72|z4	realme-13-pro-vs-general-mobile-gm-26-pro-5g-4b8562780e96.html
 p_1787680633621_72|z3	realme-13-pro-vs-honor-magic8-lite-67ccb8c10167.html
 p_1787680633621_72|p_1787680633621_90	realme-13-pro-vs-poco-f6-pro-516838a15144.html
 p_1787680633621_72|poco-x7	realme-13-pro-vs-poco-x7-329d714c0a17.html
 p_1787680633621_72|p_mid_04	realme-13-pro-vs-poco-x7-pro-159ee95d0cc0.html
+p_1787680633621_72|poco-x8-pro-2026	realme-13-pro-vs-poco-x8-pro-cc65d9030334.html
 p_1787680633621_72|redmi-note-17-4g	realme-13-pro-vs-redmi-note-17-4g-2d8d0f9efa3d.html
-p_1787680633621_72|samsung-galaxy-a37-5g	realme-13-pro-vs-samsung-galaxy-a37-5g-bbbe26fe1ea3.html
 p_1787680633621_72|p_1787680633621_75	realme-13-pro-vs-tecno-camon-30-premier-e1550e3ae41c.html
 p_1787680633621_72|p_1787680633621_73	realme-13-pro-vs-vivo-v40-b5ae99ebd860.html
 p_1787680633621_72|redmi-note-15-pro-plus-5g-2026	realme-13-pro-vs-xiaomi-redmi-note-15-pro-5g-0a6ddf6d84f6.html
 p_1787680633621_72|z14	realme-13-pro-vs-zte-red-magic-11-air-c2d62170e183.html
-p_mid_05|z4	realme-14-pro-vs-general-mobile-gm-26-pro-5g-7b7588544f27.html
 p_mid_05|p_mid_06	realme-14-pro-vs-honor-200-pro-abf0ce2816af.html
 p_mid_05|samsung-galaxy-a27-5g	realme-14-pro-vs-samsung-galaxy-a27-5g-a753ccb9af62.html
 p_mid_05|samsung-galaxy-a37-5g	realme-14-pro-vs-samsung-galaxy-a37-5g-196d6c67e1b4.html
@@ -5471,6 +5476,7 @@ p_1787680633621_87|xiaomi-redmi-note-8	realme-c67-vs-xiaomi-redmi-note-8-6bdbda7
 p_1787680633621_86|z4	realme-gt-6-vs-general-mobile-gm-26-pro-5g-0c7d49f95d86.html
 p_1787680633621_86|y5	realme-gt-6-vs-nothing-phone-2-cb3153db3479.html
 p_1787680633621_86|poco_f8_pro	realme-gt-6-vs-poco-f8-pro-6a887ba2e269.html
+p_1787680633621_86|poco-x8-pro-max-2026	realme-gt-6-vs-poco-x8-pro-max-7067f47d7f38.html
 p_1787680633621_86|redmi-note-17-pro-5g	realme-gt-6-vs-redmi-note-17-pro-5g-46f05fd9895b.html
 p_1787680633621_86|redmi-note-17-pro-max	realme-gt-6-vs-redmi-note-17-pro-max-17b2c602d581.html
 p_1787680633621_86|p_mid_01	realme-gt-6-vs-samsung-galaxy-a56-5g-cc0f36c5f605.html
@@ -5614,6 +5620,7 @@ redmi-note-10s|z11	redmi-note-10s-vs-tcl-40-nxtpaper-5g-c87ca32fea23.html
 redmi-note-10s|z12	redmi-note-10s-vs-tcl-50-se-9b426947f525.html
 redmi-note-11-pro-plus-5g|redmi-note-9	redmi-note-11-pro-5g-vs-redmi-note-9-5f0963c7d404.html
 redmi-note-11-pro-plus-5g|x3	redmi-note-11-pro-5g-vs-reeder-p13-blue-max-181db3dc9958.html
+redmi-note-11-pro-plus-5g|samsung-galaxy-s3	redmi-note-11-pro-5g-vs-samsung-galaxy-s-iii-3360a720c0be.html
 redmi-note-11-pro-plus-5g|z11	redmi-note-11-pro-5g-vs-tcl-40-nxtpaper-5g-e22204817ed9.html
 redmi-note-11-pro-plus-5g|y11	redmi-note-11-pro-5g-vs-xiaomi-redmi-13c-3107e2260eb6.html
 redmi-note-11-pro|samsung-galaxy-note-10	redmi-note-11-pro-vs-samsung-galaxy-note-10-1affed380575.html
@@ -5674,6 +5681,7 @@ redmi-note-14|samsung-galaxy-m51	redmi-note-14-vs-samsung-galaxy-m51-51bb57bbb3e
 redmi-note-17-4g|redmi-note-17-5g	redmi-note-17-4g-vs-redmi-note-17-5g-69dd3fab6595.html
 redmi-note-17-4g|redmi-note-17-pro-max	redmi-note-17-4g-vs-redmi-note-17-pro-max-d8aefd5d42c1.html
 redmi-note-17-4g|samsung-galaxy-a37-5g	redmi-note-17-4g-vs-samsung-galaxy-a37-5g-e0b00b942b4d.html
+redmi-note-17-5g|samsung-galaxy-j4-plus	redmi-note-17-5g-vs-samsung-galaxy-j4-plus-36c2fa9063c3.html
 redmi-note-17-5g|samsung-galaxy-s21	redmi-note-17-5g-vs-samsung-galaxy-s21-31fb32057696.html
 redmi-note-17-pro-5g|y5	redmi-note-17-pro-5g-vs-nothing-phone-2-897e8c0faab5.html
 redmi-note-17-pro-5g|redmi-note-17-pro-max	redmi-note-17-pro-5g-vs-redmi-note-17-pro-max-c1b385aa1229.html
@@ -5732,6 +5740,7 @@ redmi-note-9|samsung-galaxy-a20	redmi-note-9-vs-samsung-galaxy-a20-9bd35f985754.
 redmi-note-9|samsung-galaxy-a30	redmi-note-9-vs-samsung-galaxy-a30-93b37ee9929e.html
 redmi-note-9|samsung-galaxy-a31	redmi-note-9-vs-samsung-galaxy-a31-7dae853338e1.html
 redmi-note-9|samsung-galaxy-a80	redmi-note-9-vs-samsung-galaxy-a80-1e98e81d040b.html
+redmi-note-9|samsung-galaxy-j3-2016	redmi-note-9-vs-samsung-galaxy-j3-2016-6be14ca51047.html
 redmi-note-9|z12	redmi-note-9-vs-tcl-50-se-81a861b1d537.html
 redmi-note-9|xiaomi-redmi-8	redmi-note-9-vs-xiaomi-redmi-8-b3e921bf9100.html
 redmi-note-9|xiaomi-redmi-9	redmi-note-9-vs-xiaomi-redmi-9-c6455a7fb64a.html
@@ -6208,6 +6217,7 @@ samsung-galaxy-a20|samsung-galaxy-a40	samsung-galaxy-a20-vs-samsung-galaxy-a40-d
 samsung-galaxy-a20|samsung-galaxy-a53	samsung-galaxy-a20-vs-samsung-galaxy-a53-5g-683eb7518d74.html
 samsung-galaxy-a20|samsung-galaxy-a80	samsung-galaxy-a20-vs-samsung-galaxy-a80-1165502b1828.html
 samsung-galaxy-a20|z12	samsung-galaxy-a20-vs-tcl-50-se-47f80c27d490.html
+samsung-galaxy-a20s|samsung-galaxy-a30	samsung-galaxy-a20s-vs-samsung-galaxy-a30-16c411078056.html
 samsung-galaxy-a20s|samsung-galaxy-a40	samsung-galaxy-a20s-vs-samsung-galaxy-a40-6e0024ef9b72.html
 samsung-galaxy-a20s|samsung-galaxy-a53	samsung-galaxy-a20s-vs-samsung-galaxy-a53-5g-71f743597561.html
 samsung-galaxy-a20s|samsung-galaxy-a70	samsung-galaxy-a20s-vs-samsung-galaxy-a70-602a0c4f431d.html
@@ -6224,6 +6234,7 @@ samsung-galaxy-a22|samsung-galaxy-a41	samsung-galaxy-a22-vs-samsung-galaxy-a41-b
 samsung-galaxy-a22|samsung-galaxy-m51	samsung-galaxy-a22-vs-samsung-galaxy-m51-4313ee0192f9.html
 samsung-galaxy-a22|samsung-galaxy-note-3-neo	samsung-galaxy-a22-vs-samsung-galaxy-note-3-neo-d25d0b2cad2c.html
 p_a26_5g|poco-m7-pro-5g	samsung-galaxy-a26-5g-vs-poco-m7-pro-5g-b6558e5012ff.html
+p_a26_5g|poco-m8-pro-5g	samsung-galaxy-a26-5g-vs-poco-m8-pro-5g-8eaa1071264b.html
 p_a26_5g|poco-x7	samsung-galaxy-a26-5g-vs-poco-x7-2227f9c5e19f.html
 p_a26_5g|redmi-17-5g	samsung-galaxy-a26-5g-vs-redmi-17-5g-ef40f76fb765.html
 p_a26_5g|redmi-note-17-4g	samsung-galaxy-a26-5g-vs-redmi-note-17-4g-a8b7af4f1499.html
@@ -6231,6 +6242,7 @@ p_a26_5g|redmi-note-17-5g	samsung-galaxy-a26-5g-vs-redmi-note-17-5g-11543948d05b
 p_a26_5g|samsung-galaxy-s10	samsung-galaxy-a26-5g-vs-samsung-galaxy-s10-52d99e7581d2.html
 p_a26_5g|redmi-note-15-pro-plus-5g-2026	samsung-galaxy-a26-5g-vs-xiaomi-redmi-note-15-pro-5g-0573884e9360.html
 p_a26_5g|redmi-note-15-pro-5g-2026	samsung-galaxy-a26-5g-vs-xiaomi-redmi-note-15-pro-5g-6c42a5fa44c6.html
+samsung-galaxy-a27-5g|z4	samsung-galaxy-a27-5g-vs-general-mobile-gm-26-pro-5g-09913f9a2456.html
 samsung-galaxy-a27-5g|z14	samsung-galaxy-a27-5g-vs-zte-red-magic-11-air-1d13e413bd08.html
 samsung-galaxy-a3-2016|samsung-galaxy-j7	samsung-galaxy-a3-2016-vs-samsung-galaxy-j7-2015ae4a9229.html
 samsung-galaxy-a3-2016|samsung-galaxy-m31	samsung-galaxy-a3-2016-vs-samsung-galaxy-m31-314ac7f5bda7.html
@@ -6255,6 +6267,7 @@ p_mid_02|y3	samsung-galaxy-a36-5g-vs-oneplus-12-881ecbf0bebb.html
 p_mid_02|poco-f5	samsung-galaxy-a36-5g-vs-poco-f5-f59ef932ef9e.html
 p_mid_02|x2	samsung-galaxy-a36-5g-vs-poco-x6-pro-7989e5b6ac5e.html
 p_mid_02|p_mid_04	samsung-galaxy-a36-5g-vs-poco-x7-pro-0577abedd065.html
+p_mid_02|redmi-note-17-pro-max	samsung-galaxy-a36-5g-vs-redmi-note-17-pro-max-97279c61e53c.html
 p_mid_02|p_mid_03	samsung-galaxy-a36-5g-vs-xiaomi-redmi-note-14-pro-b139dc461e84.html
 p_mid_02|z14	samsung-galaxy-a36-5g-vs-zte-red-magic-11-air-d29aabf41889.html
 samsung-galaxy-a40|samsung-galaxy-a70	samsung-galaxy-a40-vs-samsung-galaxy-a70-b60563aa9b8b.html
@@ -6299,6 +6312,8 @@ p_mid_01|z15	samsung-galaxy-a56-5g-vs-nubia-red-magic-10-pro-f88152f317b0.html
 p_mid_01|z13	samsung-galaxy-a56-5g-vs-nubia-z80-ultra-e36d66f35814.html
 p_mid_01|y3	samsung-galaxy-a56-5g-vs-oneplus-12-78f1126378cb.html
 p_mid_01|poco-f5	samsung-galaxy-a56-5g-vs-poco-f5-8c9bec2d18b8.html
+p_mid_01|poco_x8	samsung-galaxy-a56-5g-vs-poco-x8-479c92d5942e.html
+p_mid_01|redmi-note-17-pro-max	samsung-galaxy-a56-5g-vs-redmi-note-17-pro-max-8d86a0b3f8b1.html
 p_mid_01|p_mid_02	samsung-galaxy-a56-5g-vs-samsung-galaxy-a36-5g-d7a0e9a97234.html
 p_mid_01|s7	samsung-galaxy-a56-5g-vs-samsung-galaxy-s24-3f992f2fd910.html
 p_mid_01|xiaomi-15t-pro-2025	samsung-galaxy-a56-5g-vs-xiaomi-15t-pro-f180854e910d.html
@@ -6363,9 +6378,11 @@ p_samsung_2013_samsung_galaxy_gear|p_zeblaze_056	samsung-galaxy-gear-vs-zeblaze-
 samsung-galaxy-grand-prime|samsung-galaxy-j2-prime	samsung-galaxy-grand-prime-vs-samsung-galaxy-j2-prime-13f79f61fe49.html
 samsung-galaxy-grand-prime|samsung-galaxy-s8	samsung-galaxy-grand-prime-vs-samsung-galaxy-s8-505e460e9446.html
 samsung-galaxy-grand-prime|xiaomi-11t-pro	samsung-galaxy-grand-prime-vs-xiaomi-11t-pro-69d1a9698b2c.html
+samsung-galaxy-grand-prime|x1	samsung-galaxy-grand-prime-vs-xiaomi-redmi-note-13-pro-da4a0a1e6c39.html
 samsung-galaxy-j2-prime|y12	samsung-galaxy-j2-prime-vs-infinix-note-40-cdfe62c255be.html
 samsung-galaxy-j2-prime|samsung-galaxy-note-2	samsung-galaxy-j2-prime-vs-samsung-galaxy-note-ii-525d9515ce29.html
 samsung-galaxy-j2-prime|samsung-galaxy-s9	samsung-galaxy-j2-prime-vs-samsung-galaxy-s9-886c54832854.html
+samsung-galaxy-j2-prime|xiaomi-redmi-note-8	samsung-galaxy-j2-prime-vs-xiaomi-redmi-note-8-326d9a97fb7b.html
 samsung-galaxy-j3-2016|samsung-galaxy-s4	samsung-galaxy-j3-2016-vs-samsung-galaxy-s4-4f378c6c4fae.html
 samsung-galaxy-j3-2016|samsung-galaxy-s7	samsung-galaxy-j3-2016-vs-samsung-galaxy-s7-10b19953fc6f.html
 samsung-galaxy-j3-2016|z12	samsung-galaxy-j3-2016-vs-tcl-50-se-af0c1c76c96e.html
@@ -6386,6 +6403,7 @@ samsung-galaxy-j7|xiaomi-mi-3	samsung-galaxy-j7-vs-xiaomi-mi-3-f8053105e787.html
 samsung-galaxy-j7|xiaomi-mi-4	samsung-galaxy-j7-vs-xiaomi-mi-4-3022e4e7f35f.html
 samsung-galaxy-m20|samsung-galaxy-note-3-neo	samsung-galaxy-m20-vs-samsung-galaxy-note-3-neo-dd1c692880ea.html
 samsung-galaxy-m20|samsung-galaxy-note	samsung-galaxy-m20-vs-samsung-galaxy-note-43af2d8255f9.html
+samsung-galaxy-m20|samsung-galaxy-s5	samsung-galaxy-m20-vs-samsung-galaxy-s5-d449e9741d9f.html
 samsung-galaxy-m20|samsung-galaxy-s8	samsung-galaxy-m20-vs-samsung-galaxy-s8-329bbe1313ba.html
 samsung-galaxy-m20|samsung-galaxy-s9	samsung-galaxy-m20-vs-samsung-galaxy-s9-961bc6706835.html
 samsung-galaxy-m31|samsung-galaxy-s2	samsung-galaxy-m31-vs-samsung-galaxy-s-ii-4ef7f78998ed.html
@@ -6452,6 +6470,7 @@ h9|y3	samsung-galaxy-s21-ultra-vs-oneplus-12-999c22438b73.html
 h9|poco-f5	samsung-galaxy-s21-ultra-vs-poco-f5-6e0eb0ae8411.html
 h9|x2	samsung-galaxy-s21-ultra-vs-poco-x6-pro-43f5713b8fd8.html
 h9|redmi-17	samsung-galaxy-s21-ultra-vs-redmi-17-462dea1dc632.html
+h9|p_mid_02	samsung-galaxy-s21-ultra-vs-samsung-galaxy-a36-5g-cc55f3fe1459.html
 h9|samsung-galaxy-j5-prime	samsung-galaxy-s21-ultra-vs-samsung-galaxy-j5-prime-7faf898e3d86.html
 h9|samsung-galaxy-s	samsung-galaxy-s21-ultra-vs-samsung-galaxy-s-3b9993b1c140.html
 h9|samsung-galaxy-s10	samsung-galaxy-s21-ultra-vs-samsung-galaxy-s10-3d35a39da647.html
@@ -6501,6 +6520,7 @@ samsung-galaxy-s23|x_17t	samsung-galaxy-s23-vs-xiaomi-17t-1ddd8f0f76ea.html
 h3|y2	samsung-galaxy-s24-ultra-vs-google-pixel-8-86d01fcdc35f.html
 h3|z2	samsung-galaxy-s24-ultra-vs-honor-600-pro-1eda5db0ce78.html
 h3|p_1787680633621_70	samsung-galaxy-s24-ultra-vs-honor-magic7-pro-0ab7bbd624f0.html
+h3|y8	samsung-galaxy-s24-ultra-vs-huawei-p60-pro-dd8376a9dee3.html
 h3|huawei-pura-80-pro	samsung-galaxy-s24-ultra-vs-huawei-pura-80-pro-73ecef8d2dcc.html
 h3|h8	samsung-galaxy-s24-ultra-vs-iphone-13-pro-45a2d30ac062.html
 h3|h6	samsung-galaxy-s24-ultra-vs-iphone-14-pro-47c731a11c5b.html
@@ -6515,7 +6535,9 @@ h3|y9	samsung-galaxy-s24-ultra-vs-samsung-galaxy-z-flip6-3606405f7c83.html
 h3|y14	samsung-galaxy-s24-ultra-vs-xiaomi-14-d4ac3b78c7ec.html
 s7|z5	samsung-galaxy-s24-vs-general-mobile-gm-fenix-ii-pro-5g-bef1f2673518.html
 s7|y2	samsung-galaxy-s24-vs-google-pixel-8-299b096d1f5d.html
+s7|y8	samsung-galaxy-s24-vs-huawei-p60-pro-c43bfb55df30.html
 s7|z15	samsung-galaxy-s24-vs-nubia-red-magic-10-pro-867c87f07c6e.html
+s7|samsung-galaxy-s23	samsung-galaxy-s24-vs-samsung-galaxy-s23-c8adc507c6ad.html
 s7|y14	samsung-galaxy-s24-vs-xiaomi-14-75b63db83151.html
 samsung-galaxy-s25-edge|samsung-galaxy-s26	samsung-galaxy-s25-edge-vs-samsung-galaxy-s26-e1b6a707f4a1.html
 samsung-galaxy-s25-edge|samsung-galaxy-s3-mini	samsung-galaxy-s25-edge-vs-samsung-galaxy-s3-mini-4f4a7cbffa01.html
@@ -7267,8 +7289,10 @@ tv102|tv105	tcl-115x955-max-vs-samsung-115qn90f-2730366045c8.html
 tv102|tv104	tcl-115x955-max-vs-tcl-115c7k-4e670da08f82.html
 p_tcl_30_se|z9	tcl-30-se-vs-casper-via-m40-b77c301640bf.html
 p_tcl_30_se|y12	tcl-30-se-vs-infinix-note-40-2bbdfacfca98.html
+p_tcl_30_se|poco-m2-pro	tcl-30-se-vs-poco-m2-pro-a358152ec8b6.html
 p_tcl_30_se|poco-x3-gt	tcl-30-se-vs-poco-x3-gt-2cfd73022064.html
 p_tcl_30_se|redmi-12c	tcl-30-se-vs-redmi-12c-f2731b0d031c.html
+p_tcl_30_se|redmi-9a	tcl-30-se-vs-redmi-9a-15d0650c05c6.html
 p_tcl_30_se|redmi-note-10s	tcl-30-se-vs-redmi-note-10s-118a13f60615.html
 p_tcl_30_se|redmi-note-9	tcl-30-se-vs-redmi-note-9-44490d707b87.html
 p_tcl_30_se|samsung-galaxy-a41	tcl-30-se-vs-samsung-galaxy-a41-8a27f603eee7.html
@@ -7581,7 +7605,6 @@ p_1787680633621_75|poco_x8	tecno-camon-30-premier-vs-poco-x8-729880b490b0.html
 p_1787680633621_75|redmi-note-17-4g	tecno-camon-30-premier-vs-redmi-note-17-4g-cd25e3a31a5c.html
 p_1787680633621_75|redmi-note-17-pro-max	tecno-camon-30-premier-vs-redmi-note-17-pro-max-f5b63cb617ab.html
 p_1787680633621_75|p_a26_5g	tecno-camon-30-premier-vs-samsung-galaxy-a26-5g-b29e17e0f890.html
-p_1787680633621_75|p_mid_01	tecno-camon-30-premier-vs-samsung-galaxy-a56-5g-8e287542e7cd.html
 p_1787680633621_75|p_1787680633621_76	tecno-camon-30-premier-vs-tecno-phantom-x2-pro-6aa8678b24aa.html
 p_1787680633621_75|redmi-note-15-pro-plus-5g-2026	tecno-camon-30-premier-vs-xiaomi-redmi-note-15-pro-5g-4e73c210944d.html
 y13|z6	tecno-camon-30-vs-general-mobile-gm-era-50-cd1dd8dd9f25.html
@@ -7593,7 +7616,6 @@ p_1787680633621_76|poco-x8-pro-max-2026	tecno-phantom-x2-pro-vs-poco-x8-pro-max-
 p_1787680633621_76|p_1787680633621_86	tecno-phantom-x2-pro-vs-realme-gt-6-c096c8e2c59c.html
 p_1787680633621_76|redmi-note-17-pro-5g	tecno-phantom-x2-pro-vs-redmi-note-17-pro-5g-43ea0d1b8456.html
 p_1787680633621_76|redmi-note-17-pro-max	tecno-phantom-x2-pro-vs-redmi-note-17-pro-max-e72043f8f471.html
-p_1787680633621_76|p_mid_02	tecno-phantom-x2-pro-vs-samsung-galaxy-a36-5g-7cf9dddffb18.html
 p_1787680633621_76|p_mid_01	tecno-phantom-x2-pro-vs-samsung-galaxy-a56-5g-7d2a347dd84e.html
 p_1787680633621_78|p_casper_via_a40	tecno-pova-6-pro-vs-casper-via-a40-05e0c0a79006.html
 p_1787680633621_78|z6	tecno-pova-6-pro-vs-general-mobile-gm-era-50-057aae584ac8.html
@@ -7616,6 +7638,7 @@ p_1787680633621_77|poco-c81-pro	tecno-spark-20-pro-vs-poco-c81-pro-55822bffce65.
 p_1787680633621_77|poco-x5-pro-5g	tecno-spark-20-pro-vs-poco-x5-pro-5g-655c4f75441e.html
 p_1787680633621_77|p_1787680633621_87	tecno-spark-20-pro-vs-realme-c67-b26b94ab2c06.html
 p_1787680633621_77|redmi-15	tecno-spark-20-pro-vs-redmi-15-af8dcac154a1.html
+p_1787680633621_77|redmi-note-12-pro-5g	tecno-spark-20-pro-vs-redmi-note-12-pro-5g-003506179501.html
 p_1787680633621_77|samsung-galaxy-a07-5g	tecno-spark-20-pro-vs-samsung-galaxy-a07-5g-27c054ca5afd.html
 p_1787680633621_77|samsung-galaxy-a17-5g	tecno-spark-20-pro-vs-samsung-galaxy-a17-5g-b195e2e2c56d.html
 p_1787680633621_77|samsung-galaxy-a22	tecno-spark-20-pro-vs-samsung-galaxy-a22-d1dea2b711c4.html
@@ -7775,12 +7798,13 @@ tvsearch004|tvsearch008	vestel-75ug9750-vs-vestel-43ug9760-5f4a72548ffd.html
 tvsearch004|tvsearch006	vestel-75ug9750-vs-vestel-65ug9760-870ab971a7c9.html
 y6|z10	vivo-v29-vs-casper-via-x40-ed9fb64d8d3b.html
 y6|y7	vivo-v29-vs-oppo-reno11-d384650d7da2.html
-p_1787680633621_73|z3	vivo-v40-vs-honor-magic8-lite-c16a1f5dc310.html
 p_1787680633621_73|p_1787680633621_84	vivo-v40-vs-oppo-reno-12-pro-d3a1c98c94e3.html
 p_1787680633621_73|p_1787680633621_90	vivo-v40-vs-poco-f6-pro-3a4d6d3f66b7.html
+p_1787680633621_73|poco-x7	vivo-v40-vs-poco-x7-6aeb8b14f0bd.html
 p_1787680633621_73|p_mid_04	vivo-v40-vs-poco-x7-pro-cd32f8e05aae.html
 p_1787680633621_73|redmi-note-17-4g	vivo-v40-vs-redmi-note-17-4g-c2471f4b6fac.html
 p_1787680633621_73|p_1787680633621_75	vivo-v40-vs-tecno-camon-30-premier-2eeb4dc7d14a.html
+p_1787680633621_73|p_mid_03	vivo-v40-vs-xiaomi-redmi-note-14-pro-1306792afba1.html
 p_1787680633621_73|redmi-note-15-pro-plus-5g-2026	vivo-v40-vs-xiaomi-redmi-note-15-pro-5g-546d901e63b8.html
 vivo-x300-ultra-2026|xiaomi-17-2026	vivo-x300-ultra-vs-xiaomi-17-dc70db9acf56.html
 vivo-x300-ultra-2026|xiaomi-17-ultra-2026	vivo-x300-ultra-vs-xiaomi-17-ultra-e689be6196e3.html
@@ -7952,6 +7976,7 @@ redmi-15c-5g-2026|y7	xiaomi-redmi-15c-5g-vs-oppo-reno11-5fc0892806ca.html
 redmi-15c-5g-2026|x2	xiaomi-redmi-15c-5g-vs-poco-x6-pro-ca3623b35224.html
 redmi-15c-5g-2026|samsung-galaxy-note-2	xiaomi-redmi-15c-5g-vs-samsung-galaxy-note-ii-50a4ad5eb29f.html
 redmi-15c-5g-2026|samsung-galaxy-s2	xiaomi-redmi-15c-5g-vs-samsung-galaxy-s-ii-628c043e7112.html
+redmi-15c-5g-2026|y6	xiaomi-redmi-15c-5g-vs-vivo-v29-ff21f4ee68a9.html
 redmi-15c-5g-2026|xiaomi-redmi-note-12s	xiaomi-redmi-15c-5g-vs-xiaomi-redmi-note-12s-bd07a6b8131f.html
 redmi-15c-5g-2026|redmi-note-15-5g-2026	xiaomi-redmi-15c-5g-vs-xiaomi-redmi-note-15-5g-4ce5e460b0e3.html
 xiaomi-redmi-8|z9	xiaomi-redmi-8-vs-casper-via-m40-982375a43606.html
@@ -7999,6 +8024,7 @@ p_1787680633621_71|redmi-note-15-5g-2026	xiaomi-redmi-note-14-pro-vs-xiaomi-redm
 redmi-note-15-5g-2026|x2	xiaomi-redmi-note-15-5g-vs-poco-x6-pro-cbea959e4e99.html
 redmi-note-15-5g-2026|samsung-galaxy-a17-5g	xiaomi-redmi-note-15-5g-vs-samsung-galaxy-a17-5g-692b0843adb0.html
 redmi-note-15-5g-2026|samsung-galaxy-j4-plus	xiaomi-redmi-note-15-5g-vs-samsung-galaxy-j4-plus-4c3b6de9bfd7.html
+redmi-note-15-pro-plus-5g-2026|z4	xiaomi-redmi-note-15-pro-5g-vs-general-mobile-gm-26-pro-5g-b5b85e395e23.html
 redmi-note-15-pro-plus-5g-2026|redmi-note-17-4g	xiaomi-redmi-note-15-pro-5g-vs-redmi-note-17-4g-5255a8739c0b.html
 redmi-note-15-pro-plus-5g-2026|redmi-note-17-pro-max	xiaomi-redmi-note-15-pro-5g-vs-redmi-note-17-pro-max-04a55127f574.html
 redmi-note-15-pro-5g-2026|samsung-galaxy-a17-5g	xiaomi-redmi-note-15-pro-5g-vs-samsung-galaxy-a17-5g-74fb4e2b16aa.html
@@ -8007,6 +8033,7 @@ redmi-note-15-pro-5g-2026|samsung-galaxy-a37-5g	xiaomi-redmi-note-15-pro-5g-vs-s
 redmi-note-15-pro-plus-5g-2026|samsung-galaxy-a37-5g	xiaomi-redmi-note-15-pro-5g-vs-samsung-galaxy-a37-5g-dd41c498867d.html
 redmi-note-15-pro-5g-2026|samsung-galaxy-grand-prime	xiaomi-redmi-note-15-pro-5g-vs-samsung-galaxy-grand-prime-55813f29bcd8.html
 redmi-note-15-pro-plus-5g-2026|samsung-galaxy-j5-prime	xiaomi-redmi-note-15-pro-5g-vs-samsung-galaxy-j5-prime-b8b6c507c6c4.html
+redmi-note-15-pro-5g-2026|y11	xiaomi-redmi-note-15-pro-5g-vs-xiaomi-redmi-13c-3a7d64904322.html
 redmi-note-15-pro-5g-2026|x1	xiaomi-redmi-note-15-pro-5g-vs-xiaomi-redmi-note-13-pro-627158c5508b.html
 redmi-note-15-pro-5g-2026|redmi-note-15-pro-plus-5g-2026	xiaomi-redmi-note-15-pro-5g-vs-xiaomi-redmi-note-15-pro-5g-ef7c88bc3a47.html
 xiaomi-redmi-note-8|y12	xiaomi-redmi-note-8-vs-infinix-note-40-2710da079b4f.html

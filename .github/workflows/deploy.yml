@@ -185,6 +185,17 @@ jobs:
             supabase_setup.sql
             AUTOMATION.md
             README.md
+            # 6 Aralık 2026 (Faz 3): iç/geliştirme dosyaları canlı siteye gitmesin
+            # (SQL, dokümanlar, betikler, eski htaccess kopyası). seed-data.js
+            # ÇIKARILMAZ: shared.js gerektiğinde dinamik yüklüyor.
+            **/*.sql
+            sql-haber/**
+            sql-guvenlik/**
+            docs/**
+            scripts/**
+            htaccess
+            build_local.js
+            gen_comparison_pages.js
 
       # ============================================================
       # DEPLOY SONRASI DOĞRULAMA — FTP-Deploy-Action, dosya yükleme

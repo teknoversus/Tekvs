@@ -1323,6 +1323,10 @@ function sanitizeSpecs(specs){
     if(INTERNAL_SPEC_KEY_RE.test(String(k).trim())) return;
     if(specValueMissing(v)) return;
     if(specValueBroken(k, v)) return;
+    // Gösterim: "12.0" / "256.00" → "12" / "256" (7 Aralık 2026). Yalnızca tam
+    // sayı biçimindeki değerler; "6.7" gibi gerçek ondalıklar korunur. Admin paneli
+    // ham veriyi gördüğü için veritabanındaki değer değişmez.
+    if(typeof v === 'string' && /^\s*\d+\.0+\s*$/.test(v)){ out[k] = v.trim().replace(/\.0+$/, ''); return; }
     out[k] = v;
   });
   return out;

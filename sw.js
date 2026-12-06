@@ -10,7 +10,7 @@
 // Tek istisna: internet yokken bir sayfa açılmaya çalışılırsa, tarayıcının
 // hata ekranı yerine /offline.html gösterilir (sayfa yine ağdan istenir,
 // yalnızca istek başarısız olursa devreye girer).
-const CACHE_NAME = 'teknoversus-static-v3';
+const CACHE_NAME = 'teknoversus-static-v4';
 const OFFLINE_URL = '/offline.html';
 const STATIC_ASSETS = [
   '/styles.css',

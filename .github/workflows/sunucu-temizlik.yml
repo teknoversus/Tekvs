@@ -1,0 +1,38 @@
+name: Sunucudan iç dosyaları sil (tek seferlik, elle)
+
+# 6 Aralık 2026 (Faz 3): FTP-Deploy-Action "exclude" ile dışlanan dosyaları sunucudan
+# SİLMEZ; önceden yüklenmiş iç dosyalar (SQL, docs, scripts, eski htaccess...) canlıda
+# herkese açık kalıyordu. Bu iş, depodaki aynı dosya listesini sunucudan siler.
+# Sadece elle (Actions > Run workflow) çalışır; deploy ile aynı kuyruğu paylaşır.
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: teknoversus-deploy
+  cancel-in-progress: false
+
+jobs:
+  temizle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: lftp kur
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: İç dosyaları sil
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        run: |
+          git ls-files | grep -E '(\.sql$|^sql-haber/|^sql-guvenlik/|^docs/|^scripts/|^htaccess$|^build_local\.js$|^gen_comparison_pages\.js$|^gen_product_pages\.js$|^gen_product_images\.js$|^AUTOMATION\.md$|^package(-lock)?\.json$|^build\.js$|^README\.md$)' > /tmp/silinecek.txt
+          wc -l /tmp/silinecek.txt
+          {
+            echo "set ftp:ssl-allow no"
+            echo "set net:max-retries 2"
+            echo "cd \"$FTP_SERVER_DIR\""
+            while read -r f; do echo "rm -f \"$f\""; done < /tmp/silinecek.txt
+            for d in sql-haber sql-guvenlik docs scripts; do echo "rmdir \"$d\""; done
+            echo "bye"
+          } > /tmp/cmds.lftp
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -f /tmp/cmds.lftp 2>&1 | sed "s/$FTP_PASSWORD/***/g" | tail -80

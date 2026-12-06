@@ -1113,8 +1113,13 @@ function computeScores(products){
       p.__rawScore = Math.pow(perf[p.id], SCORE_PERF_EXP) * Math.pow(priceFactor, SCORE_PRICE_EXP) * ageFactor;
     });
 
-    const maxRaw = Math.max(...list.map(p => p.__rawScore), 0.0001);
-    list.forEach(p => { scores[p.id] = Math.round((p.__rawScore / maxRaw) * 100); });
+    // 6 Aralık 2026 (Faz 2): Kategoride fiyatlı ürünler varken fiyatı olmayan ürüne
+    // "0/100" yazmak yanıltıcıydı (fiyat/performans DEĞERLENDİRİLEMEZ ≠ kötü). Bu
+    // ürünler puanlanmaz: scores[id] tanımsız kalır, sayfalar puanı hiç göstermez
+    // ve ürün kategori sıralamasına/en iyi seçimlere girmez.
+    const rated = list.filter(p => refPrice == null || p.__price);
+    const maxRaw = Math.max(...rated.map(p => p.__rawScore), 0.0001);
+    rated.forEach(p => { scores[p.id] = Math.round((p.__rawScore / maxRaw) * 100); });
   });
 
   return scores;

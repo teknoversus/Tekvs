@@ -35,4 +35,5 @@ jobs:
             for d in sql-haber sql-guvenlik docs scripts; do echo "rmdir \"$d\""; done
             echo "bye"
           } > /tmp/cmds.lftp
-          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -f /tmp/cmds.lftp 2>&1 | sed "s/$FTP_PASSWORD/***/g" | tail -80
+          set -o pipefail
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" -e "source /tmp/cmds.lftp" "$FTP_SERVER" 2>&1 | sed "s/$FTP_PASSWORD/***/g" | tail -80

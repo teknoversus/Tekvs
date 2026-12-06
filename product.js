@@ -110,6 +110,8 @@ async function initProductPage(){
 }
 
 // ---- Puan / yorum sistemi ----
+// Ziyaretçiden gelen metin (isim, yorum) innerHTML'e daima kaçışlanarak basılır.
+function pdEsc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function pdStarsHTML(avg){
   const rounded = Math.round(avg);
   let out = '';
@@ -131,8 +133,8 @@ async function initRatings(p){
     if(heroEl) heroEl.textContent = count ? `★ ${avg}/5 (${count} değerlendirme)` : '';
     const listHTML = list.slice().reverse().slice(0,20).map(r => `
       <div class="review-item">
-        <div class="meta"><span class="stars">${pdStarsHTML(r.stars)}</span> — ${r.name || 'Anonim'}</div>
-        ${r.comment ? `<div class="txt">${r.comment.replace(/</g,'&lt;')}</div>` : ''}
+        <div class="meta"><span class="stars">${pdStarsHTML(Math.max(0,Math.min(5,Number(r.stars)||0)))}</span> — ${pdEsc(r.name || 'Anonim')}</div>
+        ${r.comment ? `<div class="txt">${pdEsc(r.comment)}</div>` : ''}
       </div>`).join('');
 
     box.innerHTML = `

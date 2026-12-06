@@ -288,15 +288,14 @@ async function getViews(id){
   return (r.ok && r.data && r.data.length) ? r.data[0].count : 0;
 }
 
+// Sayaç sunucuda atomik artırılır (increment_product_view RPC'si, 6 Aralık 2026).
+// Ziyaretçi artık sayaca keyfi bir değer yazamaz; sadece +1 isteyebilir.
 async function incrementViews(id){
-  const cur = await getViews(id);
-  const next = cur + 1;
-  const r = await sbFetch('/rest/v1/views', {
+  const r = await sbFetch('/rest/v1/rpc/increment_product_view', {
     method: 'POST',
-    headers: { 'Prefer': 'resolution=merge-duplicates,return=minimal' },
-    body: JSON.stringify({ product_id: id, count: next })
+    body: JSON.stringify({ pid: id })
   });
-  return r.ok ? next : null;
+  return (r.ok && typeof r.data === 'number') ? r.data : null;
 }
 
 // ---- Haber görüntülenmeleri (ürünlerdeki 'views' ile aynı desen, ayrı tablo) ----
@@ -306,14 +305,11 @@ async function getNewsViews(newsId){
 }
 
 async function incrementNewsViews(newsId){
-  const cur = await getNewsViews(newsId);
-  const next = cur + 1;
-  const r = await sbFetch('/rest/v1/news_views', {
+  const r = await sbFetch('/rest/v1/rpc/increment_news_view', {
     method: 'POST',
-    headers: { 'Prefer': 'resolution=merge-duplicates,return=minimal' },
-    body: JSON.stringify({ news_id: newsId, count: next })
+    body: JSON.stringify({ nid: newsId })
   });
-  return r.ok ? next : null;
+  return (r.ok && typeof r.data === 'number') ? r.data : null;
 }
 
 async function getAllNewsViewCounts(){

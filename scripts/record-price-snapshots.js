@@ -16,41 +16,19 @@ async function sbFetch(path, options = {}) {
   return res;
 }
 
-function priceOf(specs){
-  const key = Object.keys(specs || {}).find(k => /fiyat/i.test(k));
-  if(!key) return null;
-  const num = parseFloat(String(specs[key]).replace(/[^\d.,]/g, '').replace(',', '.'));
-  return isNaN(num) ? null : num;
-}
-
+// 6 Aralık 2026: price_history'ye artık doğrudan (anonim anahtarla) yazılmıyor.
+// Fiyatlar sunucuda, products tablosundaki "Fiyat (₺)" alanından okunup
+// record_price_snapshot() RPC'si ile kaydediliyor. Böylece kimse fiyat
+// geçmişine uydurma bir değer ekleyemiyor.
 async function main(){
-  console.log('→ Ürünler çekiliyor...');
-  const res = await sbFetch('/rest/v1/products?deleted=eq.false&upcoming=eq.false&select=id,specs');
+  console.log('→ Fiyat anlık görüntüsü alınıyor (record_price_snapshot)...');
+  const res = await sbFetch('/rest/v1/rpc/record_price_snapshot', { method: 'POST', body: '{}' });
+  const text = await res.text().catch(() => '');
   if(!res.ok){
-    console.error(`HATA: Ürünler çekilemedi (HTTP ${res.status})`);
+    console.error(`HATA: Kayıt başarısız (HTTP ${res.status}): ${text}`);
     process.exit(1);
   }
-  const products = await res.json();
-  const today = new Date().toISOString().slice(0, 10);
-
-  const rows = products
-    .map(p => ({ product_id: p.id, price: priceOf(p.specs), recorded_at: today }))
-    .filter(r => r.price != null);
-
-  console.log(`→ ${rows.length}/${products.length} ürün için fiyat bulundu, kaydediliyor...`);
-
-  const res2 = await sbFetch('/rest/v1/price_history', {
-    method: 'POST',
-    headers: { Prefer: 'resolution=merge-duplicates,return=minimal' },
-    body: JSON.stringify(rows)
-  });
-
-  if(!res2.ok){
-    const text = await res2.text().catch(() => '');
-    console.error(`HATA: Kayıt başarısız (HTTP ${res2.status}): ${text}`);
-    process.exit(1);
-  }
-  console.log(`✓ ${rows.length} fiyat anlık görüntüsü kaydedildi (${today}).`);
+  console.log(`✓ ${text} ürün için fiyat anlık görüntüsü kaydedildi (${new Date().toISOString().slice(0,10)}).`);
 }
 
 main().catch(err => { console.error('HATA:', err.message); process.exit(1); });

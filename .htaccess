@@ -119,6 +119,10 @@ Redirect 301 /marka-karsilastir/vestel-vs-tcl-televizyon.html /marka-karsilastir
 # HTTPS'e yönlendir (hosting bunu zaten yapıyorsa bu blok zararsızdır)
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # www → www'suz tek alan adı (7 Aralık 2026): www adresi aynı içeriği 200 ile
+  # sunuyordu; canonical zaten www'suz adrese işaret ediyor.
+  RewriteCond %{HTTP_HOST} ^www\.teknoversus\.com\.tr$ [NC]
+  RewriteRule ^(.*)$ https://teknoversus.com.tr/$1 [L,R=301]
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>

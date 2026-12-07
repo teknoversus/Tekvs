@@ -2071,5 +2071,16 @@
    "Arkada üç HDMI girişi var ve biri eARC destekliyor; bir ses çubuğu ile bir oyun konsolunu aynı anda bağlamak için yeterli, ikinci bir konsol ya da PC eklerseniz giriş sayısı kısıtlayıcı olabilir. Dahili hoparlörler 20 watt; film ve dizi için fena değil ama sinema hissi arıyorsanız ayrı bir ses sistemi düşünün. İşletim sistemi Tizen: uygulama mağazası geniş, arayüz hızlı. 59.999 TL fiyatıyla Samsung'un üst-orta segmentinde; kataloğumuzdaki fiyatı kayıtlı televizyonların yaklaşık yarısından daha pahalı."
   ],
   "kimler": "Oyun konsolu ya da PC bağlayıp 144 Hz'den faydalanacak, parlak odada izleyen ve Dolby Vision'a ihtiyaç duymayan kullanıcılar için. Dolby Vision veya güçlü dahili ses önceliğinizse LG ya da Sony modellerine de bakın."
+ },
+ "oppo-find-x10-pro-max": {
+  "tarih": "2026-12-07",
+  "metin": [
+   "Find X10 Pro Max'i diğer amiral gemilerinden ayıran şey arka kameradaki eşitlik. Ultra geniş açı, ana kamera ve telefoto üçü de 200 MP. Çoğu rakipte ultra geniş açı 50 MP'de kalıyor ve gece çekimlerinde belirgin şekilde geride düşüyor. Ana kamerada f/1.5 diyafram ve OIS, telefotoda da OIS var. Yanlarına renk doğruluğu için 3,2 MP'lik bir multispektral sensör eklenmiş. Video tarafında 8K 30 fps, 4K 120 fps ve 4K Dolby Vision kaydı destekleniyor.",
+   "Ekran 6,78 inç, 2772 x 1272 çözünürlüklü bir AMOLED panel. Günlük kullanımda 1-120 Hz arasında uyarlanıyor; 144 Hz ise yalnızca bazı oyunlarda devreye giriyor, bunu bilmekte fayda var. Tipik HBM parlaklığı 2.000 nit. Parmak izi okuyucu ultrasonik, yani ıslak parmakla da daha tutarlı çalışması bekleniyor.",
+   "Pil 8.000 mAh. Bu kapasite, 233-235 gramlık ağırlığın ve 8,4 mm kalınlığın da başlıca sebebi. Şarjda 80 W SUPERVOOC kablolu ve 50 W AIRVOOC kablosuz destek var; kutudan şarj cihazı ve kılıf çıkıyor. IP66, IP68 ve IP69 sertifikaları telefonu yalnızca suya batırmaya değil, basınçlı ve sıcak suya karşı da koruma altına alıyor.",
+   "Donanımın geri kalanı da üst segment: MediaTek Dimensity 9600 Pro işlemci, LPDDR5X bellek, UFS 4.1 depolama, Wi-Fi 7, Bluetooth 6.2, eSIM ve kızılötesi kumanda. Hafıza kartı desteği yok; Türkiye'de satılan tek sürüm 12 GB RAM ve 512 GB depolamalı olduğu için bu çoğu kullanıcı için sorun olmayacaktır.",
+   "Türkiye fiyatı 154.999 TL. Aynı ailenin Find X10 modeli 114.999 TL. Aradaki 40 bin TL'lik fark esas olarak 200 MP ultra geniş açıya ve daha büyük ekrana ödeniyor. Bu değerlendirme OPPO'nun resmî teknik verilerine dayanıyor; cihazı elimizde test etmedik."
+  ],
+  "kimler": "Telefonu öncelikle kamera olarak kullananlar, özellikle ultra geniş açı ve telefotoyu sık kullananlar için. Hafif ve tek elle kullanılabilecek bir telefon arıyorsanız ya da bütçeniz sınırlıysa Find X10 daha mantıklı bir tercih."
  }
 }

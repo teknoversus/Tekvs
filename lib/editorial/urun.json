@@ -2218,15 +2218,6 @@
   ],
   "kimler": "Büyük ekranda yüksek çözünürlükte oyun oynamak isteyen ve taşınabilirliği ikinci plana atan oyuncular ve içerik üreticileri için."
  },
- "trend05": {
-  "tarih": "2026-12-07",
-  "metin": [
-   "DJI Osmo Pocket 4 Creator Combo, cebe sığan gimballi kamera Osmo Pocket 4'ün aksesuar paketi. Kamera standart sürümle aynı: 1 inç sensör, üç eksenli mekanik gimbal ve 4K'da 240 fps'ye kadar yüksek kare hızı. Gimbal, yürürken çekilen videoları telefon kameralarının dijital sabitlemesinden çok daha akıcı hâle getiriyor.",
-   "1 inç sensör, akşam ve iç mekân çekimlerinde telefonlara göre daha temiz görüntü veriyor. 2 inç döndürülebilir dokunmatik ekran, kamerayı dikey ve yatay çekim için hızla çevirmeye olanak tanıyor.",
-   "Creator Combo'yu standart paketten ayıran, kutudan çıkan aksesuarlar. Paket içeriği satıcıya göre değişebildiği için almadan önce kontrol edin. Su geçirmez değil; dış mekânda yağmurda dikkatli olunmalı."
-  ],
-  "kimler": "Vlog çeken, seyahat videosu ve sosyal medya içeriği üreten ve aksesuarları tek pakette almak isteyenler için."
- },
  "poco-x8-pro-2026": {
   "tarih": "2026-12-07",
   "metin": [
@@ -2271,5 +2262,14 @@
    "Bilmeniz gerekenler: RAM ve SSD sonradan yükseltilemiyor, alırken doğru konfigürasyonu seçmek gerekiyor. Ekran 60 Hz; ProMotion yok. İki Thunderbolt/USB4 bağlantı noktası, MagSafe şarj ve kulaklık girişi var."
   ],
   "kimler": "Öğrenciler, ofis çalışanları ve sessiz, hafif, uzun pil ömürlü bir dizüstü isteyen herkes için."
+ },
+ "trend04": {
+  "tarih": "2026-12-07",
+  "metin": [
+   "DJI Osmo Pocket 4, cebe sığan gimballi bir kamera. 1 inç sensör, üç eksenli mekanik gimbal ve 4K'da 240 fps'ye kadar yüksek kare hızı sunuyor. Gimbal, yürürken çekilen videoları telefon kameralarının dijital sabitlemesinden çok daha akıcı hâle getiriyor.",
+   "1 inç sensör, akşam ve iç mekân çekimlerinde telefonlara göre daha temiz görüntü veriyor. 2 inç döndürülebilir dokunmatik ekran, kamerayı dikey ve yatay çekim için hızla çevirmeye olanak tanıyor; bu, sosyal medya için içerik üretenlerin işini kolaylaştırıyor.",
+   "Kamera, aksesuarlarla birlikte gelen Creator Combo paketiyle de satılıyor; kameranın kendisi iki pakette aynı. Mikrofon ve ek aksesuarlara ihtiyacınız varsa paket genellikle daha avantajlı, yalnızca kamerayı istiyorsanız standart sürüm yeterli. Su geçirmez değil; yağmurda dikkatli olunmalı."
+  ],
+  "kimler": "Vlog çeken, seyahat videosu ve sosyal medya içeriği üreten ve aksesuarları tek pakette almak isteyenler için."
  }
 }

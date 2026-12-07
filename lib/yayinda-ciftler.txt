@@ -2403,6 +2403,7 @@ p_1787680633621_70|poco_x8	honor-magic7-pro-vs-poco-x8-276487ad6ebd.html
 p_1787680633621_70|p_1787680633621_86	honor-magic7-pro-vs-realme-gt-6-9831944582a9.html
 p_1787680633621_70|samsung-galaxy-s25-fe	honor-magic7-pro-vs-samsung-galaxy-s25-fe-07414afad82e.html
 p_1787680633621_70|xiaomi-15t-pro-2025	honor-magic7-pro-vs-xiaomi-15t-pro-5ca112420123.html
+p_1787680633621_70|z14	honor-magic7-pro-vs-zte-red-magic-11-air-a2e6d66f3e0e.html
 z3|z4	honor-magic8-lite-vs-general-mobile-gm-26-pro-5g-e52f93702449.html
 z1|z2	honor-magic8-pro-vs-honor-600-pro-2dce857a7e55.html
 z1|z13	honor-magic8-pro-vs-nubia-z80-ultra-7b627ac55df1.html
@@ -2917,8 +2918,10 @@ huawei-pura-80-pro|poco_f8_pro	huawei-pura-80-pro-vs-poco-f8-pro-64b56ae81f74.ht
 huawei-pura-80-pro|poco_x8	huawei-pura-80-pro-vs-poco-x8-fe1867239be4.html
 huawei-pura-80-pro|s7	huawei-pura-80-pro-vs-samsung-galaxy-s24-1f4bd815acfa.html
 huawei-pura-80-pro|samsung-galaxy-z-flip8	huawei-pura-80-pro-vs-samsung-galaxy-z-flip8-53174bb57abe.html
+huawei-pura-80-pro|p_1787680633621_65	huawei-pura-80-pro-vs-xiaomi-15-9ebf316a514e.html
 huawei-pura-80-pro|p_1787680633621_66	huawei-pura-80-pro-vs-xiaomi-15-pro-653ad01b4a28.html
 huawei-pura-80-pro|xiaomi-15t-pro-2025	huawei-pura-80-pro-vs-xiaomi-15t-pro-7118e572951f.html
+huawei-pura-80-pro|z14	huawei-pura-80-pro-vs-zte-red-magic-11-air-36b24e2383b4.html
 huawei-pura-80-ultra|z1	huawei-pura-80-ultra-vs-honor-magic8-pro-083dcdc6c975.html
 huawei-pura-80-ultra|n2	huawei-pura-80-ultra-vs-iphone-13-533fb6b00765.html
 huawei-pura-80-ultra|samsung-galaxy-note-20-ultra	huawei-pura-80-ultra-vs-samsung-galaxy-note-20-ultra-cf66b744f273.html
@@ -6533,6 +6536,7 @@ h3|s7	samsung-galaxy-s24-ultra-vs-samsung-galaxy-s24-c90a77acd66c.html
 h3|s2	samsung-galaxy-s24-ultra-vs-samsung-galaxy-s26-ultra-29a2bab04c5d.html
 h3|y9	samsung-galaxy-s24-ultra-vs-samsung-galaxy-z-flip6-3606405f7c83.html
 h3|y14	samsung-galaxy-s24-ultra-vs-xiaomi-14-d4ac3b78c7ec.html
+h3|z14	samsung-galaxy-s24-ultra-vs-zte-red-magic-11-air-fa932b87b4f2.html
 s7|z5	samsung-galaxy-s24-vs-general-mobile-gm-fenix-ii-pro-5g-bef1f2673518.html
 s7|y2	samsung-galaxy-s24-vs-google-pixel-8-299b096d1f5d.html
 s7|y8	samsung-galaxy-s24-vs-huawei-p60-pro-c43bfb55df30.html
@@ -7898,12 +7902,14 @@ p_1787680633621_65|p_1787680633621_69	xiaomi-15-vs-google-pixel-9-pro-729e91b45c
 p_1787680633621_65|p_1787680633621_70	xiaomi-15-vs-honor-magic7-pro-8b286acdc46b.html
 p_1787680633621_65|p_1787680633621_67	xiaomi-15-vs-oneplus-13-c1734b6d3bf1.html
 p_1787680633621_65|p_1787680633621_83	xiaomi-15-vs-oppo-find-x7-ultra-665fb6e63eba.html
+p_1787680633621_65|poco_f8_pro	xiaomi-15-vs-poco-f8-pro-4cd40d847313.html
 p_1787680633621_65|poco-f9-pro-2026	xiaomi-15-vs-poco-f9-pro-bb0070ccf2aa.html
 p_1787680633621_65|poco-f9-ultra-2026	xiaomi-15-vs-poco-f9-ultra-65e35843ed6c.html
 p_1787680633621_65|p_1787680633621_86	xiaomi-15-vs-realme-gt-6-8304a58ac495.html
 p_1787680633621_65|p_1787680633621_76	xiaomi-15-vs-tecno-phantom-x2-pro-b1d542ea543e.html
 p_1787680633621_65|p_1787680633621_79	xiaomi-15-vs-xiaomi-14-ultra-5d77eef4f3b7.html
 p_1787680633621_65|p_1787680633621_66	xiaomi-15-vs-xiaomi-15-pro-a625674b05f8.html
+p_1787680633621_65|z14	xiaomi-15-vs-zte-red-magic-11-air-85daa4faa98b.html
 xiaomi-15t-pro-2025|z15	xiaomi-15t-pro-vs-nubia-red-magic-10-pro-f3eba7ca0168.html
 xiaomi-17-2026|z2	xiaomi-17-vs-honor-600-pro-62645fe6b835.html
 xiaomi-17-2026|xiaomi-17-ultra-2026	xiaomi-17-vs-xiaomi-17-ultra-8c47d2880a66.html

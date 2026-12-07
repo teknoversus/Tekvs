@@ -2146,6 +2146,7 @@ g37|p24	havit-gamenote-fuxi-h3-vs-anker-soundcore-p40i-6c2dbeefb25d.html
 g37|n01	havit-gamenote-fuxi-h3-vs-galaxy-buds-4-pro-484615243f01.html
 g37|g45	havit-gamenote-fuxi-h3-vs-jbl-quantum-100m2-a42c3eaf9e7b.html
 g37|n71	havit-gamenote-fuxi-h3-vs-jbl-tune-520bt-20dff32ad124.html
+g37|p04	havit-gamenote-fuxi-h3-vs-jbl-tune-530bt-767ee870708e.html
 g37|n73	havit-gamenote-fuxi-h3-vs-qcy-buds-anc-ht15-46efe9f4969a.html
 g37|rz11	havit-gamenote-fuxi-h3-vs-razer-kraken-kitty-v3-x-259cc726266c.html
 g37|n62	havit-gamenote-fuxi-h3-vs-soundcore-life-q30-46e57a61c6de.html
@@ -7282,6 +7283,7 @@ p_new_043|p_new_056	suunto-vertical-vs-ticwatch-pro-5-7c7ed1ba5d69.html
 n19|n75	t13-anc-vs-anker-soundcore-k20i-8664a030d9d5.html
 n19|p20	t13-anc-vs-havit-h652bt-cc51e294f704.html
 n19|n71	t13-anc-vs-jbl-tune-520bt-a45f9bd82cea.html
+n19|p04	t13-anc-vs-jbl-tune-530bt-65544fbcbe1c.html
 n19|n73	t13-anc-vs-qcy-buds-anc-ht15-7f5456a95024.html
 n19|n20	t13-anc-vs-t13-pro-a995fd8a6df9.html
 n20|n75	t13-pro-vs-anker-soundcore-k20i-9bb67dceccb0.html

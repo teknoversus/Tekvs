@@ -550,6 +550,7 @@ apple-iphone-air|huawei-pura-90s-pro-max	apple-iphone-air-vs-huawei-pura-90s-pro
 apple-iphone-air|h8	apple-iphone-air-vs-iphone-13-pro-9fe27c663711.html
 apple-iphone-air|apple-iphone-duo	apple-iphone-air-vs-iphone-duo-1f66dc9b716e.html
 apple-iphone-air|oppo-find-x10	apple-iphone-air-vs-oppo-find-x10-d4f0c34fed7e.html
+apple-iphone-air|oppo-find-x10-pro-max	apple-iphone-air-vs-oppo-find-x10-pro-max-a819a9dc6d48.html
 apple-iphone-air|samsung-galaxy-z-fold8	apple-iphone-air-vs-samsung-galaxy-z-fold8-02afbb65be24.html
 apple-iphone-se-2020|huawei-p30	apple-iphone-se-2020-vs-huawei-p30-f20f6e7c1deb.html
 apple-iphone-se-2020|huawei-p30-pro	apple-iphone-se-2020-vs-huawei-p30-pro-eac8d6b50041.html
@@ -2694,6 +2695,7 @@ huawei-mate-x7|huawei-pura-80-ultra	huawei-mate-x7-vs-huawei-pura-80-ultra-c02b2
 huawei-mate-x7|huawei-pura-90s-pro-max	huawei-mate-x7-vs-huawei-pura-90s-pro-max-08eb675d83a6.html
 huawei-mate-x7|iphone-17e-2026	huawei-mate-x7-vs-iphone-17e-bc4d6a9a72fc.html
 huawei-mate-x7|oppo-find-x10	huawei-mate-x7-vs-oppo-find-x10-d32ee542eef1.html
+huawei-mate-x7|oppo-find-x10-pro-max	huawei-mate-x7-vs-oppo-find-x10-pro-max-af4db5dcc8fe.html
 huawei-mate-x7|samsung-galaxy-s26-plus	huawei-mate-x7-vs-samsung-galaxy-s26-313822736a7b.html
 huawei-mate-x7|samsung-galaxy-z-flip8	huawei-mate-x7-vs-samsung-galaxy-z-flip8-2f3dcbb12652.html
 p_huawei_2026_mate_x7|p_zfold7	huawei-mate-x7-vs-samsung-galaxy-z-fold7-21aec1316674.html
@@ -4887,7 +4889,9 @@ p_1787680633621_85|samsung-galaxy-s	oppo-a60-vs-samsung-galaxy-s-601e5ad6b2d0.ht
 p_1787680633621_85|redmi-note-15-pro-plus-5g-2026	oppo-a60-vs-xiaomi-redmi-note-15-pro-5g-a692cd318299.html
 p_1787680633621_85|z14	oppo-a60-vs-zte-red-magic-11-air-f7957ad19e10.html
 oppo-find-n6|u1	oppo-find-n6-vs-iphone-18-pro-81852a266574.html
+oppo-find-x10-pro-max|y1	oppo-find-x10-pro-max-vs-apple-iphone-se-2022-85071bbd4ea7.html
 oppo-find-x10|y1	oppo-find-x10-vs-apple-iphone-se-2022-0273485aa075.html
+oppo-find-x10|oppo-find-x10-pro-max	oppo-find-x10-vs-oppo-find-x10-pro-max-891435fda2cf.html
 p_1787680633621_83|z2	oppo-find-x7-ultra-vs-honor-600-pro-4b6aff747da1.html
 p_1787680633621_83|z1	oppo-find-x7-ultra-vs-honor-magic8-pro-ef29b15cd326.html
 p_1787680633621_83|z13	oppo-find-x7-ultra-vs-nubia-z80-ultra-293bc563fc55.html

@@ -1,0 +1,145 @@
+{
+ "slug": "distributor-garantisi-ithalatci-garantisi-farki",
+ "title": "Distribütör Garantisi mi İthalatçı Garantisi mi? Farkı Nedir, Hangisi Alınmalı?",
+ "description": "Telefon, laptop ve TV alırken gördüğünüz 'resmî distribütör garantili' ve 'ithalatçı garantili' ifadeleri ne anlama geliyor? Servis, değişim ve yasal haklarınız açısından farklar.",
+ "tldr": "Distribütör garantili ürün, markanın Türkiye'deki resmî kanalıyla ithal edilir ve markanın yetkili servis ağında tamir edilir. İthalatçı garantili ürün ise markadan bağımsız bir firma tarafından ithal edilir; garantiyi o firma verir ve tamir genellikle onun anlaşmalı servisinde yapılır. Yasal haklarınız ikisinde de aynı, ama servis kolaylığı ve yazılım desteği distribütör garantisinde daha güvenilir.",
+ "intro": [
+  "Online mağazalarda aynı telefonun iki farklı fiyatla satıldığını görmüşsünüzdür: biri 'Apple Türkiye garantili' ya da 'resmî distribütör garantili', diğeri birkaç bin lira daha ucuz ve 'ithalatçı garantili'. Aradaki fark yalnızca kutudaki bir kâğıt değil; telefon bozulduğunda nereye gideceğinizi ve ne kadar bekleyeceğinizi belirliyor.",
+  "Bu rehberde iki garanti türünü sade bir dille anlattık. Hukuki bir danışmanlık değil, satın alma kararına yardımcı olacak pratik bir özet."
+ ],
+ "sections": [
+  {
+   "h": "Distribütör garantisi nedir?",
+   "p": [
+    "Bir marka Türkiye'de ürünlerini genellikle resmî distribütörler aracılığıyla satar. Bu kanaldan gelen ürünler markanın Türkiye organizasyonunun bilgisi dahilindedir. Garanti, markanın yetkili servis ağında geçerlidir; yedek parça doğrudan marka kanalından gelir.",
+    "Pratikte bunun anlamı şu: Ürün bozulduğunda markanın yetkili servisine ya da mağazasına götürürsünüz, kayıt sistemde görünür, işlem standart süreçle ilerler."
+   ]
+  },
+  {
+   "h": "İthalatçı garantisi nedir?",
+   "p": [
+    "İthalatçı garantili ürünler, markanın resmî kanalı dışında, farklı bir firma tarafından yurt dışından yasal yollarla ithal edilir. Bu ürünler gümrükten geçer ve IMEI kaydı da yapılmıştır; yani kaçak değildir ve telefon olarak sorunsuz çalışır.",
+    "Farkı garanti tarafında ortaya çıkar. Garantiyi ithalatçı firma verir ve tamir genellikle o firmanın kendi servisinde ya da anlaşmalı servisinde yapılır. Markanın yetkili servisleri bu ürünleri garanti kapsamında kabul etmeyebilir."
+   ]
+  },
+  {
+   "h": "Yan yana karşılaştırma",
+   "table": {
+    "head": [
+     "",
+     "Distribütör garantisi",
+     "İthalatçı garantisi"
+    ],
+    "rows": [
+     [
+      "Garantiyi veren",
+      "Markanın Türkiye'deki resmî kanalı",
+      "Ürünü ithal eden firma"
+     ],
+     [
+      "Servis",
+      "Markanın yetkili servis ağı",
+      "İthalatçının kendi ya da anlaşmalı servisi"
+     ],
+     [
+      "Fiyat",
+      "Genellikle daha yüksek",
+      "Genellikle daha düşük"
+     ],
+     [
+      "Yedek parça",
+      "Marka kanalından",
+      "İthalatçının tedarikine bağlı"
+     ],
+     [
+      "Yasal haklar",
+      "Aynı",
+      "Aynı"
+     ],
+     [
+      "İkinci el değeri",
+      "Daha yüksek",
+      "Daha düşük olabilir"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Yasal haklarınız değişiyor mu?",
+   "p": [
+    "Hayır. Türkiye'de garanti belgesi zorunlu olan ürünlerde garanti süresi en az iki yıldır ve bu süre içinde tüketicinin hakları kimin ithal ettiğine göre değişmez. Ürün arızalandığında ücretsiz onarım, onarım uzun sürerse veya tekrar eden arızalarda değişim hakkınız iki garanti türünde de geçerlidir.",
+    "Sorun genellikle hakta değil, uygulamada çıkar. İthalatçı firma küçükse servis süreci uzayabilir, yedek parça bulmak zaman alabilir. Firma faaliyetini durdurursa garantinin muhatabını bulmak zorlaşabilir."
+   ]
+  },
+  {
+   "h": "Hangisini almalısınız?",
+   "list": [
+    "Telefonu uzun yıllar kullanacaksanız ve sorunsuz servis istiyorsanız: distribütör garantisi.",
+    "Fiyat farkı büyükse ve ithalatçı tanınmış, servis ağı belli bir firmaysa: ithalatçı garantisi mantıklı olabilir.",
+    "Satıcının sayfasında garanti türü açıkça yazmıyorsa: sorun, yazılı cevap alın.",
+    "İkinci el satmayı planlıyorsanız: distribütör garantili ürün daha kolay ve daha iyi fiyata satılır."
+   ],
+   "note": "Satın almadan önce ürün sayfasındaki 'Garanti Tipi' satırına ve satıcı bilgisine bakın. Hepsiburada, Trendyol gibi pazar yerlerinde bu bilgi genellikle ürün özelliklerinde yazar."
+  },
+  {
+   "h": "Garanti belgesinde nelere bakmalı?",
+   "list": [
+    "Garantiyi veren firmanın unvanı ve adresi: Markanın Türkiye kanalı mı, yoksa başka bir ithalatçı mı?",
+    "Servis istasyonları listesi: Şehrinizde servis noktası var mı?",
+    "Garanti süresi ve başlangıç tarihi: Fatura tarihinden itibaren başlar.",
+    "Ürünün seri numarası ve IMEI'si: Belgede yazanla cihazdakinin aynı olduğunu kontrol edin."
+   ]
+  },
+  {
+   "h": "Arıza durumunda süreç nasıl işler?",
+   "p": [
+    "Garanti süresi içinde arızalanan ürün yetkili servise götürülür ve onarım ücretsiz yapılır. Onarım süresi yasal olarak sınırlıdır; bu süre aşılırsa ya da ürün kısa sürede tekrar tekrar arızalanırsa değişim veya iade talep edebilirsiniz.",
+    "Distribütör garantili üründe bu süreç markanın yaygın servis ağı üzerinden yürür. İthalatçı garantili üründe ise süreç ithalatçının servis kapasitesine bağlıdır. Servis noktası şehrinizde yoksa ürünü kargoyla göndermeniz gerekebilir; bu da süreci uzatır.",
+    "Sorun yaşarsanız tüketici hakem heyetine başvurabilirsiniz. Başvuru e-Devlet üzerinden de yapılabiliyor."
+   ]
+  },
+  {
+   "h": "Pazar yerlerinde dikkat",
+   "p": [
+    "Hepsiburada, Trendyol, Amazon gibi pazar yerlerinde aynı ürünü onlarca farklı satıcı satıyor. Bazı satıcılar distribütör garantili, bazıları ithalatçı garantili ürün sunuyor ve fiyat farkı buradan doğuyor. Ürün sayfasındaki 'Garanti Tipi' alanına, satıcının adına ve puanına bakın. 'Resmi Distribütör Garantili' yazan ürünlerde bile şüpheniz varsa satıcıya garanti belgesinin hangi firma adına düzenlendiğini sorun."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "İthalatçı garantili telefon kaçak mıdır?",
+   "a": "Hayır. İthalatçı garantili ürünler yasal yollarla ithal edilir ve IMEI kayıtları yapılmıştır. Kaçak ya da kayıtsız cihazlardan farklıdır."
+  },
+  {
+   "q": "İthalatçı garantili telefonu markanın servisine götürebilir miyim?",
+   "a": "Götürebilirsiniz ama markanın yetkili servisi garanti kapsamında işlem yapmayabilir. Ücretli onarım teklif edilebilir. Garanti için ithalatçının servisine başvurmanız gerekir."
+  },
+  {
+   "q": "Garanti süresi ne kadar?",
+   "a": "Türkiye'de garanti belgesi zorunlu ürünlerde garanti süresi en az iki yıldır. Bu süre iki garanti türü için de aynıdır."
+  },
+  {
+   "q": "Fark birkaç bin lira ise hangisini almalı?",
+   "a": "Fark küçükse distribütör garantili ürünü öneriyoruz. Servis kolaylığı ve ikinci el değeri aradaki farkı çoğu zaman karşılar."
+  },
+  {
+   "q": "Garanti belgesi kaybolursa ne olur?",
+   "a": "Satıcıdan veya garantiyi veren firmadan yeni bir garanti belgesi isteyebilirsiniz. Faturanızı saklamak, satış tarihini kanıtlamanızı ve süreci hızlandırmanızı kolaylaştırır."
+  },
+  {
+   "q": "İthalatçı firma kapanırsa garanti ne olur?",
+   "a": "Bu durumda süreç zorlaşabilir. Satıcıya ve gerekirse tüketici hakem heyetine başvurmanız gerekebilir. Tanınmış ve uzun süredir faaliyette olan ithalatçıları tercih etmek bu riski azaltır."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Resmî Gazete: Garanti Belgesi Yönetmeliği (13 Haziran 2014)",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2014/06/20140613-2.htm"
+  },
+  {
+   "t": "T.C. Ticaret Bakanlığı",
+   "u": "https://ticaret.gov.tr/"
+  }
+ ],
+ "updated": "2026-12-08"
+}

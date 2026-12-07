@@ -1,0 +1,154 @@
+{
+ "slug": "enc-anc-farki-kulaklik",
+ "title": "Kulaklıkta ENC ile ANC Farkı: Hangisi Gürültüyü Gerçekten Engeller?",
+ "description": "Kulaklık kutularındaki ENC ve ANC aynı şey mi? ANC sizin duyduğunuz gürültüyü, ENC karşı tarafın duyduğu gürültüyü azaltır. Farkları, kimin hangisine ihtiyacı olduğu ve satın alırken dikkat edilecekler.",
+ "tldr": "ANC (aktif gürültü engelleme) sizin duyduğunuz dış gürültüyü azaltır; otobüste, uçakta, ofiste müziği daha kısık sesle dinlemenizi sağlar. ENC (çevresel gürültü engelleme) ise yalnızca görüşmelerde karşı tarafın duyduğu arka plan gürültüsünü azaltır; sizin duyduğunuz gürültüye etkisi yoktur. Ucuz kulaklıklarda 'ENC' yazısı sık görülür; gürültüden kaçmak istiyorsanız 'ANC' arayın.",
+ "intro": [
+  "Uygun fiyatlı kulaklıkların kutusunda büyük harflerle 'ENC gürültü engelleme' yazdığını görünce birçok kişi aradığını bulduğunu düşünüyor. Sonra metroda müziğin hâlâ gürültüyle yarıştığını fark ediyor.",
+  "Bu rehberde iki teknolojinin ne yaptığını ve hangisine ihtiyacınız olduğunu anlattık."
+ ],
+ "sections": [
+  {
+   "h": "ANC: Sizin duyduğunuz gürültü",
+   "p": [
+    "ANC, kulaklığın dışındaki mikrofonlarla ortam gürültüsünü dinler ve bu gürültünün ters fazdaki dalgasını hoparlörden vererek onu sönümlemeye çalışır. Özellikle motor, uçak ve klima uğultusu gibi sabit, düşük frekanslı seslerde çok etkilidir. İnsan sesi gibi değişken ve yüksek frekanslı seslerde etkisi daha sınırlıdır.",
+    "ANC'nin dolaylı bir faydası da var: Gürültü azaldığı için müziği daha kısık sesle dinlersiniz, bu da uzun vadede kulak sağlığınız için iyidir."
+   ]
+  },
+  {
+   "h": "ENC: Karşı tarafın duyduğu gürültü",
+   "p": [
+    "ENC, görüşme sırasında mikrofonun topladığı sesi işler ve sizin sesinizi arka plandaki trafik, rüzgâr ya da kalabalık sesinden ayırmaya çalışır. Yani karşı taraf sizi daha net duyar. Sizin kulağınıza gelen dış gürültüyü ise hiç azaltmaz.",
+    "ENC tek başına kötü bir özellik değil; çok telefonla konuşanlar için faydalı. Sorun, bazı ürünlerin bunu 'gürültü engelleme' diye öne çıkarması."
+   ]
+  },
+  {
+   "h": "Karşılaştırma",
+   "table": {
+    "head": [
+     "",
+     "ANC",
+     "ENC"
+    ],
+    "rows": [
+     [
+      "Neyi azaltır?",
+      "Sizin duyduğunuz dış gürültüyü",
+      "Görüşmede karşı tarafın duyduğu gürültüyü"
+     ],
+     [
+      "Müzik dinlerken etkisi",
+      "Var",
+      "Yok"
+     ],
+     [
+      "Görüşmede etkisi",
+      "Dolaylı",
+      "Doğrudan"
+     ],
+     [
+      "Fiyat",
+      "Genellikle daha yüksek",
+      "Ucuz modellerde bile var"
+     ],
+     [
+      "Pil tüketimi",
+      "Açıkken artırır",
+      "Yalnızca görüşmede çalışır"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Pasif yalıtım da önemli",
+   "p": [
+    "Elektronik engellemenin yanında kulaklığın fiziksel yalıtımı da çok önemli. Kulak içi kulaklıkta doğru boyuttaki silikon uç, kulak çevresi kulaklıkta yastıkların kulağı tam sarması dış sesi önemli ölçüde keser. Yanlış boyutta uç kullanıldığında en iyi ANC bile beklenen etkiyi göstermez. Kutudan çıkan farklı boyutlardaki uçları mutlaka deneyin."
+   ]
+  },
+  {
+   "h": "Hangisine ihtiyacınız var?",
+   "list": [
+    "Toplu taşıma, uçak, açık ofis: ANC.",
+    "Çok telefonla konuşan, kalabalıkta görüşme yapan: İyi mikrofonlu ve ENC'li model; ikisini birden isteyenler için ANC'li modellerin çoğu zaten gelişmiş görüşme mikrofonuna sahip.",
+    "Evde, sessiz ortamda müzik dinleyen: İkisine de ihtiyacınız olmayabilir; ses kalitesine odaklanın.",
+    "Sokakta yürürken veya bisiklette: ANC'yi kapatın ya da 'şeffaf mod' kullanın; çevrenizi duymanız güvenliğiniz için önemli."
+   ]
+  },
+  {
+   "h": "Katalogdan örnekler",
+   "urunler": {
+    "head": [
+     "Model",
+     "Gürültü engelleme"
+    ],
+    "rows": [
+     {
+      "id": "s5",
+      "cells": [
+       "ANC"
+      ]
+     },
+     {
+      "id": "p01",
+      "cells": [
+       "ANC"
+      ]
+     },
+     {
+      "id": "n73",
+      "cells": [
+       "ANC (uygun fiyatlı)"
+      ]
+     },
+     {
+      "id": "n71",
+      "cells": [
+       "ANC yok"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": "Şeffaf mod nedir?",
+   "p": [
+    "ANC'li kulaklıkların çoğunda şeffaf mod (ortam sesi modu) da bulunur. Bu modda kulaklık dışarıdaki sesi mikrofonlarla alıp size iletir; kulaklığı çıkarmadan anons dinleyebilir, kasada konuşabilir ya da trafiği duyabilirsiniz. Şeffaf modun kalitesi modelden modele çok değişir; bazı modellerde ses doğal gelirken bazılarında yapay ve hışırtılı olabilir."
+   ]
+  },
+  {
+   "h": "ANC'yi test etmenin kolay yolu",
+   "p": [
+    "Mağazada ya da evde kulaklığı takıp müzik çalmadan ANC'yi açıp kapatın. Klima, buzdolabı ya da trafik uğultusunun belirgin şekilde azalması gerekir. Farkı ancak zorlukla duyuyorsanız ya uç boyutu yanlıştır ya da kulaklığın ANC'si zayıftır. Kulak içi kulaklıkta önce farklı boyuttaki uçları deneyin."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "ENC yazan kulaklık gürültüyü engeller mi?",
+   "a": "Sizin duyduğunuz gürültüyü engellemez. ENC yalnızca görüşmede karşı tarafın duyduğu arka plan sesini azaltır."
+  },
+  {
+   "q": "Ucuz ANC kulaklık işe yarar mı?",
+   "a": "Uygun fiyatlı ANC'li kulaklıklar uğultu gibi sabit sesleri azaltabilir, ama pahalı modellerin başarısına ulaşmaz. Yine de toplu taşımada fark hissedilir."
+  },
+  {
+   "q": "ANC kulağa zarar verir mi?",
+   "a": "Hayır. Bazı kişiler ilk kullanımlarda kulakta hafif bir basınç hissi tarif ediyor; bu zararlı değildir ve çoğu kişide zamanla geçer."
+  },
+  {
+   "q": "Hibrit ANC ne demek?",
+   "a": "Hem kulaklığın dışındaki hem içindeki mikrofonları kullanan ANC sistemidir. Genellikle tek tip mikrofonlu sistemlerden daha etkilidir."
+  },
+  {
+   "q": "ANC açıkken pil ne kadar kısalır?",
+   "a": "Modele göre değişir; çoğu kulaklıkta ANC açıkken pil süresi belirgin şekilde kısalır. Üreticiler genellikle ANC açık ve kapalı pil sürelerini ayrı ayrı verir."
+  }
+ ],
+ "sources": [
+  {
+   "t": "TeknoVersus: ANC nedir rehberi",
+   "u": "https://teknoversus.com.tr/rehber/anc-nedir.html"
+  }
+ ],
+ "updated": "2026-12-08"
+}

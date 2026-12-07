@@ -1,0 +1,116 @@
+{
+ "slug": "hizli-sarj-pili-bozar-mi-kac-w-adaptor",
+ "title": "Hızlı Şarj Pili Bozar mı? Kaç W Adaptör Almalı, GaN ve PD Nedir?",
+ "description": "Hızlı şarj telefon pilini bozar mı? Telefonunuz için kaç watt adaptör gerekir, USB Power Delivery (PD) ve PPS ne demek, GaN şarj aleti neden küçük? Pratik öneriler.",
+ "tldr": "Hızlı şarj tek başına pili bozmaz; telefonlar şarj hızını pil doluluğuna ve sıcaklığa göre otomatik ayarlar. Pili asıl yoran ısı ve pilin uzun süre yüzde 100'de ya da sıfıra yakın kalmasıdır. Adaptör seçerken telefonunuzun desteklediği standarda (USB PD, PPS ya da markanın kendi protokolü) bakın; telefonun desteklediğinden daha yüksek watt'lı adaptör zarar vermez ama daha hızlı da şarj etmez.",
+ "intro": [
+  "Kutudan şarj aleti çıkmayan telefonlar yaygınlaşınca 'Kaç W adaptör almalıyım?' sorusu herkesin gündemine girdi. Bir yanda 120 W şarj vaat eden telefonlar, diğer yanda 'hızlı şarj pili bitirir' uyarıları var.",
+  "Bu rehberde hızlı şarjın pile etkisini, adaptör seçerken nelere bakmanız gerektiğini ve kutularda gördüğünüz PD, PPS, GaN gibi kısaltmaların anlamını anlattık."
+ ],
+ "sections": [
+  {
+   "h": "Hızlı şarj pile zarar verir mi?",
+   "p": [
+    "Lityum-iyon piller zamanla kapasite kaybeder; bu kaçınılmaz. Bu kaybı hızlandıran en önemli üç etken yüksek sıcaklık, pilin uzun süre yüzde 100'de beklemesi ve sık sık tamamen boşalmasıdır.",
+    "Hızlı şarj, pili en çok boşken hızlı doldurur, yüzde 70–80'den sonra hızı belirgin şekilde düşürür. Telefonlar ısınma algıladığında da şarj hızını kısar. Yani 'hızlı şarj' yarım saatlik bir patlama değil, pilin durumuna göre sürekli ayarlanan bir süreçtir. Doğru tasarlanmış bir telefonda hızlı şarj, pili normal şarja göre anlamlı ölçüde daha fazla yıpratmaz.",
+    "Asıl dikkat edilmesi gereken ısı. Telefonu şarjdayken oyun oynamak, kalın kılıfla yastık altında şarj etmek ya da güneşte bırakmak pili hızlı şarjdan çok daha fazla yorar."
+   ]
+  },
+  {
+   "h": "Kutulardaki kısaltmalar ne demek?",
+   "list": [
+    "USB PD (Power Delivery): USB-C üzerinden şarj için evrensel standart. iPhone, iPad, MacBook, Samsung ve çoğu laptop bu standartla şarj olur. PD 3.1 ile USB-C üzerinden 240 W'a kadar güç tanımlandı.",
+    "PPS (Programmable Power Supply): PD'nin bir parçası; voltajı küçük adımlarla ayarlayarak daha verimli ve daha serin şarj sağlar. Samsung'un 'Süper Hızlı Şarj'ı PPS ister.",
+    "Markaya özel protokoller: Xiaomi HyperCharge, OPPO SUPERVOOC gibi çok yüksek watt'lı sistemler genellikle yalnızca markanın kendi adaptörü ve kablosuyla tam hızda çalışır.",
+    "GaN (Galyum Nitrür): Adaptörün içindeki yarı iletken malzeme. Aynı gücü daha küçük ve daha serin bir gövdeyle verir; performans farkı değil, boyut ve verim farkı yaratır."
+   ]
+  },
+  {
+   "h": "Telefonunuz için kaç W adaptör?",
+   "table": {
+    "head": [
+     "Cihaz",
+     "Pratik öneri"
+    ],
+    "rows": [
+     [
+      "iPhone",
+      "20 W ve üzeri USB-C PD adaptör"
+     ],
+     [
+      "Samsung Galaxy (orta-üst)",
+      "25 W veya 45 W, PPS destekli USB-C PD adaptör"
+     ],
+     [
+      "Xiaomi, OPPO, POCO (hızlı şarjlı)",
+      "Tam hız için markanın kendi adaptörü; yoksa en az 30 W PD"
+     ],
+     [
+      "Tablet",
+      "30 W ve üzeri PD"
+     ],
+     [
+      "Telefon + laptop tek adaptör",
+      "65 W veya üzeri, çok portlu GaN PD adaptör"
+     ]
+    ]
+   },
+   "note": "Telefonun desteklediğinden daha yüksek watt'lı bir PD adaptör kullanmak güvenlidir; telefon ihtiyacı kadar gücü çeker. Daha düşük watt'lı adaptör de zarar vermez, yalnızca şarj süresi uzar."
+  },
+  {
+   "h": "Pil ömrünü uzatan alışkanlıklar",
+   "list": [
+    "Telefonunuzda 'Optimize şarj' ya da '%80'de durdur' gibi bir seçenek varsa açın.",
+    "Şarjdayken ağır oyun oynamayın, kalın kılıf ısınıyorsa çıkarın.",
+    "Pili düzenli olarak sıfıra kadar boşaltmayın; yüzde 20–80 aralığı pil için en rahat bölge.",
+    "Uzun süre kullanmayacağınız telefonu yaklaşık yüzde 50 dolulukta saklayın.",
+    "Ucuz, sertifikasız adaptör ve kablolardan kaçının; korumaları yetersiz olabilir."
+   ]
+  },
+  {
+   "h": "Kablosuz şarj daha mı zararlı?",
+   "p": [
+    "Kablosuz şarj, kablolu şarja göre daha fazla ısı üretir; enerjinin bir kısmı ısı olarak kaybolur. Bu yüzden pil açısından dikkat gerektirir. Kaliteli bir şarj pedi, telefonun pede doğru oturması ve kalın kılıfın çıkarılması ısınmayı azaltır. Telefonu gece kablosuz şarj ediyorsanız optimize şarj seçeneğini açmak iyi bir alışkanlık."
+   ]
+  },
+  {
+   "h": "Pil sağlığını nasıl kontrol edersiniz?",
+   "p": [
+    "iPhone'da Ayarlar > Pil > Pil Sağlığı menüsünden maksimum kapasiteyi görebilirsiniz. Birçok Android telefonda da Ayarlar > Pil veya Cihaz bakımı altında pil durumu bilgisi bulunur; bazı markalar ayrıntılı bilgiyi destek uygulamasında gösterir. Kapasite yaklaşık yüzde 80'in altına düştüğünde pil değişimi düşünülebilir."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Hızlı şarj telefonu ısıtır mı?",
+   "a": "Şarjın ilk dakikalarında hafif ısınma normaldir. Telefon aşırı ısınırsa şarj hızını kendisi düşürür. Rahatsız edici bir sıcaklık varsa kılıfı çıkarın ve telefonu kullanmayı bırakın."
+  },
+  {
+   "q": "Laptop adaptörüyle telefon şarj edilir mi?",
+   "a": "USB-C PD destekli bir laptop adaptörüyle evet. Telefon yalnızca ihtiyacı kadar gücü çeker."
+  },
+  {
+   "q": "Kablo da önemli mi?",
+   "a": "Evet. 60 W üzerindeki şarj için kablonun da bu gücü desteklemesi gerekir. Markaya özel hızlı şarj sistemleri genellikle kendi kablolarını ister."
+  },
+  {
+   "q": "Gece boyu şarjda kalmak pile zarar verir mi?",
+   "a": "Telefonlar dolunca şarjı keser, ama pilin saatlerce yüzde 100'de beklemesi uzun vadede yıpranmayı artırır. Optimize şarj özelliği bunu azaltır."
+  },
+  {
+   "q": "Powerbank hızlı şarj destekler mi?",
+   "a": "USB-C PD destekli powerbank'ler telefonları hızlı şarj edebilir. Telefonunuzun desteklediği standart ile powerbank'in desteklediği standardın uyuşması gerekir."
+  }
+ ],
+ "sources": [
+  {
+   "t": "USB-IF: USB Charger (USB Power Delivery)",
+   "u": "https://www.usb.org/usb-charger-pd"
+  },
+  {
+   "t": "USB-IF: USB PD 3.1 duyurusu (240 W)",
+   "u": "https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf"
+  }
+ ],
+ "updated": "2026-12-08"
+}

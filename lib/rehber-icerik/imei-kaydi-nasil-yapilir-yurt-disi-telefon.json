@@ -1,0 +1,132 @@
+{
+ "slug": "imei-kaydi-nasil-yapilir-yurt-disi-telefon",
+ "title": "Yurt Dışından Alınan Telefonun IMEI Kaydı Nasıl Yapılır? 2026 Harç Ücreti ve Adımlar",
+ "description": "Yurt dışından getirdiğiniz telefonun IMEI kaydı nasıl yapılır, 2026 harç ücreti ne kadar, kayıt yapılmazsa ne olur? Adım adım anlatım ve sık sorulan sorular.",
+ "tldr": "Yurt dışından getirilen bir telefon Türkiye'de belirli bir süre kayıtsız çalışır, sonra hatlara kapanır. Kapanmaması için kayıt harcını ödeyip cihazı pasaportunuzla kaydettirmeniz gerekir. 2026 yılı için harç 54.257 TL olarak uygulanıyor. Ödemeyi vergi dairesine, anlaşmalı bankalara veya Gelir İdaresi'nin internet vergi dairesine yapıp ardından operatöre ya da e-Devlet'e başvurursunuz.",
+ "intro": [
+  "Yurt dışında daha uygun fiyata telefon görmek cazip, ama Türkiye'ye döndüğünüzde işin bir de kayıt tarafı var. Türkiye'de kullanılan her cep telefonu IMEI numarasıyla Bilgi Teknolojileri ve İletişim Kurumu'nun (BTK) kayıt sistemine işlenmiş olmak zorunda. Resmî yollarla ithal edilip satılan telefonlar bu sisteme zaten kayıtlıdır; yurt dışından getirdiğiniz cihazın kaydını ise sizin yaptırmanız gerekir.",
+  "Bu rehberde kaydın nasıl yapıldığını, ne kadar tuttuğunu ve en sık yapılan hataları anlattık. Harç tutarı her yıl yeniden değerleme oranıyla güncellendiği için 2027'de değişecek; başvurmadan önce güncel tutarı resmî kaynaklardan kontrol etmenizi öneririz."
+ ],
+ "sections": [
+  {
+   "h": "IMEI kaydı neden gerekiyor?",
+   "p": [
+    "IMEI, her telefona özel 15 haneli kimlik numarasıdır. Telefonunuzda *#06# tuşlayarak görebilirsiniz. Türkiye'de kayıt dışı ve çalıntı cihazların kullanımını önlemek için tüm cihazlar bu numarayla kayıt altında tutuluyor.",
+    "Yurt dışından getirdiğiniz telefona Türk hattı taktığınızda cihaz bir süre çalışır. Bu süre dolduğunda kayıt yaptırılmamışsa telefon Türk operatörlerinin şebekesine kapanır. Wi-Fi ile kullanmaya devam edebilirsiniz ama arama yapamaz, mobil veri kullanamazsınız."
+   ]
+  },
+  {
+   "h": "2026 harç ücreti ne kadar?",
+   "p": [
+    "Harç, Harçlar Kanunu kapsamında her yıl yeniden değerleme oranıyla güncelleniyor. 2026 tutarı, 2025 tutarının yeniden değerleme oranı kadar artırılmasıyla belirlendi. Önemli olan ödemeyi yaptığınız tarihtir: yıl değişmeden ödediyseniz eski tutar geçerlidir.",
+    "Bu tutar, telefonun fiyatından bağımsızdır. Yani yurt dışında 20 bin TL'ye aldığınız bir telefon için de aynı harcı ödersiniz. Bu yüzden orta segment bir telefonu yurt dışından getirmek çoğu zaman mantıklı değil; hesap ancak çok pahalı amiral gemilerinde, o da her zaman değil, tutabilir."
+   ],
+   "table": {
+    "head": [
+     "Dönem",
+     "Kayıt harcı"
+    ],
+    "rows": [
+     [
+      "2025",
+      "45.614 TL"
+     ],
+     [
+      "2026 (1 Ocak'tan itibaren)",
+      "54.257 TL"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Adım adım IMEI kaydı",
+   "ol": [
+    "Telefonun IMEI numarasını öğrenin (*#06#). Çift SIM'li telefonlarda iki IMEI görünür; ikisi de kayıt için gereklidir.",
+    "Harcı ödeyin. Ödeme vergi dairesine, anlaşmalı bankalara veya Gelir İdaresi Başkanlığı'nın internet vergi dairesine yapılabiliyor. Ödeme sırasında pasaport bilgileriniz ve IMEI numarası istenir.",
+    "Harç makbuzunu, pasaportunuzu ve telefonu alarak operatörünüzün mağazasına gidin ya da e-Devlet'teki ilgili hizmetten başvurun.",
+    "Kayıt onaylandıktan sonra telefonunuzu herhangi bir operatörle süresiz kullanabilirsiniz."
+   ]
+  },
+  {
+   "h": "Bilmeniz gereken kurallar",
+   "list": [
+    "Kayıt, pasaportunuza işlenmiş yurt dışı giriş kaydına bağlıdır; yurt dışına çıkmadan kargoyla getirtilen cihazlar bu kapsamda kayıt ettirilemez.",
+    "Pasaport başına kayıt hakkı sınırlıdır ve belirli bir süre içinde yalnızca bir cihaz kaydedilebilir. Başvurudan önce güncel kuralı operatörünüze veya e-Devlet'e sorun.",
+    "Yurt dışında yaşayan vatandaşlar, kayıt yaptırmadan kullanma süresini e-Devlet üzerinden uzatabilir. Bu düzenleme Türkiye'ye geçici olarak gelenler içindir.",
+    "Kayıt harcı iade edilmez. Telefonu kaydettirdikten sonra satsanız bile kayıt cihazla birlikte kalır."
+   ]
+  },
+  {
+   "h": "Yurt dışından telefon almaya değer mi?",
+   "p": [
+    "Harçla birlikte toplam maliyeti hesaplamadan karar vermeyin. Yurt dışındaki fiyatı, varsa o ülkedeki satış vergisini, harcı ve Türkiye'deki garanti durumunu topladığınızda fark çoğu zaman ortadan kalkıyor. Ayrıca yurt dışından alınan cihazın garantisi genellikle Türkiye'de geçerli olmuyor ya da sınırlı kalıyor.",
+    "Bizim önerimiz: Önce sitemizde aynı modelin Türkiye fiyatına bakın, sonra hesabı yapın. Aradaki fark harçtan ve garanti riskinden büyük değilse Türkiye'den resmî garantili almak hem daha kolay hem daha güvenli."
+   ],
+   "note": "Harç tutarı ve kayıt kuralları değişebilir. Ödeme yapmadan önce Gelir İdaresi Başkanlığı ve e-Devlet üzerindeki güncel bilgileri kontrol edin."
+  },
+  {
+   "h": "IMEI kaydını kontrol etmek",
+   "p": [
+    "Bir telefonun kayıtlı olup olmadığını e-Devlet'teki IMEI sorgulama hizmetinden öğrenebilirsiniz. IMEI numarasını girdiğinizde cihazın kayıt durumu görünür. İkinci el telefon alırken bu kontrolü mutlaka yapın: Kayıtsız ya da çalıntı bildirimli bir cihaz, satın aldıktan sonra şebekeye kapanabilir.",
+    "Telefonun kutusundaki, ayarlar menüsündeki ve *#06# ile görünen IMEI numaralarının aynı olduğundan da emin olun. Uyuşmazlık, cihazın parçalarının değiştirildiğine ya da kutunun başka bir cihaza ait olduğuna işaret edebilir."
+   ]
+  },
+  {
+   "h": "En sık yapılan hatalar",
+   "list": [
+    "Harcı ödeyip operatöre başvurmayı unutmak: Ödeme tek başına kayıt değildir, başvuruyu da tamamlamanız gerekir.",
+    "Çift SIM'li telefonda yalnızca bir IMEI bildirmek: İkinci SIM yuvası kayıt dışı kalabilir.",
+    "Başkasının pasaportuyla kayıt yaptırmak için telefonu 'emanet' getirtmek: Kayıt, cihazı getiren kişinin pasaportuna yapılır ve bu kişinin kayıt hakkını kullanır.",
+    "Yıl değişimine yakın ödemeyi ertelemek: Ocak ayında harç tutarı yeniden değerleme oranıyla artar."
+   ]
+  },
+  {
+   "h": "Toplam maliyeti hesaplamak için basit formül",
+   "p": [
+    "Yurt dışından telefon almanın mantıklı olup olmadığını anlamak için şu toplamı yapın: yurt dışındaki satış fiyatı (o ülkenin satış vergisi dahil) + kayıt harcı + Türkiye'de garanti olmamasının riski. Bu toplamı aynı modelin Türkiye'deki resmî garantili fiyatıyla karşılaştırın.",
+    "Örneğin harç 54 bin TL'nin üzerindeyken, Türkiye fiyatıyla yurt dışı fiyatı arasındaki farkın bunu karşılaması gerekir. Bu fark yalnızca çok pahalı, üst depolama seçenekli amiral gemilerinde ortaya çıkabiliyor. Orta segmentte neredeyse hiçbir zaman ortaya çıkmıyor."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "IMEI kaydı yapılmazsa ne olur?",
+   "a": "Telefon belirli bir süre sonra Türk operatörlerinin şebekesine kapanır. Wi-Fi ile kullanılabilir ama arama ve mobil veri çalışmaz."
+  },
+  {
+   "q": "2026'da IMEI kayıt ücreti ne kadar?",
+   "a": "1 Ocak 2026'dan itibaren uygulanan harç 54.257 TL. Tutar her yıl başında yeniden değerleme oranıyla güncelleniyor."
+  },
+  {
+   "q": "IMEI kaydı nereden yapılır?",
+   "a": "Harcı ödedikten sonra makbuz, pasaport ve telefonla operatör mağazasına gidebilir ya da e-Devlet üzerinden başvurabilirsiniz."
+  },
+  {
+   "q": "Çift SIM'li telefonda iki kez harç mı ödenir?",
+   "a": "Hayır, bir cihaz için tek harç ödenir. Ancak başvuruda iki IMEI numarasının da bildirilmesi gerekir."
+  },
+  {
+   "q": "Yurt dışından getirdiğim telefonun garantisi Türkiye'de geçerli mi?",
+   "a": "Çoğu zaman hayır. Bazı markalar uluslararası garanti verse de kapsamı sınırlıdır. Satın almadan önce markanın Türkiye garanti koşullarını kontrol edin."
+  },
+  {
+   "q": "İkinci el telefonun IMEI kaydı nasıl sorgulanır?",
+   "a": "e-Devlet'teki IMEI sorgulama hizmetine telefonun IMEI numarasını girerek kayıt durumunu görebilirsiniz."
+  },
+  {
+   "q": "Hediye olarak gelen telefon kaydettirilebilir mi?",
+   "a": "Kayıt, cihazı yurt dışından getiren kişinin pasaportuna yapılır. Kargoyla gönderilen cihazlarda farklı kurallar uygulanır; başvurmadan önce resmî kanallardan bilgi alın."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Webrazzi: 2026 yılı IMEI kayıt ücreti",
+   "u": "https://webrazzi.com/2025/12/31/imei-kayit-ucreti-2026-yili-icin-54-bin-257-tl-oldu/"
+  },
+  {
+   "t": "NTV: Yurt dışından getirilen telefonlarda kullanım süresi düzenlemesi",
+   "u": "https://www.ntv.com.tr/ntvpara/yurt-disindan-getirilen-cep-telefonlari-icin-yeni-duzenleme-sure-degisti,hsdTFXotd021GXdLr2XdkA"
+  }
+ ],
+ "updated": "2026-12-08"
+}

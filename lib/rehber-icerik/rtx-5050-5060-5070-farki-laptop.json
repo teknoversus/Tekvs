@@ -1,0 +1,179 @@
+{
+ "slug": "rtx-5050-5060-5070-farki-laptop",
+ "title": "RTX 5050, 5060 ve 5070 Farkı: Oyun Laptopu İçin Hangi Ekran Kartı Yeter?",
+ "description": "Laptop ekran kartlarında RTX 5050, 5060, 5070 ve 5070 Ti arasındaki farklar: CUDA çekirdeği, bellek, güç sınırı (TGP) ve hangi çözünürlükte hangi kart yeterli? NVIDIA verileriyle karşılaştırma.",
+ "tldr": "Full HD ekranda güncel oyunları oynamak için RTX 5060 çoğu kullanıcıya yeter; RTX 5050 daha düşük bütçe ve hafif oyunlar içindir. 2560x1600 gibi yüksek çözünürlüklü ekranlarda RTX 5070 ve özellikle 12 GB belleği olan RTX 5070 Ti daha rahat eder. Kart modeli kadar laptopun o karta verdiği güç sınırı da önemli: aynı kart düşük güçte belirgin şekilde daha yavaş çalışır.",
+ "intro": [
+  "Oyun laptopu ilanlarında en çok bakılan satır ekran kartı. RTX 5050, 5060 ve 5070 arasındaki fiyat farkı ise bazen on binlerce lirayı buluyor. Bu farkın gerçekten oyuna yansıyıp yansımadığını anlamak için kartların kâğıt üzerindeki değerlerine ve laptopun onları nasıl çalıştırdığına birlikte bakmak gerekiyor.",
+  "Aşağıdaki teknik değerler NVIDIA'nın laptop GPU karşılaştırma sayfasından alındı. Gerçek performans laptopun soğutmasına ve güç ayarına göre değişir."
+ ],
+ "sections": [
+  {
+   "h": "NVIDIA'nın verilerine göre karşılaştırma",
+   "p": [
+    "Tablodaki güç aralığı önemli bir ipucu veriyor: Aynı RTX 5060, bir laptopta 45 W'ta, diğerinde 100 W'ta çalışabilir. Düşük güçte çalışan bir 5060, yüksek güçte çalışan bir 5050'ye yakın performans gösterebilir. Bu yüzden ilanlarda 'TGP' ya da 'GPU gücü' değerini mutlaka arayın."
+   ],
+   "table": {
+    "head": [
+     "Kart (Laptop)",
+     "CUDA çekirdeği",
+     "Bellek",
+     "GPU güç aralığı"
+    ],
+    "rows": [
+     [
+      "RTX 5050",
+      "2.560",
+      "8 GB GDDR7",
+      "35–100 W"
+     ],
+     [
+      "RTX 5060",
+      "3.328",
+      "8 GB GDDR7",
+      "45–100 W"
+     ],
+     [
+      "RTX 5070",
+      "4.608",
+      "8 GB veya 12 GB GDDR7",
+      "50–100 W"
+     ],
+     [
+      "RTX 5070 Ti",
+      "5.888",
+      "12 GB GDDR7",
+      "60–115 W"
+     ],
+     [
+      "RTX 5080",
+      "7.680",
+      "16 GB GDDR7",
+      "80–150 W"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Hangi kart hangi kullanıcı için?",
+   "list": [
+    "RTX 5050: Bütçe oyun laptopları. Full HD'de e-spor oyunları (Valorant, CS2, LoL) çok rahat, ağır yeni oyunlarda ayarları orta seviyeye çekmek gerekebilir.",
+    "RTX 5060: Full HD için en dengeli seçim. Güncel oyunların çoğu yüksek ayarlarda oynanır; DLSS desteği kare sayısını belirgin şekilde artırır.",
+    "RTX 5070: 2560x1600 (QHD+) ekranlı laptoplar ve yüksek yenileme hızı isteyenler için. 12 GB bellekli sürümü yüksek çözünürlükte daha rahat eder.",
+    "RTX 5070 Ti ve üstü: Yüksek çözünürlükte en yüksek ayarlar, yayın yapma ve içerik üretimi için."
+   ]
+  },
+  {
+   "h": "8 GB bellek yeter mi?",
+   "p": [
+    "Full HD'de çoğu oyun için 8 GB görüntü belleği yeterli. Ama yeni nesil oyunlar yüksek doku ayarlarında 8 GB'ı zorlamaya başladı. Laptopu dört beş yıl kullanmayı ve yüksek çözünürlükte oynamayı planlıyorsanız 12 GB bellekli bir RTX 5070 ya da 5070 Ti daha uzun ömürlü olur."
+   ]
+  },
+  {
+   "h": "Ekran kartından başka nelere bakmalı?",
+   "list": [
+    "MUX anahtarı: Ekran kartının görüntüyü doğrudan ekrana göndermesini sağlar, oyunlarda kare sayısını artırır.",
+    "Ekran: 144 Hz ve üzeri yenileme hızı oyunda akıcılık sağlar. Kartın gücü yüksek çözünürlüğü taşıyamıyorsa yüksek çözünürlüklü ekran avantaj değil yük olur.",
+    "RAM: 16 GB alt sınır, 32 GB uzun vadede daha rahat.",
+    "Soğutma ve ağırlık: Yüksek güçlü kartlar daha kalın ve ağır gövde gerektirir."
+   ]
+  },
+  {
+   "h": "Katalogdan örnek modeller",
+   "p": [
+    "Aşağıdaki modeller farklı ekran kartı sınıflarından seçildi. Ürün sayfalarında GPU gücü, ekran ve güncel fiyat bilgisi var."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Ekran kartı"
+    ],
+    "rows": [
+     {
+      "id": "trend_2026090523",
+      "cells": [
+       "RTX 5050"
+      ]
+     },
+     {
+      "id": "amazon_20260924_002",
+      "cells": [
+       "RTX 5060"
+      ]
+     },
+     {
+      "id": "comp_20260924_01",
+      "cells": [
+       "RTX 5060"
+      ]
+     },
+     {
+      "id": "x17",
+      "cells": [
+       "RTX 5070"
+      ]
+     },
+     {
+      "id": "laptop_20260924_017",
+      "cells": [
+       "RTX 5070"
+      ]
+     },
+     {
+      "id": "trend_2026090501",
+      "cells": [
+       "RTX 5070 Ti"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": "Laptop ilanında GPU gücünü nasıl bulursunuz?",
+   "p": [
+    "Birçok satıcı ilanda yalnızca 'RTX 5060' yazar, gücü belirtmez. Bu durumda üreticinin resmî ürün sayfasındaki teknik özelliklere bakın; genellikle 'TGP', 'Max Graphics Power' ya da 'GPU gücü' gibi bir satırda watt değeri yazar. Bazı üreticiler bu değeri 'Dynamic Boost' ile birlikte toplam olarak verir.",
+    "Laptopu aldıktan sonra da kontrol edebilirsiniz: NVIDIA Uygulaması ya da üreticinin kontrol yazılımı, ekran kartının hangi güç seviyesinde çalıştığını gösterir. Performans modunu seçmek de kartın daha yüksek güçte çalışmasını sağlar; pille kullanımda ise güç otomatik olarak düşer."
+   ]
+  },
+  {
+   "h": "DLSS ve kare üretimi ne kazandırır?",
+   "p": [
+    "RTX 50 serisi kartlar NVIDIA'nın DLSS 4 teknolojisini destekliyor. DLSS, oyunu daha düşük çözünürlükte işleyip yapay zekâ ile yükselterek kare sayısını artırıyor; kare üretimi özelliği ise ara kareler oluşturarak akıcılığı daha da yükseltiyor. Destekleyen oyunlarda RTX 5050 ve 5060 gibi orta sınıf kartların ömrünü uzatan en önemli özellik bu.",
+    "Kare üretiminin bir bedeli var: Ekrandaki kare sayısı artarken giriş gecikmesi aynı oranda azalmıyor. Hikâye odaklı oyunlarda bu fark edilmezken, rekabetçi çevrimiçi oyunlarda çoğu oyuncu kare üretimini kapalı tutmayı tercih ediyor."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "RTX 5050 ile oyun oynanır mı?",
+   "a": "Evet. Full HD çözünürlükte e-spor oyunları ve birçok güncel oyun oynanır; en ağır oyunlarda ayarları düşürmek ve DLSS kullanmak gerekebilir."
+  },
+  {
+   "q": "RTX 5060 mı RTX 5070 mi almalıyım?",
+   "a": "Ekranınız Full HD ise RTX 5060 çoğu zaman yeterli. 2560x1600 ekran ve yüksek ayarlar istiyorsanız RTX 5070, özellikle 12 GB bellekli sürümü daha mantıklı."
+  },
+  {
+   "q": "TGP neden bu kadar önemli?",
+   "a": "Laptop ekran kartları üreticinin belirlediği güç sınırıyla çalışır. Aynı kart düşük güçte belirgin şekilde daha yavaş çalışır; bu yüzden kart modeli kadar güç değeri de önemlidir."
+  },
+  {
+   "q": "Masaüstü RTX 5060 ile laptop RTX 5060 aynı mı?",
+   "a": "Hayır. Laptop sürümleri güç ve soğutma sınırları nedeniyle aynı isimli masaüstü kartlardan daha düşük performans verir."
+  },
+  {
+   "q": "RTX 5070 laptop mu, RTX 5060 masaüstü mü?",
+   "a": "Masaüstünü taşımayacaksanız aynı bütçeyle masaüstü sistem genellikle daha yüksek performans ve yükseltme imkânı sunar. Taşınabilirlik gerekiyorsa laptop tek seçenek."
+  }
+ ],
+ "sources": [
+  {
+   "t": "NVIDIA: GeForce RTX 50 serisi laptop karşılaştırması",
+   "u": "https://nvidia.com/en-us/geforce/laptops/compare/"
+  },
+  {
+   "t": "NVIDIA: GeForce RTX 50 serisi laptoplar",
+   "u": "https://www.nvidia.com/en-gb/geforce/laptops/50-series/"
+  }
+ ],
+ "updated": "2026-12-08"
+}

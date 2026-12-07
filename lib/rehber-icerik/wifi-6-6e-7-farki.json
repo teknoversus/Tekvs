@@ -1,0 +1,122 @@
+{
+ "slug": "wifi-6-6e-7-farki",
+ "title": "Wi-Fi 6, Wi-Fi 6E ve Wi-Fi 7 Farkı: Telefon, Laptop ve Modem İçin Hangisi Gerekli?",
+ "description": "Wi-Fi 5, 6, 6E ve 7 arasındaki farklar sade bir dille: hız, gecikme, 6 GHz bandı ve kalabalık ağlarda performans. Yeni telefon, laptop ve modem alırken hangisine bakmalı?",
+ "tldr": "Wi-Fi 6 kalabalık evlerde daha istikrarlı bağlantı, Wi-Fi 6E ek olarak daha boş 6 GHz bandı, Wi-Fi 7 ise daha geniş kanallar ve aynı anda birden fazla banda bağlanma özelliği getirir. Ama farkı görmek için modem ve cihazın ikisinin de aynı standardı desteklemesi gerekir. İnternet paketiniz yavaşsa yeni Wi-Fi standardı tek başına hızınızı artırmaz.",
+ "intro": [
+  "Telefon ve laptop özelliklerinde artık 'Wi-Fi 7' satırını sık görüyoruz. Peki bu, evdeki internetin hızlanacağı anlamına mı geliyor? Çoğu zaman hayır, ama bazı durumlarda gerçekten fark yaratıyor.",
+  "Bu rehberde Wi-Fi standartlarının farkını ve hangi durumda yükseltmenin anlamlı olduğunu anlattık."
+ ],
+ "sections": [
+  {
+   "h": "Standartlar ve isimleri",
+   "table": {
+    "head": [
+     "Ticari ad",
+     "Teknik ad",
+     "Bantlar",
+     "Öne çıkan yenilik"
+    ],
+    "rows": [
+     [
+      "Wi-Fi 5",
+      "802.11ac",
+      "5 GHz",
+      "5 GHz'de yüksek hız"
+     ],
+     [
+      "Wi-Fi 6",
+      "802.11ax",
+      "2,4 ve 5 GHz",
+      "Çok cihazlı ağlarda verimlilik, daha az gecikme"
+     ],
+     [
+      "Wi-Fi 6E",
+      "802.11ax",
+      "2,4, 5 ve 6 GHz",
+      "Kalabalık olmayan 6 GHz bandı"
+     ],
+     [
+      "Wi-Fi 7",
+      "802.11be",
+      "2,4, 5 ve 6 GHz",
+      "320 MHz kanal, aynı anda birden fazla banda bağlanma (MLO)"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Gerçek hayatta ne değişir?",
+   "p": [
+    "Wi-Fi 6'nın asıl katkısı hız değil düzen. Evde telefonlar, tabletler, TV, akıllı ev cihazları aynı anda bağlıyken Wi-Fi 6 bu trafiği daha verimli dağıtıyor. Sonuç: daha az takılma ve daha düşük gecikme.",
+    "6E ve 7'nin kullandığı 6 GHz bandı ise apartmanlarda büyük avantaj. 2,4 ve 5 GHz bantları komşu modemlerle dolu; 6 GHz şimdilik çok daha boş. Ancak 6 GHz sinyali duvarlardan daha zor geçer, yani modemle aynı odada ya da yakınında en iyi sonucu verir.",
+    "Wi-Fi 7'nin MLO özelliği cihazın aynı anda birden fazla banda bağlanmasını sağlar; bir bant meşgulse diğeri devreye girer. Oyun ve görüntülü görüşmede gecikme dalgalanmalarını azaltır."
+   ]
+  },
+  {
+   "h": "İnternet paketiniz önemli",
+   "p": [
+    "Wi-Fi, modem ile cihazınız arasındaki bağlantıdır; evinize gelen internet hızını değiştirmez. 100 Mbps'lik bir paketiniz varsa Wi-Fi 7 modem ve telefon alsanız bile internetten 100 Mbps'den fazla indiremezsiniz. Yeni standart, yerel ağda dosya aktarımı, NAS kullanımı ve çok cihazlı evlerde daha istikrarlı bağlantı gibi konularda fark yaratır."
+   ]
+  },
+  {
+   "h": "Yükseltmeli misiniz?",
+   "list": [
+    "Yeni telefon veya laptop alıyorsanız: Wi-Fi 6E ya da 7 desteklemesi geleceğe dönük bir artı, ama tek başına karar sebebi değil.",
+    "Evde çok sayıda cihaz varsa ve bağlantı sık kopuyorsa: Wi-Fi 6 ve üzeri bir modem en hissedilir iyileştirmeyi sağlar.",
+    "Apartmanda oturuyorsanız ve kanallar kalabalıksa: 6 GHz destekli (6E veya 7) modem ve cihaz ikilisi fark yaratır.",
+    "Geniş bir evde kapsama sorunu varsa: Standart değiştirmekten önce mesh sistem ya da erişim noktası düşünün."
+   ],
+   "note": "Modemi operatörünüz veriyorsa önce operatörünüze hangi Wi-Fi standardını desteklediğini sorun. Kendi modeminizi alacaksanız internet altyapınızla (fiber, VDSL) uyumlu olduğundan emin olun."
+  },
+  {
+   "h": "Cihazınızın hangi Wi-Fi'yi desteklediğini nasıl anlarsınız?",
+   "p": [
+    "Telefon ve laptopların teknik özellik sayfalarında 'Wi-Fi 6', '802.11ax', 'Wi-Fi 7' ya da '802.11be' ifadelerini arayın. Sitemizdeki ürün sayfalarında da 'Bağlantı Teknolojisi' satırında bu bilgi yer alıyor. Modeminizin destekleği standardı ise modemin altındaki etikette veya operatörün sayfasında bulabilirsiniz.",
+    "Bağlantı sırasında hangi bantta olduğunuzu görmek için telefonların Wi-Fi ayrıntılarına bakabilirsiniz; bazı telefonlar bağlantı hızını ve frekansı (2,4, 5 veya 6 GHz) gösterir."
+   ]
+  },
+  {
+   "h": "Wi-Fi'yi hızlandırmak için standart değiştirmeden önce",
+   "list": [
+    "Modemi evin merkezine ve yüksek bir yere yerleştirin; dolap içine ve metal yüzeylerin arkasına koymayın.",
+    "2,4 GHz ve 5 GHz ağlarını ayrı isimlerle yayınlayıp yakın cihazları 5 GHz'e bağlamayı deneyin.",
+    "Modemin yazılımını güncel tutun.",
+    "TV, oyun konsolu ve masaüstü bilgisayar gibi sabit cihazları mümkünse Ethernet kablosuyla bağlayın; Wi-Fi'deki yükü azaltır."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Wi-Fi 7 telefon alırsam internetim hızlanır mı?",
+   "a": "Modeminiz Wi-Fi 7 desteklemiyorsa hayır. Destekliyorsa bile hız, internet paketinizin üst sınırını geçemez."
+  },
+  {
+   "q": "Wi-Fi 6 ile 6E arasındaki fark ne?",
+   "a": "Aynı teknoloji, ama 6E ek olarak 6 GHz bandını kullanabiliyor. Bu bant daha az kalabalık olduğu için yakın mesafede daha hızlı ve istikrarlı bağlantı sağlar."
+  },
+  {
+   "q": "6 GHz duvarlardan geçer mi?",
+   "a": "Geçer ama 5 GHz'e göre daha fazla zayıflar. Modemle aynı odada veya yakın odada en iyi sonucu verir."
+  },
+  {
+   "q": "Eski cihazlarım yeni modemle çalışır mı?",
+   "a": "Evet. Wi-Fi standartları geriye dönük uyumludur; eski cihazlar kendi destekledikleri standartla bağlanır."
+  },
+  {
+   "q": "Wi-Fi 7 oyunlarda pingi düşürür mü?",
+   "a": "Ev içindeki kablosuz bağlantının gecikmesini ve dalgalanmasını azaltabilir. Ancak sunucuya olan ping, internet altyapınıza ve sunucunun konumuna bağlıdır."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Wi-Fi Alliance: Wi-Fi 7 nedir?",
+   "u": "https://wi-fi.org/media-content/what-is-wi-fi-7"
+  },
+  {
+   "t": "Wi-Fi Alliance: Wi-Fi CERTIFIED 7 duyurusu",
+   "u": "https://wi-fi.org/news-events/newsroom/wi-fi-alliance-introduces-wi-fi-certified-7"
+  }
+ ],
+ "updated": "2026-12-08"
+}

@@ -1,0 +1,159 @@
+{
+ "slug": "akilli-saat-mi-akilli-bileklik-mi",
+ "title": "Akıllı Saat mi Akıllı Bileklik mi? Farkları ve Kime Hangisi Uygun",
+ "description": "Akıllı saat ile akıllı bileklik arasındaki farklar: ekran, pil süresi, uygulama desteği, sağlık ölçümleri, fiyat. Spor, sağlık takibi ve günlük kullanım için hangisi alınmalı?",
+ "tldr": "Akıllı bileklik adım, nabız ve uyku takibi için yeterli, hafif ve pili bir iki hafta dayanıyor. Akıllı saat ise daha büyük ekran, uygulama mağazası, mesajlara cevap verme, bazı modellerde arama ve ödeme gibi özellikler sunuyor, ama çoğu her gün ya da birkaç günde bir şarj istiyor. Sadece sağlık ve aktivite takibi istiyorsanız bileklik, telefonunuzu bileğinize taşımak istiyorsanız saat.",
+ "intro": [
+  "Bileğinize takacağınız bir cihaz arıyorsanız ilk karar vermeniz gereken şey boyut değil, ne kadar 'akıllı' olmasını istediğiniz. Akıllı bileklikler ile akıllı saatler arasındaki çizgi her yıl biraz daha bulanıklaşsa da hâlâ belirgin farklar var.",
+  "Bu rehberde iki ürün türünü günlük kullanım açısından karşılaştırdık."
+ ],
+ "sections": [
+  {
+   "h": "Temel farklar",
+   "table": {
+    "head": [
+     "",
+     "Akıllı bileklik",
+     "Akıllı saat"
+    ],
+    "rows": [
+     [
+      "Ekran",
+      "Küçük, ince ve uzun",
+      "Büyük, kare veya yuvarlak"
+     ],
+     [
+      "Pil süresi",
+      "Genellikle 1–2 hafta",
+      "Modele göre 1 günden birkaç haftaya"
+     ],
+     [
+      "Uygulama mağazası",
+      "Genellikle yok",
+      "Çoğu modelde var"
+     ],
+     [
+      "Mesaja cevap",
+      "Sınırlı veya hazır cevaplar",
+      "Klavye, sesli yazma, hazır cevaplar"
+     ],
+     [
+      "GPS",
+      "Bazı modellerde",
+      "Orta ve üst modellerde yaygın"
+     ],
+     [
+      "Temassız ödeme",
+      "Nadir",
+      "Bazı modellerde var"
+     ],
+     [
+      "Fiyat",
+      "Düşük",
+      "Orta ve yüksek"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Sağlık ölçümlerinde fark var mı?",
+   "p": [
+    "Nabız, adım, uyku ve kan oksijeni (SpO2) ölçümü artık bilekliklerde de standart. Akıllı saatlerin bazıları ise EKG, cilt sıcaklığı, hatta kan basıncı ölçümü gibi daha gelişmiş özellikler sunuyor. Huawei Watch D2 gibi modeller kan basıncını doğrudan bileğe sarılan bir hava kesesiyle ölçebiliyor.",
+    "Şunu unutmayın: Bu cihazlar tıbbi cihaz yerine geçmez. Eğilimleri takip etmek için faydalıdırlar, ama tek ölçüme bakarak sağlıkla ilgili karar vermek doğru değil."
+   ]
+  },
+  {
+   "h": "Kime hangisi?",
+   "list": [
+    "Günlük adım, uyku ve nabız takibi isteyen, şarjla uğraşmak istemeyen: akıllı bileklik.",
+    "Koşu ve bisiklette rota, hız ve mesafe takibi isteyen: GPS'li bir bileklik ya da spor saati.",
+    "Bildirimleri bilekten okumak, mesaja cevap vermek ve uygulama kullanmak isteyen: akıllı saat.",
+    "iPhone kullanan ve tam entegrasyon isteyen: Apple Watch.",
+    "Bütçesi sınırlı ve ilk kez giyilebilir cihaz alacak olan: akıllı bileklik ile başlamak mantıklı."
+   ]
+  },
+  {
+   "h": "Katalogdan örnekler",
+   "urunler": {
+    "head": [
+     "Model",
+     "Tür"
+    ],
+    "rows": [
+     {
+      "id": "p_huawei_2024_huawei_watch_fit_3",
+      "cells": [
+       "Bileklik ile saat arası, hafif"
+      ]
+     },
+     {
+      "id": "p_amazfit_026",
+      "cells": [
+       "Uygun fiyatlı akıllı saat"
+      ]
+     },
+     {
+      "id": "p_new_066",
+      "cells": [
+       "Kan basıncı ölçümlü akıllı saat"
+      ]
+     },
+     {
+      "id": "p_1787255725941",
+      "cells": [
+       "Android için tam özellikli akıllı saat"
+      ]
+     },
+     {
+      "id": "p_apple_2026_apple_watch_series_12",
+      "cells": [
+       "iPhone için akıllı saat"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": "Pil süresi gerçekte ne kadar?",
+   "p": [
+    "Üreticilerin verdiği pil süreleri genellikle varsayılan ayarlarla ve sınırlı kullanımla ölçülür. Ekranın sürekli açık kalması (always-on), sık GPS kullanımı ve sürekli nabız ile kan oksijeni ölçümü pil süresini belirgin şekilde kısaltır.",
+    "Pratik bir kural: Bilekliklerde üretici değerinin yarısı ile üçte ikisi arası, akıllı saatlerde ise yoğun kullanımda bir iki gün gerçekçi bir beklentidir. Pil sizin için önemliyse 'sade' arayüzlü saatlere ya da bilekliklere yönelin."
+   ]
+  },
+  {
+   "h": "Telefonla uyumu kontrol edin",
+   "p": [
+    "Apple Watch yalnızca iPhone ile çalışır. Wear OS saatler (Galaxy Watch, Pixel Watch gibi) Android ile kullanılır; güncel Galaxy Watch modelleri iPhone'u desteklemiyor. Huawei, Amazfit, Xiaomi gibi markaların saat ve bileklikleri hem Android hem iPhone ile çalışabiliyor, ancak iPhone'da bazı özellikler kısıtlı olabilir. Satın almadan önce markanın uyumluluk sayfasına bakmak, en yaygın hayal kırıklığını önler."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Akıllı bileklik iPhone ile çalışır mı?",
+   "a": "Çoğu marka iPhone uygulaması sunuyor ve bileklikler iPhone'la çalışıyor. Ancak mesaja cevap verme gibi bazı özellikler iPhone'da kısıtlı olabilir."
+  },
+  {
+   "q": "Akıllı saatin pili neden kısa?",
+   "a": "Büyük ve parlak ekran, uygulama desteği ve sürekli bağlantı daha fazla enerji harcar. Bazı saatler sade bir arayüzle haftalarca dayanırken, uygulama odaklı saatler çoğunlukla her gün şarj ister."
+  },
+  {
+   "q": "Akıllı bileklikle yüzülür mü?",
+   "a": "Çoğu bileklik 5 ATM su direncine sahip ve havuzda kullanılabilir. Satın almadan önce su direnci değerini kontrol edin."
+  },
+  {
+   "q": "Hangisi daha doğru ölçüm yapar?",
+   "a": "Temel ölçümlerde fark küçük. Doğruluk daha çok sensör kalitesine ve cihazın bileğe iyi oturmasına bağlıdır."
+  },
+  {
+   "q": "Akıllı saat telefon olmadan kullanılır mı?",
+   "a": "Hücresel (LTE/eSIM) sürümlü saatler telefon olmadan arama ve mesaj yapabilir. Standart sürümlerde ise bildirim ve internet için telefona yakın olmak gerekir; adım ve nabız takibi telefonsuz da çalışır."
+  }
+ ],
+ "sources": [
+  {
+   "t": "TeknoVersus akıllı saat karşılaştırmaları",
+   "u": "https://teknoversus.com.tr/akilli-saat.html"
+  }
+ ],
+ "updated": "2026-12-08"
+}

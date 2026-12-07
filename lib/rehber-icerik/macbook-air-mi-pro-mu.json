@@ -1,0 +1,157 @@
+{
+ "slug": "macbook-air-mi-pro-mu",
+ "title": "MacBook Air mı Pro mu? M5 Modelleri Arasındaki Gerçek Farklar",
+ "description": "MacBook Air M5 ile MacBook Pro 14 M5 arasındaki farklar: ekran, fan, bağlantı noktaları, pil, ağırlık ve hoparlör. Öğrenci, ofis ve içerik üreticisi için hangisi doğru?",
+ "tldr": "İkisinde de aynı M5 çipi var. MacBook Air fansız, daha hafif ve daha ucuz; günlük işler, öğrenciler ve ofis için yeterli. MacBook Pro 14 ise 120 Hz Mini LED ekran, fan, HDMI ve SD kart yuvası, daha uzun pil ve daha iyi hoparlörler sunuyor. Uzun süre ağır video, kod derleme ya da 3D işi yapmıyorsanız Air çoğu kullanıcıya yeter.",
+ "intro": [
+  "Aynı çipi taşıyan iki MacBook arasında ciddi bir fiyat farkı var. Bu farkın neye ödendiğini bilmek, gereksiz para harcamayı ya da tersine ihtiyacınızı karşılamayan bir model almayı önlüyor.",
+  "Karşılaştırmayı Apple'ın M5 çipli 13 inç MacBook Air ile M5 çipli 14 inç MacBook Pro arasında yaptık. 15 inç Air'in farklı olduğu noktaları da ayrıca belirttik."
+ ],
+ "sections": [
+  {
+   "h": "Yan yana farklar",
+   "table": {
+    "head": [
+     "",
+     "MacBook Air 13 (M5)",
+     "MacBook Pro 14 (M5)"
+    ],
+    "rows": [
+     [
+      "Ekran",
+      "13,6 inç Liquid Retina, 60 Hz, 500 nit",
+      "14,2 inç Liquid Retina XDR (Mini LED), 120 Hz ProMotion, 1.000 nit (HDR'de 1.600 nit)"
+     ],
+     [
+      "Soğutma",
+      "Fansız, tamamen sessiz",
+      "Fanlı"
+     ],
+     [
+      "Bağlantı",
+      "2 Thunderbolt, MagSafe, kulaklık girişi",
+      "3 Thunderbolt, HDMI, SDXC kart yuvası, MagSafe, kulaklık girişi"
+     ],
+     [
+      "Pil (Apple verisi)",
+      "18 saate kadar",
+      "24 saate kadar"
+     ],
+     [
+      "Ağırlık",
+      "Yaklaşık 1,24 kg",
+      "Yaklaşık 1,55 kg"
+     ],
+     [
+      "Hoparlör",
+      "4 hoparlör (15 inç'te 6)",
+      "6 hoparlör"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Fan neden bu kadar önemli?",
+   "p": [
+    "MacBook Air'in fansız olması günlük kullanımda büyük bir artı: Hiç ses çıkarmıyor. Ama çip uzun süre tam yükte çalıştığında, örneğin 20 dakikalık bir 4K video dışa aktarırken, ısınmayı önlemek için hızını düşürüyor. Kısa işlerde Air ile Pro arasında fark hissetmezsiniz; uzun ve ağır işlerde Pro'nun fanı aynı performansı korumasını sağlar.",
+    "Yani asıl soru 'Ne kadar güçlü bir Mac lazım?' değil, 'Mac'i uzun süre tam yükte çalıştıracak mıyım?' sorusu."
+   ]
+  },
+  {
+   "h": "Ekran farkı kimin için önemli?",
+   "p": [
+    "Pro'nun Mini LED ekranı daha parlak, HDR içerikte çok daha etkileyici ve 120 Hz ProMotion sayesinde kaydırma çok daha akıcı. Fotoğraf ve video düzenleyenler, HDR içerik üretenler ve dışarıda, güneşli ortamda çalışanlar farkı hemen görür.",
+    "Yazı yazan, internette gezinen ve ofis programı kullanan biri için Air'in ekranı fazlasıyla yeterli."
+   ]
+  },
+  {
+   "h": "Kime hangisi?",
+   "list": [
+    "Öğrenciler, ofis çalışanları, yazarlar ve günlük kullanıcılar: MacBook Air.",
+    "Sürekli taşıyanlar: Air, hem daha hafif hem daha ince.",
+    "Video düzenleyen, fotoğrafçı, yazılımcı (uzun derleme süreleri) ve 3D çalışanlar: MacBook Pro.",
+    "Harici monitör, kamera kartı ve projektör kullananlar: Pro'nun HDMI ve SD kart yuvası adaptör karmaşasını azaltır.",
+    "Büyük ekran isteyip bütçesi sınırlı olanlar: 15 inç MacBook Air."
+   ],
+   "note": "Her iki modelde de RAM ve SSD sonradan yükseltilemez. Alırken birkaç yıl sonraki ihtiyacınızı düşünerek seçin."
+  },
+  {
+   "h": "Katalogdaki modeller",
+   "p": [
+    "Güncel fiyatlar ve tüm teknik özellikler ürün sayfalarında."
+   ],
+   "urunler": {
+    "head": [
+     "Model",
+     "Not"
+    ],
+    "rows": [
+     {
+      "id": "s1",
+      "cells": [
+       "Fansız, 13 inç, 1,24 kg"
+      ]
+     },
+     {
+      "id": "amazon_20260924_005",
+      "cells": [
+       "Büyük ekranlı Air"
+      ]
+     },
+     {
+      "id": "p_2026090501",
+      "cells": [
+       "Mini LED 120 Hz ekran, fanlı"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "h": "Bir önceki nesil mantıklı mı?",
+   "p": [
+    "M4 ve hatta M3 çipli MacBook Air'ler hâlâ günlük işler için fazlasıyla hızlı. Yeni modellerin çıkışıyla eski nesillerin fiyatı düştüğünde, M5'e ihtiyacınız yoksa önceki nesli almak mantıklı bir tasarruf olabilir. Dikkat etmeniz gereken nokta RAM: 8 GB RAM'li eski konfigürasyonlar bugün sınırda kalıyor, 16 GB'lı bir model tercih edin.",
+    "Apple Mac'lere uzun yıllar macOS güncellemesi veriyor, yani bir önceki nesil bir Mac'i birkaç yıl daha rahatça kullanabilirsiniz."
+   ]
+  },
+  {
+   "h": "Windows laptoplarla karşılaştırınca",
+   "p": [
+    "MacBook Air'in en güçlü yanları pil süresi, sessizlik ve ekran/hoparlör kalitesi. Aynı fiyattaki Windows laptoplar ise daha fazla bağlantı noktası, oyun desteği ve donanım yükseltme imkânı sunabiliyor. Oyun oynuyorsanız ya da yalnızca Windows'ta çalışan bir mühendislik veya muhasebe programına ihtiyacınız varsa Mac yerine Windows bir laptop düşünün."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "MacBook Air M5 yazılım geliştirme için yeterli mi?",
+   "a": "Web geliştirme ve orta ölçekli projeler için evet. Çok büyük projeleri sık derliyorsanız veya sanal makineler çalıştırıyorsanız fanlı MacBook Pro uzun işlerde daha istikrarlı performans verir."
+  },
+  {
+   "q": "MacBook Air ısınır mı?",
+   "a": "Günlük işlerde ılık kalır. Uzun süre tam yükte çalıştığında ısınmayı önlemek için performansını bir miktar düşürür; fan olmadığı için ses çıkarmaz."
+  },
+  {
+   "q": "MacBook Pro'nun pili Air'den uzun mu?",
+   "a": "Apple'ın verilerine göre evet: Air 18 saate, Pro 14 24 saate kadar video oynatma süresi sunuyor. Gerçek süre kullanıma göre değişir."
+  },
+  {
+   "q": "16 GB RAM yeterli mi?",
+   "a": "Ofis, internet, fotoğraf düzenleme ve hafif video işleri için yeterli. Profesyonel video, büyük projeler ve sanal makineler için daha fazla RAM'li konfigürasyon daha rahat eder."
+  },
+  {
+   "q": "MacBook'ta oyun oynanır mı?",
+   "a": "Apple Silicon çipler artık birçok oyunu çalıştırabiliyor ve Mac için çıkan oyun sayısı artıyor. Ancak oyun kütüphanesi Windows'a göre hâlâ dar; oyun önceliğinizse Windows oyun laptopu daha geniş seçenek sunar."
+  }
+ ],
+ "sources": [
+  {
+   "t": "MacRumors: M5 MacBook Air ve M5 MacBook Pro karşılaştırması",
+   "u": "https://www.macrumors.com/guide/m5-macbook-air-vs-m5-macbook-pro/"
+  },
+  {
+   "t": "RTINGS: MacBook Pro 14 (M5) ve MacBook Air 13 (M5) karşılaştırması",
+   "u": "https://www.rtings.com/laptop/tools/compare/apple-macbook-air-13-m5-2026-apple-macbook-pro-14-m5-2025/133855/117556"
+  }
+ ],
+ "updated": "2026-12-08"
+}

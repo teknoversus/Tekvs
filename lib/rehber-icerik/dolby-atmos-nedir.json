@@ -1,0 +1,119 @@
+{
+ "slug": "dolby-atmos-nedir",
+ "title": "Dolby Atmos Nedir? Kulaklıkta, TV'de ve Soundbar'da Gerçekten Fark Eder mi?",
+ "description": "Dolby Atmos nedir, normal surround sesten farkı ne? Kulaklıkta, televizyonda, soundbar'da ve telefonda Atmos'tan nasıl yararlanılır, hangi içerikler destekliyor?",
+ "tldr": "Dolby Atmos, sesi kanallara değil, sahnedeki nesnelere göre konumlandıran bir ses formatıdır; sesler yalnızca sağdan soldan değil, yukarıdan da gelir gibi duyulur. Etkisi en çok yukarı bakan hoparlörlü soundbar'larda ve gerçek ev sinemalarında hissedilir. Kulaklık ve TV hoparlöründe Atmos sanal olarak uygulanır; fark vardır ama sınırlıdır. Atmos için hem cihazın hem içeriğin desteklemesi gerekir.",
+ "intro": [
+  "Televizyon, soundbar, kulaklık ve telefon kutularında 'Dolby Atmos' logosu artık neredeyse standart. Ama bu logonun her cihazda aynı deneyimi vermediğini bilmek gerekiyor.",
+  "Bu rehberde Atmos'un ne olduğunu, hangi cihazda ne kadar fark yarattığını ve Netflix gibi platformlarda nasıl çalıştığını anlattık."
+ ],
+ "sections": [
+  {
+   "h": "Atmos'u farklı yapan ne?",
+   "p": [
+    "Klasik 5.1 ya da 7.1 surround seste her ses belirli bir hoparlöre gönderilir: sol, sağ, orta, arka. Atmos'ta ise ses mühendisi her sesi üç boyutlu bir alanda bir 'nesne' olarak konumlandırır. Ev sistemi, kaç hoparlörü olduğuna göre bu nesneleri en uygun şekilde dağıtır.",
+    "En belirgin fark yükseklik boyutu. Yağmur, uçak, helikopter gibi sesler gerçekten yukarıdan geliyormuş gibi duyulabilir. Bunun için ya tavana yerleştirilmiş hoparlörler ya da sesi tavana yansıtan yukarı bakan hoparlörler gerekir."
+   ]
+  },
+  {
+   "h": "Hangi cihazda ne kadar fark eder?",
+   "table": {
+    "head": [
+     "Cihaz",
+     "Atmos etkisi"
+    ],
+    "rows": [
+     [
+      "Yukarı bakan hoparlörlü soundbar (5.1.2, 7.1.4 gibi)",
+      "Belirgin, özellikle düz ve alçak tavanlı odalarda"
+     ],
+     [
+      "Ev sineması (tavan hoparlörlü)",
+      "En güçlü etki"
+     ],
+     [
+      "TV'nin kendi hoparlörü",
+      "Sınırlı; sanal olarak uygulanır"
+     ],
+     [
+      "Kulaklık",
+      "Sanal uzamsal ses; film ve oyunda keyifli, müzikte zevke bağlı"
+     ],
+     [
+      "Telefon hoparlörü",
+      "Hafif genişlik hissi"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Atmos dinlemek için ne gerekir?",
+   "ol": [
+    "Atmos içerik: Netflix, Disney+, Apple TV+, Prime Video gibi platformlarda bazı film ve diziler Atmos destekliyor. Bazı platformlarda Atmos yalnızca belirli üyelik paketlerinde sunuluyor.",
+    "Atmos destekli cihaz: TV, soundbar veya kulaklığın Atmos'u desteklemesi gerekir.",
+    "Doğru bağlantı: TV'den soundbar'a Atmos'u kayıpsız taşımak için HDMI eARC en iyi yoldur. Optik kablo Atmos'u taşıyamaz.",
+    "Ayarlar: TV'nin ses çıkışı ayarlarında 'Otomatik' veya 'Bitstream/Passthrough' seçili olmalı."
+   ]
+  },
+  {
+   "h": "Müzikte Atmos",
+   "p": [
+    "Apple Music ve diğer bazı platformlarda 'uzamsal ses' adıyla Atmos'lu şarkılar var. Bazı şarkılarda müzik sizi sarıyormuş gibi bir his veriyor, bazılarında ise stereo versiyon daha doğal geliyor. Müzikte Atmos tamamen zevk meselesi; dinleyip karşılaştırmanızı öneririz."
+   ]
+  },
+  {
+   "h": "Almadan önce",
+   "list": [
+    "Soundbar alıyorsanız kanal yapısına bakın: Üçüncü sayı (ör. 3.1.2'deki 2) yukarı bakan hoparlör sayısını gösterir. Bu sayı yoksa Atmos sanal olarak uygulanıyordur.",
+    "Yüksek ya da eğimli tavanlı odalarda yukarı bakan hoparlörlerin etkisi azalır.",
+    "Kulaklık için Atmos tek başına satın alma sebebi değil; ses kalitesi ve konfor daha önemli."
+   ]
+  },
+  {
+   "h": "Netflix ve diğer platformlarda Atmos'u bulmak",
+   "p": [
+    "Platformlar Atmos destekleyen içerikleri genellikle başlık sayfasında 'Dolby Atmos' etiketiyle gösteriyor. Netflix'te Atmos için en üst üyelik paketi, uyumlu bir cihaz ve uyumlu bir ses sistemi gerekiyor. Uygulamanın ses ayarlarında 'İngilizce 5.1 (Dolby Atmos)' gibi bir seçenek görüyorsanız sisteminiz Atmos'u algılıyor demektir.",
+    "Görmüyorsanız TV'nin ses çıkışı ayarlarını, HDMI kablosunun eARC portuna takılı olduğunu ve soundbar'ın güncel yazılıma sahip olduğunu kontrol edin."
+   ]
+  },
+  {
+   "h": "Atmos ile DTS:X arasındaki fark",
+   "p": [
+    "DTS:X, Atmos'a benzer şekilde nesne tabanlı bir ses formatı. Bazı Blu-ray filmlerde ve bazı TV ve soundbar modellerinde destekleniyor. Yayın platformlarında Atmos çok daha yaygın. Soundbar alırken DTS:X desteği bir artı, ama karar sebebi olması gerekmiyor."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Dolby Atmos ile surround ses aynı şey mi?",
+   "a": "Hayır. Surround ses kanal tabanlıdır; Atmos sesleri nesne olarak konumlandırır ve yükseklik boyutu ekler."
+  },
+  {
+   "q": "Atmos için pahalı soundbar şart mı?",
+   "a": "Gerçek yükseklik etkisi için yukarı bakan hoparlörlü bir soundbar gerekir. Daha ucuz modeller Atmos'u sanal olarak uygular; fark vardır ama daha sınırlıdır."
+  },
+  {
+   "q": "Optik kabloyla Atmos dinlenir mi?",
+   "a": "Hayır. Optik bağlantı Atmos'un yüksek kaliteli sürümlerini taşıyamaz. HDMI eARC gerekir."
+  },
+  {
+   "q": "Kulaklıkta Atmos açmalı mıyım?",
+   "a": "Film ve oyunda deneyin, çoğu kişi beğeniyor. Müzikte ise stereo ile karşılaştırıp kulağınıza hangisi doğal geliyorsa onu kullanın."
+  },
+  {
+   "q": "TV'm Atmos destekliyor ama fark duymuyorum, neden?",
+   "a": "TV hoparlörleri yükseklik etkisini fiziksel olarak veremez; Atmos sanal olarak uygulanır ve etkisi sınırlıdır. Belirgin fark için yukarı bakan hoparlörlü bir soundbar gerekir."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Dolby: Dolby Atmos for the Home",
+   "u": "https://professional.dolby.com/tv/home/dolby-atmos/"
+  },
+  {
+   "t": "Dolby: Dolby Atmos nasıl dinlenir?",
+   "u": "https://www.dolby.com/en-in/experience/home-entertainment/how-to-get-dolby-atmos/"
+  }
+ ],
+ "updated": "2026-12-08"
+}

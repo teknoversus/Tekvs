@@ -1,0 +1,120 @@
+{
+ "slug": "esim-nedir-turkiyede-nasil-kullanilir",
+ "title": "eSIM Nedir, Türkiye'de Nasıl Kullanılır? Avantajları, Dezavantajları ve Kurulum",
+ "description": "eSIM nedir, fiziksel SIM karttan farkı ne? Türkiye'de Turkcell, Vodafone ve Türk Telekom'da eSIM nasıl alınır, hangi telefonlar destekler, telefon değiştirirken ne olur?",
+ "tldr": "eSIM, telefonun içine gömülü dijital bir SIM karttır; fiziksel kart takmadan hattınızı QR kodla telefona yüklersiniz. Türkiye'de üç operatör de eSIM sunuyor. Avantajı, telefon kaybolsa bile kartın çıkarılamaması ve yurt dışında ek hat eklemenin kolaylığı. Dezavantajı, telefon değiştirirken hattı yeni cihaza taşımak için operatör işlemi gerekebilmesi.",
+ "intro": [
+  "Yeni telefonların çoğu artık eSIM destekliyor, bazı modeller ise yalnızca eSIM ile satılıyor. 'Hattımı eSIM'e geçirsem ne olur?' sorusu bu yüzden her geçen gün daha sık soruluyor.",
+  "Bu rehberde eSIM'in ne olduğunu, Türkiye'de nasıl alındığını ve kimler için mantıklı olduğunu anlattık."
+ ],
+ "sections": [
+  {
+   "h": "eSIM tam olarak nedir?",
+   "p": [
+    "Klasik SIM kart, hattınızın kimlik bilgilerini taşıyan küçük bir çiptir. eSIM'de bu çip telefonun anakartına gömülüdür ve hattınızın bilgileri internet üzerinden profile olarak yüklenir. Sonuç aynı: telefonunuz şebekeye bağlanır, numaranız değişmez.",
+    "Bir eSIM çipine birden fazla hat profili yüklenebilir. Çoğu telefon aynı anda bir fiziksel SIM ve bir eSIM ya da iki eSIM'i aktif olarak kullanabiliyor."
+   ]
+  },
+  {
+   "h": "Türkiye'de eSIM nasıl alınır?",
+   "ol": [
+    "Telefonunuzun eSIM desteklediğini kontrol edin. Ayarlar menüsünde 'eSIM ekle' ya da 'Hücresel plan ekle' seçeneği varsa destekliyordur. Operatörlerin sitelerinde uyumlu cihaz listesi de bulunuyor.",
+    "Operatörünüzden eSIM QR kodu alın. Turkcell, Vodafone ve Türk Telekom'da mağazadan ya da dijital kanallardan başvurulabiliyor; kimlik doğrulaması isteniyor.",
+    "Telefon internete bağlıyken Ayarlar > Hücresel (veya Bağlantılar > SIM yöneticisi) menüsünden 'eSIM ekle'yi seçip QR kodu okutun.",
+    "Profil birkaç dakika içinde yüklenir. Fiziksel SIM'den geçiyorsanız eski kart devre dışı kalır."
+   ],
+   "note": "QR kodu tek kullanımlıktır ve belirli bir süre geçerlidir. Profili silerseniz yeni bir QR kod almanız gerekir; kodu başkasıyla paylaşmayın."
+  },
+  {
+   "h": "Avantajlar ve dezavantajlar",
+   "table": {
+    "head": [
+     "Avantaj",
+     "Dezavantaj"
+    ],
+    "rows": [
+     [
+      "Telefon çalınırsa SIM kart çıkarılamaz, cihazı bulmak kolaylaşır",
+      "Telefon değiştirirken hattı taşımak için işlem gerekebilir"
+     ],
+     [
+      "Yurt dışında yerel veri paketi eklemek çok kolay",
+      "Telefon bozulursa hattı başka cihaza takıp kullanamazsınız"
+     ],
+     [
+      "İş ve kişisel hattı tek telefonda kullanmak pratik",
+      "Eski telefonların çoğu desteklemez"
+     ],
+     [
+      "SIM kart yuvası olmayan telefonlarda tek seçenek",
+      "Profili silmek geri almayı zorlaştırır"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Telefon değiştirirken eSIM ne olur?",
+   "p": [
+    "iPhone'dan iPhone'a ve bazı Android telefonlar arasında eSIM, kurulum sırasında yeni cihaza aktarılabiliyor. Farklı markalar arasında geçişte ise genellikle operatörden yeni bir QR kod almanız gerekir. Eski telefonu sıfırlamadan önce yeni telefonda hattın çalıştığından emin olun."
+   ]
+  },
+  {
+   "h": "Kimler eSIM'e geçmeli?",
+   "list": [
+    "Sık yurt dışına çıkanlar: Yerel hattı eSIM olarak ekleyip Türk hattınızı da açık tutabilirsiniz.",
+    "İki numara kullananlar: İş ve kişisel hattı tek telefonda taşımak kolaylaşır.",
+    "Telefonu sık değiştirenler: Her seferinde QR kod almak can sıkabilir; fiziksel SIM daha pratik olabilir."
+   ]
+  },
+  {
+   "h": "Yurt dışında eSIM kullanımı",
+   "p": [
+    "eSIM'in en pratik olduğu durumlardan biri yurt dışı seyahatleri. Gideceğiniz ülke için bir veri paketi satın alıp eSIM olarak telefona yükleyebilir, Türk hattınızı da açık tutarak aramaları ve SMS'leri almaya devam edebilirsiniz. Bu sayede kendi operatörünüzün yurt dışı paketleri pahalıysa daha uygun fiyatlı yerel veri kullanabilirsiniz.",
+    "Dikkat edilmesi gereken: Türk hattınızın yurt dışında veri kullanmaması için telefon ayarlarında mobil veriyi seyahat eSIM'ine atayın ve Türk hattında 'veri dolaşımı'nı kapatın. Aksi hâlde yüksek dolaşım ücretleriyle karşılaşabilirsiniz."
+   ]
+  },
+  {
+   "h": "Akıllı saatte eSIM",
+   "p": [
+    "Bazı akıllı saatlerin hücresel (LTE) sürümleri eSIM kullanır. Bu sayede telefon yanınızda olmadan saatten arama yapabilir, mesaj alabilir ve müzik dinleyebilirsiniz. Saatin eSIM'i genellikle telefonunuzdaki numaranın bir kopyası olarak çalışır; operatörünüzün bu hizmeti desteklemesi ve tarifenize eklenmesi gerekir."
+   ]
+  },
+  {
+   "h": "eSIM güvenlik ipuçları",
+   "list": [
+    "QR kodunuzu fotoğraf olarak paylaşmayın ve mesajla göndermeyin; kodu ele geçiren biri hattınızı başka bir cihaza yükleyebilir.",
+    "Operatörünüzden geldiğini iddia eden ve QR kod ya da doğrulama kodu isteyen mesaj ve aramalara karşı dikkatli olun.",
+    "Telefonu satmadan veya servise vermeden önce eSIM profilini ve hesaplarınızı kaldırın."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "eSIM ücretli mi?",
+   "a": "Operatörün eSIM'e geçiş için ücret alıp almadığı tarifeye ve kampanyaya göre değişebilir. Başvurmadan önce operatörünüze sorun."
+  },
+  {
+   "q": "eSIM ve fiziksel SIM aynı anda kullanılabilir mi?",
+   "a": "Çift SIM destekleyen çoğu telefonda evet. Bir hat fiziksel SIM'de, diğeri eSIM'de aktif olabilir."
+  },
+  {
+   "q": "eSIM'i yanlışlıkla silersem ne olur?",
+   "a": "Hat kapanmaz ama telefonda çalışmaz. Operatörden yeni bir QR kod alarak profili yeniden yüklemeniz gerekir."
+  },
+  {
+   "q": "Yurt dışından alınan telefonda eSIM kullanılır mı?",
+   "a": "Teknik olarak evet, ancak telefonun Türkiye'de IMEI kaydının yapılmış olması gerekir. Kayıtsız cihazlar belirli bir süre sonra şebekeye kapanır."
+  },
+  {
+   "q": "Telefonum kaybolursa eSIM'deki hattım ne olur?",
+   "a": "Operatörünüzü arayıp hattı kapattırabilir ve yeni telefonunuz için yeni bir eSIM ya da fiziksel SIM alabilirsiniz. Numaranız değişmez."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Turkcell eSIM resmî sayfası",
+   "u": "https://www.turkcell.com.tr/servisler/bilgi/turkcell-e-sim"
+  }
+ ],
+ "updated": "2026-12-08"
+}

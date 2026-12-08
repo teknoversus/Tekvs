@@ -2435,5 +2435,32 @@
    "6 GB RAM, ağır çoklu görevde sınırlı kalabilir. Katalog verilerimizde işlemci bilgisi netleşmedi; satın almadan önce satıcı sayfasından kontrol etmenizi öneririz. Büyük ekranı uygun fiyata isteyenler için ilginç bir seçenek."
   ],
   "kimler": "Büyük ekranda film izlemek ve tableti laptop gibi kullanmak isteyen, bütçesi sınırlı kullanıcılar için."
+ },
+ "tr_samsung_55q70d": {
+  "tarih": "2026-12-08",
+  "metin": [
+   "Samsung 55Q70D, 2024'ün en çok satan QLED modellerinden biriydi. Samsung Türkiye'nin resmî mağazasında artık yok, ama ikinci el ilanlarda ve bazı mağazaların stok fazlası listelerinde hâlâ sık karşılaşılıyor.",
+   "Bu modelin asıl artısı 120 Hz panel. Aynı yıl daha ucuz Q60D 60 Hz'de kalıyordu; Q70D ise PlayStation 5 ve Xbox Series X'te 120 fps oyunu, VRR ve ALLM desteğiyle oynatabiliyor. HDR10+ var, Dolby Vision yok. Arka aydınlatma kenar değil doğrudan LED ama bölgesel karartma sınırlı, bu yüzden karanlık odada siyahlar OLED ya da Mini LED kadar derin değil.",
+   "İkinci el alırken panelde ölü piksel ve ışık sızması kontrolü yapın, kumandanın ve standın eksiksiz olduğundan emin olun. Fiyat yeni nesil Q7F'ye yakınsa, garantili yeni modeli almak daha mantıklı."
+  ],
+  "kimler": "İkinci elde uygun fiyata 120 Hz'lik bir 55 inç QLED arayan, oyun konsolu kullananlar için."
+ },
+ "tr_samsung_65s85d": {
+  "tarih": "2026-12-08",
+  "metin": [
+   "Samsung 65S85D, Samsung'un 2024 OLED serisinin en erişilebilir modeliydi. Resmî mağazadan kalktı, ama 65 inç OLED'e daha düşük bütçeyle girmek isteyenler için ikinci elde hâlâ aranan bir model.",
+   "OLED olduğu için her piksel kendi ışığını üretiyor: siyahlar gerçekten siyah, karanlık odada film izlerken fark hemen görülüyor. 120 Hz, VRR ve ALLM ile oyun tarafı da güçlü. Samsung'un geleneği olarak Dolby Vision yok, HDR10+ var. 20 W ses 65 inç için zayıf kalıyor; bir soundbar düşünün.",
+   "İkinci el OLED alırken en önemli kontrol yanma (burn-in). Gri ya da tek renkli bir ekran açıp logo veya alt yazı izi olup olmadığına bakın. Kullanım süresini de sorun."
+  ],
+  "kimler": "65 inç OLED görüntü kalitesini ikinci elde daha düşük bütçeyle almak isteyen, filmi karanlık odada izleyenler için."
+ },
+ "tr_lg_oled65b46la": {
+  "tarih": "2026-12-08",
+  "metin": [
+   "LG OLED65B4, LG'nin 2024 yılındaki en uygun fiyatlı 65 inç OLED'iydi. LG Türkiye'nin resmî mağazasında artık fiyatı listelenmiyor; yerini B5 serisi aldı.",
+   "B4'ü kendi sınıfında öne çıkaran şey bağlantı. Dört HDMI girişinin dördü de 4K 120 Hz destekliyor; birden fazla oyun konsolu ya da oyun bilgisayarı bağlayacaksanız bu, aynı fiyattaki rakiplerin çoğunda yok. G-Sync ve FreeSync uyumluluğu da bilgisayar oyuncuları için artı. Dolby Vision ve Dolby Atmos ikisi birden var.",
+   "B serisi, C serisine göre daha az parlak; çok aydınlık bir salonda gündüz izlerken bu fark hissedilir. İkinci elde alırken OLED yanması kontrolünü mutlaka yapın."
+  ],
+  "kimler": "Oyun için birden fazla 4K 120 Hz HDMI isteyen ve Dolby Vision içeriği izleyen OLED arayanlar için."
  }
 }

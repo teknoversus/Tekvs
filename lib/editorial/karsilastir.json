@@ -867,5 +867,165 @@
    }
   ],
   "sonuc": "Görüntü teknolojisi aynı; kararı salonunuzun büyüklüğü verir. Geniş salonda 75 GQ 850A, standart salonda ve sese önem veriyorsanız 65 GQ 950A."
+ },
+ "hon_pad20_pro_paper|t21": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: HONOR Pad 20 Pro Paperlike mı, iPad 11 (A16) mı?",
+  "metin": [
+   "İki tablet benzer fiyat aralığında ama çok farklı yaklaşımlara sahip. HONOR Pad 20 Pro Paperlike Edition büyük ekran ve kâğıt hissi veren mat ekran yüzeyiyle öne çıkıyor; iPad 11 ise Apple ekosistemi ve uzun yazılım desteğiyle.",
+   "Donanımda HONOR önde: 12,1 inç 3000x1872 ekran, 165 Hz yenileme hızı, Snapdragon 8s Gen 4, 8 GB RAM, 256 GB depolama ve 10.100 mAh pil. iPad 11'in ekranı 11 inç, 2360x1640 ve 60 Hz; A16 çip, 6 GB RAM ve 128 GB depolama ile geliyor. Paperlike ekran yansımayı azaltıyor ve kalemle yazarken kâğıda yakın bir his veriyor; not alanlar ve çizim yapanlar için önemli bir fark.",
+   "iPad'in artıları ise uygulama kalitesi ve ekosistem. Notability, GoodNotes, Procreate gibi uygulamalar iPad'de çok olgun; iPhone ve Mac ile uyum da güçlü. Apple'ın uzun yıllar güncelleme vermesi tableti daha uzun ömürlü kılıyor."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad20_pro_paper",
+    "metin": "Büyük ekran, akıcı 165 Hz, bol depolama ve kâğıt hissi veren mat ekran isteyenler için."
+   },
+   {
+    "urun": "t21",
+    "metin": "iPhone kullanan, iPad uygulamalarına ve uzun yazılım desteğine önem verenler için."
+   }
+  ],
+  "sonuc": "Kâğıt üzerinde HONOR çok daha fazla donanım sunuyor. Apple ekosistemindeyseniz ve iPad'e özgü uygulamaları kullanacaksanız iPad 11 daha güvenli; değilseniz HONOR Pad 20 Pro Paperlike daha çok şey veriyor."
+ },
+ "hon_pad20|hon_pad_x9b_max": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: HONOR Pad X9b Max mı, HONOR Pad 20 mi?",
+  "metin": [
+   "İki tablet de 6 GB RAM, 128 GB depolama ve 10.100 mAh pille Türkiye'de satılıyor ve ikisi de kalem ile klavye destekliyor. Fark ekran boyutu ve kalitesinde.",
+   "X9b Max'in 13 inçlik ekranı daha büyük; film izlerken ve ekranı bölerek çalışırken daha ferah. HONOR Pad 20 ise 12,1 inç ama 3000x1872 (3K) çözünürlükte; metin ve fotoğraflar daha keskin görünüyor. Pad 20'nin Snapdragon 7 Gen 3 işlemcisi orta segmentte güçlü bir seviye.",
+   "X9b Max'in işlemcisi katalog verilerimizde netleşmedi; ağır kullanım planlıyorsanız satın almadan önce kontrol edin. Fiyat olarak X9b Max genellikle daha uygun."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad_x9b_max",
+    "metin": "En büyük ekranı en uygun fiyata isteyen, ağırlıklı olarak video izleyenler için."
+   },
+   {
+    "urun": "hon_pad20",
+    "metin": "Keskin 3K ekran ve bilinen güçlü işlemci isteyenler için."
+   }
+  ],
+  "sonuc": "Büyüklük önceliğinizse X9b Max, keskinlik ve performans önceliğinizse HONOR Pad 20."
+ },
+ "hon_pad20|t33": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: HONOR Pad 20 mi, HONOR Pad V9 mu?",
+  "metin": [
+   "İki model de HONOR'un orta-üst tabletleri ve 10.100 mAh pil kullanıyor, ama önceliklerine göre ayrışıyorlar. Pad V9 performans ve akıcılıkta, Pad 20 ise ekran boyutu ve keskinlikte öne çıkıyor.",
+   "Pad V9'daki MediaTek Dimensity 8350 Elite, Pad 20'deki Snapdragon 7 Gen 3'ten daha güçlü; oyunlarda fark hissedilir. V9'un 11,5 inçlik 2800x1840 ekranı 144 Hz'e çıkıyor, 8 GB RAM ve 256 GB depolama sunuyor. 475 gramlık gövde de hafif.",
+   "Pad 20'nin cevabı 12,1 inçlik 3K ekran. Daha büyük ve biraz daha keskin. Ancak Türkiye'deki 6 GB RAM ve 128 GB depolamalı sürüm, V9'un hafıza tarafında gerisinde kalıyor."
+  ],
+  "secim": [
+   {
+    "urun": "t33",
+    "metin": "Oyun oynayan, daha hızlı bir tablet ve bol depolama isteyenler için."
+   },
+   {
+    "urun": "hon_pad20",
+    "metin": "Daha büyük ve keskin bir ekranda film izlemek ve okumak isteyenler için."
+   }
+  ],
+  "sonuc": "Çoğu kullanıcı için Pad V9 daha dengeli: daha güçlü işlemci, daha fazla RAM ve depolama. Ekran boyutu sizin için en önemli şeyse Pad 20."
+ },
+ "n13|poco_pad_m1": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Redmi Pad 2 Pro mu, POCO Pad M1 mi?",
+  "metin": [
+   "Bu iki tablet aslında çok benzer: İkisi de 12,1 inç ekran, 12.000 mAh pil, Snapdragon 7s Gen 4 işlemci, 8 GB RAM ve 256 GB depolama sunuyor; ölçüleri ve 610 gramlık ağırlıkları da aynı. İkisi de Xiaomi'nin şemsiyesi altından çıkıyor.",
+   "Farklar küçük ayrıntılarda. Redmi Pad 2 Pro'da IP54 sıçrama dayanıklılığı belirtiliyor. Ekran çözünürlükleri ve 120 Hz yenileme hızları aynı. Kalem ve klavye desteği ikisinde de var.",
+   "Pratikte karar fiyat, renk ve kampanyaya göre verilmeli. Aradaki fark birkaç yüz lirayı geçmiyorsa sıçrama dayanıklılığı nedeniyle Redmi Pad 2 Pro'yu tercih edebilirsiniz."
+  ],
+  "secim": [
+   {
+    "urun": "n13",
+    "metin": "IP54 sıçrama dayanıklılığı ve renk seçenekleri isteyenler için."
+   },
+   {
+    "urun": "poco_pad_m1",
+    "metin": "Aynı donanımı daha uygun fiyata bulursanız."
+   }
+  ],
+  "sonuc": "Neredeyse aynı tabletler. Hangisi daha ucuzsa onu alın."
+ },
+ "tv5|y60": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: iFFALCON 55U95A mı, Hisense 55U7 mi?",
+  "metin": [
+   "İki televizyon da 55 inç Mini LED, Dolby Vision ve HDR10+ desteğine sahip ve dahili uydu alıcısı içeriyor. Fark yenileme hızı, arayüz ve bağlantıda.",
+   "iFFALCON 55U95A, 144 Hz paneliyle oyunda daha yüksek kare hızına izin veriyor ve Google TV kullanıyor; uygulama desteği çok geniş. 40 W ses çıkışı da güçlü. Hisense 55U7 ise 120 Hz panel ve Hisense'in kendi arayüzü VIDAA ile geliyor; 4 HDMI 2.1 girişi birden fazla konsol ve cihaz bağlayacaklar için önemli bir artı.",
+   "VIDAA arayüzü hızlı ve sade, ancak Google TV'ye göre uygulama seçenekleri daha sınırlı olabiliyor. Kullandığınız yerel yayın platformlarının uygulamasının VIDAA'da olduğundan emin olun."
+  ],
+  "secim": [
+   {
+    "urun": "tv5",
+    "metin": "Google TV'nin geniş uygulama desteğini ve 144 Hz oyun deneyimini isteyenler için."
+   },
+   {
+    "urun": "y60",
+    "metin": "Çok sayıda HDMI 2.1 cihazı bağlayacak ve Hisense'in görüntü işlemesini tercih edenler için."
+   }
+  ],
+  "sonuc": "Uygulama çeşitliliği ve fiyat/performans için iFFALCON 55U95A, bağlantı zenginliği için Hisense 55U7."
+ },
+ "hon_pad20|hon_pad20_pro_paper": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: HONOR Pad 20 mi, Pad 20 Pro Paperlike mı?",
+  "metin": [
+   "İkisi de 12,1 inç 3000x1872 ekran ve 10.100 mAh pil kullanıyor. Pro Paperlike ise üç noktada fark yaratıyor: ekran yüzeyi, işlemci ve hafıza.",
+   "Paperlike ekran mat bir yüzeye sahip; yansımaları azaltıyor ve kalemle yazarken kâğıda yakın bir sürtünme hissi veriyor. Yenileme hızı da 120 Hz'ten 165 Hz'e çıkıyor. İşlemci Snapdragon 7 Gen 3'ten Snapdragon 8s Gen 4'e yükseliyor; oyunda ve ağır uygulamalarda belirgin fark.",
+   "Hafıza tarafında Pro Paperlike 8 GB RAM ve 256 GB depolamayla geliyor; standart Pad 20'nin Türkiye sürümü 6 GB ve 128 GB. Mat ekranın tek dezavantajı, renklerin parlak ekranlara göre biraz daha soluk görünebilmesi."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad20",
+    "metin": "Video ve günlük kullanım için iyi bir ekran isteyen, bütçeyi önemseyenler için."
+   },
+   {
+    "urun": "hon_pad20_pro_paper",
+    "metin": "Not alan, çizim yapan, oyun oynayan ve bol depolama isteyenler için."
+   }
+  ],
+  "sonuc": "Kalemle çok çalışıyorsanız Pro Paperlike'ın mat ekranı ve güçlü işlemcisi fiyat farkını hak ediyor. Ağırlıklı olarak video izleyecekseniz standart Pad 20 yeterli."
+ },
+ "n51|n74": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Huawei FreeBuds SE 4 ANC mi, FreeBuds SE 2 mi?",
+  "metin": [
+   "İki kulaklık da Huawei'nin uygun fiyatlı SE serisinden, ama farklı ihtiyaçlara hitap ediyorlar. SE 4 ANC, adından da anlaşılacağı gibi seriye aktif gürültü engelleme getiriyor; SE 2'de ANC yok.",
+   "SE 4 ANC'nin artıları gürültü engellemeyle sınırlı değil: Kutuyla 50 saate varan pil ve Bluetooth 5.4 de var. SE 2 ise kutuyla 40 saat pil ve Bluetooth 5.3 sunuyor. İkisi de IP54 ile tere ve sıçramaya dayanıklı.",
+   "SE 2'nin yarı açık tasarımı kulak kanalına tam oturmuyor; uzun süre takıldığında kulağı yormuyor ama dış sesi de kesmiyor. Gürültülü ortamda müzik dinleyecekseniz bu bir dezavantaj."
+  ],
+  "secim": [
+   {
+    "urun": "n51",
+    "metin": "Toplu taşımada ve gürültülü ortamda müzik dinleyenler için."
+   },
+   {
+    "urun": "n74",
+    "metin": "Kulak kanalına giren kulaklıklardan rahatsız olan, sessiz ortamda kullanacak olanlar için."
+   }
+  ],
+  "sonuc": "Aradaki fiyat farkı küçük ve SE 4 ANC daha çok şey sunuyor. Kulak içi tasarımdan rahatsız olmuyorsanız SE 4 ANC'yi alın."
+ },
+ "p_new_004|p_new_014": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Huawei Watch GT 6 mı, Watch Fit 5 Pro mu?",
+  "metin": [
+   "İkisi de Huawei'nin popüler akıllı saatleri, ama tasarım ve kullanım şekli farklı. Watch GT 6 klasik yuvarlak saat görünümünde; Watch Fit 5 Pro ise ince ve uzun dikdörtgen ekranlı, spor odaklı bir model.",
+   "Pil tarafında GT 6 önde: Huawei'nin verilerine göre 46 mm modelde 12 güne kadar kullanım. Çift frekanslı GPS, barometre ve cilt sıcaklığı sensörü de var; 5 ATM ve IP69 dayanıklılık sunuyor. Fit 5 Pro'nun 1,92 inçlik AMOLED ekranı metin ve bildirim okumak için daha uygun, 30 gramla da çok hafif.",
+   "İkisinde de dahili GPS ve NFC ile temassız ödeme bulunuyor. Seçim büyük ölçüde zevke bağlı: Klasik saat görünümü ve uzun pil isteyenler GT 6'yı, hafiflik ve spor bilekliğine yakın bir his isteyenler Fit 5 Pro'yu tercih eder."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_004",
+    "metin": "Klasik saat görünümü, uzun pil ve outdoor özellikleri isteyenler için."
+   },
+   {
+    "urun": "p_new_014",
+    "metin": "Hafif, ince ve spor odaklı bir saat isteyenler için."
+   }
+  ],
+  "sonuc": "Pil süresi ve outdoor kullanım için Watch GT 6, hafiflik ve gün boyu konfor için Watch Fit 5 Pro."
  }
 }

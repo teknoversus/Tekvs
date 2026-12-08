@@ -1742,6 +1742,7 @@ h30|y39	fujifilm-x100vi-vs-panasonic-lumix-g100-eb7cdcd8867b.html
 h30|h32	fujifilm-x100vi-vs-sony-a7-iv-43c27fb54cdd.html
 n33|n69	g-pro-x-2-lightspeed-vs-shokz-opendots-one-45eb758f4816.html
 n33|y29	g-pro-x-2-lightspeed-vs-studio-buds-f8643ef55a59.html
+n03|p02	galaxy-buds-3-fe-vs-anker-soundcore-p31i-r60i-ba7bc36a1fd5.html
 n03|n32	galaxy-buds-3-fe-vs-cloud-iii-wireless-9a2a86a8fa61.html
 n03|p18	galaxy-buds-3-fe-vs-honor-choice-earbuds-clip-2-pro-7e02199656c4.html
 n03|p11	galaxy-buds-3-fe-vs-jbl-endurance-peak-4-1a3ea68b9214.html

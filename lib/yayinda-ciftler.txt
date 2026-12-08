@@ -579,6 +579,7 @@ comp_20260924_20|h15	apple-macbook-air-m2-15-3-mqkp3tu-vs-macbook-pro-14-m1-pro-
 amazon_20260924_005|p_2026090501	apple-macbook-air-m5-15-3-vs-apple-macbook-pro-14-m5-f4ea9ddf0380.html
 amazon_20260924_005|amazon_20260924_013	apple-macbook-air-m5-15-3-vs-asus-vivobook-s14-s5406sa-qd146w-128a4e44c640.html
 amazon_20260924_005|x17	apple-macbook-air-m5-15-3-vs-casper-excalibur-g915-1362-8n70a-c-6f7a5233a132.html
+amazon_20260924_005|x17	apple-macbook-air-m5-15-3-vs-casper-excalibur-g915-1362-cq70a-c-6f7a5233a132.html
 amazon_20260924_005|amazon_20260924_latest_011	apple-macbook-air-m5-15-3-vs-dell-alienware-16x-aurora-ac16251-edf0a19c65fc.html
 amazon_20260924_005|trend_2026090564	apple-macbook-air-m5-15-3-vs-game-garaj-slayer-r9m3d-xl-5070-c3-43389a259be6.html
 amazon_20260924_005|amazon_20260924_036	apple-macbook-air-m5-15-3-vs-lenovo-loq-15ahp10-6104fe8cc298.html
@@ -926,6 +927,7 @@ comp_20260924_12|y19	asus-tuf-gaming-a16-fa607nuq-rl071-vs-msi-modern-14-5b012b1
 comp_20260924_02|trend_2026090561	asus-tuf-gaming-a16-fa608um-rv130-vs-acer-nitro-v-16-anv16-71-751z-nh-q-1057bfbcfda9.html
 comp_20260924_02|trend_2026090529	asus-tuf-gaming-a16-fa608um-rv130-vs-apple-macbook-air-13-6-m4-mw0w3tu-b563688b9a47.html
 comp_20260924_02|comp_20260924_12	asus-tuf-gaming-a16-fa608um-rv130-vs-asus-tuf-gaming-a16-fa607nuq-rl071-87efaf4f3907.html
+comp_20260924_02|x17	asus-tuf-gaming-a16-fa608um-rv130-vs-casper-excalibur-g915-1362-cq70a-c-57b27f1c2680.html
 comp_20260924_02|comp_20260924_11	asus-tuf-gaming-a16-fa608um-rv130-vs-dell-pro-15-essential-pv15250-rplu-9a4f977b6ae5.html
 comp_20260924_02|trend_2026090565	asus-tuf-gaming-a16-fa608um-rv130-vs-game-garaj-slayer-r9t-5070-v2-c2-88687db1fdf6.html
 comp_20260924_02|trend_2026090508	asus-tuf-gaming-a16-fa608um-rv130-vs-hp-omen-16-am0044nt-cd8m2ea-da3fc17b4304.html
@@ -1379,6 +1381,7 @@ laptop_20260924_020|trend_2026090539	casper-excalibur-g915-356h-ex60a-c-vs-msi-r
 laptop_20260924_020|trend_2026090536	casper-excalibur-g915-356h-ex60a-c-vs-msi-raider-18-max-hx-a2wi-1040tr-f3eec533ceb5.html
 laptop_20260924_020|trend_2026090535	casper-excalibur-g915-356h-ex60a-c-vs-msi-raider-a18-hx-a9wig-092tr-164a19d30a94.html
 trend_2026090543|x17	casper-excalibur-g915-356h-ex70a-c-vs-casper-excalibur-g915-1362-8n70a-c-3d7dbd6976e4.html
+trend_2026090543|x17	casper-excalibur-g915-356h-ex70a-c-vs-casper-excalibur-g915-1362-cq70a-c-3d7dbd6976e4.html
 comp_20260924_06|x14	casper-nirvana-c550-1235-8v00t-g-f-vs-acer-aspire-5-a515-56g-nx-at1ey-00-4bf6e2882cb0.html
 comp_20260924_06|trend_2026090519	casper-nirvana-c550-1235-8v00t-g-f-vs-asus-tuf-gaming-a16-fa607nuq-rl048-22cec58ea201.html
 comp_20260924_06|comp_20260924_09	casper-nirvana-c550-1235-8v00t-g-f-vs-dell-alienware-16-aurora-ac16250-r-db06bae9f0ad.html
@@ -1441,6 +1444,7 @@ comp_20260924_09|trend_2026090532	dell-alienware-16-aurora-ac16250-r-vs-hp-victu
 comp_20260924_09|comp_20260924_14	dell-alienware-16-aurora-ac16250-r-vs-lenovo-ideapad-gaming-3-82sa0065tx-8370b0f34390.html
 amazon_20260924_latest_011|p_2026090501	dell-alienware-16x-aurora-ac16251-vs-apple-macbook-pro-14-m5-9dca64b41270.html
 amazon_20260924_latest_011|x17	dell-alienware-16x-aurora-ac16251-vs-casper-excalibur-g915-1362-8n70a-c-19a19f9e667b.html
+amazon_20260924_latest_011|x17	dell-alienware-16x-aurora-ac16251-vs-casper-excalibur-g915-1362-cq70a-c-19a19f9e667b.html
 amazon_20260924_latest_011|trend_2026090528	dell-alienware-16x-aurora-ac16251-vs-game-garaj-slayer-r9t-5070ti-c2-5b96d20bdfd0.html
 amazon_20260924_latest_011|comp_20260924_15	dell-alienware-16x-aurora-ac16251-vs-lenovo-ideapad-gaming-3-82sa0063tx-d61bd59ff36e.html
 amazon_20260924_latest_011|x16	dell-alienware-16x-aurora-ac16251-vs-monster-abra-a5-v21-6-1818fbad7a4b.html
@@ -1787,7 +1791,9 @@ p_recent_2026_003|p_zeblaze_018	galaxy-watch9-vs-zeblaze-beyond-2-0d4f974bb8b4.h
 trend_2026090564|trend_2026090575	game-garaj-slayer-r9m3d-xl-5070-c3-vs-acer-predator-helios-neo-16-ai-phn-aae22aa481ad.html
 trend_2026090564|x12	game-garaj-slayer-r9m3d-xl-5070-c3-vs-asus-vivobook-15-x1504va-nj009w-f39c4ec7b9e9.html
 trend_2026090564|x16	game-garaj-slayer-r9m3d-xl-5070-c3-vs-monster-abra-a5-v21-6-deebbac19596.html
+trend_2026090565|x17	game-garaj-slayer-r9t-5070-v2-c2-vs-casper-excalibur-g915-1362-cq70a-c-78906185983b.html
 trend_2026090528|x17	game-garaj-slayer-r9t-5070ti-c2-vs-casper-excalibur-g915-1362-8n70a-c-541c42a1df87.html
+trend_2026090528|x17	game-garaj-slayer-r9t-5070ti-c2-vs-casper-excalibur-g915-1362-cq70a-c-541c42a1df87.html
 trend_2026090528|trend_2026090543	game-garaj-slayer-r9t-5070ti-c2-vs-casper-excalibur-g915-356h-ex70a-c-2e0b42dd3dbb.html
 g38|y32	gamepower-aero-ultra-7-1-vs-buds-4-33cf9c84daa0.html
 g38|n14	gamepower-aero-ultra-7-1-vs-freebuds-pro-5-e9e2b5fd2b1c.html
@@ -2608,6 +2614,7 @@ amazon_20260924_025|monster_20260911	hp-hyperx-omen-vs-monster-semruk-s8-v1-2-1-
 amazon_20260924_025|trend_2026090538	hp-hyperx-omen-vs-msi-raider-16-max-hx-b2wj-022tr-30cead3dbf19.html
 amazon_20260924_025|amazon_20260924_latest_032	hp-hyperx-omen-vs-msi-vector-16-hx-ai-4ed074b382f8.html
 amazon_20260924_025|amazon_20260924_latest_028	hp-hyperx-omen-vs-msi-vector-16-hx-ai-a2xwhg-091xtr-2a182b1f2394.html
+trend_2026090508|x17	hp-omen-16-am0044nt-cd8m2ea-vs-casper-excalibur-g915-1362-cq70a-c-8a97e16b3646.html
 trend_2026090508|trend_2026090565	hp-omen-16-am0044nt-cd8m2ea-vs-game-garaj-slayer-r9t-5070-v2-c2-ef1204276262.html
 amazon_20260924_latest_004|comp_20260924_01	hp-omen-16-ap0006nt-c52r1ea-vs-asus-tuf-gaming-a16-fa608um-rv131-7a015de5433f.html
 amazon_20260924_latest_004|laptop_20260924_020	hp-omen-16-ap0006nt-c52r1ea-vs-casper-excalibur-g915-356h-ex60a-c-5f3adbe013e2.html
@@ -3653,6 +3660,7 @@ amazon_20260924_026|comp_20260924_02	lenovo-ideapad-slim-3-16irh10-83k2-vs-asus-
 amazon_20260924_026|comp_20260924_01	lenovo-ideapad-slim-3-16irh10-83k2-vs-asus-tuf-gaming-a16-fa608um-rv131-15630658e074.html
 amazon_20260924_026|amazon_20260924_028	lenovo-ideapad-slim-3-16irh10-83k2-vs-asus-vivobook-15-x1504va-bq4126w-ba91d8dd7b6d.html
 amazon_20260924_026|amazon_20260924_latest_010	lenovo-ideapad-slim-3-16irh10-83k2-vs-asus-zenbook-a14-ux3407na-qd165w-ee33224e4fa9.html
+amazon_20260924_026|x17	lenovo-ideapad-slim-3-16irh10-83k2-vs-casper-excalibur-g915-1362-cq70a-c-2d866bbf9575.html
 amazon_20260924_026|trend_2026090509	lenovo-ideapad-slim-3-16irh10-83k2-vs-dell-inspiron-3530-i35301018tu-dbf3ddf099af.html
 amazon_20260924_026|comp_20260924_11	lenovo-ideapad-slim-3-16irh10-83k2-vs-dell-pro-15-essential-pv15250-rplu-9dc32f77a554.html
 amazon_20260924_026|trend_2026090508	lenovo-ideapad-slim-3-16irh10-83k2-vs-hp-omen-16-am0044nt-cd8m2ea-110440331ed3.html
@@ -3818,6 +3826,7 @@ amazon_20260924_002|trend_2026090516	lenovo-loq-15irx10-vs-asus-tuf-gaming-f16-f
 amazon_20260924_002|trend_2026090502	lenovo-loq-15irx10-vs-asus-zenbook-14-oled-ux3405-02ed9d9297ce.html
 amazon_20260924_002|amazon_20260924_latest_001	lenovo-loq-15irx10-vs-asus-zenbook-14-ux3405ca-st826w-e9465b99ffb9.html
 amazon_20260924_002|x17	lenovo-loq-15irx10-vs-casper-excalibur-g915-1362-8n70a-c-96349e2c23d2.html
+amazon_20260924_002|x17	lenovo-loq-15irx10-vs-casper-excalibur-g915-1362-cq70a-c-96349e2c23d2.html
 amazon_20260924_002|amazon_20260924_latest_011	lenovo-loq-15irx10-vs-dell-alienware-16x-aurora-ac16251-59eaf9554078.html
 amazon_20260924_002|trend_2026090528	lenovo-loq-15irx10-vs-game-garaj-slayer-r9t-5070ti-c2-7e21de66f3d8.html
 amazon_20260924_002|amazon_20260924_latest_017	lenovo-loq-15irx10-vs-gigabyte-gaming-a18-pro-slim-gamin-73bf79148b25.html
@@ -3940,6 +3949,7 @@ amazon_20260924_031|amazon_20260924_latest_015	lenovo-v15-83a100hxtr-vs-msi-cros
 amazon_20260924_031|amazon_20260924_latest_002	lenovo-v15-83a100hxtr-vs-msi-crosshair-a16-hx-e8wgxk-058xtr-c04e888783ef.html
 amazon_20260924_023|x12	lenovo-yoga-7-2-in-1-14akp10-vs-asus-vivobook-15-x1504va-nj009w-5dbdeb19589f.html
 amazon_20260924_023|x17	lenovo-yoga-7-2-in-1-14akp10-vs-casper-excalibur-g915-1362-8n70a-c-8b8779995329.html
+amazon_20260924_023|x17	lenovo-yoga-7-2-in-1-14akp10-vs-casper-excalibur-g915-1362-cq70a-c-8b8779995329.html
 amazon_20260924_023|trend_2026090543	lenovo-yoga-7-2-in-1-14akp10-vs-casper-excalibur-g915-356h-ex70a-c-c098735cf1ab.html
 amazon_20260924_023|amazon_20260924_latest_011	lenovo-yoga-7-2-in-1-14akp10-vs-dell-alienware-16x-aurora-ac16251-08c4617f7b70.html
 amazon_20260924_023|trend_2026090528	lenovo-yoga-7-2-in-1-14akp10-vs-game-garaj-slayer-r9t-5070ti-c2-cd8b19d853ca.html
@@ -4347,6 +4357,7 @@ n22|n27	momentum-true-wireless-4-vs-pi8-1febd9d957d8.html
 n22|y29	momentum-true-wireless-4-vs-studio-buds-c244eed65fad.html
 n22|x24	momentum-true-wireless-4-vs-wf-c510-23666a9a8391.html
 x16|x17	monster-abra-a5-v21-6-vs-casper-excalibur-g915-1362-8n70a-c-d0b411f19a9a.html
+x16|x17	monster-abra-a5-v21-6-vs-casper-excalibur-g915-1362-cq70a-c-d0b411f19a9a.html
 monster_20260901|trend_2026090531	monster-abra-a5-v22-2-5-vs-acer-nitro-v-15-anv15-52a7-1090a926064e.html
 monster_20260901|trend_2026090509	monster-abra-a5-v22-2-5-vs-dell-inspiron-3530-i35301018tu-09bc31a1d108.html
 monster_20260901|monster_20260910	monster-abra-a5-v22-2-5-vs-monster-tulpar-t7-v26-2-2-090c84d77daf.html
@@ -4452,6 +4463,7 @@ amazon_20260924_latest_002|x12	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-asus-vivobo
 amazon_20260924_latest_002|trend_2026090502	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-asus-zenbook-14-oled-ux3405-2b8fe0d42212.html
 amazon_20260924_latest_002|amazon_20260924_latest_014	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-casper-excalibur-g870-1362-cf60a-c-b7327ebde75a.html
 amazon_20260924_latest_002|x17	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-casper-excalibur-g915-1362-8n70a-c-2533e754802c.html
+amazon_20260924_latest_002|x17	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-casper-excalibur-g915-1362-cq70a-c-2533e754802c.html
 amazon_20260924_latest_002|trend_2026090543	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-casper-excalibur-g915-356h-ex70a-c-e83e778c298c.html
 amazon_20260924_latest_002|trend_2026090528	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-game-garaj-slayer-r9t-5070ti-c2-0ab1f49574ba.html
 amazon_20260924_latest_002|comp_20260924_15	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-lenovo-ideapad-gaming-3-82sa0063tx-1cb0a7887194.html

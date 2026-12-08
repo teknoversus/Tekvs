@@ -1027,5 +1027,325 @@
    }
   ],
   "sonuc": "Pil süresi ve outdoor kullanım için Watch GT 6, hafiflik ve gün boyu konfor için Watch Fit 5 Pro."
+ },
+ "n5|n6": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: iPhone 16 mı, iPhone 17 mi?",
+  "metin": [
+   "Türkiye'de en çok karşılaştırılan ikilinin özeti şu: iPhone 17, standart iPhone'a yıllardır beklenen 120 Hz ProMotion ekranı getiriyor. iPhone 16'nın ekranı 60 Hz'de kalıyor; kaydırma, animasyon ve oyunlarda fark ilk dakikada hissediliyor.",
+   "Ekran da büyüdü: iPhone 16'nın 6,1 inçine karşı iPhone 17'de 6,3 inç var. İşlemci A18'den A19'a çıkıyor, ön kamera 12 MP'den 18 MP'ye yükseliyor. Bir diğer önemli fark depolama: iPhone 17 256 GB'tan başlıyor, iPhone 16'nın giriş modeli 128 GB. Pil kapasitesi de katalog verilerinde iPhone 17'de biraz daha yüksek.",
+   "İkisi de 48 MP ana kamera, IP68 dayanıklılık, USB-C ve Face ID'ye sahip. Günlük kullanımda iPhone 16 hâlâ çok hızlı ve uzun yıllar iOS güncellemesi alacak."
+  ],
+  "secim": [
+   {
+    "urun": "n5",
+    "metin": "Fiyat farkı belirginse ve 60 Hz ekran sizi rahatsız etmiyorsa. 128 GB size yetiyorsa iyi bir tasarruf."
+   },
+   {
+    "urun": "n6",
+    "metin": "Telefonu 4-5 yıl kullanacaksanız; 120 Hz ekran, 256 GB başlangıç depolama ve daha iyi ön kamera bu süre boyunca fark yaratır."
+   }
+  ],
+  "sonuc": "Fiyat farkı makulse iPhone 17'yi alın; 120 Hz ekran ve 256 GB depolama tek başına farkı hak ediyor. Bütçe sınırlıysa iPhone 16 hâlâ çok mantıklı."
+ },
+ "n4|n5": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: iPhone 15 mi, iPhone 16 mı?",
+  "metin": [
+   "İki telefon dışarıdan çok benzer: 6,1 inç Super Retina XDR ekran, 48 MP ana kamera, Dynamic Island, USB-C ve IP68. Fark içeride ve birkaç yeni tuşta.",
+   "iPhone 16'daki A18 çip ve 8 GB RAM, Apple Intelligence özelliklerini destekliyor; iPhone 15'teki A16 ve 6 GB RAM bu özellikleri desteklemiyor. iPhone 16'da Kamera Denetimi tuşu ve özelleştirilebilir Eylem tuşu da var. Wi-Fi 7 desteği ve biraz daha büyük pil de iPhone 16'nın artıları.",
+   "iPhone 15'in avantajı fiyat. Günlük kullanımda hâlâ akıcı ve iOS güncellemesi almaya devam ediyor. Yapay zekâ özelliklerine ilgi duymuyorsanız aradaki fark çoğu kullanıcı için hissedilir değil."
+  ],
+  "secim": [
+   {
+    "urun": "n4",
+    "metin": "Bütçe öncelikliyse ve Apple Intelligence özelliklerine ihtiyacınız yoksa."
+   },
+   {
+    "urun": "n5",
+    "metin": "Yapay zekâ özelliklerini kullanmak, daha uzun güncelleme ömrü ve Kamera Denetimi tuşu isteyenler için."
+   }
+  ],
+  "sonuc": "Aradaki fark büyükse iPhone 15 mantıklı bir tasarruf. Fark küçükse iPhone 16; daha yeni çip ve 8 GB RAM uzun vadede daha güvenli."
+ },
+ "apple-iphone-18-pro-max|s2": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: iPhone 18 Pro Max mı, Galaxy S26 Ultra mı?",
+  "metin": [
+   "İki markanın en büyük ve en pahalı telefonları. İkisinde de yaklaşık 6,9 inç 120 Hz ekran, IP68 dayanıklılık, üst seviye işlemci ve çoklu kamera sistemi var. Karar büyük ölçüde ekosisteme ve kullanım alışkanlığına bağlı.",
+   "Galaxy S26 Ultra'nın en belirgin artıları dahili S Pen, dörtlü kamera sistemi (200 MP ana kamera ve iki ayrı telefoto) ve yansıma önleyici ekran. Samsung yedi yıllık güncelleme desteği sunuyor. 219 gramla iPhone 18 Pro Max'in 249 gramından belirgin şekilde hafif.",
+   "iPhone 18 Pro Max ise A20 Pro çip, iOS ekosistemi, güçlü video kaydı ve ikinci elde değer koruma avantajı sunuyor. Mac, iPad ya da Apple Watch kullanıyorsanız entegrasyon çok güçlü. Fiyat tarafında katalogdaki güncel fiyatlara göre iPhone 18 Pro Max belirgin şekilde daha pahalı."
+  ],
+  "secim": [
+   {
+    "urun": "apple-iphone-18-pro-max",
+    "metin": "Apple ekosisteminde olan, video çeken ve telefonu birkaç yıl sonra iyi fiyata satmayı planlayanlar için."
+   },
+   {
+    "urun": "s2",
+    "metin": "S Pen kullanan, telefoto esnekliği ve daha hafif bir gövde isteyen, Android'i tercih edenler için."
+   }
+  ],
+  "sonuc": "Teknik olarak ikisi de en üst seviyede. Apple cihazlarınız varsa iPhone 18 Pro Max, yoksa S26 Ultra daha fazla özelliği daha uygun fiyata veriyor."
+ },
+ "h2|s2": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy S25 Ultra mı, S26 Ultra mı?",
+  "metin": [
+   "Bu iki nesil arasındaki fark, Samsung'un son yıllardaki en küçük yükseltmelerinden biri. Gövde ölçüleri (162,8 x 77,6 x 8,2 mm), 5000 mAh pil, 12 GB RAM, 256 GB başlangıç depolama, 200 MP ana kamera ve S Pen iki modelde de aynı.",
+   "S26 Ultra'nın asıl yeniliği işlemci: Snapdragon 8 Elite'den Snapdragon 8 Elite Gen 5'e geçiş; yapay zekâ işlemleri ve oyun performansında artış getiriyor. Kamera sistemi 200 MP ana, iki telefoto ve ultra geniş açıyla dörtlü yapıyı koruyor.",
+   "S25 Ultra hâlâ çok güçlü ve yedi yıllık güncelleme desteğinin büyük kısmı önünde. Katalogdaki güncel fiyatlara göre aradaki fark belirgin."
+  ],
+  "secim": [
+   {
+    "urun": "h2",
+    "metin": "Fiyat farkını değerlendirmek isteyen, en yeni işlemciye ihtiyaç duymayan herkes için."
+   },
+   {
+    "urun": "s2",
+    "metin": "En yeni işlemciyi ve en uzun güncelleme süresini isteyen, telefonu uzun yıllar kullanacaklar için."
+   }
+  ],
+  "sonuc": "Bu yıl fark küçük. S25 Ultra'yı belirgin şekilde daha uygun buluyorsanız onu alın; S26 Ultra'nın farkını en çok ağır oyun ve yapay zekâ işlerinde hissedersiniz."
+ },
+ "p_mid_01|samsung-galaxy-s25-fe": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy A56 mı, Galaxy S25 FE mi?",
+  "metin": [
+   "İki telefon Samsung'un orta ve orta-üst segmentindeki en popüler modelleri ve fiyatları birbirine yakın. S25 FE, S serisinin özelliklerini daha erişilebilir fiyata getirirken A56 orta segmentin en dolu paketlerinden biri.",
+   "S25 FE'deki Exynos 2400, A56'daki Exynos 1580'den belirgin şekilde güçlü; oyunda ve ağır uygulamalarda fark hissediliyor. S25 FE'de IP68 (A56'da IP67), Dynamic AMOLED 2X ekran ve Wi-Fi 6E de var. 190 gramla A56'nın 198 gramından da hafif.",
+   "A56'nın avantajları fiyat, 1 TB'a kadar hafıza kartı desteği ve 7,4 mm'lik ince gövde. Günlük kullanım, sosyal medya ve fotoğraf için A56 da fazlasıyla yeterli."
+  ],
+  "secim": [
+   {
+    "urun": "p_mid_01",
+    "metin": "Bütçe öncelikli, hafıza kartı kullanan ve oyunla arası olmayan kullanıcılar için."
+   },
+   {
+    "urun": "samsung-galaxy-s25-fe",
+    "metin": "Daha güçlü işlemci, daha iyi dayanıklılık ve S serisi deneyimi isteyenler için."
+   }
+  ],
+  "sonuc": "Fark birkaç bin lirayı geçmiyorsa S25 FE'yi alın. Fark büyükse A56 çok dengeli bir orta segment telefon."
+ },
+ "redmi-note-14|x1": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Redmi Note 13 Pro mu, Redmi Note 14 mü?",
+  "metin": [
+   "İsimlerine bakınca Note 14'ün daha yeni ve daha iyi olduğu düşünülebilir, ama karşılaştırma bu kadar basit değil. İkisi de aynı MediaTek Helio G99 Ultra işlemciyi, 8 GB RAM'i, 256 GB depolamayı ve 6,67 inç 120 Hz AMOLED ekranı kullanıyor; ikisi de 4G telefon.",
+   "Note 13 Pro'nun öne çıktığı yerler kamera ve ekran keskinliği: 200 MP ana kamera ve 1220x2712 çözünürlük. Note 14'te 108 MP ana kamera ve 2400x1080 ekran var. Note 14'ün avantajı ise 5500 mAh'lik daha büyük pil ve 20 MP ön kamera.",
+   "İkisinde de 3,5 mm kulaklık girişi, hafıza kartı desteği ve IP54 sıçrama dayanıklılığı bulunuyor. Fiyat tarafında Note 14 genellikle daha uygun."
+  ],
+  "secim": [
+   {
+    "urun": "x1",
+    "metin": "Daha iyi ana kamera ve daha keskin ekran isteyenler için."
+   },
+   {
+    "urun": "redmi-note-14",
+    "metin": "Uzun pil ve daha düşük fiyat önceliği olanlar için."
+   }
+  ],
+  "sonuc": "Kamera önemliyse Redmi Note 13 Pro, pil ve fiyat önemliyse Redmi Note 14. İkisi de 4G; 5G istiyorsanız Note serisinin 5G modellerine bakın."
+ },
+ "tv22|tv32": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Onvo 50VQ90F3UA mı, 55VQ90F3UA mı?",
+  "metin": [
+   "Bu ikili tamamen bir boyut seçimi. İki televizyon da aynı serinin modelleri: 4K QLED panel, Google TV, 120 Hz'e kadar yenileme hızı, HDR10 ve HLG desteği, dahili uydu alıcısı ve 20 W ses.",
+   "Fark ekran boyutunda: 50VQ90F3UA 127 cm, 55VQ90F3UA 140 cm. Katalogdaki fiyatlara göre aradaki fark birkaç bin lira civarında; bu fiyat aralığında 5 inç büyümek genellikle mantıklı bir yatırım.",
+   "Boyut seçerken oturma mesafesine bakın: 4K yayında 50 inç için yaklaşık 1,8-2 metre, 55 inç için 2-2,3 metre rahat bir mesafe. Dolby Vision ve HDR10+ desteği iki modelde de yok; bu fiyat aralığında beklenen bir eksik."
+  ],
+  "secim": [
+   {
+    "urun": "tv22",
+    "metin": "Yatak odası, küçük salon veya 2 metreden yakın izleme mesafesi için."
+   },
+   {
+    "urun": "tv32",
+    "metin": "Standart salonlar ve konsol oyunu oynayanlar için."
+   }
+  ],
+  "sonuc": "Fiyat farkı küçükse 55 inç'i alın; görüntü teknolojisi aynı, büyük ekran daha keyifli. Oda küçükse 50 inç yeterli."
+ },
+ "p_2026090501|s1": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: MacBook Air M5 mi, MacBook Pro 14 M5 mi?",
+  "metin": [
+   "İkisinde de aynı Apple M5 çip ve 16 GB birleşik bellek var. Aradaki fark çipte değil, çipi çevreleyen her şeyde: ekran, soğutma, bağlantı ve pil.",
+   "MacBook Pro 14'ün Liquid Retina XDR mini-LED ekranı 120 Hz ProMotion ve çok daha yüksek parlaklık sunuyor; Air'in Liquid Retina IPS ekranı 60 Hz. Pro'da fan var, uzun süreli ağır işlerde performansını koruyor; Air fansız ve tamamen sessiz. Pro'da SDXC kart okuyucu, HDMI ve Thunderbolt 4 bağlantıları bulunuyor; pil Apple'ın verisine göre 24 saate (Air'de 18 saat) kadar dayanıyor. Katalogdaki Pro modelinde 1 TB, Air'de 512 GB SSD var.",
+   "Air'in avantajı ağırlık, incelik (11,3 mm'ye karşı 15,5 mm) ve fiyat. Ofis, okul ve internet kullanımı için Air fazlasıyla yeterli."
+  ],
+  "secim": [
+   {
+    "urun": "s1",
+    "metin": "Öğrenciler, ofis çalışanları ve hafif, sessiz bir dizüstü isteyenler için."
+   },
+   {
+    "urun": "p_2026090501",
+    "metin": "Video, fotoğraf, yazılım ve uzun süreli ağır işler yapanlar; iyi ekran ve bol bağlantı isteyenler için."
+   }
+  ],
+  "sonuc": "Uzun süreli ağır işiniz yoksa MacBook Air M5 çoğu kullanıcıya yeter. Ekran kalitesi, fan ve bağlantı noktaları sizin için önemliyse MacBook Pro 14."
+ },
+ "n10|t21": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy Tab S10 FE mi, iPad 11 (A16) mı?",
+  "metin": [
+   "Benzer fiyat aralığındaki iki tablet ve en önemli farkları kalem ile hafızada. Galaxy Tab S10 FE'de S Pen kutudan çıkıyor; iPad 11'de Apple Pencil ayrıca satın alınıyor ve yalnızca USB-C ve 1. nesil Apple Pencil destekleniyor.",
+   "Tab S10 FE, 12 GB RAM ve 256 GB depolamayla iPad 11'in 6 GB RAM ve 128 GB'ının önünde. IP68 dayanıklılık, 90 Hz ekran ve 8000 mAh pil de Samsung'un artıları. iPad 11'in A16 çipi ise performansta Exynos 1580'den güçlü; iPad uygulamalarının kalitesi ve uzun güncelleme desteği de Apple'ın avantajı.",
+   "Ekran boyutları neredeyse aynı (10,9 ve 11 inç). Ders ve not alma için kutudan çıkan kalem Samsung'u çok cazip yapıyor; çizim ve yaratıcı uygulamalarda iPad ekosistemi daha olgun."
+  ],
+  "secim": [
+   {
+    "urun": "n10",
+    "metin": "Ek masraf olmadan kalemle not almak isteyen öğrenciler ve bol hafıza isteyenler için."
+   },
+   {
+    "urun": "t21",
+    "metin": "iPhone kullanan, iPad uygulamalarını tercih eden ve tableti uzun yıllar kullanacaklar için."
+   }
+  ],
+  "sonuc": "Not alan öğrenciler için kutudan çıkan S Pen ve iki kat depolama nedeniyle Tab S10 FE daha avantajlı. Apple ekosistemindeyseniz iPad 11."
+ },
+ "n10|t37": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy Tab S10 FE mi, Tab S10 Lite mı?",
+  "metin": [
+   "İki tablet de 10,9 inç ekran, 8000 mAh pil, 256 GB depolama ve kutudan çıkan S Pen ile geliyor. Tab S10 Lite, FE'nin daha uygun fiyatlı kardeşi.",
+   "Farklar şunlar: FE'de Exynos 1580 ve 12 GB RAM var; Lite'ta Exynos 1380 ve 8 GB RAM. FE'nin ekranı 2304x1440 ile daha keskin, Lite 2112x1320'de kalıyor. FE IP68 sertifikalı, kameraları da daha iyi (13 MP arka, 12 MP ön; Lite'ta 8 ve 5 MP). FE 497 gramla Lite'ın 524 gramından da hafif.",
+   "Lite'ın tek ama önemli avantajı fiyat. Ders, video ve not alma gibi günlük işler için Lite da yeterli."
+  ],
+  "secim": [
+   {
+    "urun": "t37",
+    "metin": "Bütçe öncelikli, tableti ağırlıklı olarak ders ve video için kullanacak öğrenciler için."
+   },
+   {
+    "urun": "n10",
+    "metin": "Daha hızlı, daha keskin ekranlı, suya dayanıklı bir tablet isteyenler için."
+   }
+  ],
+  "sonuc": "Fiyat farkı birkaç bin lira ise FE'yi alın; işlemci, RAM ve IP68 uzun vadede fark yaratır. Bütçe sınırlıysa Lite iyi bir başlangıç."
+ },
+ "n13|t47": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Redmi Pad 2 mi, Redmi Pad 2 Pro mu?",
+  "metin": [
+   "İki tablet de 8 GB RAM, 256 GB depolama ve Redmi Smart Pen desteğiyle geliyor. Pro'yu farklı kılan üç şey var: büyük ekran, büyük pil ve güçlü işlemci.",
+   "Redmi Pad 2 Pro'nun 12,1 inç ekranı 120 Hz'e çıkıyor, 12.000 mAh pili ve Snapdragon 7s Gen 4 işlemcisi var. Standart Redmi Pad 2 ise 11 inç 90 Hz ekran, 9000 mAh pil ve MediaTek Helio G100 Ultra ile geliyor. Pro'da Wi-Fi 6 ve IP54 de bulunuyor.",
+   "Standart modelin avantajları fiyat ve taşınabilirlik: 519 gramla Pro'nun 610 gramından belirgin şekilde hafif. Ekran çözünürlükleri benzer (2560x1600)."
+  ],
+  "secim": [
+   {
+    "urun": "t47",
+    "metin": "Bütçesi sınırlı, daha hafif ve taşınabilir bir tablet isteyenler için."
+   },
+   {
+    "urun": "n13",
+    "metin": "Büyük ekranda film izleyen, uzun pil ve daha hızlı performans isteyenler için."
+   }
+  ],
+  "sonuc": "Tableti çok kullanacaksanız Pro'nun büyük pili ve güçlü işlemcisi farkı hak ediyor. Hafif kullanım için standart Redmi Pad 2 yeterli."
+ },
+ "p_new_002|p_new_004": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy Watch8 mi, Huawei Watch GT 6 mı?",
+  "metin": [
+   "Bu iki saat farklı felsefelere sahip. Galaxy Watch8 tam bir akıllı saat: Wear OS, uygulama mağazası, EKG ve vücut kompozisyonu (BIA) ölçümü sunuyor. Huawei Watch GT 6 ise pil ömrünü öne koyuyor.",
+   "Pil farkı çok büyük: Huawei'nin verilerine göre GT 6 12 güne kadar dayanırken Watch8 yaklaşık iki günde bir şarj istiyor. GT 6'da paslanmaz çelik kasa ve IP69 dayanıklılık; Watch8'de alüminyum kasa ve MIL-STD-810H sertifikası var. İkisinde de çift frekanslı GPS, barometre, cilt sıcaklığı ve temassız ödeme bulunuyor.",
+   "Telefon uyumu kritik: Watch8 yalnızca Android telefonlarla çalışıyor. GT 6 hem Android hem iPhone ile kullanılabiliyor, ancak uygulama desteği sınırlı."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_002",
+    "metin": "Android kullanan, uygulama ve sağlık özelliklerini (EKG, BIA) önemseyenler için."
+   },
+   {
+    "urun": "p_new_004",
+    "metin": "Şarjla uğraşmak istemeyen, spor ve outdoor kullanım için uzun pil isteyenler için."
+   }
+  ],
+  "sonuc": "Akıllı özellikler için Galaxy Watch8, pil ömrü için Huawei Watch GT 6. iPhone kullanıyorsanız ikisi arasında yalnızca GT 6 seçenek."
+ },
+ "p_new_031|s6": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Apple Watch SE 3 mü, Series 11 mi?",
+  "metin": [
+   "Apple Watch almak isteyen herkesin sorduğu soru. SE 3, Apple Watch deneyiminin büyük kısmını daha uygun fiyata sunuyor: Always-On ekran, cilt sıcaklığı sensörü, GPS ve temassız ödeme.",
+   "Series 11'in farkı sağlık sensörlerinde: EKG ve kan oksijeni (SpO2) ölçümü SE 3'te yok. Series 11'in LTPO OLED ekranı daha verimli, pil süresi daha uzun ve 9,7 mm'lik gövdesi SE 3'ün 10,7 mm'sinden ince. Katalogdaki Series 11 modelinde LTE/eSIM seçeneği de var; telefon yanınızda olmadan arama yapabilirsiniz.",
+   "İki saat de yalnızca iPhone ile çalışıyor."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_031",
+    "metin": "İlk Apple Watch'ını alacaklar, çocuklar ve gençler, temel sağlık ve spor takibi isteyenler için."
+   },
+   {
+    "urun": "s6",
+    "metin": "EKG ve kan oksijeni gibi sağlık özelliklerini isteyen, daha ince ve uzun pilli bir saat arayanlar için."
+   }
+  ],
+  "sonuc": "Sağlık özellikleri önceliğiniz değilse SE 3 en mantıklı Apple Watch. EKG ve SpO2 istiyorsanız Series 11."
+ },
+ "add23|retro01": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Canon PowerShot V1 mi, G7 X Mark III mü?",
+  "metin": [
+   "İkisi de Canon'un vlog ve içerik üretimi için en çok tercih edilen kompakt makineleri. G7 X Mark III yıllardır sosyal medyanın favorisi; PowerShot V1 ise daha yeni ve video odaklı.",
+   "V1'in 1,4 inçlik sensörü, G7 X Mark III'ün 1 inçlik sensöründen belirgin şekilde büyük; düşük ışıkta daha temiz görüntü veriyor. Video tarafında V1 4K 60 fps çekerken G7 X III 4K 30 fps'de kalıyor. V1'in lensi daha geniş açılı, yani kendinizi çekerken arka planı daha çok kadraja sığdırabiliyorsunuz.",
+   "G7 X Mark III'ün avantajları cebe sığan küçük gövdesi (304 g, V1 426 g) ve daha uzun yakınlaştırma aralığı (24-100 mm). Fotoğraf için G7 X III'ün parlak f/1.8-2.8 lensi hâlâ çok iyi."
+  ],
+  "secim": [
+   {
+    "urun": "add23",
+    "metin": "Video ve vlog çeken, düşük ışıkta daha iyi görüntü ve geniş açı isteyenler için."
+   },
+   {
+    "urun": "retro01",
+    "metin": "Cebe sığan bir makine, daha uzun zoom ve fotoğraf ağırlıklı kullanım isteyenler için."
+   }
+  ],
+  "sonuc": "Vlog ve video için PowerShot V1 daha güncel ve daha yetenekli. Küçüklük ve fotoğraf ağırlıklı kullanım için G7 X Mark III."
+ },
+ "trend04|y42": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: DJI Osmo Pocket 3 mü, Pocket 4 mü?",
+  "metin": [
+   "İki model de 1 inçlik sensör, üç eksenli mekanik gimbal ve döner dokunmatik ekranla geliyor. Pocket 4'ün farkı yüksek kare hızında ve düşük ışıkta.",
+   "Katalog verilerimize göre Pocket 4, 4K'da 240 fps'e kadar çekebiliyor; Pocket 3'te bu değer 120 fps. Yani ağır çekim videolarda Pocket 4 çok daha esnek. ISO aralığı da 6400'den 12800'e çıkıyor, bu da akşam çekimlerinde daha fazla esneklik demek.",
+   "Pocket 3 hâlâ çok yetenekli ve fiyatı düştüyse cazip. Gövdeleri neredeyse aynı boyutta; Pocket 4 biraz daha ağır (190,5 g'a karşı 179 g)."
+  ],
+  "secim": [
+   {
+    "urun": "y42",
+    "metin": "Uygun fiyata gimballi 4K vlog kamerası isteyenler için."
+   },
+   {
+    "urun": "trend04",
+    "metin": "Ağır çekim ve gece çekimi yapan, en yeni modeli isteyenler için."
+   }
+  ],
+  "sonuc": "Fiyat farkı büyükse Pocket 3 hâlâ çok iyi bir seçim. Ağır çekim ve düşük ışık sizin için önemliyse Pocket 4."
+ },
+ "h31|h32": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Canon EOS R6 Mark II mi, Sony A7 IV mü?",
+  "metin": [
+   "Tam kare aynasız makinelerde yıllardır süren rekabetin iki popüler modeli. İkisi de 4K 60 fps video, döner dokunmatik ekran ve toz/nem korumalı gövde sunuyor.",
+   "Sony A7 IV'ün 33 MP sensörü, R6 Mark II'nin 24,2 MP'sine göre daha fazla ayrıntı ve kırpma esnekliği veriyor; manzara ve stüdyo fotoğrafında avantaj. R6 Mark II ise daha yüksek ISO aralığıyla (102.400'e kadar) düşük ışıkta öne çıkıyor; 588 gramla A7 IV'ün 658 gramından da hafif.",
+   "Lens ekosistemi kararınızı etkileyebilir: Sony E bağlantısı üçüncü parti lens seçeneklerinde çok zengin. Canon RF tarafında ise Canon'un kendi lensleri güçlü. Elinizde lens varsa o markada kalmak genellikle en mantıklısı."
+  ],
+  "secim": [
+   {
+    "urun": "h32",
+    "metin": "Yüksek çözünürlük isteyen, manzara ve portre çeken, geniş lens seçeneği arayanlar için."
+   },
+   {
+    "urun": "h31",
+    "metin": "Düğün, etkinlik ve düşük ışıkta çeken, daha hafif bir gövde isteyenler için."
+   }
+  ],
+  "sonuc": "Ayrıntı ve lens çeşitliliği için Sony A7 IV, düşük ışık ve hafiflik için Canon R6 Mark II. Mevcut lensleriniz kararı belirlesin."
  }
 }

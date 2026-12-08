@@ -1,0 +1,32 @@
+name: Katalog dökümü (sadece okur, deploy ETMEZ)
+
+# Elle çalıştırılır. Supabase'deki ürün ve haber kayıtlarını okur, JSON olarak
+# "katalog-dokum" dalına yazar. Canlı siteye ve veritabanına dokunmaz.
+# Amaç: bilgisayar kapalıyken (tarayıcı erişimi yokken) katalog verisine
+# dayanarak içerik hazırlayabilmek.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  dokum:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Katalogu indir
+        run: node scripts/katalog-dokum.js
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+      - name: katalog-dokum dalına yaz
+        run: |
+          git config user.name "teknoversus-bot"
+          git config user.email "bot@teknoversus.com.tr"
+          git checkout -B katalog-dokum
+          git add -f dokum
+          git commit -m "katalog dökümü [skip ci]"
+          git push -f origin katalog-dokum

@@ -1347,5 +1347,45 @@
    }
   ],
   "sonuc": "Vlog ve video için PowerShot V1 daha güncel ve daha yetenekli. Küçüklük ve fotoğraf ağırlıklı kullanım için G7 X Mark III."
+ },
+ "n01|s5": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy Buds4 Pro mu, AirPods Pro 3 mü?",
+  "metin": [
+   "İki kulaklık da kendi ekosisteminin en üst modeli. Kararı çoğu zaman kulaklığın kendisinden önce elinizdeki telefon veriyor: Samsung'un SSC HiFi kodeki ve otomatik cihaz geçişi Galaxy telefonlarla, AirPods Pro 3'ün kesintisiz eşleşme ve konumlu ses özellikleri de iPhone ile tam anlamını buluyor.",
+   "Kâğıt üzerinde iki model birbirine çok yakın. İkisinde de aktif gürültü engelleme ve IP57 suya-toza dayanıklılık var. Samsung'un resmî verilerine göre Buds4 Pro, ANC açıkken tek şarjla 6 saat, kutuyla birlikte 26 saat çalışıyor; tek kulaklık 5,1 gram. Bluetooth 6.1 ve LC3 desteği de yeni nesil Auracast yayınlarına hazır olduğu anlamına geliyor.",
+   "Fark fiyatta açılıyor. Türkiye'de AirPods Pro 3 belirgin biçimde daha pahalı satılıyor; Android kullanıyorsanız bu farkı ödemenin pek bir karşılığı yok, çünkü AirPods'un en iyi özelliklerinin bir kısmı Android'de çalışmıyor."
+  ],
+  "secim": [
+   {
+    "urun": "n01",
+    "metin": "Galaxy telefon kullananlar ve yüksek çözünürlüklü kablosuz ses için SSC HiFi'den yararlanmak isteyenler için."
+   },
+   {
+    "urun": "s5",
+    "metin": "iPhone, iPad ve Mac kullanan, cihazlar arasında zahmetsiz geçiş isteyenler için."
+   }
+  ],
+  "sonuc": "Telefonunuzla aynı markayı seçin. Galaxy kullanıcısı için Buds4 Pro, iPhone kullanıcısı için AirPods Pro 3 daha mantıklı; çapraz kullanımda Buds4 Pro hem daha ucuz hem daha az şey kaybettiriyor."
+ },
+ "n03|p02": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Galaxy Buds3 FE mi, Soundcore P31i mi?",
+  "metin": [
+   "Bu ikili, uygun fiyatlı ANC'li kulaklık arayanların en sık takıldığı karşılaştırma. İkisinde de aktif gürültü engelleme var, ama hedefledikleri kullanıcı biraz farklı.",
+   "Soundcore P31i'nin en büyük kozu pil. Tek şarjla 10 saat, kutuyla birlikte 50 saate kadar dinleme süresi sunuyor; bu, sınıfının en iyileri arasında. Fiyatı da Buds3 FE'den düşük. Suya karşı IPX5 korumayla spor ve yağmur için yeterli.",
+   "Galaxy Buds3 FE ise Samsung telefonlarla birlikte daha anlamlı. Otomatik cihaz geçişi, Galaxy telefonda tek dokunuşla eşleşme ve IP54 toz-su dayanıklılığı sunuyor. Samsung telefon kullanmıyorsanız bu avantajların çoğu kayboluyor."
+  ],
+  "secim": [
+   {
+    "urun": "n03",
+    "metin": "Galaxy telefon kullanan ve Samsung ekosistemiyle uyumlu bir kulaklık isteyenler için."
+   },
+   {
+    "urun": "p02",
+    "metin": "Uzun pil ömrü ve düşük fiyat önceliği olanlar, iPhone veya farklı marka Android kullananlar için."
+   }
+  ],
+  "sonuc": "Galaxy telefonunuz varsa Buds3 FE; yoksa daha uzun pil ve daha düşük fiyatıyla Soundcore P31i daha akıllıca bir seçim."
  }
 }

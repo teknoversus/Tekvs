@@ -641,6 +641,7 @@ p_new_034|p_new_065	apple-watch-se-2-nesil-44mm-vs-huawei-watch-4-827363344fba.h
 p_new_034|p_new_049	apple-watch-se-2-nesil-44mm-vs-polar-pacer-pro-0beb7f56c828.html
 p_new_031|p_new_076	apple-watch-se-3-vs-amazfit-active-3-premium-11abaec74609.html
 p_new_031|p_new_034	apple-watch-se-3-vs-apple-watch-se-2-nesil-44mm-708048ec74cf.html
+p_new_031|s6	apple-watch-se-3-vs-apple-watch-series-11-42mm-0e7999d31de5.html
 p_new_031|p_suunto_029	apple-watch-se-3-vs-suunto-vertical-2-0af180dc5030.html
 p_apple_2016_apple_watch_series_1|p_apple_2016_apple_watch_series_2	apple-watch-series-1-vs-apple-watch-series-2-073104ab6268.html
 p_apple_2016_apple_watch_series_1|p_apple_2017_apple_watch_series_3	apple-watch-series-1-vs-apple-watch-series-3-bab0a1fa3c9b.html
@@ -1622,6 +1623,7 @@ add19|n17	dji-osmo-nano-vs-nikon-z8-b9722cd7fd73.html
 add19|finaladd04	dji-osmo-nano-vs-sony-a7c-ii-a8eb103ea6df.html
 trend05|y42	dji-osmo-pocket-4-creator-combo-vs-dji-osmo-pocket-3-093890eb15ab.html
 trend05|x27	dji-osmo-pocket-4-creator-combo-vs-gopro-hero12-black-6f16579ed5e4.html
+trend04|y42	dji-osmo-pocket-4-vs-dji-osmo-pocket-3-190f8ff582fa.html
 trend04|y38	dji-osmo-pocket-4-vs-fujifilm-x-t5-bb9d65de75aa.html
 trend04|y43	dji-osmo-pocket-4-vs-insta360-x4-cb45d6b5c6c3.html
 final02|trend03	dji-osmo-pocket-4p-vs-insta360-x4-air-636d6357c8a4.html
@@ -3451,6 +3453,7 @@ apple-iphone-18-pro-max|u1	iphone-18-pro-max-vs-iphone-18-pro-29c74d6aaa76.html
 apple-iphone-18-pro-max|apple-iphone-duo	iphone-18-pro-max-vs-iphone-duo-33465d9b2730.html
 apple-iphone-18-pro-max|oppo-find-n6	iphone-18-pro-max-vs-oppo-find-n6-f4a8b16ff0ef.html
 apple-iphone-18-pro-max|p_1787255318000	iphone-18-pro-max-vs-samsung-galaxy-s26-fe-2c8328994b95.html
+apple-iphone-18-pro-max|s2	iphone-18-pro-max-vs-samsung-galaxy-s26-ultra-b3906a34431a.html
 apple-iphone-18-pro-max|x_17t_pro	iphone-18-pro-max-vs-xiaomi-17t-pro-7657b6929dcb.html
 u1|x_17t_pro	iphone-18-pro-vs-xiaomi-17t-pro-0cee2a94ccad.html
 apple-iphone-duo|y1	iphone-duo-vs-apple-iphone-se-2022-06f41a9230f2.html
@@ -5686,6 +5689,7 @@ redmi-note-13|xiaomi-redmi-note-12s	redmi-note-13-vs-xiaomi-redmi-note-12s-43868
 redmi-note-14|z6	redmi-note-14-vs-general-mobile-gm-era-50-5b015b5c3dd8.html
 redmi-note-14|samsung-galaxy-a22	redmi-note-14-vs-samsung-galaxy-a22-6a947f618e4e.html
 redmi-note-14|samsung-galaxy-m51	redmi-note-14-vs-samsung-galaxy-m51-51bb57bbb3ea.html
+redmi-note-14|x1	redmi-note-14-vs-xiaomi-redmi-note-13-pro-d078d3cfc774.html
 redmi-note-17-4g|redmi-note-17-5g	redmi-note-17-4g-vs-redmi-note-17-5g-69dd3fab6595.html
 redmi-note-17-4g|redmi-note-17-pro-max	redmi-note-17-4g-vs-redmi-note-17-pro-max-d8aefd5d42c1.html
 redmi-note-17-4g|samsung-galaxy-a37-5g	redmi-note-17-4g-vs-samsung-galaxy-a37-5g-e0b00b942b4d.html
@@ -6324,6 +6328,7 @@ p_mid_01|poco_x8	samsung-galaxy-a56-5g-vs-poco-x8-479c92d5942e.html
 p_mid_01|redmi-note-17-pro-max	samsung-galaxy-a56-5g-vs-redmi-note-17-pro-max-8d86a0b3f8b1.html
 p_mid_01|p_mid_02	samsung-galaxy-a56-5g-vs-samsung-galaxy-a36-5g-d7a0e9a97234.html
 p_mid_01|s7	samsung-galaxy-a56-5g-vs-samsung-galaxy-s24-3f992f2fd910.html
+p_mid_01|samsung-galaxy-s25-fe	samsung-galaxy-a56-5g-vs-samsung-galaxy-s25-fe-191cb2e706fc.html
 p_mid_01|xiaomi-15t-pro-2025	samsung-galaxy-a56-5g-vs-xiaomi-15t-pro-f180854e910d.html
 samsung-a57-5g-2026|z5	samsung-galaxy-a57-5g-vs-general-mobile-gm-fenix-ii-pro-5g-3faff7314a97.html
 samsung-a57-5g-2026|z15	samsung-galaxy-a57-5g-vs-nubia-red-magic-10-pro-5c5e76cb065f.html
@@ -6670,6 +6675,7 @@ n10|t33	samsung-galaxy-tab-s10-fe-vs-honor-pad-v9-7825f705ee31.html
 n10|t34	samsung-galaxy-tab-s10-fe-vs-huawei-matepad-11-5-s-2026-949f4262e1de.html
 n11|x30	samsung-galaxy-tab-s10-fe-vs-lenovo-tab-m10-plus-8c6183953d63.html
 n10|sam_a9plus	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-a9-3321afe2ff51.html
+n10|t37	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s10-lite-dfca57971b7c.html
 n11|t40	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s9-2246b3d77173.html
 n10|sam_s9feplus	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s9-fe-dbf3435b77f4.html
 n11|t30	samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-8-pro-4fccbc636192.html
@@ -8055,6 +8061,7 @@ n13|t34	xiaomi-redmi-pad-2-pro-vs-huawei-matepad-11-5-s-2026-a4ee0b93ce2c.html
 n13|poco_pad_m1	xiaomi-redmi-pad-2-pro-vs-poco-pad-m1-db4ec756b9b3.html
 n13|poco_pad_x1	xiaomi-redmi-pad-2-pro-vs-poco-pad-x1-e53a7751307c.html
 n13|tcl_10l2	xiaomi-redmi-pad-2-pro-vs-tcl-tab-10l-gen-2-0ed3d4ecfdf8.html
+n13|t47	xiaomi-redmi-pad-2-pro-vs-xiaomi-redmi-pad-2-e386c7ef9949.html
 n13|xia_redmise87	xiaomi-redmi-pad-2-pro-vs-xiaomi-redmi-pad-se-8-7-e548afc2c333.html
 t47|y49	xiaomi-redmi-pad-2-vs-amazon-fire-hd-10-66aa35daf463.html
 t47|t49	xiaomi-redmi-pad-2-vs-honor-pad-x9a-aa411d0af86b.html

@@ -1027,6 +1027,7 @@ amazon_20260924_latest_010|amazon_20260924_latest_015	asus-zenbook-a14-ux3407na-
 g13|g16	audeze-maxwell-2-vs-asus-rog-delta-ii-2c0a5ac5a9e0.html
 g13|g18	audeze-maxwell-2-vs-corsair-virtuoso-max-wireless-bab95f8d1941.html
 g13|n37	audeze-maxwell-2-vs-ear-3-dd1e884b2ca7.html
+g13|n01	audeze-maxwell-2-vs-galaxy-buds-4-pro-1c78f03d9f7f.html
 g13|g14	audeze-maxwell-2-vs-sony-inzone-h9-ii-9dbe774c0b5e.html
 g13|ss09	audeze-maxwell-2-vs-steelseries-arctis-7p-wireless-6828319f3901.html
 tvsearch132|tvsearch134	awox-b224200uhd-s-v-vs-seg-50sbu740-a932b8dfe2c9.html
@@ -1755,7 +1756,9 @@ n03|p01	galaxy-buds-3-fe-vs-xiaomi-redmi-buds-8-pro-010c668d27b8.html
 n01|y28	galaxy-buds-4-pro-vs-airpods-4-8ecd38aa8afe.html
 n01|s5	galaxy-buds-4-pro-vs-airpods-pro-3-57b2028c1efc.html
 n01|p24	galaxy-buds-4-pro-vs-anker-soundcore-p40i-b103bfa8a4f9.html
+n01|n37	galaxy-buds-4-pro-vs-ear-3-ea04739698d7.html
 n01|rz02	galaxy-buds-4-pro-vs-razer-blackshark-v3-x-hyperspeed-f-8011544fd0b3.html
+n01|rz10	galaxy-buds-4-pro-vs-razer-kraken-kitty-v3-pro-8282b0290db1.html
 n01|rz08	galaxy-buds-4-pro-vs-razer-kraken-v4-8b85c8348e1e.html
 n01|n62	galaxy-buds-4-pro-vs-soundcore-life-q30-2582c5420af4.html
 n01|n70	galaxy-buds-4-pro-vs-soundpeats-capsule3-pro-9e0e13636c7e.html
@@ -4186,6 +4189,7 @@ g31|n70	logitech-g321-lightspeed-vs-soundpeats-capsule3-pro-dd20d040feb4.html
 g09|g13	logitech-g522-lightspeed-vs-audeze-maxwell-2-60ef8e0b77ec.html
 g09|y32	logitech-g522-lightspeed-vs-buds-4-c66d51b263b6.html
 g09|n37	logitech-g522-lightspeed-vs-ear-3-480a10c70ffc.html
+g09|n01	logitech-g522-lightspeed-vs-galaxy-buds-4-pro-cfb2f82afdb5.html
 g09|n58	logitech-g522-lightspeed-vs-jbl-tune-770nc-31aa717d600b.html
 g09|rz04	logitech-g522-lightspeed-vs-razer-blackshark-v2-hyperspeed-bf649588d966.html
 g09|g42	logitech-g522-lightspeed-vs-razer-hammerhead-hyperspeed-tws-b521708ed986.html
@@ -7157,6 +7161,7 @@ g02|g07	steelseries-arctis-nova-7-wireless-vs-razer-kraken-v4-pro-696a1e328fe3.h
 g02|n62	steelseries-arctis-nova-7-wireless-vs-soundcore-life-q30-fd9248e61411.html
 g02|g03	steelseries-arctis-nova-7-wireless-vs-steelseries-arctis-nova-5-wireless-915858893cfb.html
 g02|g21	steelseries-arctis-nova-7-wireless-vs-turtle-beach-atlas-air-b69d2197b948.html
+g02|g20	steelseries-arctis-nova-7-wireless-vs-turtle-beach-stealth-700-gen-3-0bb1dc8e7c99.html
 ss05|ss09	steelseries-arctis-nova-7x-wireles-vs-steelseries-arctis-7p-wireless-bc2e26adf476.html
 ss05|ss10	steelseries-arctis-nova-7x-wireles-vs-steelseries-arctis-7x-wireless-795ce5ea567e.html
 ss01|y33	steelseries-arctis-nova-elite-vs-freebuds-pro-3-1c5af6edbdf7.html

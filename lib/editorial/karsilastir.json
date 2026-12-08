@@ -1288,26 +1288,6 @@
   ],
   "sonuc": "Sağlık özellikleri önceliğiniz değilse SE 3 en mantıklı Apple Watch. EKG ve SpO2 istiyorsanız Series 11."
  },
- "add23|retro01": {
-  "tarih": "2026-12-08",
-  "baslik": "Editör Değerlendirmesi: Canon PowerShot V1 mi, G7 X Mark III mü?",
-  "metin": [
-   "İkisi de Canon'un vlog ve içerik üretimi için en çok tercih edilen kompakt makineleri. G7 X Mark III yıllardır sosyal medyanın favorisi; PowerShot V1 ise daha yeni ve video odaklı.",
-   "V1'in 1,4 inçlik sensörü, G7 X Mark III'ün 1 inçlik sensöründen belirgin şekilde büyük; düşük ışıkta daha temiz görüntü veriyor. Video tarafında V1 4K 60 fps çekerken G7 X III 4K 30 fps'de kalıyor. V1'in lensi daha geniş açılı, yani kendinizi çekerken arka planı daha çok kadraja sığdırabiliyorsunuz.",
-   "G7 X Mark III'ün avantajları cebe sığan küçük gövdesi (304 g, V1 426 g) ve daha uzun yakınlaştırma aralığı (24-100 mm). Fotoğraf için G7 X III'ün parlak f/1.8-2.8 lensi hâlâ çok iyi."
-  ],
-  "secim": [
-   {
-    "urun": "add23",
-    "metin": "Video ve vlog çeken, düşük ışıkta daha iyi görüntü ve geniş açı isteyenler için."
-   },
-   {
-    "urun": "retro01",
-    "metin": "Cebe sığan bir makine, daha uzun zoom ve fotoğraf ağırlıklı kullanım isteyenler için."
-   }
-  ],
-  "sonuc": "Vlog ve video için PowerShot V1 daha güncel ve daha yetenekli. Küçüklük ve fotoğraf ağırlıklı kullanım için G7 X Mark III."
- },
  "trend04|y42": {
   "tarih": "2026-12-08",
   "baslik": "Editör Değerlendirmesi: DJI Osmo Pocket 3 mü, Pocket 4 mü?",
@@ -1347,5 +1327,25 @@
    }
   ],
   "sonuc": "Ayrıntı ve lens çeşitliliği için Sony A7 IV, düşük ışık ve hafiflik için Canon R6 Mark II. Mevcut lensleriniz kararı belirlesin."
+ },
+ "add23|y40": {
+  "tarih": "2026-12-08",
+  "baslik": "Editör Değerlendirmesi: Canon PowerShot V1 mi, G7 X Mark III mü?",
+  "metin": [
+   "İkisi de Canon'un vlog ve içerik üretimi için en çok tercih edilen kompakt makineleri. G7 X Mark III yıllardır sosyal medyanın favorisi; PowerShot V1 ise daha yeni ve video odaklı.",
+   "V1'in 1,4 inçlik sensörü, G7 X Mark III'ün 1 inçlik sensöründen belirgin şekilde büyük; düşük ışıkta daha temiz görüntü veriyor. Video tarafında V1 4K 60 fps çekerken G7 X III 4K 30 fps'de kalıyor. V1'in lensi daha geniş açılı, yani kendinizi çekerken arka planı daha çok kadraja sığdırabiliyorsunuz.",
+   "G7 X Mark III'ün avantajları cebe sığan küçük gövdesi (304 g, V1 426 g) ve daha uzun yakınlaştırma aralığı (24-100 mm). Fotoğraf için G7 X III'ün parlak f/1.8-2.8 lensi hâlâ çok iyi."
+  ],
+  "secim": [
+   {
+    "urun": "add23",
+    "metin": "Video ve vlog çeken, düşük ışıkta daha iyi görüntü ve geniş açı isteyenler için."
+   },
+   {
+    "urun": "y40",
+    "metin": "Cebe sığan bir makine, daha uzun zoom ve fotoğraf ağırlıklı kullanım isteyenler için."
+   }
+  ],
+  "sonuc": "Vlog ve video için PowerShot V1 daha güncel ve daha yetenekli. Küçüklük ve fotoğraf ağırlıklı kullanım için G7 X Mark III."
  }
 }

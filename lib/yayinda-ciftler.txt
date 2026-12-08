@@ -1318,6 +1318,7 @@ retro02|y43	canon-powershot-sx740-hs-vs-insta360-x4-491e3bd3b1b4.html
 retro02|x25	canon-powershot-sx740-hs-vs-sony-alpha-a6400-827817a3550a.html
 add23|finaladd06	canon-powershot-v1-vs-canon-eos-r5-c-e787af254f35.html
 add23|h31	canon-powershot-v1-vs-canon-eos-r6-mark-ii-148d570ba008.html
+add23|y40	canon-powershot-v1-vs-canon-powershot-g7x-mark-iii-2ff224eb752c.html
 add23|f17	canon-powershot-v1-vs-fujifilm-x-e5-ecf1612a2d6f.html
 add23|add35	canon-powershot-v1-vs-fujifilm-x-s20-71504831ec76.html
 add23|f16	canon-powershot-v1-vs-fujifilm-x-t50-3cb384113661.html

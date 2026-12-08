@@ -1089,3 +1089,5 @@ inceleme/lenovo-loq-15ahp10-amd-ryzen-5-220-16gb-1tb-ssd-rtx-5050-8gb-100w-15-6-
 rehber/freebuds-7i-n13-alinir-mi.html
 rehber/dell-pro-max-18-plus-trend_2026090553-alinir-mi.html
 rehber/msi-cyborg-15-a13ve-1479xtr-dizustu-bilgisayar-core-i7-13620h-15-6-fhd-144hz-16gb-ram-rtx4050-gddr6-6gb-512gb-ssd-dos-amazon_20260924_latest_005-fiyat-performans.html
+urun/casper-excalibur-g915-1362-8n70a-c-x17.html
+inceleme/casper-excalibur-g915-1362-8n70a-c-x17-inceleme.html

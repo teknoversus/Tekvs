@@ -2462,5 +2462,14 @@
    "B serisi, C serisine göre daha az parlak; çok aydınlık bir salonda gündüz izlerken bu fark hissedilir. İkinci elde alırken OLED yanması kontrolünü mutlaka yapın."
   ],
   "kimler": "Oyun için birden fazla 4K 120 Hz HDMI isteyen ve Dolby Vision içeriği izleyen OLED arayanlar için."
+ },
+ "x17": {
+  "tarih": "2026-12-08",
+  "metin": [
+   "Excalibur G915.1362-CQ70A-C, Casper'ın 16 inçlik G915 ailesinde RTX 5070 ile Core i7-13620H'yi bir araya getiren yapılandırma. Casper'ın resmî mağazasında 8 Aralık 2026 itibarıyla 99.999 TL'ye satılıyor; liste fiyatı 118.412 TL. Bu fiyata 24 GB DDR5 RAM ve 1 TB PCIe 4.0 SSD geliyor. RAM ve SSD için ikişer yuva olduğundan ileride büyütmek kolay.",
+   "Kasanın en güçlü yanı taşınabilirlik. Alüminyum gövde 20,5 mm kalınlığında ve 2,3 kg; RTX 5070'li bir oyun dizüstüsü için hafif sayılır. 16:10 oranlı 16 inç ekran 1920x1200 çözünürlükte, 165 Hz ve 350 nit. MUX anahtarı sayesinde oyunda görüntü doğrudan ekran kartından ekrana gidiyor. Thunderbolt 4 portu 100 W'a kadar şarjı destekliyor; hafif işlerde USB-C şarj aletiyle idare edebilirsiniz, ama oyunda 180 W'lık adaptör gerekiyor.",
+   "Zayıf noktaları da var. i7-13620H 2023 tasarımı bir işlemci; aynı ailede Core 7 240H ve Core Ultra 7 365H'li daha yeni yapılandırmalar da satılıyor. Casper ekran kartının güç sınırını (TGP) açıklamıyor, oysa RTX 5070'in performansı bu değere göre değişiyor. 720p kamera ve 2x2 W hoparlör bu fiyat için zayıf kalıyor; görüntülü görüşme ve ses için harici bir çözüm düşünün."
+  ],
+  "kimler": "RTX 5070 sınıfında oyun performansını ince ve hafif bir kasada isteyen, RAM ve SSD'yi ileride büyütmeyi düşünenler için."
  }
 }

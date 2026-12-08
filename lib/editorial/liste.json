@@ -194,5 +194,13 @@
    "60.000 TL üzeri kameralar, kataloğumuzdaki 98 fiyatlı kameranın 45'i; yani kamera kategorisinde bu fiyat artık ‘pahalı’ değil, orta segmentin üst ucu. Alt uçta Canon EOS R7 (66.899 TL), Canon PowerShot G7 X Mark III (67.349 TL) ve GoPro MAX2 (67.923 TL) var; üst uçta ise GFX100 II 377.999 TL, Canon EOS R1 361.999 TL ve Sony Alpha 1 II 330.000 TL ile profesyonel gövdeler sıralanıyor.",
    "Listedeki cihazlar çok farklı işler için üretilmiş: aksiyon kamerası, kompakt, APS-C aynasız, tam kare ve orta format aynı sayfada duruyor. Bu yüzden fiyata bakmadan önce ne çekeceğinize karar verin: fotoğraf için sensör boyutu ve lens sistemi, video için kayıt formatı ve ısınma, seyahat için ağırlık belirleyici. Gövdenin yanında lens ve hafıza kartı maliyetini de hesaba katın; özellikle profesyonel gövdelerde bu kalemler toplamı belirgin biçimde artırıyor."
   ]
+ },
+ "rtx-4060-dizustu": {
+  "tarih": "2026-12-08",
+  "metin": [
+   "RTX 4060, NVIDIA'nın 2023'te çıkardığı 40 serisinin dizüstü ekran kartı. 2025'te yerini RTX 5060 aldı; bu listedeki modeller artık önceki nesil ve asıl avantajları fiyat. Kataloğumuzda beş model var, fiyatları 45.000 ile 60.000 TL arasında: MSI Katana 15, HP Omen 16, Casper Excalibur G870, Acer Nitro V 16 ve Lenovo Legion 5 Pro.",
+   "Aynı ekran kartı her dizüstüde aynı performansı vermiyor. Belirleyici olan kartın güç sınırı (TGP): kataloğumuzda HP Omen 16, Casper Excalibur G870 ve Legion 5 Pro 140 W sınıfında, MSI Katana 15 ise 105 W sınıfında. Ağır oyunlarda bu fark hissedilir. Acer Nitro V 16 için bu değer verimizde yok.",
+   "Ekranlar arasındaki fark daha da büyük. Legion 5 Pro 2560x1600 çözünürlük ve 500 nit sunuyor, Omen 16 2560x1440; Katana 15 ise 1920x1080 ve 250 nit ile listenin en sönük ekranı. İşlemci tarafında Acer'ın i7-14650HX'i ve HP'nin i7-13700HX'i, H serisi i7-13620H'ye göre daha çok çekirdek sunuyor. Bütçeniz 60.000 TL'ye yaklaşıyorsa RTX 5060'lı modellere de bakın: DLSS 4'ün çoklu kare üretimi yalnızca RTX 50 serisinde var."
+  ]
  }
 }

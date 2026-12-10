@@ -3473,6 +3473,8 @@ apple-iphone-duo|p_huawei_2026_mate_x7	iphone-duo-vs-huawei-mate-x7-90c6e9dbadb1
 apple-iphone-duo|huawei-pura-90s-pro-max	iphone-duo-vs-huawei-pura-90s-pro-max-115907d7b491.html
 apple-iphone-duo|u1	iphone-duo-vs-iphone-18-pro-7b5645328933.html
 apple-iphone-duo|oppo-find-n6	iphone-duo-vs-oppo-find-n6-a51f407a6494.html
+apple-iphone-duo|xiaomi-18-pro	iphone-duo-vs-xiaomi-18-pro-81df428035dc.html
+apple-iphone-duo|xiaomi-18-pro-max	iphone-duo-vs-xiaomi-18-pro-max-f35fad400186.html
 p19|rz15	jabra-evolve2-85-usb-a-vs-razer-hammerhead-pro-hyperspeed-57550d60a2e2.html
 p19|rz14	jabra-evolve2-85-usb-a-vs-razer-hammerhead-v3-f0ac518bc80d.html
 p19|ss01	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-elite-b92c56ed1093.html
@@ -4911,6 +4913,7 @@ p_1787680633621_85|samsung-galaxy-s	oppo-a60-vs-samsung-galaxy-s-601e5ad6b2d0.ht
 p_1787680633621_85|redmi-note-15-pro-plus-5g-2026	oppo-a60-vs-xiaomi-redmi-note-15-pro-5g-a692cd318299.html
 p_1787680633621_85|z14	oppo-a60-vs-zte-red-magic-11-air-f7957ad19e10.html
 oppo-find-n6|u1	oppo-find-n6-vs-iphone-18-pro-81852a266574.html
+oppo-find-n6|xiaomi-18-pro-max	oppo-find-n6-vs-xiaomi-18-pro-max-99a8e413fa56.html
 oppo-find-x10-pro-max|y1	oppo-find-x10-pro-max-vs-apple-iphone-se-2022-85071bbd4ea7.html
 oppo-find-x10|y1	oppo-find-x10-vs-apple-iphone-se-2022-0273485aa075.html
 oppo-find-x10|oppo-find-x10-pro-max	oppo-find-x10-vs-oppo-find-x10-pro-max-891435fda2cf.html
@@ -7948,6 +7951,7 @@ x_17t_pro|z13	xiaomi-17t-pro-vs-nubia-z80-ultra-32f1ea9d4116.html
 x_17t|z5	xiaomi-17t-vs-general-mobile-gm-fenix-ii-pro-5g-6a510c70bebd.html
 x_17t|y8	xiaomi-17t-vs-huawei-p60-pro-72ec49c4c87d.html
 x_17t|x_17t_pro	xiaomi-17t-vs-xiaomi-17t-pro-57e21e407e5a.html
+xiaomi-18-pro|xiaomi-18-pro-max	xiaomi-18-pro-vs-xiaomi-18-pro-max-180cbc8caee1.html
 xiaomi-mi-10|xiaomi-mi-2	xiaomi-mi-10-vs-xiaomi-mi-2-cd34224efaf7.html
 xiaomi-mi-4|xiaomi-mi-5	xiaomi-mi-4-vs-xiaomi-mi-5-6379656d0072.html
 xiaomi-mi-9|xiaomi-pocophone-f1	xiaomi-mi-9-vs-xiaomi-pocophone-f1-ff0f39b97a5d.html

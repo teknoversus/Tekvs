@@ -2471,5 +2471,101 @@
    "Zayıf noktaları da var. i7-13620H 2023 tasarımı bir işlemci; aynı ailede Core 7 240H ve Core Ultra 7 365H'li daha yeni yapılandırmalar da satılıyor. Casper ekran kartının güç sınırını (TGP) açıklamıyor, oysa RTX 5070'in performansı bu değere göre değişiyor. 720p kamera ve 2x2 W hoparlör bu fiyat için zayıf kalıyor; görüntülü görüşme ve ses için harici bir çözüm düşünün."
   ],
   "kimler": "RTX 5070 sınıfında oyun performansını ince ve hafif bir kasada isteyen, RAM ve SSD'yi ileride büyütmeyi düşünenler için."
+ },
+ "amazon_20260924_005": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "15 inçlik Air'in asıl avantajı, geniş ekranı 1,51 kg ağırlıkla bir arada sunması. 11,5 mm kalınlığında ve 2880 x 1864 çözünürlüklü ekran 500 nit parlaklığa çıkıyor. İki pencereyi yan yana açıp çalışmak için bu boyut 13 inçlik modellere göre belirgin şekilde rahat.",
+   "16 GB birleşik bellek ve 1 TB depolamayla geliyor. Mac'lerde bellek ve depolama sonradan artırılamadığı için bu konfigürasyon uzun vadeli kullanım açısından mantıklı. Wi-Fi 7, Thunderbolt/USB4, 1080p kamera, Touch ID ve aydınlatmalı klavye de pakette. 40 W adaptör günlük kullanım için yeterli; ağır video kurgusu yapacaksanız Pro serisine bakın."
+  ],
+  "kimler": "Geniş ekranlı, hafif ve yıllarca kullanacağı bir günlük laptop arayanlar için. Yoğun video kurgusu ya da 3D iş yükü olanlar Pro serisine yönelmeli."
+ },
+ "amazon_20260924_latest_007": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "M2'li Air artık eski nesil, ama 13,6 inç ekranı (2560 x 1664, 500 nit), 1,24 kg ağırlığı ve 11,3 mm kalınlığıyla taşınabilirlikte hâlâ çıtayı yüksek tutuyor. Bu sürümde 16 GB bellek bulunması en önemli artı; günlük çoklu görev için bellek tarafında rahat bir başlangıç sunuyor.",
+   "Zayıf nokta 256 GB depolama. Sistem, uygulamalar ve fotoğraflar birkaç yıl içinde bunu doldurabilir ve Mac'lerde depolama sonradan yükseltilemiyor. Wi-Fi 6 ve 1080p kamera var; Wi-Fi 7 ya da daha yeni çip istiyorsanız yeni nesil Air modellerine bakmak gerekir."
+  ],
+  "kimler": "Öğrenci ve ofis kullanımı için hafif ve sessiz bir Mac isteyenlere. Çok fotoğraf, video ya da büyük dosyayla çalışanlar için 256 GB dar kalır."
+ },
+ "amazon_20260924_007": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Bu model profesyonel iş yükleri için kurgulanmış. M5 Pro çipin 18 çekirdekli CPU'su ve 20 çekirdekli GPU'su, 24 GB birleşik bellekle birlikte video kurgusu, kod derleme ve 3D iş akışları için güçlü bir temel oluşturuyor. 16,2 inç ekran 3456 x 2234 çözünürlükte, 120 Hz yenileme hızında ve 1.000 nit parlaklıkta.",
+   "2,14 kg ağırlık ve 100 Wh batarya, cihazın taşınabilirlikten çok güç odaklı olduğunu gösteriyor; 140 W adaptör hızlı şarj sağlıyor. Thunderbolt/USB4, Wi-Fi 7 ve Touch ID mevcut. Bellek ve depolama sonradan artırılamadığı için 24 GB ve 1 TB'ın işinize yetip yetmeyeceğini satın almadan önce düşünün."
+  ],
+  "kimler": "Video editörleri, yazılımcılar ve 3D çalışanları için. Günlük ofis ve internet kullanımı için gereğinden güçlü ve pahalı."
+ },
+ "amazon_20260924_017": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Fiyat odaklı bir ofis ve okul laptopu. Ryzen 5 7520U ve 16 GB LPDDR5 bellek, çok sekmeli tarayıcı, Office, video görüşmesi ve ders içerikleri gibi hafif iş yükleri için yeterli. 15,6 inç Full HD ekran 60 Hz; parlaklık ve renk doğruluğu verileri listelenmediği için fotoğraf ya da video işi bu cihazdan beklenmemeli.",
+   "Grafik tarafında Radeon 610M var; ekranı rahat çalıştırır, hafif oyunlara yeter ama modern oyunlar için tasarlanmamış. 1,62 kg ve 47 Wh pille taşınabilir ama ultra hafif değil. LPDDR5 bellekler genellikle anakarta lehimli olur, bu yüzden sonradan bellek eklemeyi planlamayın; 16 GB bu sınıf için iyi bir başlangıç."
+  ],
+  "kimler": "Öğrenci, ofis ve ev kullanımı için ucuz ama 16 GB belleği olan bir laptop arayanlar için. Oyun, kurgu ya da yoğun kullanım düşünenler daha üst sınıfa bakmalı."
+ },
+ "amazon_20260924_004": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Vivobook Go 15, Ryzen 5 7520U ve 16 GB belleğiyle giriş seviyesinde sağlam bir temel sunuyor. 512 GB SSD, 15,6 inç Full HD 60 Hz ekran, 1,63 kg ağırlık ve 17,9 mm kalınlık; günlük ofis, internet ve ders kullanımı için dengeli bir paket.",
+   "Dikkat edilecek nokta FreeDOS: cihaz işletim sistemsiz geliyor, yani Windows lisansı ve kurulum masrafını hesaba katmanız gerekiyor. 42 Wh batarya bu sınıfta mütevazı, uzun pil ömrü beklemeyin. Radeon 610M grafikler ağır oyun ya da video kurgusu için uygun değil."
+  ],
+  "kimler": "İşletim sistemini kendisi kuracak ya da Linux kullanacak, bütçesini düşük tutmak isteyenler için. Hazır Windows isteyenler Windows'lu eşdeğerlerine bakmalı."
+ },
+ "amazon_20260924_028": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Intel Core i5-1335U, 16 GB bellek ve Windows 11 Home ile kutudan çıktığı gibi kullanıma hazır bir ofis laptopu. Iris Xe grafikleri günlük iş, çoklu sekme ve 1080p video izlemede sorun çıkarmaz, hafif fotoğraf düzenleme de mümkün. 15,6 inç Full HD ekran 60 Hz.",
+   "1,7 kg ve 17,9 mm kalınlığında; 42 Wh batarya tam gün şarjsız kullanım için sınırda kalıyor. Bu fiyat segmentinde birçok rakip FreeDOS ile gelirken burada Windows hazır olduğu için ek lisans maliyeti çıkmıyor."
+  ],
+  "kimler": "Kurulu Windows ile bakım gerektirmeyen bir ofis ya da öğrenci laptopu arayanlar için. Oyun ve ağır içerik üretimi için uygun değil."
+ },
+ "amazon_20260924_020": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "RTX 4050 ile Ryzen 7 7735HS ikilisi, 1080p çözünürlükte çoğu güncel oyunu makul ayarlarda çalıştırmak için kurgulanmış, giriş seviyesi bir oyun laptopu. 144 Hz Full HD ekran akıcı bir oyun deneyimini destekliyor, klavye aydınlatmalı.",
+   "512 GB SSD oyun kütüphanesi için çabuk dolar, ek SSD planlamak gerekebilir. 720p kamera ve Wi-Fi 6 günlük ihtiyaç için yeterli ama üst düzey değil. 1,8 kg ağırlık ve 57,5 Wh pil, cihazın taşınabilir ama asıl olarak prizde kullanılmak üzere tasarlandığını gösteriyor."
+  ],
+  "kimler": "Bütçesi sınırlı ama gerçek bir ekran kartı isteyen oyuncu ve öğrenciler için. Yüksek çözünürlük ve uzun pil ömrü öncelikse başka sınıfa bakın."
+ },
+ "amazon_20260924_014": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "RTX 5050, Core i7-13620H ve 165 Hz Full HD ekranla gelen Nitro V15, 1080p oyun için kurgulanmış. 1 TB SSD bu fiyat bandında oyun kütüphanesi için geniş bir alan sunuyor; 76 Wh batarya da oyun laptopları arasında iyi bir kapasite.",
+   "FreeDOS ile geldiği için Windows lisansı ayrıca gerekir. 2,1 kg ağırlığı ve 720p kamerasıyla taşınabilirlikten çok masa başı kullanıma yönelik. İşlemci 13. nesil Intel, ekran kartı ise yeni nesil RTX 50 serisinden; bu karışım hem avantaj hem de eski bir işlemci platformunun sınırı anlamına geliyor."
+  ],
+  "kimler": "Yeni nesil ekran kartı isteyen ama bütçesini çok yükseltmek istemeyen oyuncular için."
+ },
+ "amazon_20260924_024": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "16 inç, 16:10 oranlı (1920 x 1200) ve 144 Hz ekran, hem çalışmada hem oyunda geniş bir görüş alanı veriyor. RTX 3050 (6 GB) giriş seviyesi bir GPU; 1080p'de hafif ve orta ağırlıklı oyunlar ile eSpor başlıkları için uygun, yeni ve ağır oyunlarda ayarları kısmak gerekebilir.",
+   "Core 5 210H ve 16 GB bellek günlük iş için fazlasıyla yeterli. 512 GB depolama oyun kütüphanesi için dar kalabilir. 26,7 mm kalınlığı ve 2,2 kg ağırlığıyla taşınabilir değil, daha çok masa başı bir cihaz; 56 Wh pille oyunda prize bağlı kullanmak gerekir."
+  ],
+  "kimler": "Hem çalışma hem hafif oyun için geniş ekranlı bir laptop isteyenler için. Yeni nesil oyunları yüksek ayarda oynamak isteyenlerin ekran kartı beklentisi bu modelde karşılanmayabilir."
+ },
+ "amazon_20260924_016": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Yüksek performanslı oyun ve iş istasyonu sınıfında bir model. Ryzen 9 8940HX, 32 GB DDR5 bellek ve 115 W güç sınırlı RTX 5070 (8 GB) bir arada. 16 inç IPS ekran 2560 x 1600 çözünürlükte, 240 Hz'e kadar çıkıyor, 500 nit parlaklık ve %100 DCI-P3 renk gamı sunuyor. Hem rekabetçi oyun hem de renk gerektiren içerik üretimi için ekran tarafı güçlü.",
+   "1 TB PCIe Gen4 SSD hızlı ama modern oyunlarla çabuk dolabilir. 245 W adaptör ve 2,4 kg ağırlık cihazın prizde, masa başında kullanılmak üzere tasarlandığını gösteriyor; 80 Wh batarya bu işlemciyle uzun süre dayanmaz. FreeDOS ile geldiği için Windows lisansını bütçeye ekleyin."
+  ],
+  "kimler": "QHD+ çözünürlükte yüksek ayarlı oyun oynayanlar, video kurgusu ve 3D iş yapanlar için. Taşınabilirlik ve pil öncelikse hafif laptoplara bakın."
+ },
+ "amazon_20260924_023": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "Dizüstü, tablet ve çadır modları arasında geçebilen 2'si 1 arada bir model. Ryzen AI 7 350 işlemci, 16 GB bellek ve 1 TB depolama günlük çoklu görev için rahat bir temel. 14 inç 16:10 (1920 x 1200) ekran, not alma, okuma ve belge çalışmasında dikey alan açısından kullanışlı.",
+   "1,38 kg ve 15,45 mm ile taşımak kolay; 70 Wh batarya bu sınıfta iyi bir kapasite. Wi-Fi 7 destekleniyor. Ekran 60 Hz ve parlaklık değeri listelenmemiş; dış mekânda sık kullanacaksanız bunu mağazada denemenizde fayda var. Radeon 860M grafikler hafif oyunlara yeter ama bu bir oyun makinesi değil."
+  ],
+  "kimler": "Not alan, sunum yapan, hem laptop hem tablet gibi kullanmak isteyen öğrenci ve ofis çalışanları için."
+ },
+ "amazon_20260924_034": {
+  "tarih": "2026-12-10",
+  "metin": [
+   "İş odaklı ThinkBook serisinin 14 inçlik hafif modeli. Core Ultra 5 125U verimlilik odaklı bir işlemci; ofis uygulamaları, toplantılar ve çoklu sekme için yeterli. 1,36 kg ağırlığı ve Thunderbolt/USB4 desteğiyle dock ve harici ekranla çalışanlar için artı.",
+   "FreeDOS ile geldiği için Windows lisansını bütçeye eklemek gerekir; kurumsal alımlarda şirketler genellikle kendi imajını kurduğu için bu çoğu zaman sorun olmaz. Entegre grafikler oyun ya da kurgu için uygun değil. 16 GB bellek ve 512 GB depolama ofis işi için yeterli."
+  ],
+  "kimler": "Küçük işletme ve kurumsal kullanıcılar, hafif bir iş laptopu isteyen profesyoneller için."
  }
 }

@@ -1412,6 +1412,15 @@ function prepareProduct(p){
   if(!p) return p;
   const q = Object.assign({}, p);
   q.specs = sanitizeSpecs(p.specs);
+  // Fiyat anahtarı her zaman ilk sırada: kodun birçok yeri "adında fiyat geçen ilk
+  // anahtarı" kullanıyor. jsonb anahtarları uzunluğa göre sıraladığı için 'Fiyat Notu'
+  // ('12 GB + 512 GB … 134.999 TL' gibi sayı içeren metin) 'Fiyat (₺)'nin önüne geçip
+  // fiyatı 12.512.135 ₺ gibi bozuyordu (12 Aralık 2026).
+  if(q.specs && Object.prototype.hasOwnProperty.call(q.specs, 'Fiyat (₺)')){
+    const ordered = { 'Fiyat (₺)': q.specs['Fiyat (₺)'] };
+    Object.keys(q.specs).forEach(k => { if(k !== 'Fiyat (₺)') ordered[k] = q.specs[k]; });
+    q.specs = ordered;
+  }
   // Ham özellikler (numaralandırılamaz): YALNIZCA karşılaştırma çiftlerinin
   // seçimi için saklanır. Çift seçimi URL kalıcılığı gereği eski skor
   // formülüne ve o formülün gördüğü ham veriye bağlı (bkz.

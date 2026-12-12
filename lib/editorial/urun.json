@@ -2567,5 +2567,101 @@
    "FreeDOS ile geldiği için Windows lisansını bütçeye eklemek gerekir; kurumsal alımlarda şirketler genellikle kendi imajını kurduğu için bu çoğu zaman sorun olmaz. Entegre grafikler oyun ya da kurgu için uygun değil. 16 GB bellek ve 512 GB depolama ofis işi için yeterli."
   ],
   "kimler": "Küçük işletme ve kurumsal kullanıcılar, hafif bir iş laptopu isteyen profesyoneller için."
+ },
+ "trend_2026090512": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core i5-13450HX ile RTX 5050 (8 GB, 115 W) bir arada; 16 inç, 16:10 (1920 x 1200) ve 165 Hz bir ekranla geliyor. 1080p çözünürlükte güncel oyunları orta-yüksek ayarlarda oynatmak için kurgulanmış bir giriş-orta seviye oyun laptopu. Ekranda %100 sRGB ve G-SYNC var; renkli iş yapacaksanız sRGB kapsamı yeterli, geniş gam (P3) beklemeyin.",
+   "512 GB SSD bu sınıfta çabuk dolar, ama iki M.2 yuvası olduğu için sonradan depolama eklemek kolay. 280 W adaptör, 90 Wh batarya ve 30,8 mm kalınlık cihazın prizde, masa başında kullanılacağını gösteriyor. FreeDOS ile geldiği için Windows lisansı ayrıca gerekir."
+  ],
+  "kimler": "1080p-1200p çözünürlükte akıcı oyun isteyip ek SSD ile genişletmeyi göze alanlar için. Taşınabilirlik ve uzun pil öncelikse başka sınıfa bakın."
+ },
+ "trend_2026090514": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core i7-13645HX ve RTX 5060 (8 GB, 100 W) ikilisi, 15,6 inç Full HD 144 Hz ekranla birleşince 1080p oyun için dengeli bir paket çıkıyor. 16 GB DDR5 bellek ve 1 TB SSD oyun kütüphanesi için rahat bir başlangıç. Ekran %100 sRGB ve G-SYNC destekli.",
+   "60 Wh batarya bu işlemciyle oyunda kısa sürer; 230 W adaptör ve 23,9 mm kalınlık, taşımaktan çok masa başı kullanımı işaret ediyor. FreeDOS ile geldiği için Windows lisansını bütçeye ekleyin."
+  ],
+  "kimler": "RTX 5060 ile 1080p oyunu yüksek ayarlarda oynamak isteyen ve fiyatı göze alanlar için. Bütçe öncelikse bir alt GPU sınıfına bakmak mantıklı."
+ },
+ "x11": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core i7-13700HX ile RTX 4060 (8 GB) birleşiminin yanında bu modelin en güçlü yanı ekranı: 16,1 inç, 2560 x 1440 (QHD), 165 Hz ve %100 sRGB. Oyunlarda QHD'ye çıkmak isteyenler için Full HD'li rakiplere göre daha keskin bir görüntü sunuyor; ama RTX 4060 QHD'de yüksek ayarlarda her oyunda 165 fps vermez, ayar kısmak gerekebilir.",
+   "16 GB DDR5 bellek ve 1 TB SSD yeterli bir başlangıç. 83 Wh batarya sayfada 6 saat olarak belirtiliyor; bu yük altında değil hafif kullanım değeri. 280 W adaptör ve 23,6 mm kalınlıkla ağır bir cihaz; webcam sadece 720p. Windows 11 yüklü geldiği için ek lisans gerekmiyor."
+  ],
+  "kimler": "QHD çözünürlükte oyun oynamak ve Windows hazır istemek isteyenler için. Taşınabilirlik ve iyi webcam gerekiyorsa başka modellere bakın."
+ },
+ "x15": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Nitro Lite 16, giriş seviyesi oyun laptopu olarak kurgulanmış: Core i5-13420H, RTX 3050 (6 GB) ve 16 GB DDR5 bellek. 1080p'de hafif ve orta ağırlıklı oyunlar ile eSpor başlıkları için yeterli; yeni ve ağır oyunlarda ayarları kısmak gerekir. 16 inç 16:10 (1920 x 1200) ekranın yenileme hızı listede belirtilmemiş.",
+   "Ekranın renk gamı %45 NTSC olarak verilmiş; bu düşük bir değer, yani renk doğruluğu gerektiren fotoğraf ve video işi için uygun bir panel değil. 512 GB SSD, microSD yuvası ve Windows 11 Home ile geliyor, ek lisans maliyeti yok. 57,5 Wh batarya ve 135 W adaptör hafif bir güç profilini gösteriyor."
+  ],
+  "kimler": "Bütçesi sınırlı, oyunu giriş seviyesinde oynayan ve Windows hazır isteyenler için. Renk doğruluğu ve uzun pil öncelikse uygun değil."
+ },
+ "x4": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core i7-13620H ve RTX 4060 (8 GB) ikilisi, 15,6 inç Full HD IPS ekranla 1080p oyun için kurgulanmış. 16 GB DDR5 bellek ve 1 TB SSD ile geliyor, iki M.2 yuvası genişleme için yer bırakıyor.",
+   "Ekran %100 sRGB; bu sınıfta genelde görülen %45 NTSC'li ekranlardan daha iyi. 76 Wh batarya, 240 W adaptör ve 24 mm kalınlık masa başı bir kullanım gösteriyor. FreeDOS ile geldiği için Windows lisansı ayrıca gerekir; webcam 720p."
+  ],
+  "kimler": "Yerli bir markadan 1080p oyun laptopu arayanlar için. Windows lisansını bütçeye ekleyin."
+ },
+ "y17": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Ryzen 7 7745HX işlemci ve RTX 4060 (8 GB, 140 W sınıfı) bir arada; ekran 16 inç, 2560 x 1600 (WQXGA) ve %100 sRGB. Yüksek çözünürlüklü ekran hem oyunda hem günlük çalışmada geniş alan veriyor, ama RTX 4060 bu çözünürlükte ağır oyunlarda ayarları kısmaya zorlar. G-SYNC ve Advanced Optimus desteği var.",
+   "16 GB DDR5 bellek ve 1 TB SSD ile geliyor; iki M.2 yuvası olduğu için depolamayı artırmak kolay. 80 Wh batarya, 300 W adaptör ve 27,3 mm kalınlık masa başı bir cihaz profili çiziyor. Windows 11 yüklü, 1080p webcam var."
+  ],
+  "kimler": "WQXGA ekranlı, güçlü işlemcili bir oyun ve içerik laptopu isteyenler için. Taşınabilirlik ve uzun pil öncelikse hafif modellere bakın."
+ },
+ "x38": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "MSI Katana 15, Core i7-13620H ve RTX 4060 (8 GB, 105 W sınıfı) ile 1080p oyun için kurgulanmış orta segment bir model. 15,6 inç Full HD ekranın renk gamı %45 NTSC; bu da fotoğraf ve video gibi renk doğruluğu isteyen işler için zayıf bir nokta. 16 GB DDR5 bellek ve 1 TB SSD yeterli.",
+   "Tek M.2 yuvası olduğu için depolamayı sonradan artırmak daha zor. 53,5 Wh batarya bu sınıf için küçük; 200 W adaptör ve 24,9 mm kalınlıkla prizde kullanım öne çıkıyor. Wi-Fi 6E ve Windows 11 ile geliyor, ek lisans gerekmiyor."
+  ],
+  "kimler": "1080p oyun için fiyat-performans arayan ve Windows hazır isteyenler için. Renkli iş ve uzun pil için uygun değil."
+ },
+ "y25": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core i7-11800H ve RTX 3060 (6 GB, 130 W sınıfı) bir önceki nesil bileşenlerle geliyor; bu nedenle fiyatı güncel nesil oyun laptoplarının altında. 15,6 inç Full HD IPS ekran %45 NTSC renk gamında; renkli iş için uygun değil. 16 GB DDR4 bellek ve 500 GB SSD günlük kullanım ve oyun için başlangıç düzeyi.",
+   "60 Wh batarya, 180 W adaptör ve 27,9 mm kalınlık masa başı kullanım gösteriyor. FreeDOS ile geldiği için Windows lisansı ayrıca gerekir. Yeni nesil işlemci ve ekran kartlarının sunduğu verimliliği beklemeyin."
+  ],
+  "kimler": "Eski nesil de olsa uygun fiyatlı bir 1080p oyun laptopu arayanlar için. Verimlilik ve en güncel donanım öncelikse yeni nesil modellere bakın."
+ },
+ "y16": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Core Ultra 7 155H ve 16 GB LPDDR5X bellek, 13,4 inç 1920 x 1200 ekranla ince ve hafif bir premium ultrabook sınıfında. 15,3 mm kalınlığında, USB4 portlu ve Wi-Fi 7 destekli. Intel Arc entegre grafikler oyun için değil, günlük iş, ofis ve hafif içerik düzenleme için uygun.",
+   "512 GB SSD ile geliyor ve tek M.2 yuvası var. 55,4 Wh batarya sayfada 10 saat olarak belirtiliyor, gerçek kullanımda ekran parlaklığına göre değişir. 1080p IR kamera, Windows Hello ile yüz tanıma için artı."
+  ],
+  "kimler": "Taşınabilir, şık ve güçlü bir iş laptopu isteyenler için. Oyun ve ağır GPU işleri için başka sınıfa bakın."
+ },
+ "p_2026090501": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "M5 çipli 14 inç MacBook Pro, 16 GB birleşik bellek ve 1 TB SSD ile geliyor. 3024 x 1964 çözünürlükte, 120 Hz yenileme hızına sahip Liquid Retina XDR mini-LED ekran; renk gamı P3. Video kurgusu, fotoğraf düzenleme ve kod derleme gibi işler için sınıfının güçlü ekranlarından birini sunuyor. 10 çekirdekli GPU, grafik ağırlıklı işlerde ek güç sağlıyor.",
+   "72,4 Wh batarya sayfada 24 saate kadar olarak belirtiliyor; bu üreticinin belirttiği değer, gerçek kullanımda daha az çıkabilir. Thunderbolt 4 portları, SDXC kart okuyucu ve 12 MP Center Stage kamera var. 1 TB depolamayla fiyat yüksek; M5 Pro veya Max gerekmiyorsa taban model çoğu kullanıcı için yeterli."
+  ],
+  "kimler": "Taşınabilir, güçlü ve uzun pilli bir profesyonel laptop isteyenler için. Bütçe öncelikse MacBook Air'e bakmak mantıklı."
+ },
+ "h16": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "M1 çipli MacBook Air eski bir nesil; alırken daha yeni M serisi modellerle fiyatını karşılaştırmakta fayda var. 13 inç 2560 x 1600 Retina ekran ve 16,1 mm kalınlıkla taşınabilirlikte hâlâ iyi. 8 GB birleşik bellek ve 256 GB SSD ise bugünün standartlarında sınırda; belleği ve depolamayı sonradan artıramazsınız.",
+   "Pil ömrü sayfada 18 saat olarak belirtiliyor; bu üreticinin belirttiği değer, gerçek kullanımda daha az olabilir. Wi-Fi 6 ve Thunderbolt 3 var; SD kart okuyucusu yok ve kamera 720p."
+  ],
+  "kimler": "Ofis, internet ve ders kullanımı için hafif ve sessiz bir cihaz isteyenler için. Çoklu görev ve uzun vadeli kullanım için daha fazla bellekli modeller daha güvenli."
+ },
+ "y15": {
+  "tarih": "2026-12-12",
+  "metin": [
+   "Inspiron 15 3520, bütçe dostu bir ofis ve öğrenci laptopu. Core i5-1235U işlemci, 8 GB DDR4 bellek ve 512 GB SSD, 15,6 inç Full HD IPS ekranla ofis uygulamaları, tarayıcı ve ders içerikleri için yeterli. Ekranın yenileme hızı 120 Hz olarak listelenmiş.",
+   "Wi-Fi 5 ve 41 Wh batarya bu cihazın en zayıf yanları; tam gün şarjsız kullanım beklemeyin. 8 GB bellek günümüz tarayıcılarıyla çoklu sekmede sınırda kalabilir; bellek yükseltilebilir olduğu için sonradan 16 GB'a çıkmak mümkün. Windows 11 yüklü geliyor, SD kart okuyucusu var."
+  ],
+  "kimler": "Düşük bütçeyle Windows hazır bir ofis laptopu arayanlar için. Uzun pil, hızlı Wi-Fi ve ağır iş yükü için uygun değil."
  }
 }

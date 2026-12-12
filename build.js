@@ -40,6 +40,7 @@ const { splitSitemap } = require('./lib/split-sitemap');
 const { applySocialLinks, applyAdLink } = require('./lib/social-links');
 const { applySiteQuality } = require('./lib/site-quality');
 const { applyTrafficNoindex } = require('./lib/trafik-noindex');
+const { stripAdsFromNoindexPages } = require('./lib/ads-noindex-strip');
 const { applyContentLastmod } = require('./lib/sitemap-lastmod');
 const { applySiteChrome } = require('./lib/site-chrome');
 const { applySocialTags } = require('./lib/social-tags');
@@ -320,6 +321,9 @@ async function main(){
 
   applySocialLinks({ rootDir });
   applyAdLink({ rootDir });
+
+  // ---- noindex sayfalardan AdSense script'i çıkar (lib/ads-noindex-strip.js; en son, tüm noindex kararlarından sonra) ----
+  stripAdsFromNoindexPages({ rootDir });
 
   console.log('→ sitemap.xml parçalara bölünüyor (hosting WAF limiti için)...');
   splitSitemap({ rootDir });

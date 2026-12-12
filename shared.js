@@ -154,6 +154,18 @@ async function loadSharedProducts(){
   // hatasının hiçbir ilgisi yoktu; veri Supabase'de hep sağlamdı. Artık
   // Range header'ıyla sayfalayarak TÜM ürünleri (kaç tane olursa olsun)
   // çekiyoruz.
+  // 12 Aralık 2026 (Supabase egress): tarayıcıda (admin hariç) önce build'in
+  // yazdığı statik katalog okunur; Supabase'e hiç gidilmez. Dosya yoksa ya da
+  // bozuksa aşağıdaki canlı sorguya düşer.
+  if(!TV_IS_ADMIN_PAGE && typeof location !== 'undefined' && /^https?:/.test(location.protocol || '') && typeof fetch === 'function'){
+    try{
+      const sr = await fetch('/assets/urunler.json');
+      if(sr.ok){
+        const sl = await sr.json();
+        if(Array.isArray(sl) && sl.length) return prepareProducts(sl);
+      }
+    }catch(e){ /* statik dosya yok — canlı sorguya düş */ }
+  }
   const PAGE_SIZE = 1000;
   let all = [];
   let offset = 0;

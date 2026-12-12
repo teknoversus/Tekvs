@@ -202,6 +202,20 @@ async function main(){
     console.warn('UYARI: Supabase\'de hiç ürün bulunamadı — sitemap/urun sayfaları boş kalabilir. seed_products.sql çalıştırıldı mı?');
   }
 
+  // 12 Aralık 2026 (egress): tarayıcıdaki loadSharedProducts() her kategori /
+  // karşılaştırma sayfası açılışında ~0,9 MB'lık tüm kataloğu Supabase'ten
+  // çekiyordu; 10 Aralık'ta tek günde ~6,9 GB egress yaptı ve ücretsiz kota
+  // (5 GB) aşıldı. Katalog artık build sırasında statik dosyaya yazılıyor;
+  // tarayıcı önce bunu okur (Supabase'e hiç gitmez), yalnızca dosya yoksa
+  // eski yola düşer. Her DB yazısı zaten deploy tetiklediği için dosya güncel.
+  try{
+    fs.mkdirSync(path.join(rootDir, 'assets'), { recursive: true });
+    fs.writeFileSync(path.join(rootDir, 'assets', 'urunler.json'), JSON.stringify(rawProducts.map(p => ({
+      id: p.id, name: p.name, cat: p.cat, blurb: p.blurb, addedAt: p.addedAt,
+      link: p.link, upcoming: p.upcoming, specs: p.specs
+    }))));
+  }catch(e){ console.warn('assets/urunler.json yazılamadı:', e.message); }
+
   const helpers = loadHelpers();
   // Tüm üreticiler ham veritabanı kaydını değil, gösterime hazırlanmış ürünü alır.
   const products = helpers.prepareProducts(rawProducts);

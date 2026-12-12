@@ -33,3 +33,6 @@ yakinda-cikacak.html
 node_modules/
 .DS_Store
 *.log
+
+# egress: build her seferinde üretir
+assets/urunler.json

@@ -586,9 +586,17 @@ function prosConsFor(product, categoryProducts){
     if(specValueMissing(product.specs[key])) return;
     // Televizyonda ağırlık/kalınlık ekran boyutuna bağlıdır; artı ya da eksi sayılmaz.
     if(product.cat === 'Televizyon' && /ağırlı[kğ]|kalınlık/i.test(key)) return;
-    const myVal = parseFloat(String(product.specs[key]).replace(',', '.'));
+    // 13 Aralık 2026: "3120x1440" gibi çözünürlükler piksel sayısı (en x boy) olarak karşılaştırılır.
+    // Eskiden yalnızca İLK sayı alınıyordu; yönlendirme farkı (3120x1440 / 1440x3200) amiral gemisine
+    // "çözünürlük ortalamanın altında" yazdırıyordu.
+    const numOf = v => {
+      const t = String(v == null ? '' : v).trim().replace(',', '.');
+      const m = t.match(/^(\d+)\s*[x×]\s*(\d+)$/i);
+      return m ? Number(m[1]) * Number(m[2]) : parseFloat(t);
+    };
+    const myVal = numOf(product.specs[key]);
     if(isNaN(myVal)) return;
-    const otherVals = others.map(p => parseFloat(String((p.specs||{})[key]||'').replace(',', '.'))).filter(v => !isNaN(v));
+    const otherVals = others.map(p => numOf((p.specs||{})[key] || '')).filter(v => !isNaN(v));
     if(otherVals.length < 2) return;
     const avg = otherVals.reduce((a,b)=>a+b,0) / otherVals.length;
     if(avg === 0) return;

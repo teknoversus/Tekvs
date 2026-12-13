@@ -1,0 +1,725 @@
+{
+ "abd-telefon-pazari-q3-2026-apple-payi-yuzde-57": {
+  "title": "ABD Telefon Pazarı Yüzde 9 Küçüldü, Apple'ın Payı Yüzde 57'ye Çıktı",
+  "date": "2026-11-28",
+  "kaynaklar": [
+   {
+    "title": "Counterpoint Research: ABD akıllı telefon sevkiyatları Q3 2026",
+    "url": "https://counterpointresearch.com/en/insights/us-smartphone-shipments-fell-9-percent-yoy-as-memory-costs-squeeze-android",
+    "destekler": "ABD sevkiyatlarının 2026 3. çeyrekte yıllık yüzde 9 düştüğünü ve Apple payının yüzde 50'den 57'ye çıktığını doğruluyor."
+   },
+   {
+    "title": "MacRumors: iPhone'un ABD pazar payı arttı",
+    "url": "https://www.macrumors.com/2026/11/27/iphone-share-us-smartphone-market-rises/",
+    "destekler": "Counterpoint verisine dayanarak yüzde 9 düşüş ve yüzde 57 Apple payını aktarıyor."
+   }
+  ],
+  "not": "Başlık doğrulandı. Not: yüzde 57 sevkiyat payıdır (satış değil); pay bir önceki yılın aynı çeyreğinde yüzde 50 idi. Counterpoint sayfası arama sonucunda görüldü; ilk doğrudan fetch allowlist nedeniyle reddedildi, sonra başarılı oldu."
+ },
+ "canon-eos-r8-mark-ii-tanitildi-govde-ici-sabitleme-40-kare-sn-ve-4k60-video": {
+  "title": "Canon EOS R8 Mark II Tanıtıldı: Gövde İçi Sabitleme, 40 Kare/sn ve 4K60 Video",
+  "date": "2026-11-18",
+  "kaynaklar": [
+   {
+    "title": "Canon UK: EOS R8 Mark II basın bülteni",
+    "url": "https://www.canon.co.uk/press-centre/press-releases/2026/09/created-to-explore-canon-eos-r8-mark-ii-inspires-full-frame-confidence/",
+    "destekler": "40 kare/sn seri çekim, 7,5 stop IBIS ve 6K'dan örneklenmiş 4K60 videoyu doğruluyor."
+   },
+   {
+    "title": "PetaPixel: Canon EOS R8 II IBIS, 4Kp60 ve AF joystick ile geliyor",
+    "url": "https://petapixel.com/2026/09/15/canons-radically-redesigned-eos-r8-ii-has-ibis-4kp60-and-an-af-joystick/",
+    "destekler": "40 kare/sn, IBIS ve kırpmasız 4K60 özelliklerini doğruluyor."
+   }
+  ],
+  "not": "ÖNEMLİ: Teknik özellikler doğru ama duyuru tarihi yanlış görünüyor. Canon basın bülteni 16 Eylül 2026, PetaPixel haberi 15 Eylül 2026 tarihli; haber 18 Kasım'da 'tanıtıldı' diye yazılmışsa tarih/çerçeve hatalı. Ayrıca 40 kare/sn orijinal R8 ile aynı, yenilik değil."
+ },
+ "google-gemini-4-neon-u-tanitti-carbon-dan-3-kat-hizli-kodlama-ve-analiz-islerine-odakli": {
+  "title": "Google Gemini 4 Neon'u Tanıttı: Carbon'dan 3 Kat Hızlı, Kodlama ve Analiz İşlerine Odaklı",
+  "date": "2026-11-21",
+  "kaynaklar": [
+   {
+    "title": "Google: Gemini 4 Neon'u tanıtıyoruz",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "destekler": "Modelin 18 Kasım 2026'da duyurulduğunu, kodlama ve analiz odağını ve Carbon'a göre görev başına yaklaşık yüzde 32 düşük maliyeti doğruluyor."
+   },
+   {
+    "title": "9to5Google: Gemini 4 Neon duyurusu",
+    "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/",
+    "destekler": "Neon'un Carbon ile kıyaslanabilir ya da üstün performansı Flash hızında ve daha düşük maliyetle sunduğunu söylüyor."
+   }
+  ],
+  "not": "BAŞLIK DOĞRULANAMADI: '3 kat hızlı' iddiası Google blogunda ve 9to5Google'da yok; ikisi de hız çarpanı vermiyor. Google'ın Carbon'a göre sayısal karşılaştırması maliyet (yüzde 32 düşük). '3 kat hızlı, yüzde 60 ucuz' ifadesi yalnızca ikincil NewsBytes sitesinde geçiyor ve baz modeli belirtmiyor (güvenilmez, kaynak verilmedi). Google blogundaki 'üç katından fazla' ifadesi bir benchmark skoruyla (SWE-sweep) ilgili, hızla değil. Ayrıca kategori 'Telefon' ama haber yapay zeka modeli."
+ },
+ "honor-700-serisi-23-kasim-lansman-g200-telekonvertor": {
+  "title": "Honor 700 Serisi 23 Kasım'da Geliyor: 9.000 mAh Pil, 200 MP Kamera ve G200 Telekonvertör",
+  "date": "2026-11-22",
+  "kaynaklar": [
+   {
+    "title": "Gizmochina: Honor 700 serisi lansmanı 23 Kasım'da",
+    "url": "https://gizmochina.com/2026/11/13/honor-700-series-launch-event-officially-set-november-23/",
+    "destekler": "Honor'un 23 Kasım lansmanını, 9.000 mAh pili, 200 MP ana kamerayı ve ayrı satılan G200 telekonvertörü doğruluyor."
+   },
+   {
+    "title": "Root Nation: Honor 700 serisi Çin'de tanıtıldı",
+    "url": "https://root-nation.com/en/news-en/it-news-en/en-honor-700-series-has-launched-in-china/",
+    "destekler": "23 Kasım'daki lansmanı, 9.000 mAh pil ve 200 MP kamerayı, G200 aksesuarını doğruluyor."
+   }
+  ],
+  "not": "Başlık doğrulandı. Not: Honor'un kendi sayfası bulunamadı, kaynaklar teknoloji siteleri. Lansman Çin'e yönelik; G200 ayrı satılan aksesuar ve yalnızca Honor 700 ile 700 Pro destekliyor. 200 MP ana kamera, telefoto 50 MP."
+ },
+ "huawei-mate-x8-24-kasimda-tanitiliyor-bilinenler": {
+  "title": "Huawei Mate X8 24 Kasım'da Tanıtılıyor: Katlanabilir Telefon Hakkında Şu Ana Kadar Bilinenler",
+  "date": "2026-11-23",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: Huawei Mate X8 beş sürümle gösterildi, tarih doğrulandı",
+    "url": "https://www.notebookcheck.net/Huawei-showcases-Mate-X8-in-five-versions-confirms-launch-date.1451751.0.html",
+    "destekler": "Huawei'nin 24 Kasım tanıtımını doğruladığını, Vmall'da rezervasyon açtığını ve renk/bellek seçeneklerini doğruluyor."
+   },
+   {
+    "title": "Notebookcheck: Huawei Mate X8 tanıtıldı",
+    "url": "https://notebookcheck.net/Huawei-launches-Mate-X8-foldable-with-magnetic-tech-to-hide-the-crease-on-its-8-2-display.1458788.0.html",
+    "destekler": "Tanıtım sonrası resmi özellikleri (8,2 inç, Kirin 9050 Pro, 6.200 mAh, Çin fiyatları, 4 Aralık satış) veriyor."
+   }
+  ],
+  "not": "Başlık 'tanıtılıyor' diyor ama bugün (13 Aralık) cihaz 24 Kasım'da tanıtıldı; haber geçmiş zamana göre güncellenmeli. Ön tanıtım sızıntıları (6,5 inç kapak, 8,15 inç iç ekran, 6.000 mAh) kesinleşen özelliklerle farklı: resmi özellikler 8,2 inç iç, 6,54 inç kapak, 6.200 mAh. 'Bilinenler' bölümünde sızıntı rakamları kullanıldıysa yanlış olur."
+ },
+ "ios-27-3-beta-cin-apple-intelligence-alibaba-qwen": {
+  "title": "iOS 27.3 Beta Çıktı: Apple Intelligence Çin'e Geliyor, Siri Alibaba'nın Qwen Modeline Başvuracak",
+  "date": "2026-11-22",
+  "kaynaklar": [
+   {
+    "title": "MacRumors: iOS 27.3 beta Apple Intelligence'ı Çin'e getiriyor",
+    "url": "https://www.macrumors.com/2026/11/03/ios-27-3-apple-intelligence-china-2/",
+    "destekler": "iOS 27.3 beta ile Çin'de Apple Intelligence'ın gelişini ve Siri'nin Alibaba Qwen'e istek aktarabildiğini aktarıyor."
+   },
+   {
+    "title": "9to5Mac: iOS 27.3 Apple Intelligence özelliklerini Çin'e getiriyor",
+    "url": "https://9to5mac.com/2026/11/03/ios-27-3-brings-apple-intelligence-features-to-china/",
+    "destekler": "iOS 27.3 beta 1'in 3 Kasım'da çıktığını ve Çin'e ilk Apple Intelligence özelliklerini içerdiğini doğruluyor."
+   },
+   {
+    "title": "TechNode: Apple Intelligence Çin'de geliştirici betaya girdi",
+    "url": "https://technode.com/2026/11/04/apple-intelligence-enters-developer-beta-in-china-with-qwen-integration/",
+    "destekler": "Qwen entegrasyonunu aktarıyor."
+   }
+  ],
+  "not": "Başlık büyük ölçüde doğrulandı. Notlar: Beta 3 Kasım'da çıktı (haber tarihi 22 Kasım, geç). Qwen bilgisi MacRumors ve TechNode haberlerine dayanıyor; TechNode'a göre Apple'dan alıntılanmış doğrudan teyit yok (9to5Mac sayfasında Qwen geçmiyor). Çin'deki sürümde yeni Siri AI yok. Apple Newsroom sayfası bulunamadı."
+ },
+ "iphone-duo-turkiye-fiyati-belli-oldu-229-999-tl-den-basliyor": {
+  "title": "iPhone Duo Türkiye Fiyatı Belli Oldu: 229.999 TL'den Başlıyor",
+  "date": "2026-11-18",
+  "kaynaklar": [
+   {
+    "title": "Apple Newsroom: iPhone Duo tanıtıldı",
+    "url": "https://apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+    "destekler": "iPhone Duo'nun 9 Eylül 2026'da duyurulduğunu, ön siparişin 16 Ekim, satışın 23 Ekim'de başladığını doğruluyor."
+   },
+   {
+    "title": "MacRumors: iPhone Duo fiyat, ön sipariş ve çıkış tarihi",
+    "url": "https://www.macrumors.com/2026/09/09/iphone-duo-pricing-pre-orders-release-date/",
+    "destekler": "ABD fiyatları ve satış takvimini doğruluyor."
+   }
+  ],
+  "not": "229.999 TL'yi (256 GB; 512 GB 246.999, 1 TB 280.999, 2 TB 335.999) yabancı/resmî kaynakla doğrulayamadım; Apple TR sayfası bulunamadı, yalnızca Türk siteleri (Dünya vb.) bu fiyatı veriyor ve kaynak olarak kullanılmadı. Zamanlama sorunu: Türkiye fiyatı ön siparişle birlikte Ekim'de belli oldu ve cihaz 23 Ekim'de Türkiye'de satışa çıktı; 18 Kasım tarihli 'fiyat belli oldu' çerçevesi geç kalmış. Fiyatı Apple TR'den kontrol edin."
+ },
+ "nvidia-surucu-ssd-yazma-sorunu-621-35": {
+  "title": "Nvidia Sürücüsü SSD'ye Saatte 30 GB Yazıyor: 621.35 Düzeltmesi Sorunu Tam Çözmedi",
+  "date": "2026-11-24",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: Nvidia 621.35 hotfix SSD yazma hatasını tam durdurmayabilir",
+    "url": "https://notebookcheck.net/Nvidia-GeForce-Hotfix-621-35-may-not-fully-stop-the-SSD-write-bug.1457937.0.html",
+    "destekler": "Hotfix sonrası yazmaların sürdüğü tek kullanıcı raporunu ve saatte 30 GB'a varan eski raporları aktarıyor."
+   },
+   {
+    "title": "Wccftech: GeForce hotfix 621.35 aşırı SSD yazmasını tam çözmemiş görünüyor",
+    "url": "https://wccftech.com/nvidia-geforce-hotfix-driver-621-35-reportedly-fails-to-fully-fix-excessive-ssd-writes/",
+    "destekler": "621.35 sonrası yazmanın saatte yaklaşık 4-4,5 GB ile sürdüğü kullanıcı raporunu aktarıyor."
+   },
+   {
+    "title": "HotHardware: Nvidia hotfix 621.35 SSD yazmasını durduruyor",
+    "url": "https://hothardware.com/news/nvidia-hotfix-driver-62135-stops-gpus-thrashing-your-ssd",
+    "destekler": "Nvidia'nın sürüm notundaki 'nvlog.nvlgstg dosyasına aşırı yazma' düzeltmesini ve hatalı sürümleri (621.14, 621.24) doğruluyor."
+   }
+  ],
+  "not": "BAŞLIK KISMEN YANLIŞ/YANILTICI: 'Saatte 30 GB' en kötü kullanıcı raporlarıdır ve 621.14/621.24 sürümleri içindir; 621.35 sonrasında bildirilen değer saatte yaklaşık 4-4,5 GB. 'Sorunu tam çözmedi' iddiası tek bir Reddit kullanıcısının (RTX 4090, Samsung 990 Pro) raporuna dayanıyor, tekrarlanmadı ve Nvidia yanıtlamadı. Başlık 'bazı kullanıcılar' kayıtlı rapor şeklinde yumuşatılmalı. Ayrıca 621.40 WHQL sürümü düzeltme yayımlamış olabilir (Wccftech başlığı, doğrulanmadı)."
+ },
+ "ps5-pro-fiyati-turkiye-de-yuzde-100-artti-iddiasi-bakanlik-inceleme-baslatti-magaza-fiyatlari-90-bin-tl-yi-asti": {
+  "title": "PS5 Pro Fiyatı Türkiye'de Yüzde 100 Arttı İddiası: Bakanlık İnceleme Başlattı, Mağaza Fiyatları 90 Bin TL'yi Aştı",
+  "date": "2026-11-21",
+  "kaynaklar": [],
+  "not": "Birincil/yabancı kaynak bulunamadı; bulunanlar yalnızca Türk haber siteleri (kural gereği verilmedi). Politikam haberi (19 Kasım) 'iddia' olarak: PS5 Pro yaklaşık 56.000 TL'den 110.000-115.000 TL'ye çıktı (yüzde 105,36), Bakanlık incelemesi 'reportedly' ve tek kaynağı gazeteci İbrahim Haskoloğlu'nun X paylaşımı; resmî Bakanlık açıklaması yok. Haberde 90 bin TL rakamı geçmiyor; başlıktaki 'yüzde 100' ve '90 bin TL' ile çelişiyor (yüzde 105 ve 110-115 bin TL). Başlık yanlış olabilir; 'Telefon' kategorisi de uyumsuz. Sony'nin resmî TR fiyat açıklaması bulunamadı."
+ },
+ "vivo-x500-serisi-hindistan-26-kasim-lansman-200-mp-telefoto": {
+  "title": "vivo X500 Serisi Yarın Hindistan'da: 200 MP Telefoto, 8.000 mAh Pil ve Avrupa Fiyatları",
+  "date": "2026-11-25",
+  "kaynaklar": [
+   {
+    "title": "91mobiles: vivo X500 Pro Max Hindistan'da tanıtıldı",
+    "url": "https://www.91mobiles.com/hub/vivo-x500-pro-max-launched-india-price-specifications-availability/",
+    "destekler": "Hindistan lansmanının 26 Kasım 2026'da yapıldığını, fiyatları ve 200 MP telefotonun yalnızca Pro Max'te olduğunu doğruluyor."
+   },
+   {
+    "title": "91mobiles: vivo X500 serisi global lansman ve Avrupa fiyatları",
+    "url": "https://www.91mobiles.com/hub/vivo-x500-pro-pro-max-launched-globally-price-specifications/",
+    "destekler": "Avrupa fiyatlarını (Pro 1.399 euro, Pro Max 1.599 euro) ve 200 MP periskop telefotoyu aktarıyor."
+   },
+   {
+    "title": "GSMArena: vivo X500 Pro ve Pro Max global çıkış yaptı",
+    "url": "https://www.gsmarena.com/vivo_x500_pro_and_x500_pro_max_go_global-news-75229.php",
+    "destekler": "Avrupa fiyatlarını (Pro 1.299 euro, Pro Max 1.499 euro) ve global Pro Max pil kapasitesini veriyor."
+   }
+  ],
+  "not": "BAŞLIK KISMEN ÇELİŞKİLİ: (1) 8.000 mAh yalnızca Çin sürümü; global Pro Max 7.800 mAh (GSMArena), Hindistan Pro Max 7.800 mAh, Pro 6.510 mAh. (2) Avrupa fiyatları kaynaklar arasında çelişiyor: 91mobiles Pro 1.399 / Pro Max 1.599 euro, GSMArena Pro 1.299 / Pro Max 1.499 euro; kontrol edin. (3) 200 MP telefoto: 91mobiles Pro Max'te diyor, GSMArena global makalesi Pro için listeliyor; doğrulanamadı. (4) Başlık 'yarın' diyor, bugün lansman geçmişte (26 Kasım yapıldı; satış 3 Aralık). Üretici vivo kaynağı bulunamadı."
+ },
+ "xiaomi-18-pro-ve-18-pro-max-global-pazarda-arka-ekran-200-mp-kameralar-ve-avrupa-fiyatlari": {
+  "title": "Xiaomi 18 Pro ve 18 Pro Max Global Pazarda: Arka Ekran, 200 MP Kameralar ve Avrupa Fiyatları",
+  "date": "2026-11-20",
+  "kaynaklar": [
+   {
+    "title": "91mobiles: Xiaomi 18 Pro ve Pro Max global lansman",
+    "url": "https://www.91mobiles.com/hub/xiaomi-18-pro-pro-max-launched-globally-price-specifications/",
+    "destekler": "Paris'te global lansmanı, 2,7/2,9 inç arka ekranı, 200 MP ana ve telefoto kamerayı ve Avrupa fiyatlarını doğruluyor."
+   },
+   {
+    "title": "Imaging Resource: Xiaomi 18 Pro serisi global çıktı",
+    "url": "https://www.imaging-resource.com/news/xiaomi-18-pro-series-launches-globally-with-dual-displays-and-leica-cameras/",
+    "destekler": "Arka ekran, 200 MP ana/telefoto ve 1.399 / 1.599 euro başlangıç fiyatlarını doğruluyor."
+   }
+  ],
+  "not": "Başlık doğrulandı (18 Pro 1.399 euro, 18 Pro Max 1.599 euro; ana ve telefoto 200 MP, ultra geniş 50 MP). Not: global pil Çin'e göre küçük (Pro 6.000 mAh, Pro Max 7.050 mAh). Xiaomi resmî basın kaynağı bulunamadı."
+ },
+ "amd-rt-mlas-isin-izleme-bellek-kullanimi-yuzde-92-azaliyor": {
+  "title": "AMD'nin Yeni RT-MLAS Tekniği Işın İzlemede Bellek Kullanımını Yüzde 92 Azaltıyor",
+  "date": "2026-11-28",
+  "kaynaklar": [
+   {
+    "title": "Wccftech: AMD RT-MLAS ile BVH belleği yüzde 92 azalıyor",
+    "url": "https://wccftech.com/amds-new-rt-mlas-technology-slashes-ray-tracing-bvh-memory-usage-by-92-delivers-up-to-3-7x-faster-rebuilds-on-radeon-rx-9070/",
+    "destekler": "AMD'nin GPUOpen duyurusuna dayanarak RT-MLAS'ın ivme yapısı belleğini yüzde 92,3 (47,17 MiB'tan 3,62 MiB'a) azalttığını ve yeniden oluşturmayı 3,72 kat hızlandırdığını aktarır."
+   },
+   {
+    "title": "Jon Peddie Research: AMD ışın izleme belleğini yüzde 92 kesiyor",
+    "url": "https://www.jonpeddie.com/news/amd-cuts-ray-tracing-memory-92/",
+    "destekler": "RT-MLAS'ın 24 Kasım 2026'da GPUOpen üzerinden tanıtıldığını, yüzde 92'lik düşüşün AMD'nin kendi demosunda ölçüldüğünü ve bağımsız test olmadığını belirtir."
+   },
+   {
+    "title": "TechPowerUp: AMD, büyük dinamik dünyalarda ışın izleme için yeniden kullanılabilir parçalar",
+    "url": "https://techpowerup.com/355194/amd-wants-to-ray-trace-large-dynamic-worlds-with-reusable-parts",
+    "destekler": "RT-MLAS'ın bellek tüketimini ve yapı güncelleme süresini azalttığını doğrular (yüzde oranı bu sayfada geçmiyor)."
+   }
+  ],
+  "not": "Birincil kaynak gpuopen.com/learn/amd-rt-mlas-vulkan/ doğrudan açılamadı (erişim kısıtı), bu yüzden listeye konmadı; Wccftech bu sayfaya atıf yapıyor. Yüzde 92 yalnızca AMD'nin sentetik demosunda (10.000 hareketli Newton beşiği, RX 9070) ve parça başına BLAS yaklaşımına kıyasla geçerli; genel oyun kazanımı değil. Şu an Vulkan uzantısı, motor entegrasyonu gerekiyor, DX12 planlı."
+ },
+ "galaxy-s27-ne-zaman-cikacak-ocak-2027-iddiasi-ve-su-ana-kadar-bilinenler": {
+  "title": "Galaxy S27 Ne Zaman Çıkacak? Ocak 2027 İddiası ve Şu Ana Kadar Bilinenler",
+  "date": "2026-11-18",
+  "kaynaklar": [
+   {
+    "title": "SamMobile: Galaxy S27 serisi daha erken çıkabilir",
+    "url": "https://www.sammobile.com/news/galaxy-s27-series-launch-earlier/",
+    "destekler": "Galaxy S27'nin 2027 Ocak başında tanıtılabileceği iddiasını (Naver blogundaki sızıntıcı Lanzuk kaynaklı) aktarır."
+   },
+   {
+    "title": "Android Headlines: Samsung Galaxy S27 ile Ocak lansmanına dönebilir",
+    "url": "https://www.androidheadlines.com/2026/12/samsung-could-return-to-a-january-launch-with-galaxy-s27.html",
+    "destekler": "Ocak 2027 tarihinin sızıntıcı kro kaynaklı, onaylanmamış bir iddia olduğunu ve S26'nın 25 Şubat'ta tanıtıldığını belirtir."
+   }
+  ],
+  "not": "Samsung resmi tarih açıklamadı; iki kaynakta da Ocak 2027 yalnızca söylenti (farklı sızıntıcılar: Lanzuk, kro). Haberde iddia olarak yazılmalı. Android Headlines makalesi Aralık tarihli; haber 18 Kasım tarihli olduğundan bu kaynak haberden sonra yayımlanmış."
+ },
+ "google-nest-uygulamasini-ve-hoparlorlerdeki-google-asistan-i-kapatiyor-tarihler-belli-oldu": {
+  "title": "Google, Nest Uygulamasını ve Hoparlörlerdeki Google Asistan'ı Kapatıyor: Tarihler Belli Oldu",
+  "date": "2026-11-21",
+  "kaynaklar": [
+   {
+    "title": "9to5Google: Nest uygulaması ve Google Asistan kapanış tarihleri",
+    "url": "https://9to5google.com/2026/11/20/nest-app-google-assistant/",
+    "destekler": "Nest uygulamasının 25 Ocak 2027'de, hoparlör ve ekranlardaki Google Asistan'ın 2 Ağustos 2027'de sona ereceğini doğrular."
+   },
+   {
+    "title": "Android Central: Google, Nest uygulaması ve akıllı ekran Asistan'ı için kesin tarih verdi",
+    "url": "https://www.androidcentral.com/accessories/smart-home/google-sets-hard-deadline-for-the-nest-app-and-smart-display-assistant",
+    "destekler": "Google'ın her iki tarihi onayladığını, Gemini for Home'un Asistan'ın yerini alacağını belirtir."
+   }
+  ],
+  "not": "Google'ın resmî destek blog yazısına doğrudan erişilemedi; tarihler iki saygın yayında tutarlı. Başlıktaki 'hoparlörlerdeki' ifadesi kaynaklarda hoparlör ve akıllı ekranlar olarak geçiyor."
+ },
+ "honor-700-serisi-tanitildi-arka-ekran-9000-mah": {
+  "title": "Honor 700 Serisi Tanıtıldı: Arkada İkinci Ekran, 9.000 mAh Batarya ve 200 MP Kamera",
+  "date": "2026-11-24",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: Honor çift ekranlı 9.000 mAh telefonları resmen tanıttı",
+    "url": "https://www.notebookcheck.net/Honor-officially-launches-9-000mAh-phones-with-dual-displays-and-Snapdragon-8-series-chipsets.1457668.0.html",
+    "destekler": "23 Kasım 2026'da çıkan 700 serisinin 1,59 inç arka ekran, 9.000 mAh batarya ve 200 MP ana kameraya sahip olduğunu doğrular."
+   },
+   {
+    "title": "Beebom: Honor 700 serisi arka ekran, 9.000 mAh ve 200 MP kamerayla çıktı",
+    "url": "https://gadgets.beebom.com/news/honor-700-series-launches-china-key-specs-price",
+    "destekler": "Honor 700S, 700 ve 700 Pro'nun üçünde 9.000 mAh ve 200 MP Samsung HP5 sensör bulunduğunu, satışın 27 Kasım'da başladığını belirtir."
+   }
+  ],
+  "not": "Tanıtım Çin'de yapıldı; 700S'te telefoto yok. Başlıktaki 'arkada ikinci ekran' 1,59 inç OLED ve ağırlıkla vizör işlevi görüyor."
+ },
+ "huawei-mate-x8-tanitildi-fiyat-ozellikler": {
+  "title": "Huawei Mate X8 Tanıtıldı: 4,2 mm Kalınlık, 6.200 mAh Batarya ve 12.999 Yuan'dan Başlayan Fiyat",
+  "date": "2026-11-24",
+  "kaynaklar": [
+   {
+    "title": "Beebom: Huawei Mate X8 tanıtıldı",
+    "url": "https://gadgets.beebom.com/news/huawei-mate-x8-launched-china-key-specs-features-price",
+    "destekler": "4,2 mm açık kalınlık, 6.200 mAh batarya ve 12 GB/256 GB için 12.999 yuan başlangıç fiyatını doğrular."
+   },
+   {
+    "title": "TechNode: Huawei Mate X8 Kirin 9050 Pro ile 12.999 RMB'den başlıyor",
+    "url": "https://technode.com/2026/11/25/huawei-launches-mate-x8-foldable-with-kirin-9050-pro-starting-at-rmb12999/",
+    "destekler": "4,2 mm (açık) / 8,95 mm (kapalı) kalınlığı ve 12.999 RMB fiyatı doğrular."
+   }
+  ],
+  "not": "4,2 mm açıkken (katlanmamış) kalınlık; kapalıyken 8,95 mm. Başlıkta bu ayrım yok, metinde belirtilmeli. TechNode batarya bilgisi vermiyor, 6.200 mAh yalnızca Beebom'da doğrulandı. Gizmochina sayfası açılamadı."
+ },
+ "iphone-18-ne-zaman-cikacak-standart-model-ve-iphone-18e-2027-ye-kaldi": {
+  "title": "iPhone 18 Ne Zaman Çıkacak? Standart Model ve iPhone 18e 2027'ye Kaldı",
+  "date": "2026-11-18",
+  "kaynaklar": [
+   {
+    "title": "MacRumors: Apple bu yıl iPhone 18'i atlıyor",
+    "url": "https://www.macrumors.com/2026/08/12/apple-skipping-iphone-18-launch-this-year",
+    "destekler": "Standart iPhone 18'in 2027'nin ilk çeyreğine kaydığını, bilginin tedarikçi Pegatron'un açıklamalarına dayandığını ve Apple'ın onaylamadığını belirtir."
+   },
+   {
+    "title": "Macworld: iPhone 18 ve 18e 2027 çıkış tarihi",
+    "url": "https://www.macworld.com/article/3188152/iphone-18e-18-2027-release-date-specs-price-cameras.html",
+    "destekler": "Bloomberg'den Mark Gurman'a göre iPhone 18 ve 18e'nin Şubat-Mart 2027 aralığında beklendiğini, Apple'ın onaylamadığını aktarır."
+   }
+  ],
+  "not": "Apple resmî açıklama yapmadı; 2027'ye kayma tedarikçi yorumları ve Gurman/Kuo gibi kaynaklara dayanan rapor/söylenti. 'Kaldı' ifadesi kesin gibi duruyor, 'bildiriliyor' tonu daha doğru."
+ },
+ "microsoft-365-kuresel-kesintisi-sona-erdi-outlook-teams-ve-copilot-yeniden-kullanima-acildi": {
+  "title": "Microsoft 365 Küresel Kesintisi Sona Erdi: Outlook, Teams ve Copilot Yeniden Kullanıma Açıldı",
+  "date": "2026-11-14",
+  "kaynaklar": [
+   {
+    "title": "Digital Trends: Microsoft 365 kesintisi giderildi",
+    "url": "https://digitaltrends.com/computing/microsoft-365-outage-resolved",
+    "destekler": "Microsoft'un 14 Kasım'da kalan etkilenen müşteri ve bölgelerde hizmeti geri getirdiğini (X paylaşımı, MO1550821) doğrular."
+   },
+   {
+    "title": "BleepingComputer: Microsoft 365 kesintisi Outlook, Teams ve Copilot'u etkiledi",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide",
+    "destekler": "Kesintinin 12 Kasım 2026'da başladığını, Exchange Online, Teams, SharePoint ve Copilot'u etkilediğini ve nedenin ağ kapasite yükseltmesi sorunu olduğunu belirtir."
+   },
+   {
+    "title": "MacRumors: Microsoft 365 kesintisi neredeyse 24 saat sonra düzeliyor",
+    "url": "https://macrumors.com/2026/11/13/microsoft-365-outage-resolving",
+    "destekler": "Microsoft'un sorunun siber saldırı olmadığını ve kapsamlı bir olay sonrası rapor yayımlayacağını söylediğini aktarır."
+   }
+  ],
+  "not": "Haber tarihi 14 Kasım; kesinti 12 Kasım öğleden sonra başladı, 24 saatten uzun sürdü. Tam sonlanma 14 Kasım'da Microsoft tarafından duyuruldu. Kesinti süresi kaynaklarda 'yaklaşık 24 saat' ile 'bir günden fazla' arasında değişiyor."
+ },
+ "openai-apple-karsi-dava-tedarikci-baskisi-ticari-sir": {
+  "title": "OpenAI'dan Apple'a Karşı Dava: Tedarikçilere Baskı ve Ticari Sır Hırsızlığı İddiası",
+  "date": "2026-11-28",
+  "kaynaklar": [
+   {
+    "title": "9to5Mac: OpenAI, Apple'a karşı ticari sır hırsızlığı ve tedarikçi tehdidi iddiasıyla karşı dava açtı",
+    "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+    "destekler": "OpenAI'ın Kaliforniya'da açtığı karşı davada Apple'ı tedarikçilere baskı ve ticari sır çalma ile suçladığını doğrular."
+   }
+  ],
+  "not": "Bunlar OpenAI'ın iddiaları; Apple'ın Temmuz 2026'daki davasına karşı karşı dava (başlıkta 'dava' yazıyor, haberde karşı dava olduğu belirtilmeli). Tek kaynak bulundu; ikinci kaynak doğrulanamadığı için eklenmedi."
+ },
+ "samsung-ve-google-yapay-zeka-destekli-akilli-gozluklerini-tanitti-gemini-ile-calisacak": {
+  "title": "Samsung ve Google Yapay Zekâ Destekli Akıllı Gözlüklerini Tanıttı: Gemini ile Çalışacak",
+  "date": "2026-11-13",
+  "kaynaklar": [
+   {
+    "title": "Samsung Newsroom: Intelligent Eyewear için Aralık çıkış tarihi duyurusu",
+    "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
+    "destekler": "12 Kasım 2026 tarihli duyuruda Google iş birliğiyle geliştirilen, Gemini destekli gözlüğün 10 Aralık'ta ABD ve Güney Kore'de çıkacağı ve ön siparişlerin başladığı yazıyor."
+   },
+   {
+    "title": "TalkAndroid: Samsung'un Gemini'li akıllı gözlükleri 395 dolardan ön siparişte",
+    "url": "https://www.talkandroid.com/534903-samsung-intelligent-eyewear-smart-glasses-preorder-price/",
+    "destekler": "Warby Parker modellerinin 395 dolardan, Gentle Monster'ın 449-489 dolardan başladığını ve Gemini ile çalıştığını doğrular."
+   },
+   {
+    "title": "GSMArena: Samsung ve Google Google I/O 2026'da yapay zekalı akıllı gözlükleri tanıttı",
+    "url": "https://www.gsmarena.com/samsung_and_google_unveil_aipowered_smart_glasses_at_google_i_o_2026-news-72895.php",
+    "destekler": "Gözlüklerin ilk kez 19 Mayıs 2026'da Google I/O'da, Android XR ve Gemini ile tanıtıldığını gösterir."
+   }
+  ],
+  "not": "Ürün ilk kez Mayıs (I/O) ve Temmuz 22'de (Unpacked, Londra) tanıtıldı; 12-13 Kasım'daki gelişme fiyat, ön sipariş ve çıkış tarihi (10 Aralık) duyurusu. Haber başlığındaki 'tanıttı' yeni tanıtım gibi okunuyor, bu bir yanlış izlenim yaratabilir. Gözlükte ekran yok."
+ },
+ "vivo-x500-serisi-hindistan-da-tanitildi-fiyatlar-satis-3-aralik": {
+  "title": "vivo X500 Serisi Hindistan'da Tanıtıldı: Fiyatlar 119.999 Rupiden Başlıyor, Satış 3 Aralık'ta",
+  "date": "2026-11-26",
+  "kaynaklar": [
+   {
+    "title": "91mobiles: vivo X500 Hindistan'da tanıtıldı, fiyat ve satış",
+    "url": "https://www.91mobiles.com/hub/vivo-x500-launched-india-price-specifications-availability/",
+    "destekler": "vivo X500'ün 26 Kasım 2026'da Hindistan'da tanıtıldığını, 12/256 GB için 119.999 rupi fiyatı ve satışın 3 Aralık'ta başladığını doğrular."
+   },
+   {
+    "title": "Business Today: vivo X500 serisi Hindistan'da çıktı",
+    "url": "https://www.businesstoday.in/technology/news/story/vivo-x500-series-launches-in-india-with-200-mp-periscope-telephoto-lens-and-mediatek-chipset-price-starts-at-rs-119999-569694-2026-11-26",
+    "destekler": "X500 119.999, X500 Pro 149.999 ve X500 Pro Max 164.999 rupiden başlıyor; satış 3 Aralık, Amazon/Flipkart/vivo."
+   }
+  ],
+  "not": "119.999 rupi seri değil temel X500 modelinin fiyatı; Pro ve Pro Max daha pahalı. Başlık bunu 'fiyatlar ... başlıyor' diye doğru ifade ediyor."
+ },
+ "xiaomi-18-pro-ve-18-pro-max-yarin-kuresel-pazara-aciliyor-arka-ekran-ve-leica-kameralar-one-cikiyor": {
+  "title": "Xiaomi 18 Pro ve 18 Pro Max Yarın Küresel Pazara Açılıyor: Arka Ekran ve Leica Kameralar Öne Çıkıyor",
+  "date": "2026-11-16",
+  "kaynaklar": [
+   {
+    "title": "Imaging Resource: Xiaomi 18 Pro serisi çift ekran ve Leica kameralarla küresel çıktı",
+    "url": "https://www.imaging-resource.com/news/xiaomi-18-pro-series-launches-globally-with-dual-displays-and-leica-cameras/",
+    "destekler": "Paris'teki etkinlikte tanıtılan 18 Pro ve Pro Max'in 2,7/2,9 inç arka ekran ve Leica 200 MP kameralarını, Avrupa fiyatlarını (1.399/1.599 euro) verir."
+   },
+   {
+    "title": "Nokiamob: Xiaomi 18 Pro serisi küresele açıldı",
+    "url": "https://nokiamob.net/2026/11/17/xiaomi-18-pro-series-goes-global-check-out-specs-price-and-dual-screen-features/",
+    "destekler": "17 Kasım 2026'da küresel lansmanı ve Leica destekli 200 MP ana/periskop kamera ile arka ekranı doğrular."
+   }
+  ],
+  "not": "Haber 16 Kasım tarihli ('yarın' = 17 Kasım); kaynaklar lansmanı 17 Kasım'da (Paris) gösteriyor, tutarlı. Kaynaklar Xiaomi'nin resmî sayfası değil; resmî kaynak bulunamadı."
+ },
+ "apple-bilgisayari-kullanabilen-bir-yapay-zeka-ajani-uzerinde-calisiyor": {
+  "title": "Apple, Bilgisayarı Kullanabilen Bir Yapay Zekâ Ajanı Üzerinde Çalışıyor",
+  "date": "2026-11-21",
+  "kaynaklar": [
+   {
+    "title": "9to5Mac: Apple iş ilanları otonom yapay zekâ ajanı planlarını gösteriyor",
+    "url": "https://9to5mac.com/2026/11/19/report-apple-job-listings-detail-plans-for-autonomous-ai-agents/",
+    "destekler": "Bloomberg haberine dayanarak Apple'ın uygulamaları kontrol eden, web'de gezinen ve kod yazan bir yapay zekâ ajanı üzerinde çalıştığını aktarıyor."
+   },
+   {
+    "title": "iClarified: Apple uygulamaları kullanan, web'de gezinen ve kod yazan ajan geliştiriyor",
+    "url": "https://www.iclarified.com/103689/apple-is-building-an-ai-agent-to-use-apps-browse-the-web-and-write-code",
+    "destekler": "Apple iş ilanındaki 'genel amaçlı bilgisayar kullanan ajanlar' ifadesini ve Bloomberg'in erken geliştirme aşamasına dair raporunu aktarıyor."
+   }
+  ],
+  "not": "Bilgi Apple'ın resmî duyurusu değil; Bloomberg'in iş ilanlarına dayanan raporu. Bloomberg'in kendi sayfası paywall'lu olduğu için verilmedi. Ürün henüz duyurulmadı, 'çalışıyor' ifadesi rapora dayalı."
+ },
+ "galaxy-s27-pro-islemci-exynos-2700-mi-snapdragon-mi": {
+  "title": "Galaxy S27 Pro Hangi İşlemciyle Gelecek? Exynos 2700 ve Snapdragon İddiaları Çelişiyor",
+  "date": "2026-11-23",
+  "kaynaklar": [
+   {
+    "title": "Android Authority: Galaxy S27 Pro için Snapdragon 8 Elite Gen 6 listesi",
+    "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-ultra-chipset-leak-3731457",
+    "destekler": "4 Kasım 2026 tarihli yazı, ithalat-ihracat kayıtlarında S27 Pro'nun Snapdragon 8 Elite Gen 6 ile listelendiğini ve önceki Exynos 2700 söylentileriyle çeliştiğini belirtiyor."
+   },
+   {
+    "title": "Notebookcheck: Galaxy S27 Pro tüm bölgelerde Snapdragon almayabilir",
+    "url": "https://www.notebookcheck.net/Compact-Samsung-Galaxy-S27-Pro-apparently-won-t-get-Snapdragon-8-Elite-Gen-6-across-the-board.1336558.0.html",
+    "destekler": "Money Today kaynaklı raporda Exynos 2700'ün çoğu bölgede, Snapdragon'ın yalnızca Kuzey Amerika'da kullanılacağı iddia ediliyor."
+   }
+  ],
+  "not": "Tamamen söylenti/sızıntı; Samsung hiçbir şeyi doğrulamadı. Temmuz tarihli Money Today raporu (çoğu bölgede Exynos 2700) ile Kasım tarihli ithalat kayıtları (Snapdragon 8 Elite Gen 6) çelişiyor; başlıktaki 'çelişiyor' ifadesi doğru. Kayıtlar Avrupa dual-SIM modellerini kapsıyor."
+ },
+ "gta-6-cikti-turkiye-fiyati-ps5-xbox-standart-ultimate": {
+  "title": "GTA 6 Çıktı: Türkiye Fiyatı 3.999 TL'den Başlıyor, PS5 ve Xbox'ta 210 GB Yer Kaplıyor",
+  "date": "2026-11-23",
+  "kaynaklar": [
+   {
+    "title": "Rockstar Games: Grand Theft Auto VI satışa çıktı",
+    "url": "https://finviz.com/news/425095/rockstar-games-announces-grand-theft-auto-vi-now-available",
+    "destekler": "Rockstar basın bülteni, oyunun 19 Kasım 2026'da PS5 ve Xbox Series X|S için satışa çıktığını doğruluyor."
+   },
+   {
+    "title": "PlayStation Türkiye: Grand Theft Auto VI mağaza sayfası",
+    "url": "https://www.playstation.com/en-tr/games/grand-theft-auto-vi/",
+    "destekler": "Standart sürüm 3.999 TL, Ultimate 4.999 TL; PS5'te ön yükleme için en az 212 GB boş alan gerekiyor."
+   },
+   {
+    "title": "IBTimes UK: GTA 6 çıkış tarihi, fiyat ve depolama bilgileri",
+    "url": "https://www.ibtimes.co.uk/gta-6-release-date-price-storage-console-launch-1831921",
+    "destekler": "PS5 ve Xbox'ta 212 GB depolama, 80 dolar standart ve 100 dolar Ultimate fiyatını aktarıyor."
+   }
+  ],
+  "not": "Başlıktaki '210 GB' tam değil: PlayStation sayfası ve IBTimes 212 GB veriyor (210 GB daha önceki sızıntı rakamı). Xbox sayfasında fiyat/boyut yok, 'Xbox'ta 210 GB' doğrulanamadı; 3.999 TL yalnızca PlayStation Türkiye için doğrulandı, Xbox TL fiyatı doğrulanmadı."
+ },
+ "huawei-mate-90-air-24-kasim-da-tanitiliyor-su-ana-kadar-bilinenler": {
+  "title": "Huawei Mate 90 Air 24 Kasım'da Tanıtılıyor: Şu Ana Kadar Bilinenler",
+  "date": "2026-11-20",
+  "kaynaklar": [
+   {
+    "title": "TechNode: Huawei Mate 90 Air'i duyurdu",
+    "url": "https://technode.com/2026/11/19/huawei-announces-mate-90-air-its-thinnest-mate-slab-phone/",
+    "destekler": "Huawei'nin 19 Kasım'da duyurduğu Mate 90 Air'in 24 Kasım'daki etkinlikte Mate X8 ile tanıtılacağını doğruluyor."
+   },
+   {
+    "title": "Gagadget: Mate 90 Air 24 Kasım'da, önce Çin'de",
+    "url": "https://gagadget.com/en/734954-huawei-mate-90-air-thinnest-mate-arrives-nov-24-china-first/",
+    "destekler": "Renkler ve 12 GB RAM, 256/512 GB seçenekleri Huawei'nin Vmall listesinden; 7 inç ekran, 7 mm altı gövde ve 66W şarj ise Digital Chat Station iddiası."
+   }
+  ],
+  "not": "Tanıtım tarihi doğrulandı, ancak ekran, kalınlık, kamera ve 66W şarj bilgileri resmî değil, sızıntı. Bugün (13 Aralık) tanıtım gerçekleşmiş durumda (Notebookcheck ve Gizmochina lansman haberi yayımladı); metin geçmiş zamanla güncellenmeli. Fiyat ve çıkış dışı satış planı açıklanmadı."
+ },
+ "huawei-matebook-fold-s-on-siparise-acildi-14-7-inc-katlanabilir-ekran-ve-32-gb-ram": {
+  "title": "Huawei MateBook Fold S Ön Siparişe Açıldı: 14,7 İnç Katlanabilir Ekran ve 32 GB RAM",
+  "date": "2026-11-14",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: Huawei MateBook Fold S ön siparişe açıldı",
+    "url": "https://www.notebookcheck.net/Huawei-s-foldable-laptop-with-up-to-32GB-RAM-and-1TB-storage-opens-for-pre-orders.1450194.0.html",
+    "destekler": "14 Kasım'da Çin'de ön sipariş, 14,7 inç açık ekran ve en üst modelde 32 GB RAM/1 TB depolama."
+   },
+   {
+    "title": "Gagadget: MateBook Fold S ön siparişte, yalnızca Çin'de",
+    "url": "https://gagadget.com/en/734209-huaweis-matebook-fold-s-opens-for-pre-order-but-only-in-china/",
+    "destekler": "Ön siparişin yalnızca Çin'de açıldığını doğruluyor."
+   }
+  ],
+  "not": "32 GB RAM yalnızca en üst yapılandırmada (1 TB ile); tüm modellerde değil. Ön sipariş yalnızca Çin'de, fiyat ve global çıkış açıklanmadı. Huawei'nin resmî sayfası doğrulanamadı."
+ },
+ "iphone-5c-yeniden-gundemde-z-kusagi-13-yillik-telefonun-kamerasina-ilgi-gosteriyor": {
+  "title": "iPhone 5C Yeniden Gündemde: Z Kuşağı 13 Yıllık Telefonun Kamerasına İlgi Gösteriyor",
+  "date": "2026-11-15",
+  "kaynaklar": [
+   {
+    "title": "BGR: Z Kuşağı kamerası için 13 yıllık iPhone satın alıyor",
+    "url": "https://www.bgr.com/2315607/iphone-5c-searches-gen-z-retro-camera/",
+    "destekler": "13 Kasım 2026 yazısı, 'buy iPhone 5c' aramalarında yüzde 40.500, 'iPhone 5c camera' aramalarında yüzde 1.800'ü aşan artış ve retro kamera ilgisini aktarıyor."
+   },
+   {
+    "title": "PhoneArena: iPhone 5c'ye yoğun ilgi var ve nedenini biliyoruz",
+    "url": "https://www.phonearena.com/news/why-is-there-heavy-interest-in-the-iphone-5c_id184817",
+    "destekler": "Arama artışı verilerinin kaynağının geri dönüşüm sitesi Compare and Recycle olduğunu gösteriyor (iPhone 5c camera +1.815%, iPhone 5c +264%)."
+   }
+  ],
+  "not": "Veri bir telefon geri dönüşüm sitesinin (Compare and Recycle) arama istatistiği; BGR kaynağı belirtmiyor. Z Kuşağı nedeni yorum niteliğinde, veriyle kanıtlanmış değil. Başlıkta rakam yoksa sorun yok; kullanılırsa yüzde 40.500 'buy iPhone 5c' aramasına ait."
+ },
+ "microsoft-to-do-kapaniyor-30-haziran-2027": {
+  "title": "Microsoft To Do Kapanıyor: Uygulama 30 Haziran 2027'de Tamamen Kaldırılacak",
+  "date": "2026-11-23",
+  "kaynaklar": [
+   {
+    "title": "9to5Mac: Microsoft To Do emekli oluyor, Mac ve iOS uygulamaları dahil",
+    "url": "https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps/",
+    "destekler": "To Do uygulamalarının 30 Haziran 2027'de kullanımdan kalkacağını, iş/okul hesaplarında Planner'ın yerini alacağını doğruluyor."
+   },
+   {
+    "title": "Windows Central: Microsoft To Do Microsoft mezarlığına gidiyor",
+    "url": "https://www.windowscentral.com/software-apps/microsoft-to-do-survived-years-of-neglect-but-its-now-headed-to-the-microsoft-graveyard",
+    "destekler": "Kapatma haberini bağımsız olarak aktarıyor (arama sonucunda görüldü, sayfa ayrıca açılmadı)."
+   }
+  ],
+  "not": "Resmî Microsoft destek sayfası (support.microsoft.com/en-us/planner/to-do-to-planner) 9to5Mac'te anılıyor ancak erişim kısıtı nedeniyle açılamadı, bu yüzden verilmedi. 'Tamamen kaldırılacak' ifadesi kesin değil: 30 Haziran 2027 uygulamaların son kullanım günü, altyapı ve senkronizasyon desteği daha sonra kapanıyor. Kişisel hesaplar için Planner alternatifi yok."
+ },
+ "oppo-reno-17-ve-reno-17-pro-tanitildi-8-000-mah-pil-200-mp-kamera-ve-daha-kucuk-bir-pro": {
+  "title": "Oppo Reno 17 ve Reno 17 Pro Tanıtıldı: 8.000 mAh Pil, 200 MP Kamera ve Daha Küçük Bir Pro",
+  "date": "2026-11-21",
+  "kaynaklar": [
+   {
+    "title": "Gizmochina: Oppo Reno 17 ve Reno 17 Pro 200 MP kamera ve 8.000 mAh pille tanıtıldı",
+    "url": "https://www.gizmochina.com/2026/11/16/oppo-launches-reno-17-and-reno-17-pro-with-200mp-camera-and-rather-large-8000mah-battery/",
+    "destekler": "16 Kasım'da Çin'de duyuruldu; Reno 17 8.000 mAh, Pro 200 MP ana kamerayla ve daha küçük 6,32 inç ekranla geliyor."
+   },
+   {
+    "title": "Gagadget: Reno 17 Pro, Reno 17'den küçük",
+    "url": "https://gagadget.com/en/734434-oppo-reno-17-pro-is-smaller-than-the-reno-17-and-china-gets-both-first/",
+    "destekler": "Pro 6,32 inç, standart model 6,56 inç; Reno 17 8.000 mAh, Pro daha küçük pilli; satış 20 Kasım, önce Çin."
+   }
+  ],
+  "not": "8.000 mAh pil yalnızca standart Reno 17'de; 200 MP kamera yalnızca Pro'da (standartta 50 MP ana kamera). Pro'nun pili kaynaklarda farklı: Gizmochina 7.200, Gagadget 7.250 mAh. Başlık ikisini tek cümlede birleştirdiği için yanıltıcı olmamalı. Oppo'nun resmî sayfası doğrulanamadı."
+ },
+ "telefon-ureticileri-2027-satis-hedeflerini-dusurdu-bellek-fiyatlari": {
+  "title": "Telefon Üreticileri 2027 Hedeflerini Düşürdü: Bellek Fiyatları Samsung'dan Xiaomi'ye Herkesi Etkiliyor",
+  "date": "2026-11-26",
+  "kaynaklar": [
+   {
+    "title": "9to5Google: Neredeyse tüm büyük telefon markaları 2027 hedeflerini düşürüyor",
+    "url": "https://www.9to5google.com/2026/11/25/nearly-every-major-smartphone-brand-is-slashing-targets-for-2027/",
+    "destekler": "Jiemian News raporuna göre Samsung 210 milyon (-%9,5), Xiaomi 90 milyon (-%25) vb. hedef; bellek ve bileşen kıtlığı nedeni."
+   },
+   {
+    "title": "Android Authority: Telefon üreticileri 2027 sevkiyat hedeflerini düşürüyor",
+    "url": "https://androidauthority.com/smartphone-makers-reduce-shipment-targets-2027-3739223",
+    "destekler": "Aynı rakamları aktarıyor; Honor tek istisna (50 milyon), Counterpoint'e göre bellek kıtlığı 2028'e uzanabilir."
+   }
+  ],
+  "not": "Rakamlar resmî açıklama değil; Jiemian News raporu (X'te @jukan05 paylaşımıyla) ve tedarik zinciri kaynaklarına dayanan hedef. 'Herkes' ifadesi abartılı: Honor düşürmüyor. Bellek fiyatlarının nedenselliği kaynakta genel ifade, hedef bazında kanıtlı değil."
+ },
+ "whatsapp-a-sesli-cikartma-geliyor-videodan-cikartma-yapip-dokununca-ses-caldirabileceksiniz": {
+  "title": "WhatsApp'a Sesli Çıkartma Geliyor: Videodan Çıkartma Yapıp Dokununca Ses Çaldırabileceksiniz",
+  "date": "2026-11-29",
+  "kaynaklar": [
+   {
+    "title": "WABetaInfo: WhatsApp Android ve iOS'ta sesli çıkartma mesajlarını kullanıma sunuyor",
+    "url": "https://wabetainfo.com/whatsapp-launches-sound-sticker-messages-on-android-and-ios/",
+    "destekler": "29 Kasım yazısı: galeriden video seçilip animasyonlu çıkartmaya çevriliyor, ses ekleniyor ve dokununca ses çalıyor."
+   },
+   {
+    "title": "WABetaInfo: WhatsApp Android'de yeni sesli çıkartma biçimini test ediyor",
+    "url": "https://wabetainfo.com/whatsapp-is-testing-a-new-sound-sticker-format-on-android/",
+    "destekler": "Ekim 2026'daki ilk beta bulgusu (Android 2.26.41.3): dokununca ses çalan çıkartmalar."
+   }
+  ],
+  "not": "WABetaInfo (beta takip sitesi) kaynağı; WhatsApp/Meta resmî duyurusu bulunamadı. Başlıktaki 'geliyor' ifadesi, kaynağın 29 Kasım'da 'kullanıma sunuluyor' dediği durumla uyumlu ama kademeli dağıtım olduğu için herkeste yok."
+ },
+ "black-friday-2026-ne-zaman-efsane-cuma-27-kasim-da-telefon-ve-tv-alirken-nelere-dikkat-etmeli": {
+  "title": "Black Friday 2026 Ne Zaman? Efsane Cuma 27 Kasım'da, Telefon ve TV Alırken Nelere Dikkat Etmeli",
+  "date": "2026-11-20",
+  "kaynaklar": [
+   {
+    "title": "NerdWallet: Black Friday 2026 tarihi",
+    "url": "https://www.nerdwallet.com/finance/learn/when-is-black-friday.",
+    "destekler": "Black Friday 2026'nın 27 Kasım'a, Şükran Günü'nü izleyen cumaya denk geldiğini doğrular."
+   },
+   {
+    "title": "SoFi: Black Friday 2026 takvimi",
+    "url": "https://www.sofi.com/learn/content/when-is-black-friday/",
+    "destekler": "Black Friday'in 27 Kasım Cuma, Cyber Monday'in 30 Kasım olduğunu doğrular."
+   }
+  ],
+  "not": "Yalnızca 27 Kasım tarihi doğrulandı (küresel/ABD takvimi). 'Efsane Cuma' Türkiye kampanya adı; Türkiye'deki mağaza kampanya tarihleri ve telefon/TV alım ipuçları için Türk haber siteleri dışında birincil kaynak bulunamadı, o kısımlar kaynaksız."
+ },
+ "galaxy-s27-ultra-lazer-otomatik-odaklama-sensoru-kaldiriliyor-iddiasi": {
+  "title": "Galaxy S27 Ultra'da Lazer Otomatik Odaklama Sensörü de Kaldırılıyor İddiası",
+  "date": "2026-11-25",
+  "kaynaklar": [
+   {
+    "title": "SamMobile: Galaxy S27 Ultra lazer otomatik odaklamayı bırakabilir",
+    "url": "https://www.sammobile.com/2026/11/24/galaxy-s27-ultra-may-lose-laser-autofocus-alongside-3x-telephoto-camera/",
+    "destekler": "Ice Universe'ün X paylaşımına dayanan, S27 Ultra'da lazer AF modülü olmayacağı iddiasını aktarır."
+   },
+   {
+    "title": "Android Central: Galaxy S27 Ultra sızıntısı",
+    "url": "https://www.androidcentral.com/phones/samsung-galaxy/galaxy-s27-ultra-leak-reveals-samsung-is-stripping-away-another-camera-feature",
+    "destekler": "Samsung'un doğrulamadığı sızıntıyı ve S21 Ultra'dan beri her Ultra'da lazer AF bulunduğunu aktarır."
+   }
+  ],
+  "not": "Tamamen iddia/sızıntı: kaynak Ice Universe, Samsung doğrulamadı. Kaynaklar 3x telefoto kameranın da kalkabileceğini söylüyor (başlıkta yok). S27 serisinin 2027 ilk çeyrekte beklendiği belirtiliyor."
+ },
+ "gta-6-xbox-otomatik-yukleme-ban-nasil-kapatilir": {
+  "title": "GTA 6 Oynayan Xbox Kullanıcılarına Ceza Uyarısı: Otomatik Klip Yükleme Nasıl Kapatılır?",
+  "date": "2026-11-23",
+  "kaynaklar": [
+   {
+    "title": "Video Games Chronicle: GTA 6 Xbox otomatik klip yükleme rehberi",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-xbox-psa-how-to-stop-automatic-clip-uploads-and-avoid-bans/",
+    "destekler": "Oyuncuların otomatik yüklenen klipler sonrası geçici Xbox banı bildirdiğini ve Capture & Share > Automatically upload > Don't upload yolunu doğrular."
+   },
+   {
+    "title": "Insider Gaming: GTA 6 Xbox otomatik yükleme banları",
+    "url": "https://insider-gaming.com/gta-6-xbox-auto-upload-ban-explained/",
+    "destekler": "Reddit kullanıcılarının GTA 6 klipleri nedeniyle geçici ban bildirdiğini, Baldur's Gate 3 emsalini ve kapatma adımlarını aktarır."
+   }
+  ],
+  "not": "Banlar oyuncu/Reddit bildirimlerine dayanıyor; Microsoft/Xbox'tan GTA 6'ya özgü resmî açıklama kaynaklarda yok, yaygınlığı bilinmiyor. Başlıktaki 'ceza uyarısı' kesin politika değil, bildirilen vakalar. Ban süreleri geçici (örn. 2 gün)."
+ },
+ "huawei-mate-90-air-tanitildi-7-inc-ekran-6-58-mm-6500-mah": {
+  "title": "Huawei Mate 90 Air Tanıtıldı: 7 İnç Ekran, 6,58 mm Gövde ve 6.500 mAh Pil",
+  "date": "2026-11-25",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: Huawei Mate 90 Air tanıtıldı",
+    "url": "https://notebookcheck.net/Huawei-unveils-Mate-90-Air-with-6-500-mAh-battery-and-7-inch-display-in-ultra-thin-body.1458810.0.html",
+    "destekler": "7 inç OLED, 6,58 mm gövde ve 6.500 mAh pili doğrular; Çin'de 4.999 yuandan satışta."
+   }
+  ],
+  "not": "Tek kaynak doğrulandı (diğer sonuçlar açılıp denetlenmedi). Çin dışı çıkış belirsiz. Kaynak 6,58 mm'nin iPhone Air'den yaklaşık 1 mm kalın olduğunu belirtiyor."
+ },
+ "huawei-nin-yeni-alt-markasi-osta-ilk-telefonunu-tanitti-genis-ekranli-o1-pro-200-mp-kamera-ve-7-000-mah-pil": {
+  "title": "Huawei'nin Yeni Alt Markası OSTA İlk Telefonunu Tanıttı: Geniş Ekranlı O1 Pro, 200 MP Kamera ve 7.000 mAh Pil",
+  "date": "2026-11-21",
+  "kaynaklar": [
+   {
+    "title": "Notebookcheck: OSTA O1 Pro tanıtıldı",
+    "url": "https://notebookcheck.net/Huawei-unveils-15-9-flagship-with-200-MP-camera-and-7-000-mAh-battery.1459012.0.html",
+    "destekler": "200 MP ana kamera, 7.000 mAh pil ve 15:9 geniş ekranı doğrular."
+   },
+   {
+    "title": "Gizchina: OSTA O1 Pro geniş ekran ve 200 MP kamerayla çıktı",
+    "url": "https://www.gizchina.com/huawei/huawei-osta-o1-pro-launches-with-a-wide-screen-and-200mp-camera",
+    "destekler": "OSTA'nın Huawei'nin yeni markası ve O1 Pro'nun ilk telefonu olduğunu, Çin'de 20 Kasım'da tanıtıldığını doğrular."
+   }
+  ],
+  "not": "Notebookcheck 'alt marka' ifadesini kullanmıyor; Gizchina 'Huawei'den yeni marka' diyor, resmî Huawei teyidi görülmedi. Tanıtım tarihi kaynağa göre 20 Kasım. Çin dışı plan yok."
+ },
+ "iphone-air-2-cift-kamera-maket-mart-2027": {
+  "title": "iPhone Air 2 Maketleri Ortaya Çıktı: Çift Kamera Geliyor, Tanıtım Mart 2027'de",
+  "date": "2026-11-24",
+  "kaynaklar": [
+   {
+    "title": "9to5Mac: iPhone Air 2 çift kamera maketleri",
+    "url": "https://9to5mac.com/2026/11/20/iphone-air-2-dual-camera-system/",
+    "destekler": "Sonny Dickson'ın X'te paylaştığı, yatay çift arka kameralı iPhone Air 2 maketlerini aktarır."
+   },
+   {
+    "title": "MacRumors: iPhone Air 2 beş yeni özellik (Jeff Pu)",
+    "url": "https://macrumors.com/2026/07/31/iphone-air-2-five-new-features-rumored",
+    "destekler": "Analist Jeff Pu'ya göre ikinci 48 MP ultra geniş kamera ve Mart 2027 civarı çıkış iddiasını aktarır."
+   },
+   {
+    "title": "MacRumors: iPhone Air 2 ve iPhone 18e 2027 başı",
+    "url": "https://www.macrumors.com/2026/04/08/iphone-air-2-and-iphone-18e-early-next-year/",
+    "destekler": "Gurman'a dayanan, 2027 baharında (Mart/Nisan) tanıtım iddiasını aktarır."
+   }
+  ],
+  "not": "Hepsi iddia: maketler resmî değil (9to5Mac sızıntı sahibi olarak Sonny Dickson'ı gösteriyor; çıkış zamanını 'gelecek bahar' diyor, Mart demiyor). Mart 2027 tarihi Pu/Gurman söylentisi, Apple açıklamadı; Gurman Mart veya Nisan ihtimalini bırakıyor."
+ },
+ "motorola-signature-27-tanitildi-snapdragon-8-elite-extreme-gen-6": {
+  "title": "Motorola Signature 27 Tanıtıldı: Snapdragon 8 Elite Extreme Gen 6, 200 MP Periskop ve 1.599 Euro Fiyat",
+  "date": "2026-11-22",
+  "kaynaklar": [
+   {
+    "title": "9to5Google: Motorola Signature 27 özellikler ve fiyat",
+    "url": "https://www.9to5google.com/2026/11/05/motorola-signature-27-specs-price-release-date",
+    "destekler": "Snapdragon 8 Elite Extreme Gen 6, 200 MP periskop, ABD'de 1.599 dolar; ön sipariş 5 Kasım, satış 19 Kasım."
+   },
+   {
+    "title": "Beebom: Motorola Signature 27 küresel lansman",
+    "url": "https://gadgets.beebom.com/news/motorola-signature-27-launched-globally-key-specs-pricing-availability",
+    "destekler": "Küresel lansmanı, 1.599 euro başlangıç fiyatını ve 200 MP periskop kamerayı doğrular."
+   }
+  ],
+  "not": "Tanıtım 5 Kasım 2026 civarında; haberin 22 Kasım tarihi geç kalmış olabilir. 1.599 euro yalnızca Beebom'da, ABD fiyatı ise 1.599 dolar. Beebom sayfası saklanmış kopya, euro fiyatı tek kaynaktan."
+ },
+ "poco-x8-turkiye-de-satista-32-999-tl-ve-8-340-mah-pil-alinir-mi": {
+  "title": "POCO X8 Türkiye'de Satışta: 32.999 TL ve 8.340 mAh Pil, Alınır mı?",
+  "date": "2026-11-18",
+  "kaynaklar": [
+   {
+    "title": "Xiaomi Türkiye: POCO X8 ürün sayfası",
+    "url": "https://www.mi.com/tr/product/poco-x8/",
+    "destekler": "Resmî sayfada 8.340 mAh tipik pil kapasitesi ve Türkiye mağazasında satın alma düğmesi görünür."
+   }
+  ],
+  "not": "32.999 TL fiyatı resmî sayfada yok; yalnızca Türk haber sitelerinde (Tamindir vb.) geçiyor, kural gereği kaynak verilmedi. Bu haberler 12 Ekim 2026 tarihli; başlık tarihi (18 Kasım) sonradır, fiyat güncel olmayabilir. Fiyat 8 GB/256 GB sürüm için."
+ },
+ "vivo-watch-gt-2-hindistanda-tanitildi-25-gun-pil": {
+  "title": "vivo Watch GT 2 Hindistan'da Satışa Çıkıyor: 25 Güne Kadar Pil, 2,07 İnç AMOLED ve iPhone Desteği",
+  "date": "2026-11-28",
+  "kaynaklar": [
+   {
+    "title": "vivo India Newsroom: Watch GT 2 satışa çıktı",
+    "url": "https://vivonewsroom.in/press-release/vivo-watch-gt-2-goes-on-sale-with-exciting-launch-offers-featuring-up-to-25-days-battery-life14-and-advanced-fitness-tracking/",
+    "destekler": "2,07 inç AMOLED, hafif kullanımda 25 güne kadar pil, Android ve iOS uyumu, 3 Aralık satış ve 14.999 rupi fiyatını doğrular."
+   }
+  ],
+  "not": "Başlıkta satış 'çıkıyor' deniyor; satış 3 Aralık 2026, tanıtım yaklaşık 26 Kasım. 25 gün hafif kullanım senaryosu; AOD'de 12-14 gün, basın bülteninde kendi içinde tutarsız rakamlar var. iPhone ile uyumlu ama Canlı Bildirim ve Hızlı Yanıt gibi bazı özellikler iPhone'da yok."
+ },
+ "whatsapp-yurt-disi-icin-esim-satacak-internet-paketini-uygulamadan-alip-kurabileceksiniz": {
+  "title": "WhatsApp Yurt Dışı İçin eSIM Satacak: İnternet Paketini Uygulamadan Alıp Kurabileceksiniz",
+  "date": "2026-11-29",
+  "kaynaklar": [
+   {
+    "title": "WABetaInfo: WhatsApp seyahat eSIM veri paketleri",
+    "url": "https://wabetainfo.com/whatsapp-announces-travel-esim-data-plans-on-android-and-ios/",
+    "destekler": "WhatsApp'ın resmen duyurduğu, uygulamadan alınan seyahat eSIM planlarını ve ortakları (Jio, Smart, Verizon, 1Global) doğrular."
+   },
+   {
+    "title": "PhoneArena: WhatsApp seyahat verisi için operatörlerle çalışıyor",
+    "url": "https://www.phonearena.com/news/whatsapp-is-teaming-up-with-verizon-and-other-providers-to-sell-you-travel-data_id185187",
+    "destekler": "Uygulama içinde kurulan yalnızca veri eSIM'i, numaranın değişmemesini ve 'yakında seçili ülkelerde' kademeli çıkışı aktarır."
+   }
+  ],
+  "not": "Resmî WhatsApp blog yazısı doğrudan açılamadı (PhoneArena üzerinden atıf). Çıkış seçili ülkelerde ve tarihsiz; Türkiye'nin kapsamda olduğu doğrulanmadı. Fiyat, ülke listesi ve paket kotaları açıklanmadı."
+ }
+}

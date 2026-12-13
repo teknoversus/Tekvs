@@ -94,6 +94,21 @@
    ]
   },
   {
+   "h": "Android tarafında Google ne öneriyor?",
+   "p": [
+    "Google, Pixel telefonlar için hazırladığı destek sayfasında telefonun ılık hissedilmesinin çoğu zaman endişe verici olmadığını söylüyor. Isınmaya yol açan durumlar arasında video ve oyun, yedekten geri yükleme veya veri aktarma, yüksek çözünürlüklü video kaydı, telefonu erişim noktası olarak kullanma, büyük dosya indirip yükleme ve ilk kurulum sayılıyor. Bunların şarj sırasında yapılması ısıyı artırıyor.",
+    "Telefon çok ısındığında kendini korumak için birkaç şey yapabiliyor: işlemci performansını düşürmek, şarjı yavaşlatmak, kamera flaşını ya da kamerayı kapatmak, 5G dahil mobil veriyi veya Wi-Fi'yi kapatmak ve düşük güç moduna geçmek. Sıcaklık yükselmeye devam ederse ekranda uyarı çıkıyor ve telefon kendini kapatabiliyor. Google'ın tavsiyesi telefonu soğumaya bırakıp sonra yeniden başlatmak; telefon sık sık kapanıyorsa destek almak."
+   ],
+   "list": [
+    "Görüntülü görüşme, video kaydı, yayın izleme veya uzun navigasyon gibi ağır işleri, özellikle şarjdayken, ara verin.",
+    "Telefonu doğrudan güneşte, sıcak araçta ve havasız kapalı alanlarda bırakmayın.",
+    "Mümkün olduğunda mobil veri yerine Wi-Fi kullanın.",
+    "Yalnızca telefon modelinize uygun üretilmiş kılıf kullanın.",
+    "Telefon fazla ısındıysa şarjdan çıkarın, serin bir yere alın ve soğuyana kadar kullanmayın."
+   ],
+   "note": "Pixel 6 ve sonrasında, Google'ın belirttiğine göre pil teşhis ekranında telefonun çok ısınmasıyla ilgili ayrı bir bölüm bulunuyor. Diğer markalarda benzer araçlar cihaz bakımı veya pil ayarlarında yer alabilir."
+  },
+  {
    "h": "Telefon sebepsiz yere ısınıyorsa: sorun giderme sırası",
    "p": [
     "Ağır bir iş yapmadığınız halde telefon sürekli sıcaksa, sorunu basitten karmaşığa doğru elemek en verimli yoldur. Her adımdan sonra bir süre bekleyip durumu gözlemleyin."
@@ -162,6 +177,11 @@
   {
    "t": "Apple Destek: iPhone veya iPad çok ısınırsa ya da soğursa",
    "u": "https://support.apple.com/118431"
+  },
+  {
+   "t": "Google Pixel Yardım: Telefon çok ısınıyorsa",
+   "u": "https://support.google.com/pixelphone/answer/3333708?hl=en"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

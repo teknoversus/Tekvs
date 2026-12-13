@@ -82,6 +82,20 @@
    }
   },
   {
+   "h": "Microsoft ve Dell'in bakım önerileri",
+   "p": [
+    "Temizlik malzemelerinde üreticilerin önerileri büyük ölçüde örtüşüyor ama birkaç ayrıntı farklılaşıyor. Microsoft, Surface cihazlar için gerektiğinde yüzde 70 ya da daha düşük oranlı izopropil alkol kullanılabileceğini belirtiyor; cam temizleyiciyi ve diğer kimyasal temizleyicileri, klor, çamaşır suyu veya hidrojen peroksit içeren dezenfektanları ise kullanmamanızı istiyor. Dokunmatik ekranda dezenfektan mendil kullanılmaması da ayrıca not edilmiş."
+   ],
+   "list": [
+    "Klavye için Microsoft'un tarifi: Tüy bırakmayan bir bezi beş ölçü suya bir ölçü yumuşak sabun karışımıyla nemlendirip silmek.",
+    "Alcantara veya kumaş kaplı yüzeylerde leke oluştuğunda, lekenin yerleşmemesi için 30 dakika içinde temizlemeye çalışın; dairesel hareketlerle silip açık renkli temiz bir bezle kurulayın.",
+    "Dell, ekranda cam temizleyici ve ev tipi temizleyiciler yerine LCD ekranlar için üretilmiş temizleyici kullanılmasını, havalandırma ızgaralarındaki toz için basınçlı hava tercih edilmesini öneriyor.",
+    "Soğuk bir ortamdan sıcak bir yere geçtiğinizde ya da tersi durumda Dell, laptopu açmadan önce oda sıcaklığına gelmesini ve oluşabilecek yoğuşmanın buharlaşmasını beklemenizi istiyor.",
+    "Yatak, kanepe ve yastık gibi yumuşak yüzeyler hava akışını engeller. Laptopu uzun süre arabada ya da doğrudan güneş altında bırakmayın; Microsoft da uzun süreli güneş ışığının ve aşırı ısının ekrana zarar verebileceğini belirtiyor."
+   ],
+   "note": "Dell, bakım ve güvenlik önerilerine uyulmamasının garantiyi geçersiz kılabileceğini belirtiyor. Kendi markanızın destek sayfasındaki temizlik notlarını da okumanızı öneririz."
+  },
+  {
    "h": "Klavye ve touchpad temizliği",
    "p": [
     "Klavye, laptopun en kirli bölümüdür; tuş aralarına kırıntı, toz ve saç girer, tuşların üzeri de el yağıyla parlar. Laptop klavyelerinin tuşları ince klipslerle tutturulur; tuşları sökmeye çalışmak bu klipsleri kırabilir."
@@ -156,6 +170,15 @@
   {
    "t": "Apple Destek: Apple ürünlerinizi temizleme",
    "u": "https://support.apple.com/en-ie/HT204172"
+  },
+  {
+   "t": "Microsoft Destek: Surface temizliği ve bakımı",
+   "u": "https://support.microsoft.com/en-US/surface/setup/clean-and-care-for-your-surface"
+  },
+  {
+   "t": "Dell Destek: Dizüstü bilgisayar bakım ve temizlik önerileri",
+   "u": "https://www.dell.com/support/kbdoc/en-us/000124304/laptop-care-guide"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

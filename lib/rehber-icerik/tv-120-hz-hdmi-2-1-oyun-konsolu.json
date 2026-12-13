@@ -47,6 +47,18 @@
    ]
   },
   {
+   "h": "Sertifikalı kabloyu nasıl tanırsınız?",
+   "p": [
+    "HDMI'ın resmî kablo sertifikasyon programı zorunludur: Ultra High Speed HDMI kabloların (48 Gbps'e kadar) ve HDMI 2.2 ile gelen Ultra96 kabloların (96 Gbps'e kadar) her modeli, HDMI Forum'un yetkilendirdiği bir test merkezinde testten geçmek zorundadır. Sertifikalı kablonun her ambalajında ya da ürünün üzerinde resmî kablo adının yer aldığı bir sertifika etiketi bulunur; kablo adı ayrıca kablonun dış kılıfına da yazılmalıdır.",
+    "Etiketteki QR kod, telefondaki sıradan bir QR okuyucuyla taranabilir. Tarama sonucunda o kablo modelinin test edilip sertifika aldığı doğrulanır. Program, kabloların kablosuz ağlar, Bluetooth cihazlar ve telefonlarla parazit yapmaması için düşük elektromanyetik girişim (EMI) testinden geçmesini de şart koşuyor. HDMI lisans kuruluşu ayrıca mağazalardan ve pazar yerlerinden kablo satın alıp yeniden test ediyor; testi geçemeyen kablolar etiket kullanma hakkını kaybedebiliyor."
+   ],
+   "list": [
+    "4K 120 Hz için Ultra High Speed sertifikalı kablo yeterlidir; Ultra96, HDMI 2.2 cihazların ihtiyaç duyduğu daha yüksek bant genişliği için tasarlandı.",
+    "Ambalajda sertifika etiketi ve QR kod yoksa, 'HDMI 2.1 uyumlu' veya '8K' yazısı tek başına sertifika anlamına gelmez.",
+    "İnternetten alırken ürün fotoğraflarında etiketin göründüğünü kontrol edin; teslim aldığınızda QR kodu tarayın."
+   ]
+  },
+  {
    "h": "Alışverişte tuzaklar",
    "list": [
     "'120 Hz' yazması tek başına yeterli değildir, HDMI portlarının bant genişliğine bakın.",
@@ -104,6 +116,15 @@
   {
    "t": "RTINGS: What Is HDMI 2.1?",
    "u": "https://www.rtings.com/tv/learn/hdmi-2-1"
+  },
+  {
+   "t": "HDMI.org: Ultra High Speed ve Ultra96 kablo sertifikasyonu",
+   "u": "https://hdmi.org/spec21sub/ultrahighspeedcable"
+  },
+  {
+   "t": "PlayStation: PS5 konsolunda 4K ve 120 Hz çıkış ayarları",
+   "u": "https://www.playstation.com/tr-tr/support/hardware/ps5-4k-resolution-guide/"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

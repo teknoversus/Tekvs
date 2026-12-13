@@ -72,6 +72,15 @@
    ]
   },
   {
+   "h": "Avrupa enerji etiketi: dayanıklılığı tek kartta görmek",
+   "p": [
+    "Avrupa Birliği'nde 20 Haziran 2025'ten bu yana satılan akıllı telefon ve tabletlerin kutusunda bir enerji etiketi bulunması zorunlu. Etiket enerji verimliliğini, pilin ömrünü, toza, suya ve kazara düşmeye karşı dayanıklılığı gösteriyor; ayrıca A (en kolay onarılan) ile E (en zor onarılan) arasında bir onarılabilirlik sınıfı veriyor.",
+    "Aynı düzenleme üreticilere bazı asgari şartlar da getirdi: pilin en az 800 şarj döngüsünden sonra ilk kapasitesinin en az yüzde 80'ini koruması, temel yedek parçaların model AB'de satıştan kalktıktan sonra en az 7 yıl boyunca 5-10 iş günü içinde sağlanması ve işletim sistemi güncellemelerinin modelin son ünitesi satıldıktan sonra en az 5 yıl sürmesi.",
+    "Türkiye'de bu etiket zorunlu değil, ama burada satılan modellerin çoğu Avrupa'da da satılıyor. Etiket ve ürün bilgi formu herkese açık EPREL veritabanında yayımlandığı için, düşündüğünüz modelin pil dayanımını, düşme testi sınıfını ve onarılabilirlik notunu satın almadan önce oradan kontrol edebilirsiniz. Model kodunun AB sürümüyle aynı olup olmadığına bakmayı unutmayın."
+   ],
+   "note": "Etiketteki değerler üreticinin beyanına ve standart test koşullarına dayanır. Günlük kullanımda pil ömrü ve dayanıklılık, kullanım biçimine göre değişir."
+  },
+  {
    "h": "Bağlantı ve küçük ama önemli özellikler",
    "p": [
     "Türkiye'de 5G hizmeti 2026'da kademeli olarak başladı. Telefonu birkaç yıl kullanmayı düşünüyorsanız 5G desteği artık değerlendirilmesi gereken bir özellik. eSIM desteği, fiziksel SIM kart taşımadan hat kullanmanızı sağlar; Türkiye'deki operatörler eSIM hizmeti veriyor. Çift SIM kullanıyorsanız modelin iki fiziksel SIM mi, yoksa bir fiziksel ve bir eSIM mi desteklediğine bakın.",
@@ -243,6 +252,15 @@
   {
    "t": "PwC Türkiye: IMEI kayıt ücreti ve kaydın nasıl yapıldığı",
    "u": "https://www.pwc.com.tr/imei-kayit-ucreti-ne-kadar-ve-nasil-odenir"
+  },
+  {
+   "t": "Avrupa Komisyonu: Akıllı telefon ve tabletler için yeni AB kuralları",
+   "u": "https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en"
+  },
+  {
+   "t": "Avrupa Komisyonu: Akıllı telefon ve tablet enerji etiketi",
+   "u": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

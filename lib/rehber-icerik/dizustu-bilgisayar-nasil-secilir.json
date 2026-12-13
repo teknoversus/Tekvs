@@ -70,6 +70,15 @@
    ]
   },
   {
+   "h": "Windows 11 gereksinimleri ve Copilot+ PC etiketi",
+   "p": [
+    "FreeDOS'lu bir dizüstüye Windows kuracaksanız ya da ikinci el bir modelin güncel Windows'u çalıştırıp çalıştıramayacağını merak ediyorsanız Microsoft'un resmî gereksinim listesine bakmak işe yarar. Windows 11 için en az iki çekirdekli, 1 GHz veya üzeri, uyumlu 64 bit bir işlemci, 4 GB RAM, 64 GB depolama, UEFI ve Güvenli Önyükleme destekli sistem yazılımı ile TPM 2.0 gerekiyor. Ekran kartının DirectX 12 uyumlu olması ve ekranın 9 inçten büyük, en az 720p çözünürlükte olması da listede yer alıyor.",
+    "Microsoft'a göre Windows 11 Home'un ilk kurulumu sırasında internet bağlantısı ve Microsoft hesabı gerekiyor. Yeni cihazı ilk kez açarken Wi-Fi bilgilerinizi ve hesap şifrenizi hazır tutun.",
+    "Copilot+ PC etiketi için çıta daha yüksek. Bu etiketi taşıyan cihazlarda saniyede 40 trilyondan fazla işlem (40+ TOPS) yapabilen bir NPU, en az 16 GB DDR5 veya LPDDR5 bellek ve en az 256 GB SSD ya da UFS depolama bulunması gerekiyor. Etiket, Windows'taki cihaz üzerinde çalışan bazı yapay zekâ özelliklerine erişim sağlar; bu özellikleri kullanmayacaksanız tek başına satın alma nedeni saymayın. Bellek ve depolama şartları ise iyi bir alt sınır fikri veriyor: Microsoft'un yeni nesil cihazlar için koyduğu taban 16 GB RAM."
+   ],
+   "note": "Asgari gereksinimler Windows'un kurulup açılabilmesi içindir, rahat kullanım için değil. 4 GB RAM'li bir dizüstüde Windows 11 çalışır ama tarayıcı ve ofis programı birlikte açıldığında belirgin şekilde yavaşlar."
+  },
+  {
    "h": "Teknik terimlerin sade açıklaması",
    "p": [
     "Ürün sayfalarında en sık karşılaşacağınız kısaltmaların ne anlama geldiğini aşağıda kısaca topladık."
@@ -149,6 +158,7 @@
    "h": "Garanti, servis ve satın alma kanalı",
    "p": [
     "Türkiye'de tüketiciye satılan yeni ürünlerde yasal garanti süresi en az iki yıldır. Ancak garantiyi kimin verdiği de önemlidir: Distribütör veya ithalatçı garantili ürünlerde yetkili servis ağına kolayca ulaşırsınız. Resmi kanallar dışından gelen ürünlerde garanti, satıcı firma garantisi olabilir ve parça bulma, servis süresi gibi konularda sorun yaşayabilirsiniz. Ürün sayfasında garanti türünü ve faturanın kimin adına kesileceğini kontrol edin.",
+    "Garanti Belgesi Yönetmeliği'ne göre garanti süresi malın tüketiciye teslim tarihinden itibaren başlar. Tamir için öngörülen azami sürenin aşılması ya da tamirin mümkün olmadığının raporla belirlenmesi hâlinde tüketici bedel iadesi, bedel indirimi veya mümkünse ayıpsız misliyle değişim isteyebilir; satıcı bu talebi reddedemez. Değişim talebinin bildirimden itibaren en fazla 30 iş günü içinde yerine getirilmesi gerekir.",
     "Şehrinizde markanın yetkili servisi olup olmadığına ve servisin cihazı yerinde mi yoksa merkeze gönderip mi onardığına bakın. İş için kullandığınız bir cihazda birkaç haftalık servis süresi ciddi bir sorundur; bazı markaların iş serisi modellerinde yerinde servis seçenekleri bulunur."
    ]
   },
@@ -214,5 +224,15 @@
    "a": "iPhone ve iPad kullanıyorsanız, uzun pil ömrü ve sessiz çalışma önceliğinizse MacBook güçlü bir seçenektir. Belirli Windows yazılımlarına, oyunlara veya yükseltilebilir donanıma ihtiyacınız varsa Windows dizüstü daha esnektir. Mac'lerde RAM ve SSD sonradan artırılamadığı için yapılandırmayı ilk alımda doğru seçmek gerekir."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Microsoft: Windows 11 özellikleri ve sistem gereksinimleri",
+   "u": "https://www.microsoft.com/en-gb/windows/windows-11-specifications"
+  },
+  {
+   "t": "Lexpera: Garanti Belgesi Yönetmeliği (RG 13.06.2014/29029)",
+   "u": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/garanti-belgesi-yonetmeligi"
+  }
+ ],
+ "updated": "2026-12-13"
 }

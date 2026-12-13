@@ -25,31 +25,31 @@
       "RTX 5050",
       "2.560",
       "8 GB GDDR7",
-      "35–100 W"
+      "35-100 W"
      ],
      [
       "RTX 5060",
       "3.328",
       "8 GB GDDR7",
-      "45–100 W"
+      "45-100 W"
      ],
      [
       "RTX 5070",
       "4.608",
       "8 GB veya 12 GB GDDR7",
-      "50–100 W"
+      "50-100 W"
      ],
      [
       "RTX 5070 Ti",
       "5.888",
       "12 GB GDDR7",
-      "60–115 W"
+      "60-115 W"
      ],
      [
       "RTX 5080",
       "7.680",
       "16 GB GDDR7",
-      "80–150 W"
+      "80-150 W"
      ]
     ]
    }
@@ -141,6 +141,21 @@
     "RTX 50 serisi kartlar NVIDIA'nın DLSS 4 teknolojisini destekliyor. DLSS, oyunu daha düşük çözünürlükte işleyip yapay zekâ ile yükselterek kare sayısını artırıyor; kare üretimi özelliği ise ara kareler oluşturarak akıcılığı daha da yükseltiyor. Destekleyen oyunlarda RTX 5050 ve 5060 gibi orta sınıf kartların ömrünü uzatan en önemli özellik bu.",
     "Kare üretiminin bir bedeli var: Ekrandaki kare sayısı artarken giriş gecikmesi aynı oranda azalmıyor. Hikâye odaklı oyunlarda bu fark edilmezken, rekabetçi çevrimiçi oyunlarda çoğu oyuncu kare üretimini kapalı tutmayı tercih ediyor."
    ]
+  },
+  {
+   "h": "Pil ve fan sesi için NVIDIA'nın laptop teknolojileri",
+   "p": [
+    "NVIDIA, laptoplardaki verimlilik özelliklerini Max-Q teknolojileri adı altında topluyor. Şirketin sayfasına göre RTX 50 serisi laptop kartlarında, GPU'nun kullanılmayan bölümlerini hızla kapatan Advanced Power Gating, düşük voltajlı GDDR7 bellek, GPU'nun uyku durumuna hızlı geçmesini sağlayan Low Latency Sleep ve saat hızlarını iş yüküne göre çok kısa sürede ayarlayan Accelerated Frequency Switching bulunuyor. Bunlar arka planda çalışıyor ve pil ömrüne katkı veriyor.",
+    "Satın alırken ürün sayfasında görebileceğiniz, daha çok laptop tasarımına bağlı özellikler ise şunlar:"
+   ],
+   "list": [
+    "Dynamic Boost: Gücü işlemci, ekran kartı ve ekran kartı belleği arasında iş yüküne göre paylaştırır. Bazı üreticilerin ilanda verdiği en yüksek GPU gücü bu ek payı da içerir.",
+    "Battery Boost: Pille oyun oynarken ekran kartı ve işlemcinin güç kullanımını, pilin boşalma hızını, görüntü kalitesini ve kare sayısını dengeleyerek daha uzun oyun süresi hedefler.",
+    "Whisper Mode: Fan hızlarını işlemci, ekran kartı ve sistem sıcaklıklarına göre yöneterek daha sessiz çalışmayı amaçlar.",
+    "Advanced Optimus: Uzun pil ömrünü G-SYNC ile yırtılmasız oyun deneyimiyle birlikte sunmayı amaçlar.",
+    "Optimal Playable Settings: Ekran kartı, işlemci ve ekrana göre grafik ayarlarını performans ile görüntü kalitesi arasında dengeleyerek otomatik yapar."
+   ],
+   "note": "Bu özelliklerin hepsi her laptopta bulunmaz. Pille oynamayı ya da sessiz çalışmayı önemsiyorsanız ilanda veya üreticinin teknik özellik sayfasında bu adları arayın. Pille oyun oynarken kare sayısının prize bağlı kullanıma göre düşük olması normaldir."
   }
  ],
  "faq": [
@@ -163,6 +178,10 @@
   {
    "q": "RTX 5070 laptop mu, RTX 5060 masaüstü mü?",
    "a": "Masaüstünü taşımayacaksanız aynı bütçeyle masaüstü sistem genellikle daha yüksek performans ve yükseltme imkânı sunar. Taşınabilirlik gerekiyorsa laptop tek seçenek."
+  },
+  {
+   "q": "RTX laptopla pille oyun oynanır mı?",
+   "a": "Oynanır ama süre kısa olur ve kare sayısı prize bağlı kullanıma göre düşer. NVIDIA'nın Battery Boost özelliği, ekran kartı ve işlemcinin gücünü, görüntü kalitesini ve kare sayısını dengeleyerek pil süresini uzatmayı hedefler; özelliğin bulunup bulunmadığı laptop modeline göre değişir."
   }
  ],
  "sources": [
@@ -173,7 +192,11 @@
   {
    "t": "NVIDIA: GeForce RTX 50 serisi laptoplar",
    "u": "https://www.nvidia.com/en-gb/geforce/laptops/50-series/"
+  },
+  {
+   "t": "NVIDIA: Max-Q teknolojileri",
+   "u": "https://nvidia.com/en-us/geforce/laptops/max-q-technologies"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

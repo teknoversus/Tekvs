@@ -96,6 +96,14 @@
    ]
   },
   {
+   "h": "Telefon üreticilerinin sabitleme modları neyi değiştirir?",
+   "p": [
+    "Markalar EIS'i farklı adlarla ve kademelerle sunar. Ortak noktaları şu: sabitleme güçlendikçe kırpma artar ve kamera daha fazla ışığa ihtiyaç duyar. Apple'ın iPhone kullanım kılavuzu, desteklenen modellerdeki Aksiyon modunun video modunda daha güçlü sabitleme sağladığını, ancak en fazla 2.8K çözünürlükte kayıt yaptığını ve en iyi sonucu parlak ışıkta verdiğini yazar. Loş ortam için Ayarlar uygulamasının kamera bölümündeki video kayıt seçeneklerinde ayrı bir düşük ışık anahtarı bulunur (İngilizce arayüzde Action Mode Lower Light).",
+    "Google'ın Pixel Kamera yardım sayfası üç seçenek listeler: hafif hareket için Standard, sabit kadraj için Locked, yoğun hareket için Active. Locked ve Active, Pixel 4a (5G) ve sonraki modellerde bulunur; her modun sabitleme seviyesi ayrıca ayarlanabilir. Seçim, video modunda sol alttaki video ayarlarından yapılır.",
+    "İki belgede de aynı denge görülür: en agresif mod çözünürlükten ve düşük ışık başarımından ödün verir. Gündelik yürüyüş videolarında standart sabitleme çoğu zaman yeter. Koşu, bisiklet ya da araç içi çekimde güçlü modu açıp hava karardığında standarda dönmek daha temiz görüntü verir."
+   ]
+  },
+  {
    "h": "Yaygın yanlış bilinenler",
    "p": [
     "EIS hakkında en sık karşılaşılan yanlış anlamalar, teknik özellik sayfalarındaki kısa ifadelerden kaynaklanır."
@@ -134,6 +142,15 @@
   {
    "t": "Wikipedia: Image stabilization",
    "u": "https://en.wikipedia.org/wiki/Image_stabilization"
+  },
+  {
+   "t": "Apple: iPhone'da video kaydetme ve Aksiyon modu",
+   "u": "https://support.apple.com/guide/iphone/iph61f49e4bb/26/ios"
+  },
+  {
+   "t": "Google: Pixel Kamera video sabitleme ayarları",
+   "u": "https://support.google.com/pixelcamera/answer/7064897?hl=en"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

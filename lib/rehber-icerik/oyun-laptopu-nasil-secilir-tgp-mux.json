@@ -11,7 +11,8 @@
    "h": "TGP nedir, neden bu kadar önemli?",
    "p": [
     "TGP (Total Graphics Power), dizüstü bilgisayardaki ekran kartının çalışmasına izin verilen en yüksek güçtür ve watt ile ifade edilir. Masaüstü kartlardan farklı olarak dizüstü ekran kartları, üreticinin soğutma tasarımına göre farklı güç sınırlarıyla kullanılır.",
-    "Aynı model ekran kartı, ince bir laptopta düşük TGP ile, kalın bir oyun laptopunda yüksek TGP ile çalışabilir. Yüksek TGP genellikle daha yüksek kare sayısı demektir ama daha fazla ısı, daha güçlü fan ve daha ağır gövde de getirir. Ürün sayfasında TGP yazmıyorsa üreticinin teknik özellik sayfasından kontrol edin."
+    "Aynı model ekran kartı, ince bir laptopta düşük TGP ile, kalın bir oyun laptopunda yüksek TGP ile çalışabilir. Yüksek TGP genellikle daha yüksek kare sayısı demektir ama daha fazla ısı, daha güçlü fan ve daha ağır gövde de getirir. Ürün sayfasında TGP yazmıyorsa üreticinin teknik özellik sayfasından kontrol edin.",
+    "NVIDIA'nın kendi karşılaştırma tablosu bu farkın ne kadar geniş olabileceğini gösteriyor: Laptop sürümü RTX 5060 için GPU güç aralığı 45-100 W, RTX 5070 için 50-100 W, RTX 5070 Ti için 60-115 W olarak veriliyor. Yani aynı adı taşıyan kartın gücü bir laptoptan diğerine iki katından fazla değişebiliyor."
    ],
    "note": "Bir laptopu sadece ekran kartı modeline bakarak karşılaştırmayın. Aynı GPU'yu taşıyan iki model arasında TGP farkı, bir alt seviye ekran kartı farkı kadar büyük olabilir."
   },
@@ -19,7 +20,8 @@
    "h": "MUX anahtarı ve Advanced Optimus",
    "p": [
     "Çoğu oyun laptopunda görüntü, ekran kartından ekrana doğrudan değil, işlemcinin entegre grafik birimi üzerinden gider. Bu yöntem pil tasarrufu sağlar ama oyunlarda performans kaybına yol açabilir.",
-    "MUX anahtarı, ekran kartının ekrana doğrudan bağlanmasını sağlar. Bu, özellikle işlemciyi yoran oyunlarda kare sayısını artırabilir. Advanced Optimus ise bu geçişi yeniden başlatmadan otomatik yapan bir teknolojidir. Oyun odaklı alım yapıyorsanız MUX veya Advanced Optimus desteği güçlü bir artıdır."
+    "MUX anahtarı, ekran kartının ekrana doğrudan bağlanmasını sağlar. Bu, özellikle işlemciyi yoran oyunlarda kare sayısını artırabilir. Advanced Optimus ise bu geçişi yeniden başlatmadan otomatik yapan bir teknolojidir. Oyun odaklı alım yapıyorsanız MUX veya Advanced Optimus desteği güçlü bir artıdır.",
+    "NVIDIA, Advanced Optimus'u uzun pil ömrünü G-SYNC ile yırtılmasız oyunla birlikte sunan bir teknoloji olarak tanımlıyor. Aynı ailedeki Dynamic Boost ise gücü işlemci, ekran kartı ve ekran kartı belleği arasında iş yüküne göre paylaştırıyor. Ürün sayfasında bu adlar geçiyorsa laptop bu özellikleri destekliyor demektir."
    ]
   },
   {
@@ -86,6 +88,19 @@
    ]
   },
   {
+   "h": "Aldıktan sonra ilk ayarlar",
+   "p": [
+    "Yeni bir oyun laptopunu kutudan çıkarıp hemen oyuna geçmeden önce birkaç ayarı kontrol etmek, ödediğiniz donanımın tamamını kullandığınızdan emin olmanızı sağlar."
+   ],
+   "ol": [
+    "Ekranın yenileme hızını kontrol edin. Windows 11'de Ayarlar uygulamasının Sistem bölümünde, ekran ayarlarının gelişmiş ekran kısmından yenileme hızı seçilir. 144 Hz ya da daha yüksek bir panel aldıysanız burada en yüksek değerin seçili olduğuna bakın. Microsoft'a göre yıldız işaretli değerler mevcut çözünürlüğü desteklemez; bunlardan birini seçerseniz çözünürlük de değişir.",
+    "Dinamik yenileme hızını (DRR) tanıyın. Bu özellik VRR destekli ve en az 120 Hz'lik ekran ister; gerektiğinde akıcılık, diğer zamanlarda daha uzun pil ömrü sağlar. Microsoft, DRR'nin bazı oyunlarda en yüksek yenileme hızını sınırlayabileceğini, böyle bir durumda kapatılabileceğini belirtiyor.",
+    "Prize bağlıyken güç modunu yükseltin. Ayarlar > Sistem > Güç & Pil altındaki Güç modu listesinden En iyi performans seçilebilir. Microsoft bu ayarın pili daha hızlı tükettiğini ve cihazın daha sıcak çalışmasına yol açabileceğini not ediyor. Üreticinin kendi kontrol yazılımında ayrı bir performans profili varsa onu da kontrol edin.",
+    "Ekran kartı sürücüsünü güncelleyin. NVIDIA Uygulaması ya da üreticinin destek sayfası üzerinden güncel sürücüyü kurun.",
+    "Pil ve ses ayarlarını keşfedin. NVIDIA'nın Battery Boost özelliği pille oyunda güç, görüntü kalitesi ve kare sayısını dengeleyerek süreyi uzatmayı, Whisper Mode ise fan hızlarını sıcaklıklara göre yöneterek daha sessiz çalışmayı hedefler. Laptopunuz bu özellikleri destekliyorsa pille ve sessiz kullanımda ne kazandırdığını deneyerek görün."
+   ]
+  },
+  {
    "h": "Satın alma kontrol listesi",
    "ol": [
     "Ekran kartı modelini ve TGP değerini birlikte kontrol edin.",
@@ -114,8 +129,30 @@
   {
    "q": "FreeDOS ne demek?",
    "a": "Cihazın Windows yüklü olmadan satıldığını ifade eder. Windows lisansını ayrıca almanız ve kurmanız gerekir."
+  },
+  {
+   "q": "Yeni aldığım oyun laptopunun ekranı 144 Hz ama akıcı görünmüyor, neden?",
+   "a": "Windows'ta yenileme hızının en yüksek değere ayarlı olduğunu kontrol edin; bu ayar Ayarlar uygulamasının Sistem bölümünde, gelişmiş ekran ayarlarında bulunur. Dinamik yenileme hızı açıksa bazı oyunlarda en yüksek hızı sınırlayabilir. Oyunun kendi grafik ayarlarındaki yenileme hızı ve dikey senkronizasyon seçeneklerine de bakın."
   }
  ],
- "sources": [],
- "slug": "oyun-laptopu-nasil-secilir-tgp-mux"
+ "sources": [
+  {
+   "t": "NVIDIA: GeForce RTX 50 serisi laptop karşılaştırması",
+   "u": "https://nvidia.com/en-us/geforce/laptops/compare/"
+  },
+  {
+   "t": "NVIDIA: Max-Q teknolojileri",
+   "u": "https://nvidia.com/en-us/geforce/laptops/max-q-technologies"
+  },
+  {
+   "t": "Microsoft Destek: Windows'ta ekran yenileme hızını değiştirme",
+   "u": "https://support.microsoft.com/en-us/windows/change-display-refresh-rate-in-windows-c8ea729e-0678-015c-c415-f806f04aae5a"
+  },
+  {
+   "t": "Microsoft Destek: Windows'da bilgisayar performansını artırma ipuçları",
+   "u": "https://support.microsoft.com/tr-tr/help/4002019/windows-10-improve-pc-performance"
+  }
+ ],
+ "slug": "oyun-laptopu-nasil-secilir-tgp-mux",
+ "updated": "2026-12-13"
 }

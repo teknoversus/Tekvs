@@ -39,7 +39,7 @@
      ],
      [
       "Ağırlık",
-      "Yaklaşık 1,24 kg",
+      "Yaklaşık 1,23 kg",
       "Yaklaşık 1,55 kg"
      ],
      [
@@ -63,6 +63,15 @@
     "Pro'nun Mini LED ekranı daha parlak, HDR içerikte çok daha etkileyici ve 120 Hz ProMotion sayesinde kaydırma çok daha akıcı. Fotoğraf ve video düzenleyenler, HDR içerik üretenler ve dışarıda, güneşli ortamda çalışanlar farkı hemen görür.",
     "Yazı yazan, internette gezinen ve ofis programı kullanan biri için Air'in ekranı fazlasıyla yeterli."
    ]
+  },
+  {
+   "h": "Bellek, depolama ve harici ekran seçenekleri",
+   "p": [
+    "Apple'ın teknik özellik sayfalarına bakınca iki modelin bu konularda birbirine çok yakın olduğu görülüyor. M5 çipli MacBook Air da M5 çipli 14 inç MacBook Pro da 16 GB birleşik bellekle başlıyor ve satın alırken 24 GB ya da 32 GB'a çıkarılabiliyor. SSD tarafında başlangıç 512 GB, en yüksek seçenek ise iki modelde de 4 TB.",
+    "Harici ekran desteği de aynı: İkisi de iki harici ekranı destekliyor. İki ekran bağlandığında her biri 6K 60 Hz ya da 4K 144 Hz'e kadar çalışabiliyor; tek ekran bağlıysa 8K 60 Hz, 5K 120 Hz veya 4K 240 Hz mümkün. Fark bağlantı tarafında. Air'de yalnızca iki Thunderbolt 4 (USB-C) bağlantı noktası var, yani iki monitör taktığınızda bu iki port da dolar ve şarj için MagSafe kalır. Pro'da ise ekranları Thunderbolt ve HDMI bağlantı noktalarının herhangi bir kombinasyonuyla bağlayabiliyorsunuz. Toplantı odasındaki projektöre ya da HDMI girişli bir monitöre adaptörsüz bağlanmak istiyorsanız bu ayrıntı günlük kullanımda hissediliyor.",
+    "Pil kapasitesinde fark daha belirgin. Apple'ın verdiği değerlere göre 13 inç Air'de 53,8 Wh, 15 inç Air'de 66,5 Wh, 14 inç Pro'da 72,4 Wh pil bulunuyor. Apple iki Air için 18 saate kadar video akışı ve 15 saate kadar kablosuz web kullanımı, Pro için 24 saate kadar video akışı ve 16 saate kadar kablosuz web kullanımı belirtiyor. Air'de hızlı şarj için 70 W ya da daha yüksek USB PD güç kaynağı gerekiyor. Kutudan çıkan adaptör ülkeye ve yapılandırmaya göre değişebildiği için Türkiye'deki satış sayfasında kutu içeriğini kontrol edin."
+   ],
+   "note": "M5 Pro veya M5 Max çip isteyenler için Apple, Ekim 2026'da tanıttığı, tandem OLED ekranlı 14 ve 16 inç MacBook Pro modellerini de sunuyor. Bu rehberdeki karşılaştırma temel M5 çipli MacBook Pro'yu esas alıyor."
   },
   {
    "h": "Kime hangisi?",
@@ -127,6 +136,10 @@
    "a": "Web geliştirme ve orta ölçekli projeler için evet. Çok büyük projeleri sık derliyorsanız veya sanal makineler çalıştırıyorsanız fanlı MacBook Pro uzun işlerde daha istikrarlı performans verir."
   },
   {
+   "q": "MacBook Air M5'e iki harici monitör bağlanır mı?",
+   "a": "Evet. Apple'ın teknik özelliklerine göre M5 çipli MacBook Air iki harici ekranı destekliyor ve bu sırada kendi ekranı da tam çözünürlükte çalışmaya devam ediyor. İki ekran bağlıyken her biri 6K 60 Hz ya da 4K 144 Hz'e kadar çıkabiliyor."
+  },
+  {
    "q": "MacBook Air ısınır mı?",
    "a": "Günlük işlerde ılık kalır. Uzun süre tam yükte çalıştığında ısınmayı önlemek için performansını bir miktar düşürür; fan olmadığı için ses çıkarmaz."
   },
@@ -151,7 +164,19 @@
   {
    "t": "RTINGS: MacBook Pro 14 (M5) ve MacBook Air 13 (M5) karşılaştırması",
    "u": "https://www.rtings.com/laptop/tools/compare/apple-macbook-air-13-m5-2026-apple-macbook-pro-14-m5-2025/133855/117556"
+  },
+  {
+   "t": "Apple: MacBook Air teknik özellikleri",
+   "u": "https://www.apple.com/uk/macbook-air/specs/"
+  },
+  {
+   "t": "Apple Destek: MacBook Pro (14 inç, M5) teknik özellikleri",
+   "u": "https://support.apple.com/125405"
+  },
+  {
+   "t": "Apple Destek: MacBook Pro (14 inç, M5 Pro veya M5 Max) teknik özellikleri",
+   "u": "https://support.apple.com/en-mk/148301"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

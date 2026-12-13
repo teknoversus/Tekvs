@@ -103,6 +103,19 @@
    ]
   },
   {
+   "h": "Büyük ekran ve enerji tüketimi",
+   "p": [
+    "Ekran büyüdükçe aydınlatılması gereken alan da büyür. Avrupa Komisyonu'nun verilerine göre ekranların birim alan başına harcadığı güç 1990-2020 arasında yüzde 37 azaldı, ama ortalama TV ekran alanı aynı dönemde 10 dm²'den 51 dm²'ye çıktı. Yani paneller verimlileşse de daha büyük ekran toplam tüketimi yukarı çeker.",
+    "AB'de 1 Mart 2021'den beri televizyonlar A'dan (en verimli) G'ye (en az verimli) uzanan yeni enerji etiketiyle satılıyor. Ölçek ekran alanını daha iyi hesaba katacak şekilde düzenlendi. Etikette SDR ve HDR içerik için ayrı tüketim değerleri, ekran köşegeni ve çözünürlük yer alıyor. Etiketteki QR kod, bekleme tüketimi ve panel teknolojisi gibi ayrıntıların bulunduğu AB'nin EPREL veri tabanına götürür."
+   ],
+   "list": [
+    "İki boyut arasında kararsızsanız etiketlerdeki SDR tüketim değerlerini yan yana koyun; boyut farkının faturaya etkisini böylece görürsünüz.",
+    "Komisyona göre HDR içerik izlerken tüketim diğer ayarlara kıyasla iki katına çıkabiliyor.",
+    "Oyun veya dinamik gibi görüntü modları da tüketimi kolayca iki katına çıkarabiliyor. Düşük tüketimi garanti edilen tek mod varsayılan görüntü modu.",
+    "TV'nizde otomatik parlaklık kontrolü varsa açık tutun; kullanmadığınız cihazların fişini çekerek bekleme tüketimini önleyin."
+   ]
+  },
+  {
    "h": "En sık yapılan beş hata",
    "list": [
     "Mağazadaki izlenimle karar vermek: Mağaza ışıklı ve geniş bir alandır; ekran orada olduğundan küçük görünür. Evdeki mesafeyi ölçmeden karar vermeyin.",
@@ -201,7 +214,11 @@
   {
    "t": "Audioholics: How to Find the Right Size TV",
    "u": "https://www.audioholics.com/hdtv-formats/how-to-find-the-right-size-tv"
+  },
+  {
+   "t": "Avrupa Komisyonu: Elektronik ekranlar için enerji etiketi",
+   "u": "https://energy-efficient-products.ec.europa.eu/product-list/electronic-displays_es"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-13"
 }

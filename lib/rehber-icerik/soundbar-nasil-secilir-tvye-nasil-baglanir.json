@@ -72,6 +72,20 @@
    ]
   },
   {
+   "h": "eARC hangi ses formatlarını taşır?",
+   "p": [
+    "HDMI Licensing Administrator'ın açıklamasına göre eARC; Dolby TrueHD, Dolby Atmos, DTS-HD Master Audio ve DTS:X formatlarını destekler. 192 kHz ve 24 bit'e kadar sıkıştırılmamış 5.1 ve 7.1 ses ile 32 kanala kadar sıkıştırılmamış ses taşıyabilir. Kablo, uydu, akış uygulaması veya TV'ye bağlı başka bir kaynaktan gelen ses, tek HDMI kablosuyla soundbar'a ya da AV alıcıya gönderilebilir.",
+    "Klasik ARC'nin bant genişliği daha düşük olduğu için bu kayıpsız formatları taşıyamaz. 4K Blu-ray oynatıcıdan gelen Dolby TrueHD veya DTS-HD Master Audio sesin soundbar'a kayıpsız ulaşması için TV, kablo ve soundbar zincirinin her halkasında eARC gerekir."
+   ],
+   "ol": [
+    "TV'nin ve soundbar'ın eARC desteklediğini teknik özelliklerden doğrulayın; birinde yalnızca ARC varsa bağlantı ARC seviyesinde kalır.",
+    "Kabloyu iki cihazda da eARC yazan porta takın.",
+    "TV'nin ses ayarlarında eARC seçeneği ayrı bir anahtar olarak geliyorsa açın.",
+    "Ses çıkış formatını 'Otomatik' veya 'Geçiş (Passthrough)' yapın; 'PCM' seçiliyse çok kanallı formatlar stereo ya da dönüştürülmüş olarak gidebilir.",
+    "Soundbar'ın ekranında veya uygulamasında gelen formatın adını kontrol edin."
+   ]
+  },
+  {
    "h": "Soundbar yerleşimi ve ilk ayarlar",
    "list": [
     "Soundbar'ı TV'nin hemen altına, kulak hizasına yakın bir yüksekliğe yerleştirin.",
@@ -129,6 +143,11 @@
   {
    "t": "RTINGS: Audio Passthrough Test",
    "u": "https://www.rtings.com/tv/tests/inputs/5-1-surround-audio-passthrough"
+  },
+  {
+   "t": "HDMI.org: Gelişmiş ses dönüş kanalı (eARC)",
+   "u": "https://hdmi.org/spec21Sub/EnhancedAudioReturnChannel"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

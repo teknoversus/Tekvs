@@ -93,6 +93,21 @@
    ]
   },
   {
+   "h": "Apple ve Huawei'nin bakım önerileri",
+   "p": [
+    "Apple, Apple Watch'un ön yüzünde modele göre Ion-X cam (güçlendirilmiş cam) ya da safir kristal kullanıldığını, her ikisinde de parmak izini azaltan yağ itici (oleofobik) bir kaplama bulunduğunu belirtiyor. Bu kaplama normal kullanımla zamanla aşınıyor. Apple'a göre temizlik ürünleri ve aşındırıcı malzemeler bu aşınmayı hızlandırıyor, hatta cam ya da safir yüzeyi çizebiliyor.",
+    "Apple'ın önerdiği temizlik yöntemi basit: Saati kapatıp kayışı çıkarın, tüy bırakmayan ve aşındırmayan bir bezle silin, gerekirse bezi tatlı suyla hafifçe nemlendirin ve aynı tür bir bezle kurulayın. Şarjdayken temizlemeyin. Saç kurutma makinesi gibi ısı kaynakları, ultrasonik temizleyiciler ve basınçlı hava önerilmiyor. Saat kum, toprak, makyaj, mürekkep, sabun veya tatlı su dışındaki sıvılarla (ter, tuzlu su gibi) temas ettiyse temizlenmesi gerekiyor.",
+    "Huawei'nin önerileri daha çok kullanım alışkanlığına odaklanıyor:"
+   ],
+   "list": [
+    "Saati sert cisimlere çarpmaktan ve sürtmekten kaçının; özellikle granit, beton veya seramik fayans gibi sert zeminlere düşürmeyin.",
+    "Saati bilezik gibi sert takılarla aynı bilekte takmayın; metal eşyalardan, sert fermuar ve düğmelerden uzak tutun.",
+    "Takmadığınız zamanlarda saati ekranı kumaş gibi yumuşak bir yüzeye gelecek şekilde bırakın; anahtar, bozuk para, yüzük ve çakıl gibi sert parçalardan uzak tutun.",
+    "Ekran koruyucu kullanın.",
+    "Çizikler günlük kullanımı belirgin şekilde etkiliyorsa Huawei, saati satın alma belgesiyle birlikte yetkili servise götürmenizi öneriyor."
+   ]
+  },
+  {
    "h": "Çizik oluştuysa ne yapılabilir?",
    "p": [
     "Parmağınızın tırnağı takılmayan çok ince izler genellikle yalnızca yağ veya parmak izi kaplamasında oluşur ve ekran açıkken neredeyse görünmez. Tırnağın takıldığı çizikler ise camın kendisindedir ve evde gerçek anlamda giderilemez.",
@@ -137,8 +152,17 @@
  ],
  "sources": [
   {
-   "t": "Britannica — Mohs hardness",
+   "t": "Britannica: Mohs sertliği",
    "u": "https://www.britannica.com/science/mohs-hardness"
+  },
+  {
+   "t": "Apple: Apple Watch için önemli kullanım bilgileri",
+   "u": "https://support.apple.com/guide/watch/apd707b42a5e/watchos"
+  },
+  {
+   "t": "Huawei: Saat ve bileklik ekranında çizilmeyi önleme",
+   "u": "https://consumer.huawei.com/au/support/content/en-gb00763537"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

@@ -55,6 +55,15 @@
    }
   },
   {
+   "h": "IPX7, IPX8 ve metre değeri ne anlatır?",
+   "p": [
+    "Telefonlarda ve bazı kameralarda gördüğünüz IP kodu IEC 60529 standardına dayanır. İlk rakam toz ve katı cisimlere karşı korumayı (0-6), ikinci rakam suya karşı korumayı (0-8) gösterir. Bir hane test edilmemişse yerine X yazılır; IPX7 ifadesi cihazın suya karşı sınıflandırıldığını, toz için ise bir değer verilmediğini anlatır.",
+    "Aksiyon kameraları için iki su sınıfı öne çıkar. IPX7, 15 cm ile 1 metre arasındaki derinlikte en fazla 30 dakikalık geçici daldırmayı kapsar. IPX8 daha derin ve daha uzun süreli daldırma anlamına gelir, ama derinliği ve süreyi standart değil üretici belirler. İki farklı markanın IPX8 kamerası bu yüzden aynı suya dayanmayabilir; asıl bakmanız gereken, kılavuzda yazan metre ve süre değeridir.",
+    "Daldırma sınıfları (7 ve 8), basınçlı su jetine dayanıklılığı (5 ve 6) kendiliğinden kapsamaz. Hortumla sert yıkama, şelale altında çekim ya da hızla suya çarpma, durgun suda daldırma testinden farklı bir yüktür.",
+    "Üreticiler su direncini ayrıca koşullara bağlar. Garmin, VIRB 360 için verdiği 10 metrelik değerin yalnızca pil kapağı ve yan kapak kapalı ve kilitliyken geçerli olduğunu yazar. Aynı belgeye göre lens, lens tutucu ya da lens contası hasar görmüşse veya tutucu tam sıkılmamışsa koruma kaybolur; kamera tuzlu ya da klorlu suya girdikten sonra da mümkün olan en kısa sürede durulanmalıdır."
+   ]
+  },
+  {
    "h": "Suya girmeden önce kontrol sırası",
    "p": [
     "Su hasarının çoğu, suyun içinde değil, kıyıda yapılan küçük bir ihmalden kaynaklanır. Aşağıdaki adımları her suya girişten önce, birkaç saniye ayırarak uygulayın."
@@ -151,6 +160,19 @@
   {
    "t": "GoPro: Enduro soğuk hava pili ürün açıklaması",
    "u": "https://gopro.com/en/ca/shop/mounts-accessories/enduro-extended-cold-weather-battery-2-pack/ADBAT-211.html"
+  },
+  {
+   "t": "Samsung: IP koruma sınıfları rehberi",
+   "u": "https://www.samsung.com/uk/support/mobile-devices/ip-ratings-guide-for-samsung/"
+  },
+  {
+   "t": "RS Components: IP sınıfları ve test koşulları",
+   "u": "https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ip-ratings"
+  },
+  {
+   "t": "Garmin: VIRB 360 su direnci ve bakım",
+   "u": "https://www8.garmin.com/manuals/webhelp/virb360/EN-US/GUID-531B5DA1-AFC9-4E52-A9A6-A6337C44AB1F.html"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

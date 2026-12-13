@@ -88,6 +88,14 @@
    ]
   },
   {
+   "h": "Güvenli dinleme: ANC ses seviyesini düşürmeye nasıl yardım eder?",
+   "p": [
+    "Dünya Sağlık Örgütü (WHO) güvenli dinlemeyi ses düzeyi ve süreyle birlikte tanımlar. Örgütün verdiği tabloya göre 80 dB'de haftalık güvenli dinleme süresi 40 saate kadardır. 85 dB'de bu süre 12,5 saate, 90 dB'de 4 saate, 100 dB'de ise 20 dakikaya iner. Birkaç desibellik artış bile güvenli süreyi hızla kısaltır.",
+    "WHO, toplu taşıma ya da yemekhane gibi gürültülü yerlerde sesi açmak zorunda kalmamak için kulağa iyi oturan, gürültü engellemeli kulaklık kullanılmasını ve cihaz sesinin en yüksek seviyenin yüzde 60'ının altında tutulmasını önerir. ANC'nin kulak sağlığına asıl katkısı budur: dış uğultu azaldığında aynı müziği daha düşük seste net duyarsınız.",
+    "WHO'nun saydığı işitme kaybı belirtileri arasında geçmeyen kulak çınlaması, kuş sesi ya da kapı zili gibi tiz sesleri duymakta zorlanma, telefonda konuşmayı anlamakta güçlük ve gürültülü ortamda sohbeti takip edememe yer alır. Bu belirtilerden biri sürüyorsa kulaklık ayarıyla yetinmeyip işitme testi için bir kulak burun boğaz uzmanına başvurmak yerinde olur."
+   ]
+  },
+  {
    "h": "ANC'li kulaklık alırken nelere bakmalı?",
    "p": [
     "Teknik veri sayfasında ANC'nin ne kadar iyi olduğunu gösteren standart bir ölçü yoktur. Üreticilerin verdiği “şu kadar desibel azaltma” rakamları farklı yöntemlerle ölçüldüğü için markalar arasında doğrudan karşılaştırılamaz. Bu yüzden aşağıdaki somut özelliklere bakmak daha güvenilir bir yoldur."
@@ -136,6 +144,11 @@
   {
    "t": "Apple Destek: AirPods için Aktif Gürültü Engelleme ve Şeffaflık modları",
    "u": "https://support.apple.com/en-kg/HT210643"
+  },
+  {
+   "t": "WHO: Sağırlık ve işitme kaybı, güvenli dinleme",
+   "u": "https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

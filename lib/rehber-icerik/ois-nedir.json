@@ -59,6 +59,14 @@
    ]
   },
   {
+   "h": "Kameralardaki stop cinsinden sabitleme değeri nasıl ölçülür?",
+   "p": [
+    "Fotoğraf makinesi ve lens üreticileri sabitleme gücünü genellikle \"şu kadar stop\" diye verir. Bir stop, enstantane süresinin iki katına çıkması demektir. 5 stoplu bir sabitleme, sabitlemesiz güvenle çekebildiğiniz süreden kâğıt üzerinde 32 kat uzun pozlamada net kare alabileceğiniz anlamına gelir.",
+    "Bu sayı elle yapılan denemelerden değil, Japon kamera üreticileri birliği CIPA'nın tanımladığı test yönteminden gelir. Canon'un anlattığına göre kamera ve lens, titreşim dalgaları üreten bir düzeneğe bağlanır ve bir bulanıklık test kartını çeker. Aynı koşulda en az 200 kare alınır; enstantane süresi her seferinde en fazla bir stop değiştirilerek bulanıklığın belirlenen eşiği aştığı nokta aranır. Sabitleme kapalı ve açıkken elde edilen eğrilerin bu eşiği kestiği noktalar arasındaki fark, stop değerini verir.",
+    "Yöntem markalar arasında karşılaştırmayı kolaylaştırır ama günlük deneyimi birebir yansıtmaz. Canon da titreşim düzeneğinin gerçek el titremesinden farklı olduğunu ve kullanıcı becerisinin değişkenlik yaratmasın diye testin dışında bırakıldığını belirtir. Bazı lenslerde yazan yüksek değerler de yalnızca uyumlu gövdelerle elde edilir. Telefon teknik özelliklerinde böyle bir stop değeri görmezseniz, örnek gece fotoğraflarına ve yürüyüş videolarına bakmak daha sağlıklı bir karşılaştırma sunar."
+   ]
+  },
+  {
    "h": "OIS'in yapamadıkları ve yaygın yanlış bilinenler",
    "p": [
     "OIS yalnızca kameranın hareketini telafi eder. Önünüzde koşan çocuk, sallanan yaprak ya da dans eden biri pozlama süresince hareket ediyorsa bulanık çıkar. Bunu önlemenin tek yolu daha kısa pozlama, yani daha fazla ışık ya da daha yüksek ISO'dur."
@@ -118,6 +126,15 @@
   {
    "t": "Wikipedia: Image stabilization",
    "u": "https://en.wikipedia.org/wiki/Image_stabilization"
+  },
+  {
+   "t": "Apple Destek: Titreşimlerin iPhone kameralarına etkisi",
+   "u": "https://support.apple.com/en-nz/102175"
+  },
+  {
+   "t": "Canon: Sabitleme stop değerleri nasıl belirlenir?",
+   "u": "https://snapshot.asia.canon/en/article/lens-faq-3-how-are-image-stabilization-stops-determined"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

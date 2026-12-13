@@ -87,6 +87,20 @@
    "note": "Garanti kapsamında ekran yanmasının nasıl değerlendirildiği üreticiye göre değişir. Uzun süre sabit görüntü göstereceğiniz bir kullanım planlıyorsanız garanti belgesindeki ekran maddelerini okuyun."
   },
   {
+   "h": "Apple'ın OLED ekranlar için yaptığı açıklama",
+   "p": [
+    "OLED ekranların bazı davranışlarını kusur sanmak kolay. Apple, iPhone'lardaki OLED ekranlar için yayımladığı destek sayfasında hangi durumların bu teknolojide normal sayıldığını tek tek yazıyor. Açıklama iPhone için yapılmış olsa da anlatılan davranışlar OLED'in doğasından geldiği için diğer AMOLED telefonlarda da karşınıza çıkabilir."
+   ],
+   "list": [
+    "Açılı bakışta renk kayması: Ekrana yandan bakıldığında renk ve tonda hafif değişim görülebilir. Apple bunu OLED'in normal bir özelliği olarak tanımlıyor.",
+    "Düşük parlaklıkta kaydırma: Siyah arka planlı içerikte, parlaklık düşükken kaydırma sırasında hafif bulanıklık veya renk değişimi fark edilebilir.",
+    "Görüntü kalıntısı: Yeni bir görüntüye geçildiğinde öncekinin silik bir izi kısa süre kalabilir. Apple bunun geçici olduğunu ve birkaç dakikalık normal kullanımla kaybolduğunu belirtiyor.",
+    "Yanma (burn-in): Daha nadir ve daha ağır durum. Apple'ın verdiği örnek, aynı yüksek kontrastlı görüntünün uzun süre boyunca yüksek parlaklıkta kesintisiz gösterilmesi.",
+    "Yazılım önlemi: iPhone'lar tek tek piksellerin kullanımını izleyip parlaklığı piksel bazında ayarlayan algoritmalarla yanmanın etkisini azaltmaya çalışıyor."
+   ],
+   "note": "Apple'ın önerileri ekranı uzun ömürlü kullanmak için her OLED telefonda işe yarar: yazılımı güncel tutun, otomatik parlaklığı açık bırakın, otomatik kilit (ekran zaman aşımı) süresini kısa tutun ve sabit bir görüntüyü uzun süre en yüksek parlaklıkta ekranda bırakmayın. Ekranı açık tutan bir uygulama kullanıyorsanız parlaklığı geçici olarak düşürmek de yeterli bir önlem."
+  },
+  {
    "h": "PWM titremesi ve göz konforu",
    "p": [
     "Birçok OLED ekran, özellikle düşük parlaklıkta, pikselleri insan gözünün fark edemeyeceği hızda açıp kapatarak kısar. Bu yönteme PWM (darbe genişlik modülasyonu) denir. Çoğu kişi bunu hiç hissetmez, ancak titremeye hassas olan bazı kullanıcılar karanlıkta düşük parlaklıkta uzun süre bakınca göz yorgunluğu veya baş ağrısı yaşadığını belirtir.",
@@ -133,12 +147,21 @@
   {
    "q": "Mini LED ekran OLED mi?",
    "a": "Hayır. Mini LED, arka aydınlatması çok sayıda küçük bölgeye ayrılmış bir LCD türüdür. Siyahları normal LCD'den daha iyidir ama pikselleri tek tek kapatabilen OLED kadar kusursuz değildir; parlak nesnelerin çevresinde hafif hale görülebilir."
+  },
+  {
+   "q": "Telefonu yandan bakınca renkler değişiyor, ekran arızalı mı?",
+   "a": "Büyük olasılıkla hayır. Apple, OLED ekranlarda açılı bakışta renk ve tonda hafif kayma görülebileceğini ve bunun normal olduğunu belirtiyor. Renk değişimi düz bakışta da görülüyorsa, ekranın bir bölgesi diğerlerinden belirgin farklıysa ya da lekeler varsa yetkili servise danışın."
   }
  ],
  "sources": [
   {
    "t": "Wikipedia: AMOLED",
    "u": "https://en.wikipedia.org/wiki/AMOLED"
+  },
+  {
+   "t": "Apple: iPhone'daki Super Retina (OLED) ekran hakkında",
+   "u": "https://support.apple.com/en-gb/109039"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

@@ -87,7 +87,8 @@
    "h": "Kırpma çarpanı lens seçimini nasıl etkiler?",
    "p": [
     "Lensin üzerindeki odak uzaklığı değişmez, ama küçük sensör görüntünün yalnızca orta kısmını yakaladığı için görüş açısı daralır. APS-C bir gövdeye taktığınız 50 mm'lik lens, tam kare üzerindeki yaklaşık 75 mm'lik bir lensin kadrajını verir. Bu, uzak konuları çeken doğa ve spor fotoğrafçıları için avantaj olabilir.",
-    "Tersi de geçerlidir: geniş açı isteyen biri küçük sensörde daha kısa odak uzaklıklı lenslere ihtiyaç duyar. Bu yüzden bir sistem seçerken yalnızca gövdeye değil, o sensör boyutu için tasarlanmış lens yelpazesine de bakmak gerekir. Tam kare lensler genellikle daha büyük ve ağırdır."
+    "Tersi de geçerlidir: geniş açı isteyen biri küçük sensörde daha kısa odak uzaklıklı lenslere ihtiyaç duyar. Bu yüzden bir sistem seçerken yalnızca gövdeye değil, o sensör boyutu için tasarlanmış lens yelpazesine de bakmak gerekir. Tam kare lensler genellikle daha büyük ve ağırdır.",
+    "Aynı mantık diyafram değerine de uygulanabilir. DPReview'un eşdeğerlik açıklamasına göre APS-C gövdedeki 50 mm f/2 lens, aynı kadraj ve aynı çıktı boyutunda alan derinliği ve toplam ışık açısından tam karedeki 75 mm f/3 lense benzer davranır. Bu eşdeğer değer pozlamayı değiştirmez; pozlama açısından f/2 her sensörde f/2'dir. Eşdeğerlik yalnızca iki sistemin arka plan bulanıklığı ve gürültü açısından neler sunabileceğini karşılaştırmaya yarar."
    ]
   },
   {
@@ -107,6 +108,14 @@
    "p": [
     "Telefonlar fiziksel sınırlarını yazılımla telafi eder. Deklanşöre bastığınızda telefon çoğu zaman birden fazla kare çekip bunları birleştirir; bu sayede gürültüyü azaltır ve dinamik aralığı genişletir. Portre modu ise arka plan bulanıklığını derinlik tahminiyle yapay olarak üretir.",
     "Bu yöntemler gündelik çekimlerde oldukça ikna edici sonuç verir. Sınırları ise hızlı hareket eden konularda, çok karanlık ortamlarda ve saç teli gibi ince kenarlarda belirginleşir. Büyük sensörlü bir kamera bu durumlarda fiziksel olarak daha fazla bilgi yakalar."
+   ]
+  },
+  {
+   "h": "Megapiksel, piksel boyutu ve piksel birleştirme",
+   "p": [
+    "Aynı alana daha çok piksel sığdırmak her pikseli küçültür ve tek bir pikselin topladığı ışık azalır. Telefon sensörleri bunu piksel birleştirme (binning) ile dengeler: ışık az olduğunda komşu pikseller tek ve büyük bir piksel gibi okunur.",
+    "Samsung'un ISOCELL sensörleri için yaptığı açıklama bunu sayılarla gösterir. Tetrapixel düzeninde dört piksel bire birleştirilir. 200 MP'lik Tetra²pixel sensörde loş ortamda 16 komşu piksel birleşerek 12,5 MP'lik bir görüntü oluşturur; ışık arttıkça çıktı 50 MP'ye, iyi ışıkta ise sensörün tam 200 MP çözünürlüğüne çıkar. Kutuda yazan megapiksel değeri bu yüzden çoğunlukla bol ışıkta ve özel bir çözünürlük modunda elde edilir; birçok telefon varsayılan olarak daha düşük, birleştirilmiş çözünürlükte kayıt yapar.",
+    "Birleştirme ışığı daha verimli kullanmayı sağlar ama sensörün toplam alanını büyütmez. 200 MP'lik bir telefon sensörü de düşük ışıkta tam kare bir sensörün topladığı toplam ışığa yaklaşamaz; yukarıda anlatılan fark piksel sayısından çok sensör alanından gelir."
    ]
   },
   {
@@ -149,6 +158,15 @@
   {
    "t": "Wikipedia: Image sensor format",
    "u": "https://en.wikipedia.org/wiki/Image_sensor_format"
+  },
+  {
+   "t": "Samsung Semiconductor: Piksel birleştirme ve remosaic teknolojisi",
+   "u": "https://semiconductor.samsung.com/technologies/image-sensor/remosaic-technology"
+  },
+  {
+   "t": "DPReview: Kısaca eşdeğerlik (equivalence)",
+   "u": "https://www.dpreview.com/learn/equivalence-in-a-nutshell/"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

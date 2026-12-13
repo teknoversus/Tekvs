@@ -20,7 +20,7 @@
    "h": "Otofokus yüzünüzü takip edebiliyor mu?",
    "p": [
     "Vlogda kamera ile yüzünüz arasındaki mesafe sürekli değişir. Bir ürünü kameraya gösterdiğinizde odağın ürüne, sonra tekrar yüzünüze dönmesi gerekir. Yüz ve göz algılamalı sürekli otofokus bu işi kendi başına yapar. Odak arayıp ileri geri giden (pompalama yapan) bir sistem ise kaydı izlenmez hale getirebilir.",
-    "Bazı kameralarda ürün tanıtımı için özel bir mod bulunur: kameraya bir nesne tuttuğunuzda odak hızla ona geçer, indirdiğinizde yüzünüze döner. Bu tür modların adı markaya göre değişir. Satın almadan önce inceleme videolarında kameranın odağı yüzden nesneye ne kadar sakin geçirdiğine bakmak, teknik tablodaki odak noktası sayısından daha öğreticidir."
+    "Bazı kameralarda ürün tanıtımı için özel bir mod bulunur: kameraya bir nesne tuttuğunuzda odak hızla ona geçer, indirdiğinizde yüzünüze döner. Bu tür modların adı markaya göre değişir. Sony'nin ZV serisinde ayarın adı Product Showcase Set'tir; Sony'nin eğitim sayfasına göre mod açıkken yüz/göz önceliği devre dışı kalır, sürekli otofokusla birlikte kullanılır ve kayıt sırasında açılıp kapatılamaz. Satın almadan önce inceleme videolarında kameranın odağı yüzden nesneye ne kadar sakin geçirdiğine bakmak, teknik tablodaki odak noktası sayısından daha öğreticidir."
    ]
   },
   {
@@ -56,6 +56,34 @@
     "Vlog çekim günleri uzun sürer. Kameranın USB-C üzerinden çalışırken güç alıp alamadığı önemlidir; bazı modeller yalnızca kapalıyken şarj olur. Çalışırken beslenebilen bir gövdede cebinizdeki powerbank, yedek pilin yerini kısmen tutabilir.",
     "Küçük gövdeli kameralar uzun 4K kayıtlarda ısınıp kaydı durdurabilir. Yazın açık havada çekim yapacaksanız incelemelerde ısınma testlerine bakın. Ayrıca Wi-Fi ya da Bluetooth ile telefona hızlı aktarım ve kamerayı USB üzerinden web kamerası olarak kullanabilme, canlı yayın da yapan içerik üreticileri için işinizi kolaylaştırır."
    ]
+  },
+  {
+   "h": "Kayıt ayarlarını yükleyeceğiniz platforma göre seçin",
+   "p": [
+    "Kameranın sunduğu en yüksek ayar her zaman en doğru seçim değildir; videonun nereye yükleneceği de hesaba girer. YouTube'un önerdiği yükleme ayarları iyi bir ölçü verir: MP4 kapsayıcı, H.264 video, 48 kHz örnekleme hızında AAC-LC ya da Opus ses ve standart dinamik aralıklı (SDR) içerik için BT.709 renk alanı. Platform ayrıca videonun kaydedildiği kare hızıyla kodlanıp yüklenmesini ister.",
+    "Aşağıdaki bit hızları, montajdan sonra dışa aktaracağınız SDR dosya için YouTube'un önerdiği değerlerdir. Kameranın kayıt bit hızı bunların altındaysa, dışa aktarırken sayıyı yükseltmek kaybolan ayrıntıyı geri getirmez. Kamera incelerken kullanmak istediğiniz çözünürlük ve kare hızındaki kayıt bit hızına, bu modda ısınma sınırına ve kartınızın bu hızı kaldırıp kaldırmadığına bakın.",
+    "Türkiye'de şebeke frekansı 50 Hz olduğundan, iç mekânda LED ya da floresan aydınlatma altında 25 ya da 50 fps kayıt ışık titremesini azaltabilir. Kameranın bu kare hızlarını sunup sunmadığını da kontrol edin."
+   ],
+   "table": {
+    "head": [
+     "Çözünürlük",
+     "24/25/30 fps",
+     "48/50/60 fps"
+    ],
+    "rows": [
+     [
+      "1080p",
+      "8 Mbps",
+      "12 Mbps"
+     ],
+     [
+      "2160p (4K)",
+      "35-45 Mbps",
+      "53-68 Mbps"
+     ]
+    ]
+   },
+   "note": "Tablodaki değerler YouTube'un SDR yüklemeler için önerdiği video bit hızlarıdır; HDR içerik için daha yüksek değerler önerilir."
   },
   {
    "h": "Hangi kamera tipi hangi vlog tarzına uyar?",
@@ -133,5 +161,15 @@
    "a": "Kareyi kırptığı için kadraj daralır ve bazı kameralarda düşük ışıkta hafif bulanıklık ya da titreme izleri görülebilir. Gün ışığında yürüyüş çekimlerinde ise çoğu zaman sağladığı akıcılık bu bedelden ağır basar."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "YouTube Yardım: Önerilen yükleme kodlama ayarları",
+   "u": "https://support.google.com/youtube/answer/1722171?hl=en"
+  },
+  {
+   "t": "Sony: ZV-E10 ile ürün tanıtım videosu çekmek",
+   "u": "https://support.d-imaging.sony.co.jp/support/tutorial/zv/zv-e10/en/14.php"
+  }
+ ],
+ "updated": "2026-12-13"
 }

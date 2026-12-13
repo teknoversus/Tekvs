@@ -11,7 +11,7 @@
   {
    "h": "Yenilenmiş ile ikinci el arasındaki fark",
    "p": [
-    "Kısacası yenilenmiş ürün, belirli bir süreçten geçmiş ve yasal güvencesi olan bir cihazdır. Aynı telefonu bir bireyden ikinci el aldığınızda bu güvencelerin hiçbiri yok."
+    "Yenilenmiş ürün, belirli bir süreçten geçmiş ve yasal güvencesi olan bir cihazdır. Aynı telefonu bir bireyden ikinci el aldığınızda bu güvencelerin hiçbiri yok."
    ],
    "table": {
     "head": [
@@ -64,6 +64,15 @@
    ]
   },
   {
+   "h": "Pil sağlığı yüzdesini doğru okumak",
+   "p": [
+    "Satıcının verdiği pil sağlığı yüzdesi tek başına çok şey anlatmaz; telefonun hangi seviyeden başladığını ve pilin ne kadar dayanacak şekilde tasarlandığını bilmek gerekir. Apple'ın açıklamasına göre iPhone 15 ve sonraki modellerin pilleri ideal koşullarda 1000 tam şarj döngüsünde, iPhone 14 ve önceki modellerin pilleri ise 500 tam şarj döngüsünde ilk kapasitelerinin yüzde 80'ini koruyacak şekilde tasarlanıyor.",
+    "Bu fark yenilenmiş iPhone seçerken işe yarar. Yüzde 86 pil sağlığına sahip bir iPhone 14 ile aynı yüzdedeki bir iPhone 15 kâğıt üzerinde eşit görünür, ama ikincisinin pili daha fazla döngüye dayanacak şekilde tasarlandığı için yüzde 80 sınırına daha yavaş yaklaşması beklenir. Apple, iPhone 15 ve sonrasında pil değişimi önerildiğinde bunun pil sağlığı ekranında görüldüğünü de belirtiyor.",
+    "Android telefonlarda pil sağlığını gösteren ekran markaya ve modele göre değişir; bazı modellerde hiç bulunmaz. Böyle bir cihazda satıcıdan yenileme merkezinin pil test sonucunu yazılı olarak isteyin ve pilin değiştirilip değiştirilmediğini sorun."
+   ],
+   "note": "Apple'ın verdiği değerler ideal koşullar içindir. Gerçek yıpranma; telefonun nasıl şarj edildiğine, ne kadar ısındığına ve kullanım yoğunluğuna göre değişir."
+  },
+  {
    "h": "Yenilenmiş telefon kimin için mantıklı?",
    "p": [
     "Bütçesi sınırlı ama orta segmentin üstünde bir kamera ve performans isteyenler için mantıklı. Örneğin iki yıl önceki bir amiral gemisi, aynı fiyattaki yeni bir orta segment telefondan çoğu zaman daha iyi kamera ve ekran sunar.",
@@ -107,6 +116,10 @@
   {
    "q": "Yenilenmiş telefon garanti dışında kalırsa ne olur?",
    "a": "Garanti süresi dolduktan sonra onarım ücretli olur. Bu yüzden garanti süresince cihazı iyice test edin, sorunları erken bildirin."
+  },
+  {
+   "q": "Yenilenmiş iPhone'da pil sağlığı kaç olmalı?",
+   "a": "Kesin bir yasal alt sınır yok. Apple, pilleri belirli döngü sayısında ilk kapasitenin yüzde 80'ini koruyacak şekilde tasarladığını söylüyor; bu yüzden yüzde 80'e yakın bir pil kısa süre içinde değişim isteyebilir. Pil sağlığı düşükse pilin değiştirilmiş olduğu bir cihazı tercih edin ya da fiyatı buna göre değerlendirin."
   }
  ],
  "sources": [
@@ -117,7 +130,11 @@
   {
    "t": "T.C. Ticaret Bakanlığı: Yenilenmiş ürünlerde yeni dönem",
    "u": "https://ticaret.gov.tr/haberler/yenilenmis-urunlerde-guvenli-seffaf-ve-cevreci-yeni-donem"
+  },
+  {
+   "t": "Apple Destek: iPhone 11 ve sonraki modellerde pil ve performans",
+   "u": "https://support.apple.com/en-sa/106348"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

@@ -77,6 +77,42 @@
    ]
   },
   {
+   "h": "Hırsızlığa karşı kilit özellikleri ve android.com/lock",
+   "p": [
+    "Google, telefon elinizden kapılıp götürüldüğünde verileri korumak için Find Hub'a ek olarak hırsızlık koruması özellikleri sunuyor. Bu ayarlar Ayarlar > Google > Tüm hizmetler altındaki Hırsızlık koruması bölümünde bulunuyor (Google'ın İngilizce yardım sayfasında Settings > Google > All services > Theft protection olarak geçiyor). Hepsi için ekran kilidi gerekiyor; tabletlerde, Android Go cihazlarda ve giyilebilirlerde desteklenmiyor, desteğin telefon modeline göre değişebildiği de belirtiliyor."
+   ],
+   "table": {
+    "head": [
+     "Özellik",
+     "Ne yapar?",
+     "Dikkat edilecekler"
+    ],
+    "rows": [
+     [
+      "Hırsızlık algılama kilidi (Theft Detection Lock)",
+      "Hareket sensörleri, Wi-Fi ve Bluetooth sinyalleriyle telefonun elden kapılıp kaçırıldığını algılarsa ekranı otomatik kilitler.",
+      "Ekran zaten kilitliyken veya sabit bir Wi-Fi ya da Bluetooth bağlantısı varken devreye girmez."
+     ],
+     [
+      "Çevrimdışı cihaz kilidi (Offline Device Lock)",
+      "Telefon internetten koparılıp kısa süre çevrimdışı kullanılırsa ekranı kilitler.",
+      "Bağlantı kesildiğinde telefonun kilidinin açık olması gerekir; 24 saatte en fazla iki kez kilitler."
+     ],
+     [
+      "Uzaktan kilit (Remote Lock)",
+      "Başka bir cihazdan android.com/lock adresine telefon numaranızı yazarak ekranı kilitletebilirsiniz; Google hesabı şifresi gerekmez.",
+      "Aktif SIM, doğrulanmış telefon numarası, açık Find Hub ve internet bağlantısı gerekir. 24 saatte iki kez kullanılabilir. Kilit yalnızca telefonun kendi ekran kilidiyle açılır."
+     ],
+     [
+      "Kimlik kontrolü (Identity Check)",
+      "Güvenilir konumlar dışındayken Google hesabı şifresini değiştirmek gibi hassas işlemlerde parmak izi veya yüz doğrulaması ister.",
+      "Kurulum için ekran kilidi, biyometrik kayıt ve güvenilir konum tanımı gerekir."
+     ]
+    ]
+   },
+   "note": "Uzaktan kilit, Google hesabı şifrenizi hatırlayamadığınız ya da iki adımlı doğrulama kodunu alamadığınız anlarda işe yarar. Telefonu silmek için ise yine Find Hub'da oturum açmanız gerekir."
+  },
+  {
    "h": "Telefon çalındıysa Türkiye'de atılması gereken adımlar",
    "p": [
     "Telefonunuzun çalındığından eminseniz haritada gördüğünüz adrese kendiniz gitmeyin. Konum bilgisini ve ekran görüntüsünü kolluk birimine iletin. Aşağıdaki adımlar hem hattınızı ve hesaplarınızı korur hem de cihazın başka biri tarafından kullanılmasını zorlaştırır."
@@ -182,13 +218,21 @@
   {
    "q": "Çalınan telefonun IMEI'si nasıl kapatılır?",
    "a": "e-Devlet üzerinden kayıp-çalıntı ihbar bildirimi yaparak cihazın IMEI numarasının Türkiye'deki şebekelerde iletişime kapatılmasını sağlayabilirsiniz. Ayrıca emniyete şikâyette bulunmanız ve operatörden hattınızı kapattırmanız gerekir. Bu işlemler için IMEI numarasını bilmeniz gerekir."
+  },
+  {
+   "q": "Google hesabı şifremi bilmeden telefonumu kilitleyebilir miyim?",
+   "a": "Evet, telefonunuzda Uzaktan kilit özelliği önceden açıldıysa başka bir cihazdan android.com/lock adresine telefon numaranızı yazıp kısa bir doğrulamayı tamamlayarak ekranı kilitleyebilirsiniz. Bunun için aktif SIM, doğrulanmış numara ve açık Find Hub gerekir; silme işlemi için ise Google hesabıyla giriş şarttır."
   }
  ],
  "sources": [
   {
    "t": "Google Android Yardım: Kayıp bir Android cihazı bulma, kilitleme veya silme",
    "u": "https://support.google.com/android/answer/6160491?hl=en-GB"
+  },
+  {
+   "t": "Google Android Yardım: Kişisel verilerinizi hırsızlığa karşı koruyun",
+   "u": "https://support.google.com/android/answer/15146908?hl=en"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-13"
 }

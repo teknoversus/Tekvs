@@ -84,6 +84,49 @@
    "note": "Birçok üretici sıvı hasarını garanti kapsamı dışında tutar. IP sınıfı yüksek olsa bile telefonu bilerek suya sokmadan önce kendi cihazınızın garanti koşullarını okuyun."
   },
   {
+   "h": "Üreticiler IP68'i nasıl tanımlıyor? Apple örneği",
+   "p": [
+    "IEC 60529, IPX8 için derinlik ve süreyi sabitlemiyor; bu değerleri üretici belirliyor. Bu yüzden iki IP68 telefonun sözü verilen dayanımı aynı olmayabilir. Apple, iPhone modelleri için test koşullarını destek sayfasında açıkça yazan üreticilerden biri.",
+    "Akıllı saatlerde durum biraz farklı. Apple Watch Series 2 ve sonrası suya dayanıklılık için IP kodu yerine saatçilik standardı ISO 22810:2010'a göre 50 metre olarak sınıflandırılıyor. Apple Watch Ultra modelleri aynı standarda göre 100 metre ve dalış aksesuarları standardı EN13319 ile uyumlu. Series 7 ve sonrası ile Ultra modelleri toza karşı IP6X sınıfında. Yani saat kutusunda IP68 görmemeniz, suya dayanıksız olduğu anlamına gelmiyor."
+   ],
+   "table": {
+    "head": [
+     "iPhone grubu",
+     "Sınıf",
+     "Apple'ın belirttiği test koşulu"
+    ],
+    "rows": [
+     [
+      "iPhone 7, 8, X, XR, SE (2. ve 3. nesil)",
+      "IP67",
+      "1 metre, 30 dakika"
+     ],
+     [
+      "iPhone XS, XS Max, 11",
+      "IP68",
+      "2 metre, 30 dakika"
+     ],
+     [
+      "iPhone 11 Pro, 11 Pro Max",
+      "IP68",
+      "4 metre, 30 dakika"
+     ],
+     [
+      "iPhone 12 serisi ve sonrası",
+      "IP68",
+      "6 metre, 30 dakika"
+     ]
+    ]
+   },
+   "list": [
+    "Apple, su ve toz direncinin kalıcı olmadığını, normal kullanımla zamanla azalabileceğini yazıyor.",
+    "Kaçınılması gerekenler listesinde iPhone ile yüzmek veya banyo yapmak, duş ve su kayağı gibi basınçlı ya da hızlı su, sauna ve buhar odası, telefonu bilerek suya batırmak, düşürmek ve sabun, deterjan, losyon, parfüm, güneş kremi gibi maddelerle temas yer alıyor.",
+    "Sıvı hasarı Apple garantisi kapsamında değil; sayfada tüketici mevzuatından doğan hakların ayrıca geçerli olabileceği belirtiliyor.",
+    "Islanan iPhone'u kablolu şarj etmeden ya da aksesuar bağlamadan önce tamamen kuruması için en az 5 saat beklenmesi öneriliyor."
+   ],
+   "note": "Samsung da IP sınıflarını IEC 60529'a göre açıklıyor: ilk hanede 5 toza karşı korumalı, 6 toz geçirmez; ikinci hanede 7 geçici daldırma, 8 sürekli daldırma anlamına geliyor. Telefonunuzun derinlik ve süre değerini öğrenmek için üreticinin o model için yayımladığı teknik özelliklere bakın."
+  },
+  {
    "h": "Telefonunuz ıslandıysa ne yapmalısınız?",
    "p": [
     "IP sınıflı bir telefon bile ıslandıktan sonra birkaç basit kurala uyulmazsa zarar görebilir. Aşağıdaki sıra hem IP sınıfı olan hem de olmayan cihazlar için güvenli bir başlangıçtır."
@@ -204,7 +247,19 @@
   {
    "t": "Wikipedia: IP code (IEC 60529)",
    "u": "https://en.wikipedia.org/wiki/IP_code"
+  },
+  {
+   "t": "Apple: iPhone'un sıçrama, su ve toz direnci",
+   "u": "https://support.apple.com/HT207043"
+  },
+  {
+   "t": "Apple: Apple Watch suya dayanıklılığı",
+   "u": "https://support.apple.com/109522"
+  },
+  {
+   "t": "Samsung: IP sınıfları rehberi (IEC 60529)",
+   "u": "https://www.samsung.com/uk/support/mobile-devices/ip-ratings-guide-for-samsung/"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-13"
 }

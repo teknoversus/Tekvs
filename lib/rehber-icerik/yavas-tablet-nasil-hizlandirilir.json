@@ -40,6 +40,15 @@
    ]
   },
   {
+   "h": "Google ve Apple ne öneriyor?",
+   "p": [
+    "Google'ın yavaşlayan Android cihazlar için yayımladığı yardım sayfası, depolamada boş alanın yüzde 10'un altına düştüğü noktada sorunların başlayabileceğini söylüyor. 64 GB'lık bir tablet için bu yaklaşık 6 GB boş alan demek; bu seviyenin altındaysanız diğer adımlara geçmeden önce yer açın.",
+    "Google'ın önerdiği sıra da işe yarar bir kontrol listesi: bağlantıyı kontrol etmek, cihazı zorla yeniden başlatmak (güç düğmesini yaklaşık 30 saniye basılı tutarak), sistem ve uygulama güncellemelerini yüklemek, kullanılmayan uygulamaları durdurmak, güvenli modda test etmek ve sorun güvenli modda kayboluyorsa son yüklenen uygulamaları tek tek kaldırıp her seferinde yeniden başlatmak. Fabrika ayarlarına sıfırlama listenin sonunda yer alıyor. Google, bazı ayarların üreticiye göre değişebildiğini de not ediyor.",
+    "Apple tarafında saklama alanı ekranı, uygulamaların ne kadar yer kapladığını listelemenin yanında öneriler de sunuyor. Apple'a göre bir uygulamayı boşaltmak, uygulamanın kapladığı alanı serbest bırakırken belgelerini ve verilerini koruyor; uygulamayı yeniden yüklediğinizde kaldığınız yerden devam edebilirsiniz. Depolama azaldığında iPad, yeniden indirilebilen ya da gerekmeyen öğeleri, örneğin kullanılmayan uygulamaları ve geçici dosyaları kendiliğinden kaldırarak yer açıyor."
+   ],
+   "note": "Saklama alanı ekranındaki 'Diğer' ve 'Sistem' kategorileri silinemeyen sistem dosyalarını, sesleri, yazı tiplerini ve bazı önbellekleri içerir. Bu alanı küçültmeye çalışan üçüncü parti uygulamalara gerek yok."
+  },
+  {
    "h": "Android'de ek ayarlar: önbellek, animasyon ve güvenli mod",
    "p": [
     "Belirli bir uygulama yavaşsa, o uygulamanın önbelleğini temizleyin: Ayarlar > Uygulamalar > ilgili uygulama > Depolama > Önbelleği temizle. 'Verileri temizle' seçeneği ise oturum bilgilerini ve ayarları da siler; ona ancak sorun çözülmezse başvurun.",
@@ -110,7 +119,21 @@
   {
    "q": "Güncelleme sonrası tablet yavaşladı, ne yapmalıyım?",
    "a": "Büyük güncellemelerden sonra sistem arka planda uygulamaları yeniden düzenler; bu birkaç gün sürebilir. Bu sürede tableti şarja takılı ve Wi-Fi'ye bağlı bırakın. Sorun bir haftadan sonra sürerse önbellek temizliği ve gerekirse sıfırlama deneyin."
+  },
+  {
+   "q": "Tablette ne kadar boş alan bırakmalıyım?",
+   "a": "Google, Android cihazlarda boş alan yüzde 10'un altına düştüğünde sorunların başlayabileceğini belirtiyor. Bu sınırın üzerinde kalmaya çalışın; büyük sistem güncellemelerinin kurulumu için ayrıca boş alan gerekebileceğini de hesaba katın."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Google Android Yardım: Yavaş çalışan Android cihazı hızlandırma",
+   "u": "https://support.google.com/android/answer/7667018?hl=en"
+  },
+  {
+   "t": "Apple Destek: iPhone ve iPad'de saklama alanını kontrol etme",
+   "u": "https://support.apple.com/108429"
+  }
+ ],
+ "updated": "2026-12-13"
 }

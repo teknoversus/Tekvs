@@ -96,6 +96,15 @@
    ]
   },
   {
+   "h": "Kalem uyumunu ve güncelleme desteğini resmî listelerden doğrulayın",
+   "p": [
+    "Mağaza sayfasındaki 'kalem destekli' ya da 'uzun süre güncelleme' ifadeleri genellikle ayrıntı vermez. Bu iki bilgiyi üreticinin kendi listelerinden kontrol etmek birkaç dakikanızı alır.",
+    "Apple tarafında şu anda dört Apple Pencil modeli var: Apple Pencil Pro, Apple Pencil (USB-C), Apple Pencil (2. nesil) ve Apple Pencil (1. nesil). Apple'ın uyumluluk sayfasına göre her kalem yalnızca belirli iPad modelleriyle çalışıyor; örneğin Apple Pencil Pro yalnızca listelenen iPad modellerinde ve iPadOS 17.5 ya da sonrasıyla kullanılabiliyor, 1. nesil kalem ise bazı iPad'lerde eşleştirme ve şarj için USB-C - Apple Pencil adaptörü gerektiriyor. İkinci el kalem ya da tablet alırken bu listeye bakmadan eşleştirme yapmayın.",
+    "Samsung, güvenlik güncellemesi alan cihazları aylık ve üç aylık gruplara ayırdığı bir listeyi güvenlik sitesinde yayımlıyor. Galaxy Tab S ve Tab A serisindeki tabletler bu listede üç aylık güncelleme grubunda yer alıyor; Samsung, destek süresi dolan modellerin listeden çıkarıldığını belirtiyor. Aldığınız tablet listede yoksa artık düzenli güvenlik güncellemesi almıyor olabilir.",
+    "Avrupa Birliği'nde 20 Haziran 2025'ten sonra piyasaya sürülen tabletler için de akıllı telefonlardaki kurallar geçerli: işletim sistemi güncellemelerinin modelin son ünitesi satıldıktan sonra en az 5 yıl sürmesi gerekiyor ve kutuda pil dayanımı ile onarılabilirlik sınıfını gösteren enerji etiketi bulunuyor. Türkiye'de zorunlu olmasa da aynı modelin AB'deki etiketine EPREL veritabanından bakabilirsiniz."
+   ]
+  },
+  {
    "h": "İşlemci, RAM ve depolama",
    "p": [
     "İşlemci ve RAM, tabletin bugün ne kadar akıcı olduğunu değil, birkaç yıl sonra nasıl hissettireceğini de belirler. Yalnızca video ve internet için giriş segment bir yonga yeterli olabilir; ama birden fazla uygulamayı yan yana kullanacak, video düzenleyecek veya yüksek grafikli oyun oynayacaksanız orta ve üst segment işlemci ile daha fazla RAM fark yaratır. Farklı markaların yongalarını isimden kıyaslamak zordur; aynı uygulamalarla yapılmış bağımsız test sonuçlarına bakmak daha güvenilirdir.",
@@ -193,5 +202,19 @@
    "a": "Üreticilerin çoğu, modeller için güncelleme sürelerini kendi resmi sayfalarında veya ürün duyurularında açıklar. Tableti ayarlardan kontrol ederek son güvenlik yaması tarihini de görebilirsiniz."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Apple Destek: Apple Pencil uyumluluğu",
+   "u": "https://support.apple.com/en-jo/108937"
+  },
+  {
+   "t": "Samsung Mobile Security: Güvenlik güncellemesi alan cihazlar",
+   "u": "https://security.samsungmobile.com/workScope.smsb"
+  },
+  {
+   "t": "Avrupa Komisyonu: Akıllı telefon ve tabletler için yeni AB kuralları",
+   "u": "https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en"
+  }
+ ],
+ "updated": "2026-12-13"
 }

@@ -72,6 +72,20 @@
    ]
   },
   {
+   "h": "Üreticiler ne diyor? Samsung ve Sony'nin talimatları",
+   "p": [
+    "Genel kurallar markadan markaya pek değişmiyor ama küçük farklar var. Bu yüzden iki büyük üreticinin destek sayfalarında yazanları yan yana koyduk.",
+    "Samsung, ekran ve çerçeve için yumuşak, temiz, tüy bırakmayan kuru bir mikrofiber bez istiyor. Cam temizleyici, sabun, aşındırıcı toz ve alkol, benzen, amonyak ya da tiner gibi çözücü bazlı ürünleri yasaklıyor. Aşındırıcı süngerlerin ve kağıt havlunun ekranı çizebileceğini, yansıma önleyici kaplamayı sıyırabileceğini belirtiyor. Ekrana doğrudan sıvı püskürtmenin, sıvı içeri kaçarsa arıza, yangın veya elektrik çarpması riski yarattığı da sayfada açıkça yazıyor. Kasa ve panel için az miktarda suyla nemlendirilmiş mikrofiber bez kullanılıp ardından kuru bezle üzerinden geçilmesini öneriyor.",
+    "Sony de önce TV'yi kapatıp fişini çekmeyi, ardından kuru mikrofiberle hafifçe silmeyi istiyor. Kir çıkmazsa bez damlamayacak kadar suyla nemlendiriliyor, kalan izler kuru bezle alınıyor. Sony; böcek ilacı, benzen, tiner ve diğer çözücülerin TV'ye zarar verebileceğini, deterjanın doğrudan ekrana uygulanmaması gerektiğini vurguluyor. Ekrana bastırmanın LCD panellerde iz bırakabileceğini de ayrıca not ediyor."
+   ],
+   "list": [
+    "Yağlı keçeli kalem izi: Sony, suyla yüzde 1'den az oranda seyreltilmiş sentetik deterjanla hafifçe nemlendirilmiş bir bez, ardından temiz bir mikrofiber öneriyor.",
+    "Alkol istisnası: Sony, belirli bir modeli için (BRAVIA 9 II serisinin büyük boyları) su yetmediğinde yüzde 70'lik izopropil alkol veya etanolün ekrana değil beze uygulanabileceğini yazıyor. Bu, o modele özel bir talimat; kendi TV'nizin kılavuzunda böyle bir izin yoksa alkol kullanmayın.",
+    "Ekran koruyucu filtre: Sony, piyasada satılan ekran koruyucu filtreleri önermiyor.",
+    "Elleriniz: Sony, ekrana dokunmadan önce elleri yıkamayı, kozmetik ve güneş kremi kalıntısının ekrana bulaşmamasını öneriyor."
+   ]
+  },
+  {
    "h": "İnatçı lekeler ve özel durumlar",
    "list": [
     "Parmak izi ve yağ lekesi: Hafif nemli mikrofiber ile tek yönlü silin, ardından kuru bezle parlatın.",
@@ -130,7 +144,21 @@
   {
    "q": "Ekranda çizik oluşursa ne yapmalı?",
    "a": "Derin çizikler TV ekranında onarılamaz. Mikro çizikler için bile kimyasallarla ovmak durumu kötüleştirebilir. Çizik varsa servis veya teknik destekle iletişime geçmek en doğrusudur."
+  },
+  {
+   "q": "Alkollü mendil veya alkollü temizleyiciyle TV ekranı silinir mi?",
+   "a": "Genel cevap hayır. Samsung alkol içeren çözücüleri açıkça yasaklıyor. Sony ise yalnızca belirli bir modelin kılavuzunda, su yetmediğinde yüzde 70'lik izopropil alkolün beze uygulanmasına izin veriyor. Kendi modelinizin kılavuzunda böyle bir ifade yoksa kuru mikrofiber ve saf su ile yetinin."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Samsung: TV ekranı nasıl temizlenir",
+   "u": "https://www.samsung.com/uk/support/tv-audio-video/how-should-i-clean-my-tv-screen/"
+  },
+  {
+   "t": "Sony: TV ekranı ve kasası nasıl temizlenir",
+   "u": "https://www.sony.ca/en/electronics/support/televisions-projectors-lcd-tvs/articles/00167099"
+  }
+ ],
+ "updated": "2026-12-13"
 }

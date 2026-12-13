@@ -155,6 +155,21 @@
    ]
   },
   {
+   "h": "İnternetten alınan hediyede cayma hakkı",
+   "p": [
+    "Hediyenin beğenilmeme ihtimali her zaman var. İnternetten ya da telefonla yapılan alışverişler Mesafeli Sözleşmeler Yönetmeliği kapsamında ve tüketiciye 14 günlük cayma hakkı tanınıyor. Bu süre içinde gerekçe göstermeden ve cezai şart ödemeden sözleşmeden dönülebiliyor. Satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmekle yükümlü; taksitli kredi kartı alışverişlerinde bedelin tek seferde iadesi gerekiyor.",
+    "Yönetmeliğe göre süre, ürünün siz ya da sizin belirlediğiniz kişi tarafından teslim alındığı gün başlıyor. Birden fazla parça ayrı ayrı geliyorsa son parçanın teslim alındığı gün esas alınıyor. Aralık başında aldığınız bir hediyeyi yılbaşında paketinden çıkaracaksanız 14 günün o tarihe kadar dolmuş olabileceğini hesaba katın.",
+    "2022'de yapılan bir değişiklikle cep telefonu, akıllı saat, tablet ve bilgisayarın 1 Ocak 2026'dan itibaren cayma hakkı dışında kalması planlanmıştı. Ticaret Bakanlığı bu planı 2025'te geri aldı; aynı düzenlemeyle cayma hakkını kullanan tüketiciye iade kargo ücreti de yansıtılamıyor. Yani bu ürünler internetten alındığında cayma hakkı kapsamında kalıyor."
+   ],
+   "list": [
+    "İade kargosu: Satıcının ön bilgilendirmede belirttiği kargo firmasıyla gönderdiğiniz üründe iade masrafı size yüklenemiyor. Satıcı bir taşıyıcı belirtmemişse de iade masrafı istenemiyor.",
+    "Hijyen istisnası: Koruyucu ambalajı açılmış ve sağlık ya da hijyen açısından iadesi uygun olmayan ürünler cayma hakkının dışında. Kulak içi kulaklık gibi ürünlerde satıcının bu maddeyi nasıl uyguladığını almadan önce sorun.",
+    "Bildirim: Cayma bildirimini satıcıya yazılı olarak veya e-posta gibi kalıcı veri saklayıcısıyla yapın; tarihini gösteren bir kayıt saklayın.",
+    "Mağazadan alışveriş: Cayma hakkı mesafeli satışlar içindir. Fiziksel mağazadan alınan ve ayıplı olmayan ürünün değişimi mağazanın kendi politikasına bağlı; fişin üzerinde ya da kasada bunu sorun."
+   ],
+   "note": "Mevzuat zaman zaman değişebiliyor. Alışverişten önce satıcının ön bilgilendirme formundaki cayma hakkı ve iade koşullarını okuyun."
+  },
+  {
    "h": "Kime ne alınır? Hızlı eşleştirme",
    "table": {
     "head": [
@@ -233,6 +248,10 @@
   {
    "q": "Hediye fişi ile değişim yapılabilir mi?",
    "a": "Mağazanın politikasına bağlıdır. Online alışverişte cayma hakkı, açılmamış ve kullanılmamış ürünlerde daha kolay işler. Alırken değişim koşullarını sorun."
+  },
+  {
+   "q": "İnternetten aldığım akıllı saati veya telefonu beğenilmezse iade edebilir miyim?",
+   "a": "1 Ocak 2026'dan itibaren evet. Cep telefonu, akıllı saat, tablet ve bilgisayar, mesafeli satışlarda cayma hakkı istisnalarından çıkarıldı. Ürünü teslim aldığınız günden itibaren 14 gün içinde satıcıya bildirimde bulunarak sözleşmeden dönebilirsiniz."
   }
  ],
  "sources": [
@@ -243,7 +262,19 @@
   {
    "t": "JBL Tune 520BT resmî ürün sayfası",
    "u": "https://global.jbl.com/on-ear-headphones/TUNE520BT.html"
+  },
+  {
+   "t": "Ticaret Bakanlığı: Mesafeli satışlarda 14 günlük cayma hakkı",
+   "u": "https://ticaret.gov.tr/haberler/internet-ve-telefon-vasitasiyla-yapilan-satislara-yeni-standartlar-geldi"
+  },
+  {
+   "t": "TRT Haber (AA): Mesafeli Sözleşmeler Yönetmeliği değişikliği",
+   "u": "https://www.trthaber.com/haber/ekonomi/iade-edilen-urunun-kargo-ucretini-saticilar-odemeye-devam-edecek-908240.html"
+  },
+  {
+   "t": "Lexpera: Mesafeli Sözleşmeler Yönetmeliği güncel metni",
+   "u": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/mesafeli-sozlesmeler-yonetmeligi"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

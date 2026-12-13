@@ -85,6 +85,15 @@
    ]
   },
   {
+   "h": "Markaların yazılım güncelleme taahhütleri",
+   "p": [
+    "Bir akıllı TV'nin kaç yıl yeni işletim sistemi sürümü alacağı, artık bazı markaların açıkça yazdığı bir konu. Samsung, One UI Tizen sayfasında 2023 ve sonrasında çıkan televizyonlara, ürünün piyasaya çıktığı yıldan başlayarak 7 yıla kadar Tizen OS yükseltmesi verileceğini belirtiyor. Aynı sayfadaki dipnota göre yükseltme donanıma bağlı performansı ve özellikleri kapsamıyor; hangi yeniliklerin geleceği model, bölge ve çıkış yılına göre değişebiliyor.",
+    "LG'de programın adı webOS Re:New. LG, Ocak 2024'teki duyurusunda 2022 OLED serisinin tamamına ve 2022 QNED Mini LED 8K (QNED99/95) modellerine yeni webOS sürümü getireceğini açıkladı. CES 2025 İnovasyon Ödülleri sayfasında programın, seçili 2022 modellerine webOS 23, 24, 25 ve 26 olmak üzere dört yıl boyunca yıllık güncelleme sağladığı ve yeni LG TV'lerin çoğunun da dört güncelleme alacağı yazıyor. LG de yükseltmenin donanım performansını kapsamadığını not ediyor.",
+    "Google TV tarafında bütün markalar için geçerli tek bir süre yok; sürüm yükseltme takvimini TV'yi üreten marka belirliyor. Sony, TCL, Philips veya Hisense gibi bir markanın Google TV'li modelini alırken o markanın destek açıklamasına bakın. Uygulamaların Google Play üzerinden güncellenmeye devam etmesi, işletim sisteminin de yeni sürüme geçtiği anlamına gelmez."
+   ],
+   "note": "Bu taahhütler ülkeden ülkeye farklı uygulanabilir. Türkiye'de satılan modelin programa dahil olup olmadığını üreticinin Türkiye destek kanalından sorun."
+  },
+  {
    "h": "Gizlilik ve reklam ayarları",
    "p": [
     "Akıllı TV'ler kullanım verisi toplayabilir ve ana ekranda reklam gösterebilir. İlk kurulumda kişiselleştirilmiş reklam, ses ve görüntü tanıma gibi özellikleri gözden geçirin. Ayarlar menüsünde genellikle gizlilik veya veri kullanımı başlığı altında bu özellikleri kapatma imkanı bulunur."
@@ -144,5 +153,19 @@
    "a": "Büyük çoğunluğu var ama hepsi değil. Kullandığınız uygulamaların mağazada olduğunu satın almadan önce kontrol edin."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Samsung: One UI Tizen ve 7 yıllık işletim sistemi yükseltmesi",
+   "u": "https://www.samsung.com/uk/tvs/smart-tv/apps/"
+  },
+  {
+   "t": "LG: webOS Re:New yükseltme duyurusu",
+   "u": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/more-lg-smart-tv-owners-set-to-enjoy-the-latest-webos-upgrade-making-their-tvs-feel-brand-new/"
+  },
+  {
+   "t": "CES: LG webOS Re:New programı (2025 İnovasyon Ödülleri)",
+   "u": "https://www.ces.tech/ces-innovation-awards/2025/lg-webos-renew-program/"
+  }
+ ],
+ "updated": "2026-12-13"
 }

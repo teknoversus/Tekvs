@@ -90,6 +90,19 @@
    ]
   },
   {
+   "h": "Otomatik içerik tanıma (ACR) ve izleme verisi",
+   "p": [
+    "Birçok akıllı TV, ekranda ne izlendiğini tanıyabilen otomatik içerik tanıma (ACR) yazılımı taşır. Üreticiler bu bilgiyi içerik önerileri ve reklam için kullanır. Özelliğin adı markaya göre değişir; menülerde izleme bilgisi, görüntü tanıma veya ilgi alanına dayalı reklam gibi başlıklarla karşınıza çıkabilir.",
+    "Konunun neden ciddiye alındığını ABD'deki bir dava iyi gösteriyor. ABD Federal Ticaret Komisyonu (FTC), Şubat 2017'de VIZIO ile bir uzlaşma açıkladı. FTC'ye göre şirketin ACR yazılımı, internete bağlı 11 milyondan fazla televizyonda kullanıcıların onayı alınmadan saniye saniye izleme bilgisi topladı; bu veriye hanenin IP adresi, yakındaki kablosuz erişim noktaları ve posta kodu gibi bilgiler eşlik etti ve veriler başka şirketlerle paylaşıldı. Uzlaşmayla şirketten veri toplama ve paylaşma uygulamalarını açıkça bildirmesi, izleme bilgisi toplamadan önce TV sahibinden izin alması ve daha önce topladığı verilerin çoğunu silmesi istendi."
+   ],
+   "list": [
+    "İlk kurulumda karşınıza gelen gizlilik ve veri kullanımı ekranlarını okuyarak geçin; her maddeyi toplu kabul etmek zorunda kalmayabilirsiniz.",
+    "Kurulumdan sonra ayarların gizlilik veya genel bölümünde izleme bilgisi ve reklam kişiselleştirme seçeneklerini arayıp kapatın.",
+    "Büyük yazılım güncellemelerinden sonra bu ayarların yerinde durduğunu kontrol edin.",
+    "Bu seçenekleri kapattığınızda ana ekrandaki öneriler daha az kişisel olabilir; TV'nin yayın ve uygulama işlevleri ise kullanılmaya devam eder."
+   ]
+  },
+  {
    "h": "Yaygın yanlış bilinenler",
    "p": [
     "Akıllı TV'lerle ilgili bazı inanışlar satın alma kararını gereksiz yere etkileyebiliyor."
@@ -136,6 +149,11 @@
   {
    "t": "Best Buy Canada - Smart TV operating systems guide",
    "u": "https://blog.bestbuy.ca/tv-audio/smart-tv/smart-tv-operating-systems-guide"
+  },
+  {
+   "t": "FTC (MilitaryConsumer.gov): VIZIO izleme verisi uzlaşması",
+   "u": "https://www.militaryconsumer.gov/node/75147"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

@@ -70,6 +70,15 @@
    ]
   },
   {
+   "h": "PS5 ve Xbox Series X|S'te ilgili ayarlar",
+   "p": [
+    "Sony'nin Türkçe destek sayfasına göre PS5'te 120 Hz çıkışı Ayarlar > Ekran ve Video > Video Çıkışı > 120 Hz Çıkış yolundan açılır. VRR ayarı da aynı menüdedir. 'Desteklenmeyen Oyunlara Uygula' alt seçeneği, VRR desteği olmayan oyunlarda kare hızını dengelemeye yardım edebilir; oyun sırasında sorun görürseniz kapatılması öneriliyor. TV'niz ALLM destekliyorsa oyun başladığında düşük gecikme moduna kendiliğinden geçer. ALLM'yi tamamen kapatmak için VRR'yi de kapatmanız gerekir; konsol, medya uygulaması çalışırken ALLM sinyali göndermez.",
+    "Sony, 4K 120 Hz görüntü alamayanlara konsolun TV'deki HDMI 2.1 portuna bağlı olup olmadığını, kutudan çıkan kablonun ya da Ultra High Speed kablonun kullanılıp kullanılmadığını kontrol etmelerini öneriyor. Bazı televizyonlarda HDMI 2.1'i etkinleştirmek için TV'nin kendi ayarını da değiştirmek gerekebilir.",
+    "Microsoft'un Xbox Series X|S için hazırladığı TV rehberine göre konsol 4K görüntüyü her HDMI bağlantısından verebilir, ama 120 Hz, VRR ve ALLM gibi gelişmiş özellikler HDMI 2.1 ister ve bazı TV'lerde yalnızca belirli portlar HDMI 2.1 destekler. Rehber, Series X ile gelen Ultra High Speed kablonun kullanılmasını, mümkünse konsolun TV'ye doğrudan bağlanmasını ve sesin ARC veya eARC üzerinden soundbar ya da alıcıya gönderilmesini öneriyor. Yenileme hızı, VRR ve video modları konsolun ayarlarında TV ve ekran seçenekleri bölümünde bulunur; aynı bölümde TV'nin desteklediği 4K ve HDR özelliklerini gösteren bir bilgi ekranı da yer alır."
+   ],
+   "note": "Konsol ile TV arasına AV alıcı gibi bir cihaz koyduysanız ve sorun yaşıyorsanız Microsoft, önce aradaki cihazı çıkarıp konsolu doğrudan TV'ye bağlayarak denemeyi öneriyor."
+  },
+  {
    "h": "Ekran boyutu ve oturma mesafesi",
    "p": [
     "Oyunda ekrana masa veya koltuktan daha yakın oturulur. 55 ve 65 inç çoğu oyuncu için dengeli seçimdir. Çok büyük ekranlarda ekranın köşelerindeki arayüz öğelerini görmek için göz gezdirmek gerekir. Mesafeye göre boyut hesabı için TV ekran boyutu rehberimizdeki tabloyu kullanabilirsiniz."
@@ -141,6 +150,15 @@
   {
    "t": "RTINGS: Mini LED vs. OLED TVs",
    "u": "https://www.rtings.com/tv/learn/mini-led-vs-oled"
+  },
+  {
+   "t": "PlayStation: PS5 konsolunda 4K çözünürlüğü ve 120 Hz ayarları",
+   "u": "https://www.playstation.com/tr-tr/support/hardware/ps5-4k-resolution-guide/"
+  },
+  {
+   "t": "Xbox Wire: Xbox Series X|S için TV ayarları",
+   "u": "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

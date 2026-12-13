@@ -66,6 +66,36 @@
    ]
   },
   {
+   "h": "Ultra HD Premium logosu ne anlatır?",
+   "p": [
+    "'HDR destekli' yazısı bir eşik içermez, ama UHD Alliance'ın Ultra HD Premium sertifikası somut değerler koyar. What Hi-Fi'ın aktardığı kriterlere göre bu logoyu taşıyan bir TV'de en az 3840 x 2160 çözünürlük, 10 bit renk, BT.2020 renk alanında sinyal desteği, DCI-P3 renk alanının yüzde 90'ından fazlasını kapsama ve HDR10 ya da Dolby Vision ile HDR desteği bulunmalı.",
+    "Parlaklık ve siyah seviyesi için iki ayrı yol tanımlanmış. Biri LCD televizyonlar, diğeri OLED'ler düşünülerek belirlenmiş; ikisinden birini sağlamak yeterli."
+   ],
+   "table": {
+    "head": [
+     "Yol",
+     "Tepe parlaklık",
+     "Siyah seviyesi",
+     "Hedeflenen panel"
+    ],
+    "rows": [
+     [
+      "1",
+      "En az 1000 nit",
+      "0,05 nit altında",
+      "LCD (LED arka ışıklı)"
+     ],
+     [
+      "2",
+      "En az 540 nit",
+      "0,0005 nit altında",
+      "OLED"
+     ]
+    ]
+   },
+   "note": "Sertifika üreticinin başvurusuna bağlıdır ve her marka başvurmaz. Logosu olmayan bir TV de bu değerlere ulaşabilir; logo, HDR etiketli giriş seviyesi modelleri ayırmak için bir başlangıç noktasıdır, tek başına kalite sıralaması değildir."
+  },
+  {
    "h": "HDR'ye hazırlık kontrol listesi",
    "ol": [
     "TV'nin teknik özelliklerinde desteklenen HDR formatlarını kontrol edin.",
@@ -132,6 +162,11 @@
   {
    "t": "RTINGS: HDR10 vs HDR10+ vs Dolby Vision",
    "u": "https://www.rtings.com/tv/learn/hdr10-vs-dolby-vision"
+  },
+  {
+   "t": "What Hi-Fi: Ultra HD Premium kriterleri",
+   "u": "https://www.whathifi.com/advice/ultra-hd-premium-what-are-specs-which-tvs-support-it"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

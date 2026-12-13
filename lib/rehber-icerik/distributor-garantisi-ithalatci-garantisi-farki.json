@@ -72,6 +72,21 @@
    ]
   },
   {
+   "h": "Mevzuat ne diyor? Madde madde haklarınız",
+   "p": [
+    "Garanti konusundaki temel kurallar 6502 sayılı Tüketicinin Korunması Hakkında Kanun'da ve ona bağlı Garanti Belgesi Yönetmeliği ile Satış Sonrası Hizmetler Yönetmeliği'nde yer alıyor. Aşağıdaki maddeler, distribütör ya da ithalatçı ayrımı yapmadan herkes için geçerli."
+   ],
+   "list": [
+    "Garanti belgesini kim verir: Kanunun 56. maddesine göre garanti belgesini üretici veya ithalatçı düzenler; belgeyi eksiksiz doldurup tüketiciye verme sorumluluğu satıcıya aittir. Ticaret Bakanlığı'na göre belge kâğıt üzerinde ya da kalıcı veri saklayıcısıyla (örneğin elektronik olarak) verilebilir; tüketici isterse kâğıt verilmesi gerekir.",
+    "Süre: Garanti süresi malın teslim tarihinden başlar ve en az iki yıldır. Yönetmeliğe göre arıza nedeniyle tamirde geçen süre garanti süresine eklenir.",
+    "Sorumluluk: Kanunun 11. maddesine göre ayıplı malda tüketicinin seçimlik haklarının yerine getirilmesinden satıcı, üretici ve ithalatçı müteselsilen sorumludur. Garanti süresi içinde seçimlik hak talebi karşılanmazsa da aynı müteselsil sorumluluk geçerlidir.",
+    "Değişim, iade veya indirim: Ücretsiz onarım hakkını kullanmış olmanıza rağmen ürün garanti süresi içinde tekrar arızalanırsa, azami tamir süresi aşılırsa ya da yetkili servis, satıcı, üretici veya ithalatçının raporuyla tamirin mümkün olmadığı belirlenirse; bedel iadesi, ayıp oranında indirim veya ücretsiz değişim isteyebilirsiniz. Satıcı bu talebi reddedemez.",
+    "Tamir sırasında yedek cihaz: Satış Sonrası Hizmetler Yönetmeliği'ne göre garanti süresi içindeki arıza on iş günü içinde giderilemezse, üretici veya ithalatçının onarım tamamlanana kadar benzer özelliklere sahip başka bir malı tüketicinin kullanımına vermesi gerekir. Tüketici talep etmezse bu yükümlülük ortadan kalkar; bu yüzden yedek cihazı açıkça isteyin.",
+    "Satış sonrası hizmet: Üretici ve ithalatçı, Bakanlıkça belirlenen kullanım ömrü boyunca bakım ve onarım hizmeti sağlamak zorundadır; yani ithalatçı garantili üründe de bu yükümlülük ithalatçının üzerindedir."
+   ],
+   "note": "Bu bölüm mevzuatın sade bir özetidir, hukuki danışmanlık yerine geçmez. Somut bir uyuşmazlıkta güncel metni Resmî Gazete ve Ticaret Bakanlığı kaynaklarından kontrol edin."
+  },
+  {
    "h": "Hangisini almalısınız?",
    "list": [
     "Telefonu uzun yıllar kullanacaksanız ve sorunsuz servis istiyorsanız: distribütör garantisi.",
@@ -86,7 +101,7 @@
    "list": [
     "Garantiyi veren firmanın unvanı ve adresi: Markanın Türkiye kanalı mı, yoksa başka bir ithalatçı mı?",
     "Servis istasyonları listesi: Şehrinizde servis noktası var mı?",
-    "Garanti süresi ve başlangıç tarihi: Fatura tarihinden itibaren başlar.",
+    "Garanti süresi ve başlangıç tarihi: Kanuna göre süre malın teslim tarihinden başlar; fatura ve teslim belgesi bu tarihi kanıtlamaya yarar.",
     "Ürünün seri numarası ve IMEI'si: Belgede yazanla cihazdakinin aynı olduğunu kontrol edin."
    ]
   },
@@ -95,7 +110,7 @@
    "p": [
     "Garanti süresi içinde arızalanan ürün yetkili servise götürülür ve onarım ücretsiz yapılır. Onarım süresi yasal olarak sınırlıdır; bu süre aşılırsa ya da ürün kısa sürede tekrar tekrar arızalanırsa değişim veya iade talep edebilirsiniz.",
     "Distribütör garantili üründe bu süreç markanın yaygın servis ağı üzerinden yürür. İthalatçı garantili üründe ise süreç ithalatçının servis kapasitesine bağlıdır. Servis noktası şehrinizde yoksa ürünü kargoyla göndermeniz gerekebilir; bu da süreci uzatır.",
-    "Sorun yaşarsanız tüketici hakem heyetine başvurabilirsiniz. Başvuru e-Devlet üzerinden de yapılabiliyor."
+    "Sorun yaşarsanız tüketici hakem heyetine başvurabilirsiniz. Ticaret Bakanlığı'nın bilgilendirme metnine göre 2026'da değeri 186.000 TL'nin altındaki uyuşmazlıklarda ilçe veya il tüketici hakem heyetine başvurmak zorunlu; bu tutar ve üzerindeki uyuşmazlıklar hakem heyetinde değil tüketici mahkemesinde görülüyor. Başvuru şahsen, avukat aracılığıyla, posta yoluyla ya da e-Devlet üzerinden TÜBİS ile elektronik olarak yapılabiliyor; sözlü başvuru kabul edilmiyor. Elektronik başvuruda formu eksiksiz doldurup fatura, garanti belgesi ve servis fişi gibi belgeleri yüklemeniz gerekiyor."
    ]
   },
   {
@@ -116,7 +131,7 @@
   },
   {
    "q": "Garanti süresi ne kadar?",
-   "a": "Türkiye'de garanti belgesi zorunlu ürünlerde garanti süresi en az iki yıldır. Bu süre iki garanti türü için de aynıdır."
+   "a": "Türkiye'de garanti belgesi zorunlu ürünlerde garanti süresi, malın teslim tarihinden başlamak üzere en az iki yıldır. Bu süre iki garanti türü için de aynıdır ve tamirde geçen süre garanti süresine eklenir."
   },
   {
    "q": "Fark birkaç bin lira ise hangisini almalı?",
@@ -129,6 +144,10 @@
   {
    "q": "İthalatçı firma kapanırsa garanti ne olur?",
    "a": "Bu durumda süreç zorlaşabilir. Satıcıya ve gerekirse tüketici hakem heyetine başvurmanız gerekebilir. Tanınmış ve uzun süredir faaliyette olan ithalatçıları tercih etmek bu riski azaltır."
+  },
+  {
+   "q": "Ürünüm serviste uzun süre kalırsa yedek cihaz isteyebilir miyim?",
+   "a": "Evet. Satış Sonrası Hizmetler Yönetmeliği'ne göre garanti süresi içindeki arıza on iş günü içinde giderilemezse, üretici veya ithalatçı onarım bitene kadar benzer özelliklerde bir ürünü kullanımınıza vermek zorundadır. Bu hak talebe bağlı olduğu için servise teslim ederken yedek cihaz istediğinizi yazılı olarak belirtin. Garanti ithalatçı firmadan olsa da kural aynıdır."
   }
  ],
  "sources": [
@@ -139,7 +158,23 @@
   {
    "t": "T.C. Ticaret Bakanlığı",
    "u": "https://ticaret.gov.tr/"
+  },
+  {
+   "t": "T.C. Ticaret Bakanlığı: Garanti belgesi",
+   "u": "https://ticaret.gov.tr/tuketici/belgelendirme-islemleri/garanti-belgesi"
+  },
+  {
+   "t": "T.C. Ticaret Bakanlığı: 6502 sayılı Tüketicinin Korunması mevzuatı",
+   "u": "https://ticaret.gov.tr/tuketici/mevzuat/6502-sayili-tuketicinin-korunmasi-mevzuati"
+  },
+  {
+   "t": "T.C. Ticaret Bakanlığı: Tüketici hakem heyetlerine ilişkin bilgilendirme metni",
+   "u": "https://ticaret.gov.tr/tuketici/tuketici-hakem-heyetleri/tuketici-hakem-heyetlerine-iliskin-bilgilendirme-metni"
+  },
+  {
+   "t": "Lexpera: Satış Sonrası Hizmetler Yönetmeliği (güncel metin)",
+   "u": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/satis-sonrasi-hizmetler-yonetmeligi-2"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

@@ -95,6 +95,19 @@
    ]
   },
   {
+   "h": "İki tür OLED: WOLED ve QD-OLED",
+   "p": [
+    "OLED televizyonlar kendi içinde de ikiye ayrılır. WOLED panellerde beyaz ışık yayan katman renk filtrelerinden geçirilerek renk elde edilir. Kırmızı, yeşil ve mavi alt piksellerin yanında bir de beyaz alt piksel bulunur; ekranın beyaz göstermesi gerektiğinde ışık bu pikselden doğrudan geçer. Bu panelleri LG Display üretir ve LG'nin OLED televizyonları WOLED kullanır.",
+    "QD-OLED'de ise mavi ışık, kuantum noktaları sayesinde kırmızı ve yeşile dönüştürülür. Renk filtreleri ışığın önemli bir kısmını kaybettirdiği için bu yöntem enerji açısından daha verimlidir. Tom's Guide'ın karşılaştırmasına göre QD-OLED televizyonlar genel olarak sıradan WOLED modellerden daha parlak ve daha renkli görüntü verir. Samsung ve Sony'nin bazı OLED modelleri QD-OLED kullanır; LG ise QD-OLED televizyon satmıyor. Samsung ve Sony'nin bazı OLED modellerinde de WOLED panel bulunabiliyor.",
+    "LG'nin dört katmanlı yeni nesil WOLED panelleri (Primary RGB Tandem) parlaklıkta klasik WOLED'in önüne geçiyor ve bazı QD-OLED'leri aşabiliyor. Aynı değerlendirmeye göre renk performansında en yeni QD-OLED'ler yine öndedir."
+   ],
+   "list": [
+    "Aynı markanın aynı serisinde bile boyuta göre panel tipi değişebilir; satın almadan önce o boyutun hangi paneli kullandığını bağımsız testlerden kontrol edin.",
+    "Parlak ve doygun renkler sizin için öncelikliyse QD-OLED ile WOLED modellerin renk hacmi ölçümlerini karşılaştırın.",
+    "İki tür de piksel bazında ışık kontrolü yaptığı için siyah seviyesi ve kontrastta OLED'in temel avantajları ikisinde de geçerlidir."
+   ]
+  },
+  {
    "h": "Size hangisi uygun?",
    "list": [
     "Akşamları ışıkları kısıp film ve dizi izliyorsanız: OLED.",
@@ -166,6 +179,11 @@
   {
    "t": "RTINGS: Mini LED vs. OLED TVs",
    "u": "https://www.rtings.com/tv/learn/mini-led-vs-oled"
+  },
+  {
+   "t": "Tom's Guide: QD-OLED ve WOLED farkı",
+   "u": "https://www.tomsguide.com/au/tvs/oled-tvs/qd-oled-vs-woled-whats-the-difference-in-2025"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

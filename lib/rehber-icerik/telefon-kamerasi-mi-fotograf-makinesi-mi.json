@@ -88,6 +88,14 @@
    ]
   },
   {
+   "h": "Telefonda RAW çekmek farkı kapatır mı?",
+   "p": [
+    "Bazı telefonlar işlenmiş JPEG ya da HEIF yerine RAW (DNG) dosya da kaydedebilir. Apple'ın ProRAW formatı iPhone 12 Pro ve sonraki Pro modellerde bulunur; standart RAW verisini iPhone'un görüntü işlemesiyle birleştirir ve pozlamayı, rengi, beyaz dengesini sonradan daha geniş bir aralıkta düzeltmeye izin verir. Google Pixel'de kamera ayarlarından RAW/JPEG seçeneği açıldığında her kare JPEG ve RAW çifti olarak kaydedilir; Google'a göre RAW kayıt varsayılan modda ve Night Sight'ta çalışır.",
+    "Bedeli depolama alanıdır. Apple'a göre bir ProRAW dosyası 12 MP'de yaklaşık 25 MB, 48 MP'de yaklaşık 75 MB tutar ve HEIF ya da JPEG dosyalardan 10-12 kat büyüktür. 48 MP ProRAW yalnızca ana kamerada 1x'te mümkündür; ultra geniş açı, telefoto, gece modu, flaş ve makro çekimler 12 MP kaydedilir. ProRAW, Live Photos, Portre modu ve video ile birlikte kullanılamaz.",
+    "RAW düzenleme payını artırır ama sensörü büyütmez. Hareketli konu, optik zoom ve loş ortamda temiz görüntü gibi telefonun zorlandığı durumlarda fark büyük ölçüde sürer. Fotoğraflarınızı zaten bilgisayarda düzenliyorsanız RAW, makine almadan önce denemeye değer bir ara adımdır; düzenlemiyorsanız büyük dosyalar dışında pek bir şey kazandırmaz."
+   ]
+  },
+  {
    "h": "Telefonda daha iyi fotoğraf için ipuçları",
    "list": [
     "Lensi silin: Cepte taşınan telefonun kamerası yağ ve tozla kaplanır; bulanık fotoğrafların en yaygın nedeni budur.",
@@ -117,13 +125,29 @@
   {
    "q": "İkinci el fotoğraf makinesi almak mantıklı mı?",
    "a": "Fotoğraf makineleri genellikle uzun ömürlüdür ve ikinci el pazarı geniştir. Deklanşör sayısını, sensör temizliğini ve lens bağlantısını kontrol ederek alınırsa iyi bir başlangıç olabilir."
+  },
+  {
+   "q": "Telefonda RAW çekmek için ayrı uygulama gerekir mi?",
+   "a": "Her zaman değil. Desteklenen iPhone Pro modellerinde ProRAW, Ayarlar uygulamasının kamera format seçeneklerinden açılır ve Kamera uygulamasındaki RAW simgesiyle kullanılır. Pixel'de kamera ayarlarındaki RAW/JPEG seçeneği yeterlidir. Diğer telefonlarda RAW genellikle pro ya da manuel mod içinde yer alır. Düzenleme için telefonun galeri uygulaması ya da RAW destekli bir düzenleme programı kullanılabilir."
+  },
+  {
+   "q": "RAW dosyalar telefonda çok yer kaplar mı?",
+   "a": "Evet. Apple'ın verdiği değerlere göre bir ProRAW fotoğraf 12 MP'de yaklaşık 25 MB, 48 MP'de yaklaşık 75 MB tutar. RAW'ı yalnızca sonradan düzenleyeceğiniz kareler için açmak ve düzenli olarak bilgisayara ya da buluta aktarmak depolamayı rahatlatır."
   }
  ],
  "sources": [
   {
    "t": "TeknoVersus kamera karşılaştırmaları",
    "u": "https://teknoversus.com.tr/kamera.html"
+  },
+  {
+   "t": "Apple Destek: Apple ProRAW hakkında",
+   "u": "https://support.apple.com/en-gb/119916"
+  },
+  {
+   "t": "Google: Pixel'de RAW + JPEG fotoğraflar",
+   "u": "https://support.google.com/pixelcamera/answer/9940184?hl=en-GB"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

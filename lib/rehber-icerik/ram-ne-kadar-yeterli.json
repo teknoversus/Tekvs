@@ -12,7 +12,7 @@
    "h": "RAM ne işe yarar, depolama alanından farkı nedir?",
    "p": [
     "RAM, cihazın o anda üzerinde çalıştığı verileri tuttuğu hızlı ve geçici bellektir. Bir uygulamayı açtığınızda gerekli dosyalar depolamadan RAM'e yüklenir; işlemci bu verilere RAM üzerinden çok daha hızlı erişir. Cihaz kapandığında RAM'deki her şey silinir.",
-    "Depolama alanı (telefonda 128 GB, 256 GB gibi yazan değer; bilgisayarda SSD) ise fotoğraflarınızın, uygulamalarınızın ve belgelerinizin kalıcı olarak durduğu yerdir. Kısacası depolama bir arşiv dolabı, RAM ise üzerinde çalıştığınız masa gibidir. Masa küçükse dosyaları sürekli dolaba geri koyup tekrar çıkarmanız gerekir; cihaz da bu sırada yavaşlar.",
+    "Depolama alanı (telefonda 128 GB, 256 GB gibi yazan değer; bilgisayarda SSD) ise fotoğraflarınızın, uygulamalarınızın ve belgelerinizin kalıcı olarak durduğu yerdir. Depolama bir arşiv dolabı, RAM ise üzerinde çalıştığınız masa gibidir. Masa küçükse dosyaları sürekli dolaba geri koyup tekrar çıkarmanız gerekir; cihaz da bu sırada yavaşlar.",
     "Bu yüzden 256 GB depolamalı ama 4 GB RAM'li bir telefon, fotoğraf saklamakta rahat olsa da uygulamalar arasında geçişte zorlanabilir."
    ]
   },
@@ -81,6 +81,14 @@
    }
   },
   {
+   "h": "Üreticilerin koyduğu alt sınırlar ne söylüyor?",
+   "p": [
+    "Microsoft'un Windows 11 için belirlediği asgari bellek 4 GB. Aynı şirket, cihaz üzerinde çalışan yapay zekâ özellikleri sunan Copilot+ PC'ler için ise en az 16 GB DDR5 veya LPDDR5 bellek şartı koyuyor; bu cihazlarda 40 TOPS üzeri NPU ve en az 256 GB depolama da isteniyor.",
+    "Apple tarafında tablo benzer. Apple'ın teknik özellik sayfalarına göre M5 çipli MacBook Air ve M5 çipli 14 inç MacBook Pro 16 GB birleşik bellekle başlıyor, satın alırken 24 GB veya 32 GB'a çıkarılabiliyor. Yani iki büyük platform da yeni nesil dizüstüler için 16 GB'ı başlangıç noktası olarak kabul ediyor.",
+    "Bu durum ikinci el ya da indirimli eski stok alırken işe yarar bir ölçü sunuyor. 8 GB'lı bir dizüstü bugün Windows 11'i rahatça açar ve günlük işleri yürütür; ancak bellek lehimliyse cihaz, üreticilerin yeni cihazlar için belirlediği tabanın altında kalır ve sonradan bu açığı kapatmanın yolu yoktur. Bellek yuvası olan bir modelde ise 8 GB ile başlayıp ileride ikinci modülü eklemek mantıklı bir ara çözüm olabilir."
+   ]
+  },
+  {
    "h": "Sanal RAM, lehimli bellek ve çift kanal: alırken bilmeniz gerekenler",
    "p": [
     "Birçok Android telefonda RAM Plus, sanal RAM veya bellek genişletme adıyla bir özellik bulunur. Bu özellik depolama alanının bir bölümünü RAM gibi kullanır. Depolama, gerçek RAM'den çok daha yavaş olduğu için bu ek alan arka plandaki uygulamaları biraz daha uzun tutmaya yardım eder ama gerçek RAM'in yerini tutmaz. Kutudaki 8+8 GB gibi ifadelerde yalnızca ilk rakamı dikkate alın.",
@@ -135,6 +143,19 @@
   {
    "t": "Wikipedia: DIMM (SO-DIMM pin sayıları)",
    "u": "https://en.wikipedia.org/wiki/DIMM"
+  },
+  {
+   "t": "Microsoft: Windows 11 özellikleri ve sistem gereksinimleri",
+   "u": "https://www.microsoft.com/en-gb/windows/windows-11-specifications"
+  },
+  {
+   "t": "Apple: MacBook Air teknik özellikleri",
+   "u": "https://www.apple.com/uk/macbook-air/specs/"
+  },
+  {
+   "t": "Apple Destek: MacBook Pro (14 inç, M5) teknik özellikleri",
+   "u": "https://support.apple.com/125405"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

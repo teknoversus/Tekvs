@@ -73,6 +73,49 @@
    "note": "Prizlerin ve anahtarların tam üstü ve altı, elektrik kablolarının en sık geçtiği hatlardır. Bu bölgelerde delmeyin; mümkünse bir duvar tarayıcı (kablo/boru dedektörü) kullanın. Delmeden önce ilgili sigortayı kapatmak ek bir güvenlik önlemidir."
   },
   {
+   "h": "Samsung'un montaj öncesi kontrol listesi",
+   "p": [
+    "Samsung, duvar montajından önce dikkat edilmesi gerekenleri ayrı bir destek sayfasında topluyor. Rakamlar Samsung televizyonları için verilmiş olsa da çoğu marka için iyi bir başlangıç noktası.",
+    "Yükseklik için verilen örnek, oturma odasında ekranın ortasının yerden yaklaşık 42 inç, yani 107 cm civarında olması. Bu değer standart bir kanepede oturan ortalama boydaki bir yetişkinin göz hizasına denk geliyor. Altında TV ünitesi ya da başka bir mobilya kalacaksa Samsung, ekranı mobilyanın yaklaşık 10-15 cm üstüne asmayı öneriyor.",
+    "Şömine üstü konusunda Samsung açıkça montaj önermiyor. Televizyonun 40 °C'yi (104 °F) aşmaması gerektiğini, odun yakılan şöminelerde külün ekrana ve havalandırma deliklerine birikebileceğini belirtiyor. Banyo gibi nemli, aşırı sıcak, soğuk ya da tozlu ortamlar da önerilmeyen yerler arasında."
+   ],
+   "table": {
+    "head": [
+     "Ekran boyutu (yaklaşık)",
+     "Samsung'un belirttiği VESA ölçüsü (mm)"
+    ],
+    "rows": [
+     [
+      "19-22 inç",
+      "100 x 100"
+     ],
+     [
+      "23-29 inç",
+      "200 x 100"
+     ],
+     [
+      "30-43 inç",
+      "200 x 200"
+     ],
+     [
+      "46-75 inç",
+      "400 x 400"
+     ],
+     [
+      "75 inç ve üzeri",
+      "600 x 400"
+     ]
+    ]
+   },
+   "list": [
+    "Vidalar: Aparatla birlikte gelen vidaları kullanın. Kaybolduysa üreticinin yedek parça kanalından ya da uyumlu bir vida setinden temin edin.",
+    "Aparat derinliği: Duvara çok yapışık aparatlarda TV'nin arkasında hava dolaşımı için boşluk kalmayabilir. Samsung'un kendi ince duvar aparatlarında bu mesafe yaklaşık 1,8-4 cm.",
+    "Kaldırma: Samsung, TV'yi aparata tek başına takmaya çalışmamanızı, mutlaka bir yardımcıyla kaldırmanızı istiyor.",
+    "Kablolar: Duvar içinden kablo geçirecekseniz bu iş için uygun sınıftaki kabloları ya da hazır kablo geçiş kitlerini kullanın."
+   ],
+   "note": "Tablodaki VESA eşleştirmesi bir ortalamadır; aynı boyuttaki iki model farklı ölçü kullanabilir. Kesin değer için TV'nizin kılavuzuna veya arka paneldeki vida deliklerinin arasındaki mesafeye bakın."
+  },
+  {
    "h": "Adım adım montaj",
    "p": [
     "Aşağıdaki adımlar genel bir akıştır. Aparatın kendi kurulum kılavuzu her zaman önceliklidir; vida boyları ve dübel sayıları modele göre değişir."
@@ -136,6 +179,11 @@
   {
    "t": "Ergotron - VESA Standard",
    "u": "https://www.ergotron.com/en-us/support/vesa-standard"
+  },
+  {
+   "t": "Samsung: TV'yi duvara monte etmeden önce dikkat edilecekler",
+   "u": "https://www.samsung.com/us/support/answer/ANS10006945"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

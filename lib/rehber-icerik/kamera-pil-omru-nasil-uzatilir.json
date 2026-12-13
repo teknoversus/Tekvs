@@ -80,6 +80,14 @@
    ]
   },
   {
+   "h": "Yedek pillerle uçağa binerken",
+   "p": [
+    "Kamera pilleri lityum iyon olduğu için havayolu kurallarına tabidir. ABD Federal Havacılık İdaresi'nin (FAA) yolcu rehberine göre kameraya takılı olmayan yedek lityum iyon piller yalnızca kabin bagajında taşınabilir. Kabin çantanız kapıda ya da uçak yanında bagaja alınırsa yedek pilleri çıkarıp yanınızda tutmanız gerekir.",
+    "Sınır, pil başına watt saat (Wh) değerine göre konur. 100 Wh'e kadar olan piller için havayolu onayı gerekmez. 101-160 Wh arasındaki piller havayolu onayına bağlıdır ve bu aralıktan en fazla iki yedek pil taşınabilir. Wh değeri pilin üzerinde yazmıyorsa voltajı amper saatle çarpın: 7,2 V ve 2000 mAh (2 Ah) değerli bir pil 14,4 Wh eder.",
+    "Pil kutupları başka metallerle temas etmemelidir. FAA bunun için pilleri satış ambalajında ya da pil kutusunda tutmayı, kutupları bantlamayı veya her pili ayrı bir plastik poşete koymayı önerir. Hasarlı ya da geri çağrılmış piller taşınmamalıdır. Bunlar FAA'nın ABD uçuşları için yayımladığı kurallardır; havayolları daha sıkı sınırlar koyabildiği için Türkiye çıkışlı uçuşlar dahil her yolculuktan önce kendi havayolunuzun sayfasına bakın."
+   ]
+  },
+  {
    "h": "Soğuk havada ve uzun süre saklarken",
    "p": [
     "Lityum iyon piller soğukta daha az güç verir ve kamera pil doluyken bile boş uyarısı verebilir. Yedek pilleri iç cebinizde, vücut sıcaklığına yakın taşıyın ve kameradaki pil zayıfladığında onlarla değiştirin. Çıkardığınız soğuk pil ısındığında kapasitesinin bir kısmını geri kazanır.",
@@ -128,6 +136,11 @@
   {
    "t": "Sony Yardım Kılavuzu: Pil ömrü ve kaydedilebilir görüntü sayısı",
    "u": "https://helpguide.sony.net/ilc/2020/v1/en/contents/TP1000138646.html"
+  },
+  {
+   "t": "FAA: Lityum piller ve yolcu bagajı kuralları",
+   "u": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

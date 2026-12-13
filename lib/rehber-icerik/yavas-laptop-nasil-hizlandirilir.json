@@ -24,12 +24,25 @@
    "ol": [
     "Bilgisayarı yeniden başlatın. Haftalarca uyku modunda kalan bir sistemde biriken işlemler ve bekleyen güncellemeler yeniden başlatmayla temizlenir.",
     "Başlangıç uygulamalarını azaltın: Windows 11'de Ayarlar > Uygulamalar > Başlangıç, Windows 10'da Görev Yöneticisi'nin Başlangıç sekmesi. Sohbet, oyun mağazası, bulut eşitleme gibi her açılışta gerekmeyen uygulamaları kapatın; güvenlik yazılımını ve dokunmatik yüzey, ses gibi donanım sürücülerinin yardımcılarını açık bırakın.",
-    "Sistem diskinde boş alan açın: Ayarlar > Sistem > Depolama ekranında geçici dosyaları ve temizleme önerilerini inceleyin. Depolama Algılayıcısı'nı açarak geçici dosyaların ve geri dönüşüm kutusunun düzenli temizlenmesini sağlayabilirsiniz. Sistem diskinin tamamen dolmaması, özellikle SSD'lerde performans için önemlidir.",
+    "Sistem diskinde boş alan açın: Ayarlar > Sistem > Depolama ekranında geçici dosyaları ve temizleme önerilerini inceleyin. Akıllı Depolama'nı açarak geçici dosyaların ve geri dönüşüm kutusunun düzenli temizlenmesini sağlayabilirsiniz. Sistem diskinin tamamen dolmaması, özellikle SSD'lerde performans için önemlidir.",
     "Kullanmadığınız programları kaldırın: Ayarlar > Uygulamalar > Yüklü uygulamalar listesinde, üreticinin önceden yüklediği deneme sürümü yazılımlar ve unuttuğunuz araçlar arka planda kaynak harcıyor olabilir.",
     "Güç modunu kontrol edin: Ayarlar > Sistem > Güç ve pil bölümünde Güç modu en iyi güç verimliliğine ayarlıysa işlemci bilerek yavaşlatılır. Prize takılıyken dengeli veya en iyi performans seçeneğini kullanın. Çoğu dizüstünün pildeyken prizdekinden daha yavaş çalıştığını da hesaba katın.",
     "Windows Update'i ve sürücüleri güncelleyin; özellikle ekran kartı, yonga seti ve BIOS güncellemelerini üreticinin destek sitesinden kontrol edin.",
     "Zararlı yazılım taraması yapın: Windows Güvenliği > Virüs ve tehdit koruması > Tarama seçenekleri altında Tam tarama'yı çalıştırın. Şüpheniz sürüyorsa aynı ekrandaki Microsoft Defender Çevrimdışı tarama seçeneğini kullanın.",
     "Tarayıcıyı düzenleyin: Kullanmadığınız eklentileri kaldırın, onlarca sekmeyi açık tutmak yerine yer imlerine ekleyin. Chrome ve Edge'deki bellek tasarrufu ya da uyku sekmeleri özelliği, arka plandaki sekmelerin belleği serbest bırakmasını sağlar."
+   ]
+  },
+  {
+   "h": "Microsoft'un önerdiği ek Windows ayarları",
+   "p": [
+    "Microsoft'un performans ipuçları sayfasında yukarıdaki adımlara ek olarak sık atlanan birkaç ayar daha var. Bunlar özellikle düşük donanımlı dizüstülerde işe yarayabilir; Microsoft da eski donanımda bu adımların sınırlı iyileşme sağlayabileceğini not ediyor."
+   ],
+   "list": [
+    "Arka plan uygulamalarını kısıtlayın: Ayarlar > Uygulamalar > Yüklü uygulamalar listesinde bir uygulamanın Gelişmiş seçenekler ekranını açın, Arka plan uygulama izinleri altındaki \"Bu uygulamanın arka planda çalışmasına izin ver\" listesinden Hiçbir zaman'ı seçin.",
+    "Görsel efektleri azaltın: Başlat aramasına \"Windows'un görünümünü ve performansını ayarlayın\" yazın, Görsel Efektler sekmesinde \"En iyi performans için ayarla\" seçeneğini işaretleyin. Animasyonlar ve gölgeler kapanır; görünüm sadeleşir ama zayıf grafik birimli cihazlarda arayüz daha çevik hissedilebilir.",
+    "Gereksiz bildirimleri kapatın: Ayarlar > Sistem > Bildirimler bölümünde ihtiyaç duymadığınız uygulamaların bildirimlerini kapatın.",
+    "Sürücüleri iyileştirin: Başlat aramasında Sürücüleri Birleştir ve İyileştir aracını açın, sürücüyü seçip Optimize Et'e basın. Windows bunu zaten düzenli olarak yapar; zamanlanmış iyileştirmenin kapatıldığından şüpheleniyorsanız elle çalıştırmak işe yarar.",
+    "Sistem durumuna bakın: Windows Güvenliği uygulamasındaki Cihaz performansı & sistem durumu sayfası, depolama kapasitesi, pil ömrü, uygulamalar ve yazılımlar ile Windows Saati hizmeti için kontrol sonucu gösterir. Sarı işaretli bir madde varsa üzerine tıklayıp önerilere bakın."
    ]
   },
   {
@@ -136,5 +149,15 @@
    "a": "İşlemci sıradan işlerde bile sürekli tam yükteyse, RAM lehimli ve yetersizse veya cihaz artık güncel işletim sistemi güncellemelerini alamıyorsa yükseltme seçenekleri tükenmiş demektir. Bu durumda onarım maliyetini yeni cihazla karşılaştırmak daha doğru olur."
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "t": "Microsoft Destek: Windows'da bilgisayar performansını artırma ipuçları",
+   "u": "https://support.microsoft.com/tr-tr/help/4002019/windows-10-improve-pc-performance"
+  },
+  {
+   "t": "Microsoft Destek: Windows Güvenliği'nde cihaz performansı ve sistem durumu",
+   "u": "https://support.microsoft.com/tr-tr/Windows/Security/windows-security/device-performance-and-health-in-the-windows-security-app"
+  }
+ ],
+ "updated": "2026-12-13"
 }

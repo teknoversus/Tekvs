@@ -87,6 +87,15 @@
    "note": "HDD'li bir bilgisayar düzenli olarak tıkırtı sesi çıkarıyor ya da dosyaları açarken donuyorsa vakit kaybetmeden yedek alın. Diski açmaya çalışmayın; veri kurtarma gerekiyorsa profesyonel bir veri kurtarma hizmetine başvurun."
   },
   {
+   "h": "Windows'ta SSD'nin bakımını ve sağlığını kontrol etmek",
+   "p": [
+    "Windows sürücüleri varsayılan olarak haftada bir kez kendiliğinden iyileştiriyor. Microsoft'un açıklamasına göre bu işlem HDD'lerde dosyaları okunması kolay olacak şekilde yeniden dizen birleştirme (defrag) olarak, SSD'lerde ise sürücüye boşta olduğunda hangi alanları güvenle temizleyebileceğini bildiren TRIM olarak yapılıyor. Başlat menüsünde Sürücüleri Birleştir ve İyileştir aracını aratarak sürücülerin listesini ve zamanlanmış iyileştirme ayarını görebilirsiniz. Windows, zamanlanmış iyileştirmeyi üç kez üst üste kaçırırsa sıklığı kendisi artırıyor.",
+    "Windows 11, NVMe SSD'lerin sağlığını da izliyor. Microsoft'a göre bu izleme yalnızca NVMe SSD'leri kapsıyor; SATA SSD'ler ve HDD'ler için bu uyarılar üretilmiyor. Ayarlar uygulamasının depolama bölümündeki gelişmiş depolama ayarlarından diskler ve birimler ekranına gidip sürücünün özelliklerini açtığınızda üç değer görürsünüz: üreticinin öngördüğü ömre göre hesaplanan tahmini kalan ömür, kullanılabilir yedek alan yüzdesi ve sürücünün santigrat cinsinden sıcaklığı.",
+    "Windows bir NVMe SSD için kritik uyarı gösterirse bunun üç nedeni olabilir: Yedek alan üreticinin güvenlik eşiğinin altına düşmüştür, ciddi ortam hataları ya da iç hata nedeniyle güvenilirlik azalmıştır veya sürücü salt okunur moda geçmiştir. Salt okunur durumda verilerinize hâlâ erişebilirsiniz ama sürücüye yeni bir şey yazamazsınız. Microsoft bu uyarının ciddiye alınmasını ve verilerin yedeklenmesini öneriyor."
+   ],
+   "note": "SATA SSD'ler ve HDD'ler bu Windows uyarısının kapsamında olmadığı için bu tür bir sürücü kullanıyorsanız durumunu üreticinin kendi yazılımıyla kontrol edin ve düzenli yedek almayı ihmal etmeyin."
+  },
+  {
    "h": "Yaygın yanlış bilinenler",
    "p": [
     "SSD'ler hakkında hâlâ eski dönemlerden kalma bazı inanışlar dolaşıyor. Bunlar karar verirken yanlış yönlendirebilir."
@@ -139,6 +148,15 @@
   {
    "t": "IBM: NVMe ve SATA karşılaştırması",
    "u": "https://www.ibm.com/topics/nvme-vs-sata"
+  },
+  {
+   "t": "Microsoft Destek: Windows'ta sürücüleri birleştirme ve iyileştirme",
+   "u": "https://support.microsoft.com/en-gb/help/4026701/windows-defragment-your-windows-10-pc"
+  },
+  {
+   "t": "Microsoft Destek: Depolama aygıtı için kritik uyarı",
+   "u": "https://support.microsoft.com/help/4564625"
   }
- ]
+ ],
+ "updated": "2026-12-13"
 }

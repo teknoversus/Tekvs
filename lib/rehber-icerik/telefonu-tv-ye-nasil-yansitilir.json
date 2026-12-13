@@ -90,6 +90,21 @@
    "note": "Hiçbir cihaz TV'yi bulamıyor ve TV'nin ağ bağlantısı da sorunluysa önce TV'nin internete bağlanıp bağlanmadığını kontrol edin. Ağ menüsü boş geliyor ya da kablosuz ağlar hiç listelenmiyorsa donanımsal arıza olabilir; yetkili servise başvurun."
   },
   {
+   "h": "Google'ın Android yansıtma için önerdiği ağ koşulları",
+   "p": [
+    "Android ekranını Chromecast'e veya Google Cast destekli bir TV'ye yansıtırken görüntü takılıyor ya da cihaz hiç bulunamıyorsa sorun çoğu zaman ağdadır. Google'ın destek sayfasında bunun için birkaç somut koşul sıralanıyor."
+   ],
+   "list": [
+    "Telefon ile TV veya yayın cihazı aynı Wi-Fi ağ adına (SSID) bağlı olmalı.",
+    "Ağda AP izolasyonu (istemci izolasyonu) kapalı olmalı. Bu ayar modem arayüzünden değiştirilir. Misafir ağları, otel ve ortak kullanım ağları genellikle izolasyon açık çalıştığı için yansıtmayı engeller.",
+    "Görüntü takılıyorsa telefonu yayın cihazına 4 metreden yakın tutun; yayın cihazı ya da TV de modeme 4 metre veya daha yakın olsun.",
+    "İki cihazın da aynı frekans bandında, yani ikisinin de 2,4 GHz ya da ikisinin de 5 GHz'te olduğundan emin olun.",
+    "Google Home uygulamasındaki kontroller için Android 8.0 veya üzeri gerekiyor. Google, bazı Android cihazların akıcı bir yansıtma için yeterli işlem gücüne sahip olmayabileceğini de belirtiyor.",
+    "Ses kısık geliyorsa Google Home uygulamasındaki medya kontrolünden ses seviyesini ayrıca yükseltin."
+   ],
+   "note": "Bu öneriler Google Cast kullanan cihazlar için yazılmıştır. Samsung, LG gibi markaların kendi ekran paylaşma özelliklerinde de aynı ağ mantığı çoğunlukla geçerlidir, ancak ayar adları ve gereksinimler için TV'nizin kılavuzuna bakın."
+  },
+  {
    "h": "Sık yapılan hatalar ve pratik ipuçları",
    "p": [
     "Yansıtmayı her gün kullananların fark ettiği birkaç ayrıntı, deneyimi belirgin şekilde iyileştirir."
@@ -178,7 +193,15 @@
   {
    "t": "Apple Destek - AirPlay ile video aktarma veya ekran yansıtma",
    "u": "https://support.apple.com/102661"
+  },
+  {
+   "t": "Google: Android ekran yansıtma deneyimini iyileştirme",
+   "u": "https://support.google.com/chromecast/answer/6050397?hl=en"
+  },
+  {
+   "t": "Google: Google Home uygulamasından Android ekranını yansıtma",
+   "u": "https://support.google.com/chromecast/answer/6059461?hl=en"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-13"
 }

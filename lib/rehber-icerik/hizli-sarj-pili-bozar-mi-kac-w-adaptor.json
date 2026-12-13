@@ -74,6 +74,15 @@
    ]
   },
   {
+   "h": "Şarj sınırı ve akıllı şarj ayarları",
+   "p": [
+    "Pilin uzun süre yüzde 100'de beklemesi yıpranmayı hızlandırıyor. Telefon üreticileri bu yüzden şarjı belli bir seviyede durduran ayarlar sunuyor ve hızlı şarj kullansanız da bu ayarlar pili korumanın en kolay yolu.",
+    "iPhone 15 ve sonrasında Ayarlar > Pil > Şarj bölümünden yüzde 80 ile 100 arasında, yüzde 5'lik adımlarla bir şarj sınırı seçebiliyorsunuz. Sınır 100'de kalırsa \"Optimize Edilmiş Pil Şarjı\" devreye giriyor: Telefon günlük alışkanlıklarınızı öğrenip gece şarjı yüzde 80'de bekletiyor ve kalkmanıza yakın tamamlıyor. Sınırı 100'ün altına çektiğinizde iPhone, pil yüzdesini doğru hesaplamak için ara sıra yine de yüzde 100'e kadar dolabiliyor; bu normal.",
+    "Android tarafında da Samsung, Xiaomi, OnePlus gibi markaların çoğunda \"pil koruma\" ya da \"akıllı şarj\" adıyla benzer bir seçenek var. Menü adı ve sınır değeri markaya göre değişiyor; pil ayarlarının altında bakmak yeterli."
+   ],
+   "note": "Şarj sınırı günlük pil süresini biraz azaltır. Gün boyu telefonu yoğun kullanıyorsanız sınırı yüzde 85-90 gibi bir değerde tutmak iyi bir orta yol olabilir."
+  },
+  {
    "h": "Pil sağlığını nasıl kontrol edersiniz?",
    "p": [
     "iPhone'da Ayarlar > Pil > Pil Sağlığı menüsünden maksimum kapasiteyi görebilirsiniz. Birçok Android telefonda da Ayarlar > Pil veya Cihaz bakımı altında pil durumu bilgisi bulunur; bazı markalar ayrıntılı bilgiyi destek uygulamasında gösterir. Kapasite yaklaşık yüzde 80'in altına düştüğünde pil değişimi düşünülebilir."
@@ -110,7 +119,11 @@
   {
    "t": "USB-IF: USB PD 3.1 duyurusu (240 W)",
    "u": "https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf"
+  },
+  {
+   "t": "Apple Destek: iPhone'da şarj sınırı ve optimize edilmiş pil şarjı",
+   "u": "https://support.apple.com/108055"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

@@ -87,6 +87,14 @@
    ]
   },
   {
+   "h": "Yazılım güncellemesi kaç yıl sürüyor?",
+   "p": [
+    "Telefonu uzun kullanmayı planlıyorsanız güncelleme süresi fiyattan sonraki en önemli ölçütlerden biri. Bu konuda Android tarafında son birkaç yılda büyük değişim oldu. Google, Pixel 8 ve sonrası için cihazın ABD'de satışa çıktığı tarihten itibaren yedi yıl Android ve güvenlik güncellemesi sözü veriyor. Samsung da Galaxy S24 serisinden itibaren amiral gemilerinde yedi nesil Android güncellemesi ve yedi yıl güvenlik güncellemesi taahhüt ediyor, ancak zamanlamanın modele ve pazara göre değişebileceğini de not düşüyor.",
+    "Apple ise belirli bir yıl sayısı açıklamıyor; ama geçmiş uygulaması uzun destekten yana. Örneğin 2025'te yayımlanan iOS 26, 2019 çıkışlı iPhone 11 serisini de destekledi. Yeni iOS sürümünü alamayan eski iPhone'lar da bir süre daha güvenlik güncellemesi almaya devam ediyor.",
+    "Yalnız bu uzun destek sözleri çoğunlukla üst segment modeller için geçerli. Giriş ve orta segment Android telefonlarda süre daha kısa olabiliyor; satın almadan önce markanın o modele özel güncelleme politikasına bakmak gerekiyor."
+   ]
+  },
+  {
    "h": "Uzun vadeli maliyet",
    "p": [
     "Telefonun etiket fiyatı hikâyenin yalnızca bir kısmı. iPhone'lar ikinci elde değerini daha iyi korur; iki üç yıl sonra satıp yenisini alacaksanız bu fark toplam maliyeti düşürür. Öte yandan iPhone'da aksesuarlar ve depolama yükseltmeleri genellikle daha pahalıdır, bulut depolama aboneliği de çoğu kullanıcıda zamanla gündeme gelir.",
@@ -126,7 +134,19 @@
   {
    "t": "TeknoVersus telefon karşılaştırmaları",
    "u": "https://teknoversus.com.tr/telefon.html"
+  },
+  {
+   "t": "Google Pixel Yardım: Pixel güncellemeleri ne kadar sürer?",
+   "u": "https://support.google.com/pixelphone/answer/4457705"
+  },
+  {
+   "t": "9to5Google: Samsung Galaxy S24 yedi yıl Android güncellemesi",
+   "u": "https://9to5google.com/2024/01/17/samsung-galaxy-s24-android-updates-policy/"
+  },
+  {
+   "t": "MacRumors: iOS 26, iPhone 11 ve sonrasıyla uyumlu",
+   "u": "https://www.macrumors.com/2025/06/09/ios-26-supports-iphone-11-and-newer/"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

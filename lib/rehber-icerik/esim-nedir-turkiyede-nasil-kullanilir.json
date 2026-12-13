@@ -26,6 +26,14 @@
    "note": "QR kodu tek kullanımlıktır ve belirli bir süre geçerlidir. Profili silerseniz yeni bir QR kod almanız gerekir; kodu başkasıyla paylaşmayın."
   },
   {
+   "h": "Yurt dışından alınan iPhone'da eSIM ve IMEI kaydı",
+   "p": [
+    "Apple'ın Türkiye'ye özel destek sayfasına göre eSIM, Türkiye'deki bir operatörün hattını fiziksel SIM olmadan etkinleştirmenizi sağlıyor. 23 Haziran 2020'den sonra kurulumu yapılan cihazlarda eSIM özelliği kurulumdan sonra kendiliğinden açılıyor. Bu tarihten önce kurulmuş bir cihazda ise önce yedek alıp iOS'u güncellemeniz, ardından cihazı sıfırlayıp yeniden kurmanız gerekiyor.",
+    "Yurt dışından getirilen telefonlarda ayrıca IMEI kaydı şart. Apple'ın aynı sayfasında, BTK'nın Türkiye'de 120 günü aşan kullanım için IMEI kaydı istediği belirtiliyor. Kayıt yapılmazsa telefon \"Servis Yok\" durumuna düşüyor ve Türkiye'de mobil şebekeye bağlanamıyor. Kayıt e-Devlet üzerinden yapılıyor; adımlar için IMEI kaydı rehberimize bakabilirsiniz.",
+    "Samsung tarafında Türkiye destek sayfası, eSIM'i destekleyen Galaxy modellerini ve Türk Telekom, Turkcell ve Vodafone desteğini listeliyor. Bazı Galaxy modellerinde mevcut fiziksel SIM'i Ayarlar > Bağlantılar > SIM yöneticisi bölümünden doğrudan eSIM'e dönüştürmek de mümkün; bu özelliğin kullanılabilirliği operatöre bağlı."
+   ]
+  },
+  {
    "h": "Avantajlar ve dezavantajlar",
    "table": {
     "head": [
@@ -114,7 +122,15 @@
   {
    "t": "Turkcell eSIM resmî sayfası",
    "u": "https://www.turkcell.com.tr/servisler/bilgi/turkcell-e-sim"
+  },
+  {
+   "t": "Apple Destek: Türkiye'de iPhone veya iPad'de eSIM'i etkinleştirme",
+   "u": "https://support.apple.com/en-ie/109343"
+  },
+  {
+   "t": "Samsung Türkiye: Galaxy eSIM ve desteklenen operatörler",
+   "u": "https://www.samsung.com/tr/support/mobile-devices/galaxy-esim-and-supported-network-carriers"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

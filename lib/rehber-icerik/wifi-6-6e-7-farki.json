@@ -60,6 +60,14 @@
    ]
   },
   {
+   "h": "Türkiye'de 6 GHz bandı ne kadar açık?",
+   "p": [
+    "Wi-Fi 6E ve Wi-Fi 7'yi öne çıkaran 6 GHz bandı her ülkede aynı genişlikte kullanılamıyor. ABD'de 2020'de 1.200 MHz'lik bir alan Wi-Fi'ye açıldı. Türkiye ise Avrupa'daki düzenlemeye benzer şekilde bandın alt kısmını, yani 5945-6425 MHz aralığını kullanıma açtı. Bu aralık iç mekânda tam güçte kullanılabiliyor; dış mekânda ise yalnızca çok daha düşük güçte izin var.",
+    "Yani Türkiye'de 6 GHz bandı yine boş ve hızlı bir şerit olarak işe yarıyor, ama ABD'deki kadar geniş değil. Wi-Fi 7'nin en çok konuşulan özelliği olan 320 MHz genişliğindeki kanallar için seçenek daha az. Bu yüzden Türkiye'de Wi-Fi 7'den beklenecek asıl fayda, uç hız rakamlarından çok aynı anda birden fazla bandı kullanabilen MLO özelliği ve kalabalık ortamlarda daha kararlı bağlantı."
+   ],
+   "note": "Yurt dışından getirilen modem ve erişim noktalarının bölge ayarı yanlışsa 6 GHz bandı hiç açılmayabilir ya da izin verilmeyen bir güçte çalışabilir. Cihazın ülke ayarını Türkiye olarak seçin."
+  },
+  {
    "h": "Yükseltmeli misiniz?",
    "list": [
     "Yeni telefon veya laptop alıyorsanız: Wi-Fi 6E ya da 7 desteklemesi geleceğe dönük bir artı, ama tek başına karar sebebi değil.",
@@ -116,7 +124,19 @@
   {
    "t": "Wi-Fi Alliance: Wi-Fi CERTIFIED 7 duyurusu",
    "u": "https://wi-fi.org/news-events/newsroom/wi-fi-alliance-introduces-wi-fi-certified-7"
+  },
+  {
+   "t": "Cisco: Wi-Fi 6, Wi-Fi 6E ve Wi-Fi 7 farkları",
+   "u": "https://www.cisco.com/c/en/us/products/wireless/what-is-wi-fi-6.html"
+  },
+  {
+   "t": "HPE Aruba: Wi-Fi 7 (802.11be) özellikleri, MLO ve 320 MHz kanallar",
+   "u": "https://arubanetworking.hpe.com/techdocs/aos/wifi-design-deploy/generations/wifi7/feature-benefit/_print/"
+  },
+  {
+   "t": "Linux wireless-regdb: Türkiye 6 GHz kuralları (BTK teknik ölçütlerine dayanır)",
+   "u": "https://kernel.googlesource.com/pub/scm/linux/kernel/git/sforshee/wireless-regdb/+/ae1421fc746f456c6124d6265413c28460a85f31"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

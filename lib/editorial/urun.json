@@ -2663,5 +2663,2149 @@
    "Wi-Fi 5 ve 41 Wh batarya bu cihazın en zayıf yanları; tam gün şarjsız kullanım beklemeyin. 8 GB bellek günümüz tarayıcılarıyla çoklu sekmede sınırda kalabilir; bellek yükseltilebilir olduğu için sonradan 16 GB'a çıkmak mümkün. Windows 11 yüklü geliyor, SD kart okuyucusu var."
   ],
   "kimler": "Düşük bütçeyle Windows hazır bir ofis laptopu arayanlar için. Uzun pil, hızlı Wi-Fi ve ağır iş yükü için uygun değil."
+ },
+ "amazon_20260924_001": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Slim 3 15ARP10, Ryzen 7 170 işlemcisini Radeon 680M entegre grafikle eşleştiriyor. 15,3 inçlik 1920x1200 IPS ekran 16:10 oranı sayesinde belge ve web sayfalarında dikey alan kazandırıyor. SSD tarafında PCIe 4.0 x4 arayüz var, bellek ise 4800 hızında DDR5.",
+   "Bellek 8 GB ve bu, birkaç yıl sonra sıkıntı çıkarabilecek bir miktar. Ekran 300 nit parlaklıkta ve %45 NTSC renk gamında kalıyor, yani renk doğruluğu isteyen işler için uygun değil. Cihaz FreeDOS ile geliyor, Windows lisansını ayrıca düşünmeniz gerekir. Parmak izi okuyucu bulunmuyor."
+  ],
+  "kimler": "Güçlü bir işlemciyi düşük bütçeyle arayan ve RAM'i sonradan artırmayı göze alan ev ve ofis kullanıcılarına göre; renk hassasiyeti olanlara göre değil."
+ },
+ "amazon_20260924_015": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ExpertBook P5, Core Ultra 7 258V işlemcisi ve 32 GB belleğiyle iş odaklı bir taşınabilir. 14 inçlik 2560x1600 ekran 144 Hz yenileme hızına çıkıyor, bu da iş dizüstülerinde nadir görülen bir ayrıntı. Gövde 16,4 mm kalınlığında ve 1,27 kg, 63 Wh pil var. Parmak izi okuyucu ve 1 TB SSD de listede.",
+   "Cihaz FreeDOS ile geliyor, işletim sistemi kurulumunu ve lisansını hesaba katmak gerekiyor. Ekran IPS, OLED beklentisi olan biri farkı hemen görür. Entegre Arc 140V grafik oyun için değil, hafif grafik işlerle sınırlı kalır."
+  ],
+  "kimler": "Gün boyu taşıyacağı, hızlı ekranlı ve bol RAM'li bir iş makinesi arayan profesyonellere göre; oyun ya da ağır görsel iş planlayanlara göre değil."
+ },
+ "amazon_20260924_027": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Katana 15 HX, Core i7-14650HX işlemcisi ve RTX 5060 ekran kartını 15,6 inçlik 2560x1440, 165 Hz bir ekranla birleştiriyor. Panel %100 DCI-P3 kapsıyor ve tepki süresi 2,5 ms. 32 GB DDR5 bellek, 1 TB SSD, Wi-Fi 6E ve 75 Wh pil var, klavye aydınlatmalı.",
+   "Adaptör 240 W olduğu için çantaya giren yük hafif değil, gövde de 17 inçlik kardeşine göre kompakt olsa da taşınması rahat bir cihaz sayılmaz. Webcam 720p, görüntülü toplantılarda vasat kalır."
+  ],
+  "kimler": "Hem oyun oynayıp hem fotoğraf düzenleyen, 15 inç civarı bir ekranı tercih eden kullanıcılara göre; ince ve hafif cihaz arayanlara göre değil."
+ },
+ "amazon_20260924_037": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Slim 3 15ABR8 içinde Ryzen 7 5825U var, 8 çekirdekli yapısıyla ofis ve okul işlerinde yeterli. 16 GB RAM ve 512 GB SSD günlük kullanımı rahat karşılıyor. 15,6 inçlik gövde 1,62 kg, Wi-Fi 6 ve Bluetooth 5.2 desteği mevcut, pil 47 Wh.",
+   "Asıl zayıf nokta ekran: 1920x1080 çözünürlüklü panel TN tipinde, bu yüzden görüş açıları dar ve renkler soluk görünür. Video izlemek ya da fotoğraf düzenlemek isterseniz bu ekran sizi yorar. Yenileme hızı 60 Hz."
+  ],
+  "kimler": "Ekranı ikinci planda tutup işlemci ve belleğe bakan öğrenci ve ofis kullanıcılarına göre; filmi ve fotoğrafı sık kullanacaklara göre değil."
+ },
+ "amazon_20260924_latest_003": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Cyborg 17, 17,3 inçlik Full HD 144 Hz IPS ekranı Core i7-13620H ve RTX 5060 ile bir araya getiriyor. 32 GB DDR5 bellek ve 1 TB PCIe 4.0 SSD var, Wi-Fi 6E ve Bluetooth 5.3 ile bağlantı tarafı güncel. Gövde 22,2 mm kalınlığında, 2,5 kg ve 17 inç için görece hafif.",
+   "RTX 5060 yalnızca 55 W güçle çalışıyor, bu yüzden kartın tam potansiyelini göremezsiniz. Pil 55,2 Wh, yoğun oyunda fişe bağlı kalmanız gerekir. FreeDOS yüklü geliyor."
+  ],
+  "kimler": "Büyük ekranda oyun ve film keyfi isteyen, kare hızında uç değerler aramayan kullanıcılara göre; GPU'dan son damlasına kadar verim bekleyenlere göre değil."
+ },
+ "amazon_20260924_latest_009": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "LOQ 15AHP10, Ryzen 7 250 işlemcisine 100 W güç alan RTX 5050'yi ekliyor, DLSS 4 de destekleniyor. Ekran 15,6 inç, Full HD, 144 Hz IPS. 16 GB RAM ve 1 TB SSD ile depolama tarafında rahat, Wi-Fi 6 ve Bluetooth 5.3 var.",
+   "Gövde 2,4 kg ve 170 W adaptörle birlikte taşımak zahmetli, 60 Wh pil oyunda uzun dayanmaz. Cihaz FreeDOS ile geliyor. Ekran çözünürlüğü Full HD'de kalıyor, daha keskin panel isteyenler başka modele bakmalı."
+  ],
+  "kimler": "Legion'a bütçe ayıramayıp yine de Lenovo'nun oyun serisinden bir makine isteyen, Full HD oynamaktan memnun kullanıcılara göre."
+ },
+ "amazon_20260924_latest_015": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Crosshair A16 HX, Ryzen 9 8940HX ve RTX 5070 ikilisini 16 inçlik 2560x1600 240 Hz ekranla kullanıyor. İşlemci 16 çekirdekli, yayın ve kurgu gibi işlerde de iş görür. 1 TB SSD, Wi-Fi 6E ve 80 Wh pil var; ağırlık 2,3 kg.",
+   "RAM 16 GB DDR5 ile geliyor, ekran çözünürlüğü ve kart düşünüldüğünde 32 GB'a çıkmak mantıklı olur. Adaptör 240 W, çantada yer kaplar. Webcam 720p seviyesinde. Ekran 2560x1600 olduğu için yeni oyunlarda ayarlarla oynamayı göze almak gerekir."
+  ],
+  "kimler": "Yüksek çözünürlükte oynamak isteyen ve bellek yükseltmesini planlayan oyunculara göre; hafif ve sessiz bir makine arayanlara göre değil."
+ },
+ "amazon_20260924_latest_021": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Vostro 3530, Core i7-1355U işlemcisi, 16 GB RAM ve 512 GB SSD ile ofis işlerini rahat taşıyor. 15,6 inçlik Full HD ekran 120 Hz'e çıkıyor, bu sınıfta nadir bir ayrıntı. Windows 11 Pro yüklü geldiği için BitLocker ve şirket ağına katılma gibi işlevler hazır, Wi-Fi 6E de var.",
+   "Grafik tarafında yalnızca Iris Xe entegre grafik var, oyun ya da ağır görsel iş için yetersiz."
+  ],
+  "kimler": "Küçük işletmeler ve serbest çalışanlar için sade bir iş makinesi arayanlara göre; oyun oynayacaklara göre değil."
+ },
+ "amazon_20260924_latest_028": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Vector 16 HX AI, Core Ultra 7 255HX ile RTX 5070'i 140 W gibi yüksek bir güç sınırında çalıştırıyor. GPU belleği 12 GB, 1 TB SSD, Thunderbolt ve 1080p webcam mevcut. Pil 90 Wh, adaptör 330 W.",
+   "Ekran 1920x1200 çözünürlük ve 144 Hz ile bu güce göre mütevazı kalıyor. Gücü tam kullanmak için harici bir 1440p monitör eklemek mantıklı olur. 2,7 kg ağırlık ve 330 W adaptör, taşınabilirliği ciddi ölçüde sınırlıyor. RAM 16 GB."
+  ],
+  "kimler": "Çoğunlukla masa başında, gerekirse harici ekranla çalışacak performans odaklı oyunculara göre; her gün çantada taşıyacaklara göre değil."
+ },
+ "amazon_20260924_latest_035": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Katana 17 HX, Core i7-14650HX ve RTX 5060'ı 17,3 inçlik 2560x1440, 240 Hz bir ekranla bir araya getiriyor. 1 TB SSD, Wi-Fi 6E, Bluetooth 5.3 ve aydınlatmalı klavye var. Gövde 27,8 mm kalınlığında, pil 75 Wh.",
+   "Ağırlık 2,7 kg, yani yerinde durması için tasarlanmış bir makine. RAM 16 GB, yeni oyunlarda ve çoklu görevde yükseltme gerekebilir. Webcam 720p."
+  ],
+  "kimler": "Masaüstü kurmadan büyük ekranda oynamak isteyenlere göre; sık taşınacak bir cihaz arayanlara göre değil."
+ },
+ "comp_20260924_07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Cyborg 15 A13VE, Core i5-13420H ve RTX 4050 ile 144 Hz Full HD ekranı 1,98 kg'lık gövdeye sığdırıyor. 16 GB DDR5 RAM, 512 GB SSD, Wi-Fi 6E ve Windows 11 Home var. Portlar arasında RJ45 ve HDMI de bulunuyor, RAM ile SSD yükseltilebiliyor.",
+   "RTX 4050'ye yalnızca 45 W ayrılmış, rakiplerine göre birkaç kare kaybı olur. Pil 53,5 Wh. SD kart okuyucu, parmak izi ve sayısal tuş takımı yok, webcam 720p."
+  ],
+  "kimler": "Taşınabilirliği öncelikleyen ve orta ayarlı oyuna razı kullanıcılara göre; yüksek kare hızı hedefleyenlere göre değil."
+ },
+ "comp_20260924_12": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming A16, Ryzen 7 170 işlemcisini 90 W'lık RTX 4050 ile eşleştiriyor. MUX anahtarı ve Advanced Optimus var, ekran 16 inç 1920x1200, 144 Hz. 16 GB DDR5 RAM ve 512 GB SSD takılı, ikisi de yükseltilebilir. Ağırlık 2,2 kg, pil 56 Wh.",
+   "Ekran 250 nit parlaklıkta ve renk gamı %75 Adobe RGB civarında, açık havada ya da renk işinde yetersiz kalabilir. FreeDOS ile geliyor, Windows lisansı ayrıca gerekir. SD kart okuyucu ve parmak izi yok."
+  ],
+  "kimler": "Bütçesini gözeten ve dayanıklı gövde isteyen oyunculara göre; içerik üretimi için parlak panel arayanlara göre değil."
+ },
+ "comp_20260924_19": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Alienware 18 Area-51, Core Ultra 9 275HX ve 175 W RTX 5090 kombinasyonuyla taşınabilir sınıfın tavanında yer alıyor. 18 inç 2560x1600 ekran 300 Hz ve 500 nit, %100 DCI-P3 kapsıyor. 40 GB RAM, 1 TB SSD, Thunderbolt 5, Wi-Fi 7 ve 96 Wh pil var; RAM ve SSD yükseltilebiliyor.",
+   "Fiyat da çok yüksek. Ekran panel türü WVA, parmak izi okuyucu bulunmuyor."
+  ],
+  "kimler": "Performansa bütçe sınırı koymayan ve masa başı kuran oyunculara göre; taşınabilirliğe önem verenlere göre değil."
+ },
+ "laptop_20260924_005": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Zephyrus G16 GU606AR, Core Ultra 9 386H işlemciyi 2560x1600, 240 Hz OLED ekranla kullanıyor. Gövde 16,4 mm kalınlığında, 1,85 kg ve 90 Wh pille birlikte güç sınıfına göre ince. 32 GB LPDDR5x bellek, 2 TB SSD, Wi-Fi 7 ve Thunderbolt var.",
+   "Cihaz FreeDOS ile geliyor. Fiyat yüksek bir segmentte, OLED ekranın yanı sıra Wi-Fi 7 ve Thunderbolt gibi güncel bağlantılar da bu yüzden beklenen şeyler."
+  ],
+  "kimler": "Hem oynayıp hem taşıyan, ekran kalitesine önem veren oyuncu ve üreticilere göre."
+ },
+ "laptop_20260924_010": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkBook 16p G6, 3200x2000 çözünürlüklü 16 inç ekranıyla içerik üretimine yöneliyor. Panel 165 Hz, 500 nit ve %100 DCI-P3. Core Ultra 7 255HX ile 115 W RTX 5060, 32 GB RAM ve 2 TB SSD var. Kalınlık 17,9 mm, Wi-Fi 7, Thunderbolt ve parmak izi okuyucu mevcut.",
+   "Ağırlık 2,1 kg. FreeDOS ile geliyor. Klasik oyun dizüstü görünümü yok, bazıları bunu artı sayar."
+  ],
+  "kimler": "Render ve renk işi yapan, gösterişsiz bir makine isteyen üreticilere göre; yalnızca oyun için bakanlara göre değil."
+ },
+ "monster_20260902": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Abra A7 V16.2, Core i7-13700HX ve 100 W RTX 5050 ile 17,3 inç 144 Hz Full HD IPS ekranı birleştiriyor. 16 GB DDR5 RAM var, RGB aydınlatmalı Türkçe Q klavye ve iki M.2 slotu bulunuyor. RAM ve SSD yükseltilebilir.",
+   "SSD 500 GB, oyun kütüphanesi için çabuk dolar. Ağırlık 2,8 kg, taşınabilirlik zayıf. FreeDOS ile geliyor, Windows lisansını ayrıca almanız gerekir. Ekran Full HD ile sınırlı, daha yüksek çözünürlük isteyenler başka modele bakmalı."
+  ],
+  "kimler": "Büyük ekranda uygun bütçeli oyun isteyenler ve sonradan depolama eklemeyi sorun etmeyenlere göre."
+ },
+ "monster_20260911": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Semruk S8, Core Ultra 9 275HX ile 175 W RTX 5090'ı 18 inç 3840x2400, 240 Hz IPS ekranla birleştiriyor. Panel %100 DCI-P3 kapsıyor. 32 GB DDR5, PCIe 5.0 SSD, dört M.2 yuvası ve 98 Wh pil var; Windows 11 Pro yüklü, Wi-Fi 7 ve Thunderbolt mevcut.",
+   "Bu yapılandırma serinin giriş seviyesi, RAM daha sonra yükseltilebiliyor. Ağırlık 3,9 kg ve gövde 28 mm kalınlığında, çantada taşımak için değil. Parmak izi okuyucu yok."
+  ],
+  "kimler": "Güçlü bir masaüstü alternatifi arayan ve depolamayı sonradan genişletecek oyunculara göre; yanında sık taşıyacak olanlara göre değil."
+ },
+ "p_2026090507": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Legion Pro 5 16ADR10, Ryzen 9 8940HX ve 115 W RTX 5070 ile 2560x1600, 240 Hz, 500 nitlik IPS ekranı kullanıyor. MUX anahtarı, USB4, HDMI 2.1, RJ45 ve USB-C şarj var. 32 GB DDR5 RAM ve 1 TB SSD takılı, ikisi de yükseltilebilir. Ağırlık 2,4 kg, pil 80 Wh.",
+   "Renk gamı %100 sRGB, geniş gam isteyen içerik üreticileri için sınırlı. Adaptör 300 W, taşırken ağır. Parmak izi, IR kamera ve SD kart okuyucu yok, FreeDOS ile geliyor."
+  ],
+  "kimler": "Yüksek kare hızlı, yüksek çözünürlüklü oyun oynayan ve genişleme portlarına önem verenlere göre."
+ },
+ "trend_2026090508": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "OMEN 16-am0044nt, Core Ultra 7 255H ve RTX 5070 ile 16 inç 1920x1200, 165 Hz bir ekranı sürüyor. G-SYNC ve MUX var, klavye RGB aydınlatmalı. 32 GB DDR5 ve 1 TB SSD takılı, ikisi de yükseltilebilir. Webcam 1080p.",
+   "Panel 400 nit ve %100 sRGB, renk işi için sınırlı. NPU 13 TOPS, yapay zekâ özelliklerinden büyük beklenti taşımamak gerekir. FreeDOS ile geliyor, Windows lisansı gerekir."
+  ],
+  "kimler": "Full HD+ çözünürlükte yüksek kare hızı isteyen oyunculara göre; yapay zekâ özellikleri için NPU arayanlara göre değil."
+ },
+ "trend_2026090515": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Thin 15 B13VE, Core i7-13620H ve RTX 4050 ile 15,6 inç Full HD 144 Hz oyun deneyimini 1,86 kg'lık gövdede veriyor. Windows 11 Home yüklü geliyor. 16 GB DDR4 RAM ve 512 GB SSD var, RAM ve SSD yükseltilebilir. Portlar arasında HDMI ve RJ45 bulunuyor.",
+   "RTX 4050 yalnızca 45 W güç alıyor, ağır oyunlarda ayarlar düşmek zorunda kalır. RAM DDR4, 3200 hızında, yeni nesil kadar hızlı değil. Pil 52,4 Wh, klavye tek bölgeli mavi, Thunderbolt yok."
+  ],
+  "kimler": "Windows kurulumuyla uğraşmak istemeyen, hafif oyun makinesi arayanlara göre; hedefi ağır oyun olanlara göre değil."
+ },
+ "trend_2026090523": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming F16, Core i5-13450HX ve 115 W RTX 5050 ile 16 inç 1920x1200, 165 Hz ekranı kullanıyor. 90 Wh pil bu sınıf için büyük. 16 GB DDR5 RAM ve 512 GB SSD takılı, ikisi de yükseltilebilir, iki M.2 yuvası var. Webcam 1080p.",
+   "Ekran 300 nit, parlak ortamda zayıf kalabilir. Ağırlık 2,2 kg, adaptörle birlikte taşımak yük bindirir. FreeDOS ile geliyor, Windows lisansı ayrıca gerekir. Depolama 512 GB, oyun kütüphanesi için çabuk dolabilir."
+  ],
+  "kimler": "Pil ömrüne ve dayanıklılığa önem veren, giriş seviyesi oyun makinesi arayanlara göre."
+ },
+ "trend_2026090529": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Air 13.6 M4, 16 GB RAM ile geliyor ve fansız çalışıyor. Gövde 11,3 mm kalınlığında, 1,24 kg. 13,6 inçlik 2560x1664 ekran 500 nit. Thunderbolt, Wi-Fi 6E, aydınlatmalı klavye ve parmak izi var, macOS Sequoia yüklü.",
+   "Depolama 256 GB, bulut kullanmıyorsanız yetmeyebilir. SSD ve RAM sonradan yükseltilemez. Ekran 60 Hz ve IPS. Oyun ve ağır grafik işleri için düşünülmemeli, Windows uygulamaları da doğrudan çalışmaz."
+  ],
+  "kimler": "Ders, ofis ve günlük işlerde taşınabilir, sessiz bir makine isteyen öğrenci ve profesyonellere göre; Windows'a bağımlı yazılım kullananlara göre değil."
+ },
+ "trend_2026090534": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Raider 18 Max HX, Core Ultra 9 290HX Plus ile 175 W RTX 5090'ı 18 inç 3840x2400, 240 Hz Mini LED ekranla veriyor. 64 GB DDR5 RAM, 2 TB SSD, Wi-Fi 7, Thunderbolt, parmak izi ve 99,9 Wh pil var. Windows 11 Home yüklü.",
+   "Adaptör 400 W, taşımak için değil yerleştirmek için düşünülmüş. Fiyat da çok yüksek. Mini LED ekran 3840x2400 çözünürlükte olduğu için oyunlarda ayar yapmak gerekebilir."
+  ],
+  "kimler": "Ekran ve performanstan taviz vermeyen, masa başı kuran oyuncu ve üreticilere göre."
+ },
+ "trend_2026090540": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Zephyrus G16 GU606AX, Core Ultra 9 386H ve 135 W RTX 5090 ile 2560x1600, 240 Hz OLED ekranı 1,95 kg'lık gövdeye sığdırıyor. Panel 500 nit ve %100 DCI-P3. 64 GB RAM, 2 TB SSD, Wi-Fi 7, Thunderbolt, 90 Wh pil var.",
+   "Adaptör 250 W, taşırken ek yük; 1,95 kg gövde yalnızca dizüstü için hafif sayılır. Cihaz FreeDOS ile geliyor. Fiyat çok yüksek, ekran kartı 135 W ile çalışıyor, 175 W sınıfı kalın makinelerle aynı güç düzeyini beklememek gerekir."
+  ],
+  "kimler": "Taşınabilirliği bırakmadan en güçlü donanımı isteyen oyuncu ve içerik üreticilerine göre."
+ },
+ "trend_2026090547": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix SCAR 18 G835LXG, Core Ultra 9 290HX Plus ve RTX 5090 ile 18 inç 3840x2400, 240 Hz IPS ekranı kullanıyor. 64 GB DDR5 RAM, 2 TB SSD, Wi-Fi 7, Thunderbolt, 1080p webcam, tuş başı RGB ve 90 Wh pil var. Windows 11 Home yüklü.",
+   "Ağırlık 3,3 kg, adaptör 380 W; masaüstü yerine geçmek için tasarlanmış. Mini LED ekranlı TQ548 sürümü ayrı bir üründür, panel beklentinize göre iki sürümü ayırt edin."
+  ],
+  "kimler": "Dizüstünde masaüstü gücü arayan ve cihazı çoğunlukla yerinde kullanacaklara göre."
+ },
+ "trend_2026090570": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Cyborg 17 B13WFKG-091XTR, Core i7-13620H ve RTX 5060 ile 17,3 inç Full HD 144 Hz ekranı kullanıyor. Bu pakette 96 GB DDR5 RAM ve 2 TB SSD var, Windows 11 Pro yüklü. Ağırlık 2,5 kg, Wi-Fi 6E ve Bluetooth 5.3 mevcut.",
+   "RTX 5060 55 W ile çalışıyor, ağır oyunlarda ayar düşürmek gerekebilir. 96 GB RAM bu donanım için fazla, sanal makine ya da büyük veri işi yoksa gereksiz. Standart paketler daha uygun olabilir."
+  ],
+  "kimler": "Büyük ekranda oyun ve film isteyen, bol bellek ihtiyacı olanlara göre; yalnızca oyun için bakanlara göre değil."
+ },
+ "x16": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Abra A5 V21.6, Core i5-13420H ve RTX 3050 4 GB ile 15,6 inç Full HD 144 Hz ekranı 1,9 kg'lık gövdede veriyor. 16 GB DDR5 RAM, 500 GB SSD, iki M.2 yuvası, Wi-Fi 6 ve USB-C şarj desteği var. Pil 45 Wh.",
+   "RTX 3050 60 W sınıfında, DLSS 3 kare üretimi yok. Ekran 250 nit ve %45 NTSC, renkler sönük kalır. FreeDOS ile geliyor. SD kart okuyucu ve parmak izi yok."
+  ],
+  "kimler": "Çok düşük bütçeyle hafif oyunlar oynamak isteyenlere göre; yeni oyunları yüksek ayarda hedefleyenlere göre değil."
+ },
+ "y22": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galaxy Book4 15.6, Core i5-1335U ile 15,6 inç Full HD IPS ekranı 1,55 kg'lık, 15,4 mm kalınlığında gövdede taşıyor. Quick Share ve tablet ile ikinci ekran gibi Galaxy ekosistemi özellikleri var. 512 GB SSD, microSD yuvası, USB-C şarj, parmak izi ve Windows 11 Home mevcut. Pil 54 Wh.",
+   "RAM 8 GB LPDDR4X ve lehimli, yükseltilemiyor. Ekran 300 nit ve %45 NTSC, 60 Hz. Klavye aydınlatması yok. Entegre Iris Xe oyun için yeterli değil."
+  ],
+  "kimler": "Galaxy telefon kullanan öğrenci ve ev kullanıcılarına göre; çoklu görev ve ileride RAM artırmak isteyenlere göre değil."
+ },
+ "amazon_20260924_003": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Slim 3 16IRH10'un en belirgin tarafı H serisi bir işlemci taşıması. Core i5-13420H, ince dizüstülerde sık görülen U serisi çiplere göre çok çekirdekli işlerde daha rahat nefes alıyor. 16 inçlik 16:10 IPS ekranın 1920x1200 çözünürlüğü, tablo ve belge çalışırken dikeyde fazladan satır gösteriyor. Bellek tarafında 16 GB DDR5 ve 512 GB SSD var.",
+   "Ekran kartı Intel UHD Graphics olduğu için oyun ya da ağır görüntü işleme bu cihazın alanı değil. Yenileme hızı 60 Hz."
+  ],
+  "kimler": "Geniş ekranda belge ve Excel işi yapan öğrenciler ve ofis çalışanları için; oyun oynayacaklara göre değil."
+ },
+ "amazon_20260924_019": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Prestige 16 AI+ C3MG-039TR, 16 inçlik ekranı 1,59 kg gibi bir ağırlıkla bir araya getiriyor. 2560x1440 çözünürlüklü 120 Hz OLED panel, fotoğraf ve video işlerinde derin siyah verir. İçeride Core Ultra 9 386H, 32 GB LPDDR5X ve 1 TB SSD var; 81 Wh pil ve 65 W adaptör de listede. Wi-Fi 7, Thunderbolt/USB4 ve parmak izi okuyucu bağlantı ve güvenlik tarafını tamamlıyor.",
+   "Harici ekran kartı yok, grafik işler entegre çözüme yaslanıyor. Bu yüzden ağır 3D çalışma ya da oyun için doğru adres değil."
+  ],
+  "kimler": "Hafif bir gövdede büyük OLED ekran isteyen içerik üreticileri ve yoğun seyahat eden iş kullanıcıları için."
+ },
+ "amazon_20260924_029": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP 15-fd2026nt, Core Ultra 5 225U işlemcisiyle düşük güç tüketimine yönelmiş bir 15,6 inç dizüstü. Ekran Full HD, bellek 16 GB, depolama 512 GB SSD. Gövde 23,6 mm kalınlığında ve 1,65 kg geliyor; 41 Wh pil takılı. Wi-Fi 6, Bluetooth 5.4 ve 1080p webcam, günlük ofis ve ders işleri için gereken ekipmanı karşılıyor. Windows 11 Home yüklü.",
+   "Ekran kartı Intel Graphics, yenileme hızı 60 Hz. Oyun ya da yoğun video kurgusu beklemeyin."
+  ],
+  "kimler": "Okul ve ofis işleri için sade, güncel işlemcili bir dizüstü arayanlara; oyuncular ve ekran kalitesine önem verenler başka modellere bakmalı."
+ },
+ "amazon_20260924_038": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Cyborg 15 B13WEKG-613XTR, Core i7-13620H işlemciyi 8 GB belleğe sahip RTX 5050 ile eşleştiriyor. 15,6 inç IPS ekran 1920x1080 çözünürlükte 144 Hz yenileme hızı veriyor. 16 GB DDR5 5200 MHz RAM ve PCIe Gen4 arayüzlü 1 TB SSD bulunuyor. Wi-Fi 6E ve Bluetooth 5.3 ile geliyor, kasa siyah renkli.",
+   "Pil 55,2 Wh ve cihaz 2,1 kg ağırlığında, yani prize bağlı oynayan biri için tasarlanmış. Webcam 720p, çözünürlük açısından basit kalıyor. İşlemci bir önceki nesilden olduğu için yeni nesil yongaları arayanlar bunu not etmeli."
+  ],
+  "kimler": "Full HD çözünürlükte oyun oynayan ve bütçesini sınırlı tutmak isteyen oyuncular için; taşınabilirlik arayanlar için değil."
+ },
+ "amazon_20260924_latest_004": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Omen 16-AP0006NT, Ryzen AI 7 350 işlemci ve RTX 5070 ekran kartını 16 inçlik bir kasada topluyor. 1920x1200 çözünürlüklü 144 Hz ekran var. Bellek 32 GB, depolama 1 TB SSD. 70 Wh pil ve 1080p webcam bulunuyor, klavye aydınlatmalı. Performans ayarları OMEN Gaming Hub yazılımından yapılıyor.",
+   "Cihaz 2,43 kg ve 23,7 mm kalınlığında, çanta taşıyanlar için ağır sayılır. Ekran çözünürlüğü RTX 5070 gibi bir kart için ılımlı kalıyor; kartın gücünün bir kısmı yüksek kare hızlarına gider. Wi-Fi 6 desteği var, Wi-Fi 7 yok. FreeDOS ile geliyor, Windows lisansı ayrıca gerekecek."
+  ],
+  "kimler": "1200p ekranda yüksek kare hızı hedefleyen oyuncular ve işletim sistemini kendisi kuracak kullanıcılar için."
+ },
+ "amazon_20260924_latest_010": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Zenbook A14 UX3407NA, 990 gram ağırlığı ve 13,4 mm kalınlığıyla listedeki en hafif cihazlardan biri. Qualcomm Snapdragon X2 Elite işlemci kullanıyor, yani ARM mimarisi. 70 Wh pil bu ağırlık için büyük bir kapasite. 14 inç 1920x1200 ekran, 16 GB RAM ve 512 GB SSD var. Wi-Fi 7 ve USB4 de listede.",
+   "ARM mimarisinde eski Windows uygulamaları ve oyunlar emülasyonla çalışabiliyor; her gün kullandığınız programları satın almadan önce kontrol edin. Adreno entegre grafik, ağır oyun ve profesyonel 3D işler için düşünülmemiş."
+  ],
+  "kimler": "Çantada gün boyu taşıyan öğrenciler ve gezgin çalışanlar için; eski masaüstü yazılımlarına bağımlı olanlar için değil."
+ },
+ "amazon_20260924_latest_016": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Yoga Slim 7 83HM005MTR, Lunar Lake kuşağından Core Ultra 7 258V ile geliyor. 15,3 inç 2560x1600 OLED ekran 120 Hz ve 500 nit parlaklık veriyor. Bellek 32 GB, depolama 512 GB. Gövde 13,9 mm kalınlığında ve 1,53 kg; 70 Wh pil takılı. Wi-Fi 7, Thunderbolt/USB4 ve aydınlatmalı klavye de var.",
+   "Depolama 512 GB'ta kaldığı için büyük video arşivi tutacaksanız harici disk gerekebilir. Grafik tarafı Intel Arc entegre çözüm, oyun için sınırlı. Cihaz FreeDOS ile geliyor; Windows lisansı ve kurulumu size kalıyor. Bu fark, fiyat karşılaştırırken hesaba katılmalı."
+  ],
+  "kimler": "Ekran kalitesi ve taşınabilirliği birlikte arayan yazarlar, tasarımcılar ve iş seyahati yapanlar için."
+ },
+ "amazon_20260924_latest_022": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Vostro 3530 N3404PVNB3530U, Core i5-1334U işlemcili ve FreeDOS ile gelen bir iş dizüstüsü. 15,6 inç Full HD ekran 120 Hz yenileme hızıyla ofis modelleri arasında dikkat çekiyor. 16 GB DDR4 RAM ve 512 GB SSD, 54 Wh pil, 1080p webcam var. Gövde 17,5 mm kalınlığında ve 1,63 kg.",
+   "Ekranın %45 NTSC renk gamı ve 250 nit parlaklığı fotoğraf ya da tasarım işi için yetersiz kalır. Parmak izi okuyucu yok. İşletim sistemi olmadan geldiği için Windows lisansını ayrıca düşünmeniz gerekiyor, şirket toplu lisansı varsa bu sorun olmaz."
+  ],
+  "kimler": "Kendi işletim sistemini kuran küçük işletmeler ve ofis kullanıcıları için; renk doğruluğu arayanlar için uygun değil."
+ },
+ "comp_20260924_01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming A16 FA608UM-RV131, Ryzen 7 260 ve 115 W TGP'li RTX 5060 kombinasyonunu kullanıyor. MUX anahtarı ve Advanced Optimus, oyunda GPU'yu doğrudan ekrana bağlıyor. 16 inç 1920x1200 ekran 165 Hz yenileme hızına ve %100 sRGB kapsamaya sahip. Pil 90 Wh. RAM ve SSD kullanıcı tarafından yükseltilebiliyor; portlar arasında USB4, HDMI ve RJ45 var.",
+   "Bellek 16 GB DDR5, depolama 512 GB. Büyük oyun kütüphanesi için SSD erken dolabilir, ama yükseltme mümkün. Ekran parlaklığı 250 nit, aydınlık ortamda yetersiz kalabilir. Cihaz 2,2 kg ve FreeDOS ile geliyor. SD kart okuyucu, parmak izi ve numpad yok."
+  ],
+  "kimler": "Sıkı performans ve yükseltme esnekliği isteyen oyuncular için; ekranı dış mekanda kullanacaklar için değil."
+ },
+ "comp_20260924_08": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HyperX OMEN 15-gb0008nt, 15,3 inçlik 1920x1200 165 Hz ekranıyla standart 15,6 inçlilere göre biraz daha kompakt. Ryzen 5 240 ve RTX 5050 8 GB eşleşmesi, G-SYNC desteğiyle geliyor. 24 GB DDR5 RAM ve 512 GB SSD var; ikisi de yükseltilebilir. Windows 11 Home yüklü, pil 70 Wh, adaptör 150 W.",
+   "Ekran %62,5 sRGB kapsıyor, bu renk doğruluğu isteyen işler için düşük. Parlaklık 300 nit. Cihaz 2,42 kg, taşıması kolay değil. SD kart okuyucu, parmak izi ve numpad yok. Depolama 512 GB olduğu için oyun arşivi için ek SSD gerekebilir."
+  ],
+  "kimler": "Orta seviye oyun için Windows hazır gelen bir cihaz arayanlara; renk hassasiyeti gerektiren iş yapanlara göre değil."
+ },
+ "comp_20260924_13": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HyperX OMEN 15-gb0015nt, serinin RTX 5060 kartlı sürümü. Ryzen 5 240, 16 GB DDR5 ve 512 GB SSD ile birlikte geliyor. 15,3 inç 1920x1200 ekran 165 Hz ve G-SYNC destekli, parlaklık 300 nit. 70 Wh pil var. RAM ve SSD yükseltilebilir.",
+   "Cihaz FreeDOS ile geliyor; Windows lisansı ve kurulumu için ek bütçe ayırmak gerekecek. Ağırlık 2,42 kg. SD kart okuyucu, parmak izi ve numpad bulunmuyor. Kardeş model 24 GB RAM sunduğu için bellek konusunda geride kalıyor; 16 GB oyun için yeterli ama çoklu işte sınırı daha erken gelir."
+  ],
+  "kimler": "Daha güçlü ekran kartı isteyen ve işletim sistemini kendisi kuran oyunculara; kutudan çıkar çıkmaz hazır kullanım isteyenlere göre değil."
+ },
+ "comp_20260924_20": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Air M2 15,3 inç MQKP3TU/A, 2880x1864 çözünürlüklü Liquid Retina ekranı ve 500 nit parlaklığıyla büyük ekranlı bir Air. Apple M2 çipi fansız çalıştığı için tamamen sessiz. Gövde 11,5 mm ve 1,51 kg; Apple 18 saate kadar pil süresi belirtiyor. İki Thunderbolt/USB4 portu ve MagSafe 3 var.",
+   "Bu yapılandırma 8 GB RAM ve 256 GB depolamayla geliyor. İkisi de sonradan yükseltilemiyor, bu yüzden yıllar içinde dar gelebilir. Sistem macOS Ventura olarak belirtilmiş. Ekran 60 Hz, ağır video kurgu için bellek yetersiz kalabilir."
+  ],
+  "kimler": "Sessiz, hafif ve büyük ekranlı bir Mac isteyen öğrenci ve ofis kullanıcıları için; bellek ihtiyacı yüksek işler yapanlar için uygun değil."
+ },
+ "monster_20260904": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Tulpar T7 V26.5.4, 17,3 inç 2560x1440 165 Hz IPS ekranıyla geniş bir görüntü alanı veriyor. Core Ultra 9 185H işlemci ve 115 W RTX 5070 var. 16 GB DDR5 RAM ve 1 TB SSD taşıyor; iki M.2 yuvası ve yükseltilebilir RAM sayesinde genişletmeye açık. Klavye RGB aydınlatmalı, düzen Türkçe Q.",
+   "Pil 54 Wh, 2,65 kg bir cihaz için küçük kalıyor ve oyunda prize bağlı kullanmak gerekecek. Kalınlık 26,8 mm. FreeDOS ile geliyor, Windows ayrıca kurulmalı. Bellek 16 GB olduğu için yükseltmeyi düşünebilirsiniz. Wi-Fi 6E ve Bluetooth 5.3 var."
+  ],
+  "kimler": "Geniş ekranda yüksek ayarlı oyun isteyen, ileride RAM ve depolamayı büyütmeyi planlayan oyuncular için."
+ },
+ "monster_20260912": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Semruk S8 V1.2.3, 18 inç 3840x2400 240 Hz ekranı ve 175 W RTX 5090 ile hem yüksek çözünürlük hem de yüksek performans hedefliyor. Core Ultra 9 275HX, 64 GB DDR5 RAM ve 2 TB SSD var. 4 M.2 yuvası depolamayı büyütmeye izin veriyor; RAM de yükseltilebilir. Windows 11 Pro yüklü, klavye RGB.",
+   "Cihaz 3,9 kg ve 28 mm kalınlığında, taşınabilir saymak zor. Wi-Fi 7 ve Thunderbolt var. Ekran IPS, Mini LED değil; aynı sınıfın bazı rakipleri Mini LED kullanıyor."
+  ],
+  "kimler": "Masaüstü yerine kullanılacak, oyunun yanında yoğun içerik üretimi yapan kullanıcılar için; sık taşıyanlar için değil."
+ },
+ "p_2026090508": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ProArt P16 H7606WP, 2880x1800 çözünürlüklü 120 Hz dokunmatik OLED ekranı %100 DCI-P3 kapsamasıyla renk işine yönelik. Ryzen AI 9 HX 370 işlemci ve RTX 5070, NPU 50 TOPS. ASUS Pen 2.0 ile çizim yapılabiliyor. 32 GB RAM, 2 TB SSD ve 90 Wh pil var. Gövde 17,3 mm ve 1,85 kg.",
+   "RAM yükseltilemiyor, SSD yükseltilebilir. Bu nedenle 32 GB bellek yetmeyecek işleriniz varsa en baştan hesaba katın. Ekran kartı gücü 115 W sınıfı. Adaptör 240 W, yani taşırken şarj aletini de düşünmelisiniz. Windows 11 Home yüklü, parmak izi okuyucu yok."
+  ],
+  "kimler": "Renk doğruluğu ve dokunmatik çizim gerektiren video editörleri ve tasarımcılar için; bellek yükseltmek isteyenlere göre değil."
+ },
+ "tr_huawei_matebook_d16": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MateBook D16 (i5-13420H), 16 inç 16:10 ekranıyla dikeyde standart dizüstülere göre daha çok satır gösteriyor. Core i5-13420H işlemci H serisi olduğu için çok çekirdekli işlerde U serisinden daha güçlü. Çözünürlük 1920x1200, RAM 16 GB, SSD 512 GB. Parmak izi okuyucu ve Bluetooth listede.",
+   "Harici ekran kartı yok, Intel UHD Graphics kullanıyor. Oyun beklentisini düşük tutun."
+  ],
+  "kimler": "Geniş ekranda belge ve tablo işi yapan öğrenciler ve ofis çalışanları için; oyuncular için değil."
+ },
+ "trend_2026090509": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Inspiron 3530 I35301018TU, Core i7-1355U işlemcisi ve 1 TB SSD'siyle bu sınıfta bol depolama veriyor. 16 GB DDR4 RAM var ve yükseltilebilir. Ekran 15,6 inç Full HD, 60 Hz, 250 nit. Gövde 1,66 kg. Linux ile geliyor, bu da Windows lisans bedelinden tasarruf sağlıyor.",
+   "Ekran %45 NTSC renk kapsıyor, fotoğraf ve tasarım için zayıf. Pil 41 Wh, webcam 720p. Windows kullanmak istiyorsanız lisansı ayrıca almanız gerekir. Parmak izi okuyucu yok, SD kart okuyucu var."
+  ],
+  "kimler": "Linux kullanan ya da kendi işletim sistemini kuran, bol depolama isteyen ofis kullanıcıları için; renk hassas işler yapanlara göre değil."
+ },
+ "trend_2026090516": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming F16 FX608JMR-RV024, Core i7-14650HX ve 115 W RTX 5060 çiftini kullanıyor. MUX anahtarı ve Advanced Optimus ile G-SYNC destekli. 16 inç 1920x1200 165 Hz ekran 400 nit parlaklık veriyor ve %100 sRGB kapsıyor. 90 Wh pil, RGB klavye ve 1080p IR webcam var. 16 GB DDR5 ve 1 TB SSD, iki M.2 yuvası bulunuyor.",
+   "Cihaz 2,2 kg ağırlığında. Wi-Fi 6, Bluetooth 5.3 ile geliyor. FreeDOS yüklü; Windows lisansı ve kurulumu sizin işiniz. 16 GB RAM yükseltilebilir, ihtiyaç duyarsanız genişletmek mümkün. İşlemci bir önceki nesil, bu da bazı kullanıcılar için not düşülecek bir detay."
+  ],
+  "kimler": "Parlak ekranlı ve uzun pilli bir oyun dizüstü isteyen, kurulum yapmaktan çekinmeyen oyuncular için."
+ },
+ "trend_2026090524": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming F16 FX608JMR-RV078, RV024 ile aynı Core i7-14650HX ve 115 W RTX 5060 çiftini taşıyor, farkı bellekte: 32 GB DDR5 var. Yayın açıp oyun oynayanlar ya da video kurgu yapanlar bundan yararlanır. 16 inç 1920x1200 165 Hz ekran 300 nit, 1 TB SSD ve 90 Wh pil var. Wi-Fi 6E destekli.",
+   "Cihaz 2,2 kg, 27,3 mm kalınlığında, FreeDOS ile geliyor. Ekran parlaklığı kardeş modele göre daha düşük, 300 nit. Windows lisansı ayrıca düşünülmeli."
+  ],
+  "kimler": "Oyun ve yayın ya da kurguyu aynı makinede yürüten kullanıcılar için; parlak ekran önceliği olanlar RV024'e bakabilir."
+ },
+ "trend_2026090530": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkBook 16p G6 21U00014TX, Ryzen 9 8940HX işlemci ve RTX 5060 ekran kartını iş dizüstü kasasına koyuyor. 16 inç 2560x1600 IPS ekran 240 Hz yenileme hızına çıkıyor. 32 GB DDR5 RAM, 1 TB SSD, 85 Wh pil var. Gövde 19,3 mm kalınlığında ve 2,15 kg; Wi-Fi 7 ve aydınlatmalı klavye listede.",
+   "FreeDOS ile geliyor, Windows lisansı ayrıca gerekir. Cihaz iş laptopu kimliğinde ama GPU'su oyun sınıfından; ağır yükte ısı ve fan sesi gibi konuları satın almadan önce yorumlardan kontrol etmek faydalı olur."
+  ],
+  "kimler": "Derleme, kurgu ve zaman zaman oyun yapan profesyoneller için; hafif cihaz arayanlar için değil."
+ },
+ "trend_2026090535": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Raider A18 HX A9WIG-092TR, Ryzen 9 9955HX3D'nin 3D V-Cache'i ve 175 W RTX 5090 ile oyun odaklı bir masaüstü alternatifi. 18 inç 2560x1600 240 Hz Mini LED ekran var. 64 GB DDR5 RAM, 2 TB SSD ve 99 Wh pil içeriyor. Parmak izi okuyucu, Wi-Fi 7 ve Thunderbolt listede.",
+   "Cihaz 3,6 kg, adaptör 400 W. Taşımak zahmetli. Windows 11 Home yüklü. İşlemcideki 3D V-Cache özellikle işlemci sınırlı oyunlarda fark yaratır; GPU ağırlıklı oyunlarda kazanç daha az olur."
+  ],
+  "kimler": "Yüksek kare hızına odaklanan, bütçesi geniş ve cihazı sabit bir yerde kullanacak oyuncular için."
+ },
+ "trend_2026090541": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix SCAR 18 G835LXG-TQ548, 18 inç 3840x2400 240 Hz Mini LED panele sahip. Core Ultra 9 290HX Plus ve 175 W RTX 5090 var, 64 GB DDR5 RAM ve 2 TB SSD de öyle. Pil 90 Wh, adaptör 450 W. Wi-Fi 7, Thunderbolt ve 1080p webcam bulunuyor.",
+   "Kalınlık 35 mm, cihaz ağır ve büyük. FreeDOS ile geliyor, Windows ayrıca kurulmalı. 4K çözünürlükte kare hızı yüksek tutmak için ekran kartının gücünden yararlanılır, ayar yapmak gerekebilir."
+  ],
+  "kimler": "Ekran kalitesi öncelikli, en üst seviye oyun donanımı isteyenler için; taşınabilirlik arayanlar için değil."
+ },
+ "trend_2026090549": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkBook 16p G6 IAX 21R0001JTX (023 paketi), Core Ultra 9 275HX ve RTX 5070 ile 64 GB RAM ve 2 TB SSD yapılandırması taşıyor. Windows 11 Pro yüklü, kurumsal özelliklere hazır. 16 inç 2560x1600 240 Hz ekran var. Gövde 17,9 mm ve 2,1 kg, 85 Wh pil; Wi-Fi 7 ve Thunderbolt bulunuyor.",
+   "RTX 5060'lı paketlere göre ekran kartı daha güçlü, ama bunun için bütçe ayırmak gerekir."
+  ],
+  "kimler": "Hem içerik üretimi hem oyun için güçlü ve kurumsal Windows isteyen profesyoneller için."
+ },
+ "trend_2026090561": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nitro V 16 ANV16-71, Core i7-14650HX ve RTX 4060 ile önceki nesil parçaları taşıyor. 16 inç 1920x1200 ekran 165 Hz yenileme hızına çıkıyor. 16 GB DDR5 RAM ve 1 TB SSD var. Thunderbolt, aydınlatmalı klavye ve Windows 11 Home yüklü; adaptör 135 W.",
+   "Pil 57 Wh ve cihaz 2,5 kg, prizden uzakta uzun süre dayanmayı beklemeyin. Kalınlık 25,46 mm. RTX 4060, 50 serisine göre bir nesil eski; DLSS 4 çoklu kare üretimi gibi yeni özellikler gelmiyor. Wi-Fi 6 var."
+  ],
+  "kimler": "Kanıtlanmış donanımla Full HD+ oyun oynayan, bütçeye dikkat eden oyuncular için; en yeni teknolojiyi arayanlar için değil."
+ },
+ "trend_2026090574": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix G16 G615PR, Core Ultra 9 290HX Plus işlemcisini RTX 5080 ile birleştiriyor. 16 inç 2560x1600 240 Hz IPS ekran var, bellek 32 GB DDR5, depolama 1 TB SSD. Windows 11 Home yüklü. Ekran kartının 16 GB belleği, yüksek çözünürlükte doku yoğun oyunlara yer açıyor.",
+   "Ekran IPS, Mini LED değil. 1 TB depolama büyük oyun kütüphanesi için dar kalabilir."
+  ],
+  "kimler": "5090'lı modellerin fiyatına çıkmadan yüksek çözünürlükte oynamak isteyen oyuncular için."
+ },
+ "y18": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkPad E14 Gen 5 21JK0005TX, 14 inç 1920x1200 16:10 IPS ekranı ve Core i5-1335U işlemcisiyle ofis işlerine yönelik. Ekran 300 nit. 512 GB SSD, 57 Wh pil ve 1,64 kg ağırlık var. USB-C, HDMI ve RJ45 gibi portlar listede, klavye aydınlatmalı ve Türkçe düzen.",
+   "RAM 8 GB DDR4, yükseltilebilir; çok sekme ve çoklu görev için erken sıkışabilir. Ekran %45 NTSC kapsıyor, renk işi için yetmez. FreeDOS ile geliyor, Windows lisansı ayrıca gerekir. SD kart okuyucu ve IR kamera yok."
+  ],
+  "kimler": "İş yazılımlarıyla çalışan küçük işletmeler ve ofis çalışanları için; çok RAM isteyen ya da renk işi yapanlara göre değil."
+ },
+ "y26": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP EliteBook 840 G10, 14 inç Full HD IPS ekranı ve 1,36 kg ağırlığıyla taşınabilir bir kurumsal laptop. Core i5-1335U işlemci, 16 GB DDR5 RAM ve 512 GB SSD var. Thunderbolt 4, IR kamera ve HP Wolf Security gibi kurumsal güvenlik özellikleri listede. İki M.2 yuvası ve yükseltilebilir RAM de var.",
+   "Ekran 250 nit parlaklıkta ve %45 NTSC kapsıyor, renk ya da dış mekan kullanımı için yetersiz kalır. Pil 51 Wh. SD kart okuyucu yok. Ekran kartı Intel Iris Xe entegre, oyun için düşünülmemiş."
+  ],
+  "kimler": "Güvenlik ve yönetim gereksinimi olan şirket çalışanları ve filo yöneticileri için; görsel iş yapanlar için değil."
+ },
+ "amazon_20260924_008": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Cyborg 15 A13VE-2269XTRNN, Core i5-13420H işlemciyi 6 GB belleğe sahip RTX 4050 ile eşliyor. 15,6 inçlik Full HD ekran 144 Hz yenileme hızıyla çalışıyor, gövde 1,98 kg geliyor ve kalınlık 22,9 mm. 16 GB DDR5 RAM ile 512 GB SSD, klavyede aydınlatma var.",
+   "Pil 53,5 Wh olduğu için oyun oynarken prizden uzaklaşmak pek mümkün olmayacak. 512 GB depolama da birkaç büyük oyunla dolabilir. Webcam 720p."
+  ],
+  "kimler": "Okula götürebileceği hafif bir oyun dizüstüsü isteyen öğrenciler için uygun; uzun süre pille çalışmak isteyenlerin bu modelden beklentisi düşük olmalı."
+ },
+ "amazon_20260924_021": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Cyborg 15 B13WFKG-494XTR, Core i7-13620H ile 8 GB belleğe sahip RTX 5060'ı yarı saydam Cyborg gövdesinde topluyor. Ekran 15,6 inç IPS, Full HD ve 144 Hz. 16 GB DDR5 RAM 5200 MHz hızında çalışıyor, 1 TB SSD ile Wi-Fi 6E de pakette. Ağırlık 2,1 kg, pil 55,2 Wh.",
+   "RTX 5060'a ayrılan güç yalnızca 55 W. Bu değer ekran kartının üst limitlerine yaklaşamayacağı anlamına geliyor, aynı kartın 100 W üzeri sürümleriyle kare hızı farkı beklemek gerekir. Pil kapasitesi de orta düzeyde kalıyor, ağır oyunlarda adaptör şart."
+  ],
+  "kimler": "Gövdesi çok ağır olmayan, 1 TB depolu bir oyun dizüstüsü arayanlara göre; ekran kartının tam gücünü isteyenlere göre değil."
+ },
+ "amazon_20260924_031": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo V15 83A100HXTR, 15,6 inç Full HD ekranlı bir iş dizüstüsü. İçinde Core i7-1355U, Iris Xe grafikler, 3200 MHz DDR4 türünde 16 GB RAM ve 1 TB SSD var. Bu kapasite tablosu ofis uygulamaları, tarayıcı ve belge işleri için rahat bir alan bırakıyor.",
+   "Ekran TN panel ve yenileme hızı 60 Hz, yani görüş açısı ve renkler IPS rakiplerin gerisinde kalıyor. Pil 38 Wh ile küçük, gün boyu fişsiz çalışmaya güvenmeyin. Cihaz FreeDOS ile geliyor, Windows lisansını ayrıca almanız gerekecek. Bu iş kurulum maliyeti ve zaman olarak hesaba katılmalı."
+  ],
+  "kimler": "Ekran kalitesine çok bakmayan, işlemci gücü ve geniş depolama arayan ofis kullanıcıları için; renk doğruluğu gereken işler yapanlar başka modele bakmalı."
+ },
+ "amazon_20260924_040": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Vostro 3530 N3404PVNB3530U08, Core i5-1334U işlemcili 15,6 inçlik bir iş dizüstüsü. 16 GB RAM ve 512 GB SSD ile geliyor, ekranı Full HD ve 120 Hz. Bu sınıfta yenileme hızının 60 Hz üstünde olması metin kaydırırken fark edilir. Windows 11 Pro yüklü olduğu için şirket ağına katılma gibi işlevler ilk günden kullanılabilir.",
+   "Pil 41 Wh, ağırlık 1,66 kg. Ekran kartı entegre Iris Xe, oyun ya da ağır grafik işi için tasarlanmış bir cihaz değil."
+  ],
+  "kimler": "Küçük bir işletmede günlük yazı, tablo ve e-posta işi yapacak çalışanlar için düşünülmüş; grafik gücü arayanlar farklı bir kategoriye bakmalı."
+ },
+ "amazon_20260924_latest_005": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Cyborg 15 A13VE-1479XTR, Core i7-13620H ile RTX 4050'yi aynı gövdede topluyor. Ekran 15,6 inç, Full HD ve 144 Hz. 16 GB RAM, 512 GB SSD, Wi-Fi 6E ve Bluetooth 5.3 var. Gövde 1,98 kg ve 22,9 mm kalınlığında. Aynı serideki i5'li modele göre işlemci tarafı daha güçlü.",
+   "Pil 53,5 Wh ve oyun sırasında uzun süre dayanmasını beklemeyin. İşletim sistemi FreeDOS, yani Windows kurulumunu kendiniz yapmalısınız. Depolama 512 GB ile sınırlı; birkaç büyük oyun yüklediğinizde ek SSD ihtiyacı doğabilir."
+  ],
+  "kimler": "Hafif bir oyun dizüstüsünde daha güçlü işlemci isteyen, Windows kurulumunu kendisi halletmeyi göze alan kullanıcılar için."
+ },
+ "amazon_20260924_latest_011": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Alienware 16X Aurora AC16251, 16 inç 2560x1600 çözünürlüklü ve 240 Hz yenilemeli ekranı Core Ultra 7 255HX ile birleştiriyor. RTX 5060 burada 115 W güçte çalışabiliyor. 16 GB DDR5 RAM, PCIe Gen4 1 TB SSD, Wi-Fi 7 ve Thunderbolt/USB4 bağlantısı mevcut. Pil 96 Wh ile büyük.",
+   "Ağırlık 2,57 kg ve 180 W adaptör de beraber taşınacak. Ekran çözünürlüğü yüksek olduğu için RTX 5060 sınıfı kart bazı oyunlarda ayar kısmaya zorlayabilir. Bu fiyat sınıfında 16 GB RAM da dar kalıyor."
+  ],
+  "kimler": "Yüksek yenilemeli ve keskin bir ekran isteyen, taşıma ağırlığını sorun etmeyen oyuncular için; çantasını hafif tutmak isteyenler bu cihazı ağır bulabilir."
+ },
+ "amazon_20260924_latest_017": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Gigabyte Gaming A18 Pro, 18 inçlik 2560x1440 IPS ekranını Core Ultra 9 275HX ve 16 GB belleğe sahip RTX 5080 ile dolduruyor. Ekran 165 Hz, ekran kartı 115 W güçle çalışıyor, 1 TB SSD ve 76 Wh pil var. Büyük ekran yarış ve strateji oyunlarında alan kazandırıyor.",
+   "RAM 16 GB, RTX 5080'in sınıfı düşünülünce az; yükseltme gündeme gelecektir. Adında Slim geçse de 18 inçlik bir cihaz günlük taşımaya uygun değil."
+  ],
+  "kimler": "Masa başında kullanılacak, büyük ekranlı bir oyun bilgisayarı arayanlar için; her gün çantayla taşıyacak kişiler daha küçük bir model seçmeli."
+ },
+ "amazon_20260924_latest_025": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo IdeaPad Slim 3 82XQ00JKTX, Ryzen 5 7520U ve Radeon 610M grafikli 15,6 inçlik temel bir dizüstü. 512 GB SSD, 47 Wh pil ve 1,62 kg ağırlıkla günlük taşımaya yatkın. Windows 11 Home yüklü geliyor, kalınlığı 17,9 mm.",
+   "RAM 8 GB LPDDR5 ve lehimli olduğu için sonradan artırılamıyor. Ekran TN panel, 250 nit parlaklıkta ve 60 Hz; görüş açısı ile renk doğruluğu sınırlı. Klavye aydınlatması ve parmak izi okuyucu yok, Thunderbolt/USB4 de yok. Birkaç yıl kullanım düşünüyorsanız 16 GB RAM'li bir sürüm daha rahat eder."
+  ],
+  "kimler": "Tarayıcı, belge ve video izleme gibi hafif işler yapacak öğrenciler için; çok sekmeli çalışanlar ile ekran kalitesine önem verenler başka modele bakmalı."
+ },
+ "amazon_20260924_latest_032": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Vector 16 HX AI, Core Ultra 9 275HX ile 175 W RTX 5080'i bir araya getiriyor. 16 inç ekran 2560x1600 çözünürlükte ve 240 Hz. Wi-Fi 7, Bluetooth 5.4, 90 Wh pil ve Windows 11 Home var. Ağırlık 2,7 kg, kalınlık 28,6 mm, yani tam anlamıyla bir masaüstü alternatifi.",
+   "RAM 16 GB, SSD 512 GB. Bu yapılandırmada ekran kartı güçlü ama bellek ve depolama onun gerisinde kalıyor, ek yatırım yapmanız muhtemel. Ağır bir cihaz olduğu için sık taşınacaksa sırt çantası yükünü hesaba katın. Kutudan çıkan donanım fiyatı ile birlikte değerlendirilmeli."
+  ],
+  "kimler": "Yüksek yenilemeli ve çözünürlüklü ekranda ağır oyunlar oynamak isteyenlere göre; RAM ya da depolamayı sonradan yükseltmek istemeyenlere göre değil."
+ },
+ "comp_20260924_02": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ASUS TUF Gaming A16 FA608UM-RV130, Ryzen 7 260 ve 115 W RTX 5060'ı 16 inçlik 1920x1200 ekranla birleştiriyor. Ekran 165 Hz ve %100 sRGB kapsıyor. MUX anahtarı ile Advanced Optimus birlikte var. 16 GB DDR5 RAM, 512 GB SSD, 90 Wh pil ve USB4 portu da pakette. Tüm bunlar yükseltilebilir RAM ve SSD ile geliyor.",
+   "Ağırlık 2,2 kg. Parlaklık 250 nit, bu da aydınlık ortamda ekranı zayıf kılabilir. Cihaz FreeDOS ile geliyor ve Windows kurulumu size kalıyor. SD kart okuyucu, parmak izi ve NumPad yok."
+  ],
+  "kimler": "Güçlü ekran kartı, büyük pil ve yükseltme esnekliği arayan oyuncular için; aydınlık ortamda çalışacaklar için ekran parlaklığı kısıtlayıcı olur."
+ },
+ "comp_20260924_09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Alienware 16 Aurora AC16250, Core 5 210H ve 85 W RTX 4050'yi 16 inç 2560x1600 IPS ekranla birlikte sunuyor. Yenileme hızı 120 Hz, webcam 1080p. 16 GB DDR5 RAM, 512 GB SSD ve 96 Wh pil var. Bağlantılar arasında RJ45, HDMI ve USB-C bulunuyor. RAM ve SSD yükseltilebilir.",
+   "Ekran çözünürlüğü yüksek, ama RTX 4050 sınıfı kart bu çözünürlükte yeni oyunlarda zorlanabilir. Cihaz 2,49 kg, yani taşınabilirlik sınırlı. SD kart okuyucu ve NumPad yok. Windows 11 Home yüklü. Depolamayı 512 GB ile başlatıyor, oyun kütüphanesi büyükse ek SSD gerekecek."
+  ],
+  "kimler": "Alienware tasarımını nispeten giriş seviyesinde yaşamak isteyen ve ekran keskinliğine değer verenler için; yüksek kare hızı hedefleyen oyuncular daha güçlü ekran kartlı modele bakmalı."
+ },
+ "comp_20260924_14": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo IdeaPad Gaming 3 82SA0065TX, Core i7-12700H ve 105 W RTX 3060 ile gelen bir önceki nesil oyun dizüstüsü. 16 inç IPS ekran 2560x1600 çözünürlükte, 165 Hz ve %100 sRGB kapsıyor. Parlaklık 350 nit. 16 GB DDR4 RAM, 1 TB SSD ve 71 Wh pil var. MUX anahtarı ekran kartının doğrudan ekrana bağlanmasına izin veriyor.",
+   "Ağırlık 2,6 kg. Bluetooth 5.1 ve DDR4 bellek eski nesil olduğunu hatırlatıyor. 6 GB ekran belleği yeni oyunlarda yüksek doku ayarında sınırlayıcı olabilir. Parmak izi okuyucu ve NumPad yok. Windows 11 Home yüklü geliyor, bağlantılar arasında RJ45 ve HDMI var."
+  ],
+  "kimler": "Önceki nesil bir donanıma makul ödeme yapıp keskin ekranlı bir oyun makinesi arayanlar için; en yeni ekran kartı özelliklerini isteyenlere uygun değil."
+ },
+ "h11": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Pro 14 inç M4, 14,2 inçlik Liquid Retina XDR mini-LED ekranla geliyor. Ekran 1000 nit parlaklığa, 120 Hz yenilemeye ve P3 renk gamına sahip. Üç Thunderbolt 4 portu, HDMI, SDXC kart yuvası ve MagSafe 3 aynı gövdede yer alıyor. 16 GB birleşik bellek, 512 GB SSD ve 72,4 Wh pil var. Apple pil için 24 saate kadar süre veriyor.",
+   "RAM ve SSD sonradan yükseltilemiyor, bu yüzden kapasite satın alırken karar verilmeli. Ağırlık 1,55 kg. macOS Sequoia ile geliyor, Windows odaklı bir yazılım kullanıyorsanız uyumluluğu önceden kontrol edin. Dokunmatik ekran yok."
+  ],
+  "kimler": "Fotoğraf ve video düzenleyen, macOS ile çalışmayı seçmiş kullanıcılar için; Windows'a bağımlı yazılım kullananlara uygun değil."
+ },
+ "laptop_20260924_007": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Acer Predator Helios Neo 16 AI PHN16-73-9128, Core Ultra 9 275HX işlemci, 115 W RTX 5060 ve 32 GB DDR5 RAM ile geliyor. 16 inçlik IPS ekran 2560x1600 çözünürlükte, 240 Hz ve %100 DCI-P3. Thunderbolt 4, HDMI, RJ45 ve microSD yuvası bağlantı tarafını dolduruyor. SSD 1 TB, pil 90 Wh.",
+   "Cihaz 2,7 kg ve 230 W adaptörle birlikte taşıma yükü ciddi. FreeDOS ile gelmesi nedeniyle Windows lisansı ayrıca gerekebilir. Parmak izi okuyucu yok. Üreticinin pil için verdiği değer 8 saat, oyun dışı kullanım için bile bu sınırlı bir süre sayılır."
+  ],
+  "kimler": "Hem oyun hem renk doğruluğu gereken işleri tek cihazda yapmak isteyenler için; her gün taşıyacak ve uzun pil bekleyenler için uygun değil."
+ },
+ "laptop_20260924_016": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ERAZER Beast 16 X10 MD600094, Core Ultra 9 290HX Plus ve 175 W RTX 5080 ile geliyor. 16 inç IPS ekran 2560x1600 çözünürlükte, 240 Hz ve 500 nit parlaklıkta. Wi-Fi 7, Thunderbolt, 99 Wh pil, 32 GB DDR5 RAM ve 2 TB SSD var. Windows 11 Home yüklü.",
+   "Ağırlık 2,6 kg, kalınlık 29,9 mm. Bu boyutta bir cihaz taşıma açısından rahat değil. Renk gamı %100 sRGB, yani geniş gam isteyen içerik üreticileri için sınırlı kalabilir. Webcam 1080p."
+  ],
+  "kimler": "Yüksek ekran kartı gücü ile geniş depolamayı aynı anda isteyen oyuncular için; hafif ve ince bir cihaz arayanlar başka segmente bakmalı."
+ },
+ "monster_20260905": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Monster Tulpar T7 V26.5.2, 17,3 inçlik 2560x1440 IPS ekranı Core Ultra 9 185H ve 115 W RTX 5070 ile eşliyor. Ekran 165 Hz, bellek 32 GB DDR5 5600 MHz, depolama 1 TB. İki M.2 yuvası olduğu için SSD eklemek kolay, RAM de yükseltilebilir. Klavye RGB aydınlatmalı ve Türkçe Q düzeninde.",
+   "Pil 54 Wh, oyun oynarken priz yakınında kalmak gerekecek. Ağırlık 2,65 kg. Cihaz FreeDOS ile geliyor, Windows kurulumu size kalıyor. Ekran kartı 8 GB GDDR7 belleğe sahip, 1440p çözünürlükte yüksek ayarlarda bellek sınırı gündeme gelebilir."
+  ],
+  "kimler": "Büyük ekranda oyun oynayacak ve ek SSD takmayı düşünen kullanıcılar için; pille uzun süre çalışmak isteyenler için değil."
+ },
+ "monster_20260913": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Monster Semruk S8 V1.2.4, 18 inçlik 3840x2400 çözünürlüklü, 240 Hz ve %100 DCI-P3 IPS ekranı Core Ultra 9 275HX ile 175 W RTX 5090 üzerine kurmuş. 128 GB DDR5 RAM, 4 TB PCIe 5.0 SSD ve dört M.2 yuvası var. Wi-Fi 7, Thunderbolt ve 5 MP webcam de pakette. İşletim sistemi Windows 11 Pro.",
+   "Ağırlık 3,9 kg ve adaptör 330 W. Taşımak için değil, bir masaya kurulmak için tasarlanmış bir makine. Pil 98 Wh. RAM hızı 4000 olarak geçiyor, bu kapasitedeki bir kit için doğal ama oyunlarda hız arayanlar bunu not etmeli. Parmak izi okuyucu yok."
+  ],
+  "kimler": "Yapay zekâ modeli çalıştıran, ağır render ve video işi yapan profesyoneller için; bütçesi sınırlı olanlar ile taşınabilirlik arayanlar için değil."
+ },
+ "p_2026090509": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP Victus 16-S0065NT, Ryzen 7 7840HS ve RTX 4070 Laptop GPU ile önceki nesil bir oyun dizüstüsü. 16,1 inç IPS ekran Full HD çözünürlükte ve 144 Hz. 32 GB RAM, 1 TB SSD, Wi-Fi 6 ve 70 Wh pil var. Ağırlık 2,4 kg, kalınlık 23,9 mm. Bellek ve depolama miktarı bu sınıfta cömert.",
+   "FreeDOS ile geliyor, Windows lisansı size kalıyor. Parmak izi okuyucu yok, ekran çözünürlüğü Full HD ile sınırlı. RTX 4070'in gücü bu ekranda tam kullanılır, ama yüksek çözünürlüklü harici monitör bağlamayı düşünenler HDMI ve USB-C portlarını kontrol etmeli."
+  ],
+  "kimler": "Önceki nesil donanımı makul bir fiyata bulup 32 GB RAM ile kullanmak isteyen oyuncular için; yeni nesil ekran kartı özelliklerine ihtiyacı olanlar için değil."
+ },
+ "trend_2026090501": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ASUS ROG Strix G16 G614PR-RV052, Ryzen 9 8940HX ve 140 W ekran kartını 16 inç 1920x1200 ekranla birleştiriyor. Ekran 165 Hz, 400 nit ve G-SYNC destekli. MUX ve Advanced Optimus var, 32 GB DDR5 RAM, 1 TB SSD, 90 Wh pil ve 1080p IR kamera geliyor. RAM ve SSD yükseltilebilir.",
+   "Ürün adında RTX 5070 geçiyor, ancak ekran kartı alanında 12 GB GDDR7'li RTX 5070 Ti yazıyor. Ağırlık 2,6 kg ve adaptör 280 W. Ekran çözünürlüğü kartın gücüne göre düşük kalıyor, renk gamı %100 sRGB. FreeDOS yüklü."
+  ],
+  "kimler": "Yüksek kare hızında oynamayı seçen ve yükseltme esnekliği arayan oyuncular için; yüksek çözünürlük ya da geniş renk gamı isteyenlere uygun değil."
+ },
+ "trend_2026090510": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo IdeaPad Slim 3 15IRH10, H serisi bir Core i5 işlemciyle 15,6 inç Full HD IPS ekranı birleştiriyor. 16 GB DDR5 RAM ve 512 GB SSD takılı, ekran 300 nit parlaklıkta. Windows 11 Home yüklü geliyor. RAM ve SSD yükseltilebilir, ayrıca bir M.2 yuvası var.",
+   "Renk gamı %45 NTSC, yani fotoğraf düzenlemeye uygun bir panel değil. Yenileme hızı 60 Hz, parmak izi okuyucu yok. Ekran kartı entegre ve bellek paylaşımlı, oyun ve ağır grafik işlerine göre seçilmemeli."
+  ],
+  "kimler": "Günlük ofis ve ders işleri yapacak öğrenciler ile ev kullanıcıları için; renk doğruluğu ya da oyun isteyenler başka sınıfa bakmalı."
+ },
+ "trend_2026090518": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP HyperX OMEN 15-ga0005nt, Core i5-14450HX ve 8 GB GDDR7'li RTX 5050 ile geliyor. 15,3 inç IPS ekran 1920x1200 çözünürlükte, 165 Hz ve 300 nit. MUX anahtarı var. 16 GB DDR5 RAM ve 1 TB SSD takılı, her ikisi de yükseltilebilir. İki M.2 yuvası ve RGB klavye de pakette.",
+   "Renk gamı %62,5 sRGB olduğu için içerik üretimi için ekran kalibrasyonu zayıf kalır. Pil 70 Wh, ağırlık 2,21 kg. Dokunmatik ekran yok. Windows 11 Home yüklü olarak geliyor."
+  ],
+  "kimler": "Full HD üstü bir ekran isteyen, ama giriş seviyesi ekran kartıyla yetinecek oyuncular için; renkli iş yapacak olanlar için uygun değil."
+ },
+ "trend_2026090525": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo LOQ 15IRX10 83JE00ENTR, Core i5-13450HX ve 100 W RTX 5060 ile geliyor. 15,6 inç IPS ekran Full HD, 144 Hz ve %100 sRGB; G-SYNC destekli ve parlaklık 300 nit. 16 GB DDR5 RAM 4800 MHz hızında, SSD 512 GB. Pil 60 Wh, ağırlık 2,4 kg.",
+   "RAM hızı 4800 MHz ile düşük kalıyor. 512 GB depolama yeni oyunlarla çabuk dolabilir. Parmak izi okuyucu yok."
+  ],
+  "kimler": "Full HD ekranda yüksek kare hızı hedefleyen, bütçesini ekran kartına ayırmak isteyen oyuncular için; ek depolama ve Windows lisansı almak istemeyenler için değil."
+ },
+ "trend_2026090531": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Acer Nitro V 15 ANV15-52, Core 9 270H ve 8 GB belleğe sahip RTX 5060 ile geliyor. 15,6 inç IPS ekran Full HD ve 165 Hz. 16 GB DDR5 RAM, 1 TB SSD ve 76 Wh pil var. Gövde 2,11 kg ve 23,5 mm kalınlığında, rakiplerine göre hafif sayılır. Klavye aydınlatmalı.",
+   "FreeDOS ile geliyor ve Windows lisansı ayrıca gerekir. Parmak izi okuyucu yok. Wi-Fi 6 bağlantısı mevcut."
+  ],
+  "kimler": "Güncel donanımlı bir oyun dizüstüsünü 1 TB depolu almak isteyenler için; ekran kalitesi öncelikli olan içerik üreticileri için değil."
+ },
+ "trend_2026090536": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Raider 18 Max HX A2WI-1040TR, 18 inçlik 2560x1600 Mini LED ekranı Core Ultra 9 290HX Plus ve RTX 5080 ile birleştiriyor. Ekran 240 Hz. 64 GB DDR5 RAM, 2 TB SSD, Wi-Fi 7, Thunderbolt ve parmak izi okuyucu bulunuyor. Pil 99,9 Wh, adaptör 400 W. Klavye aydınlatmalı.",
+   "400 W adaptör çantada yer kaplar ve 18 inç gövde zaten büyük."
+  ],
+  "kimler": "Mini LED ekranda büyük boyutlu, üst düzey bir oyun deneyimi isteyenlere göre; sık taşınan ve hafif cihaz arayan kullanıcılara göre değil."
+ },
+ "trend_2026090542": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G915.356H-EN70A-C, Core Ultra 7 356H ve 115 W RTX 5070'i 16 inç 1920x1200 ekranla birleştiriyor. Ekran 165 Hz, 350 nit ve %100 sRGB. 64 GB DDR5 RAM, 2 TB SSD, 80 Wh pil ve 180 W adaptör gelir. Gövde 20,5 mm kalınlığında ve 2,3 kg. Windows 11 Home yüklü.",
+   "RAM hızı 4800 MHz, bu kapasitede olması doğal ama oyunlarda büyük avantaj sağlamaz. Ekran çözünürlüğü kartın gücüne göre alçakta kalıyor. Aynı donanımlı EX70A-C sürümü daha uygun fiyatla listelenmiş, iki kodu satın almadan önce karşılaştırın. Thunderbolt var."
+  ],
+  "kimler": "Oyunun yanında çoklu iş ve içerik işleri için büyük bellek ve depolama isteyen kullanıcılar için; bu kapasiteye ihtiyacı olmayanlar ucuz sürüme bakmalı."
+ },
+ "trend_2026090551": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo ThinkBook 16p G6 IAX 21R0001JTX, sade iş dizüstüsü görünümünde Core Ultra 9 275HX ve 115 W RTX 5060 taşıyor. 16 inç IPS ekran 2560x1600 çözünürlükte ve 240 Hz. 64 GB DDR5 RAM, 2 TB SSD, 85 Wh pil ve Thunderbolt var. Gövde 17,9 mm kalınlığında, ağırlık 2,1 kg.",
+   "Bu paket FreeDOS ile geliyor, Windows ayrıca kurulmalı. Parmak izi okuyucusu var."
+  ],
+  "kimler": "Toplantıya götürülebilecek sade bir tasarımda güçlü donanım isteyen içerik üreticileri için; Windows kurulumu ile uğraşmak istemeyenler hazır sürüm aramalı."
+ },
+ "trend_2026090562": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP OMEN Slim Gaming 16-an0004nt, Core Ultra 5 225H ve RTX 5060'ı 16 inç ince bir gövdede topluyor. Ekran 2560x1600 IPS, 165 Hz. 16 GB DDR5 RAM ve 1 TB SSD takılı, kalınlık 23,7 mm, ağırlık 2,43 kg. Yüksek çözünürlüklü ekran Full HD rakiplere göre daha keskin görüntü verir.",
+   "Core Ultra 5 işlemci bu sınıfta üst model değil, RTX 5060 ile bu çözünürlükte bazı oyunlarda ayar düşürmek gerekebilir. FreeDOS yüklü, Windows lisansı satın alınmalı."
+  ],
+  "kimler": "Keskin ekranlı, oyun ve iş için kullanılacak ince gövdeli bir cihaz isteyenler için; yüksek ayarda 1600p oyun bekleyenler için değil."
+ },
+ "trend_2026090567": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo Legion Pro 5 83F3008BTR, Core Ultra 9 275HX ve RTX 5070'i 16 inç 2560x1600 IPS ekranla birleştiriyor. Ekran 240 Hz. 32 GB DDR5 RAM, 1 TB SSD, 80 Wh pil ve Thunderbolt var. Ağırlık 2,43 kg, kalınlık 25,95 mm.",
+   "Cihaz FreeDOS ile geliyor, Windows lisansı size kalıyor. RTX 5070 8 GB belleğe sahip, 1600p çözünürlükte yeni oyunlarda bellek sınırı hissedilebilir. AMD işlemcili Legion Pro 5'e alternatif arayanlar bu cihazı karşılaştırabilir."
+  ],
+  "kimler": "Intel işlemcili bir Legion Pro 5 isteyen ve yüksek yenilemeli, keskin bir ekranı seçen oyuncular için; hazır Windows bekleyenler için değil."
+ },
+ "trend_2026090575": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Acer Predator Helios Neo 16 AI PHN16-73, Core Ultra 9 275HX ve 32 GB DDR5 RAM ile geliyor. 16 inç IPS ekran 2560x1600 çözünürlükte ve 240 Hz. 1 TB SSD, 90 Wh pil, 330 W adaptör ve Windows 11 Home var. Ağırlık 2,7 kg.",
+   "Başlıkta RTX 5070 yazıyor, ancak ekran kartı alanında 12 GB'lı RTX 5070 Ti geçiyor. Cihaz ağır ve 330 W adaptör taşıma yükünü artırıyor."
+  ],
+  "kimler": "Windows yüklü gelen güçlü bir dizüstü isteyen ve masaüstü yerine kullanacak oyuncular için; hafif cihaz arayanlar için uygun değil."
+ },
+ "y19": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Modern 14, 14 inç Full HD IPS ekranı Core i5-1235U ve Iris Xe grafiklerle birleştiriyor. Ekran 300 nit parlaklıkta. Gövde 1,4 kg ve 19,35 mm kalınlığında. 8 GB DDR4 RAM, 512 GB SSD, USB-C şarj desteği, HDMI ve microSD yuvası var. Windows 11 yüklü.",
+   "RAM kartın üstünde olduğu için yükseltilemiyor, 8 GB birkaç yıl sonra dar gelebilir. Pil 39,3 Wh, yoğun kullanımda yetmeyebilir. Renk gamı %45 NTSC, klavye aydınlatması ve parmak izi okuyucu yok. SSD ise yükseltilebilir."
+  ],
+  "kimler": "Hafif bir okul ya da ofis dizüstüsü isteyen öğrenciler için; çok sekmeyle çalışanlar ve renk işi yapanlar için sınırlı kalır."
+ },
+ "amazon_20260924_012": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkPad L13 2in1, 13,3 inçlik 1920x1200 dokunmatik ekranı 360 derece katlanan bir iş dizüstüsü. Core Ultra 7 165U işlemci, 32 GB RAM ve 1 TB SSD ile geliyor; 1,32 kg ağırlığı ve 17 mm civarındaki kalınlığı çantada yer kaplamıyor. Parmak izi okuyucu, aydınlatmalı klavye ve Thunderbolt/USB4 desteği de listede.",
+   "Ekran 60 Hz ve çözünürlük orta seviyede, yani görüntü işleriyle uğraşanlar için değil. Cihaz FreeDOS ile geliyor, Windows lisansını ayrıca almanız gerekecek."
+  ],
+  "kimler": "Toplantıdan toplantıya taşınan, ekranı tablet gibi kullanmak isteyen iş kullanıcılarına uygun; yoğun grafik ya da oyun işi yapacaklara göre değil."
+ },
+ "amazon_20260924_032": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkBook 16p G6 IAX, Core Ultra 7 255HX işlemciyi 115 W güç sınırlı RTX 5060 ile birleştiriyor. 16 inçlik 3200x2000 IPS ekran 165 Hz yenileme hızında çalışıyor. 32 GB DDR5 RAM, 1 TB SSD ve 85 Wh pil var; Wi-Fi 7 ve Thunderbolt/USB4 de yerinde. Gövde 17,9 mm kalınlığında.",
+   "Ağırlık 2,1 kg olduğundan günlük çantada hissedilir, adaptörü de hesaba katın. RTX 5060'ın 8 GB belleği çok büyük sahnelerde sınır olabilir. Ekran paneli IPS, OLED beklentisi olanlar bunu bilmeli."
+  ],
+  "kimler": "Kurgu ve 3D çalışan, ama oyuncu görünümlü bir cihaz istemeyenlere uygun; hafif ve ince bir makine arayanlara değil."
+ },
+ "amazon_20260924_latest_001": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Zenbook 14 UX3405CA, Core Ultra 9 285H işlemcisi ve 14 inçlik 2880x1800 çözünürlüklü 120 Hz ekranıyla ASUS'un ince serisinden. 32 GB RAM, 1 TB SSD, 75 Wh pil ve Wi-Fi 7 var. Grafikte Intel Arc entegre çözümü kullanılıyor; Thunderbolt desteği ve 1080p web kamerası da listede.",
+   "Ayrı bir ekran kartı olmadığı için ağır oyunlar ve GPU hızlandırmalı render işleri bu cihazın alanı dışında kalıyor."
+  ],
+  "kimler": "Çok görevli ofis işleri ve hafif içerik düzenleme yapan, taşınabilir bir makine arayan kullanıcılara uygun; oyun oynayacaklara değil."
+ },
+ "amazon_20260924_latest_006": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Slim 3 83K1004ETR, Core i5-13420H işlemcisiyle günlük işlere göre kurulmuş. 15,3 inçlik 16:10 ekran 1920x1200 çözünürlükte; belge ve tablo çalışırken dikeyde fazladan alan kalıyor. 16 GB RAM, 512 GB SSD ve 50 Wh pil var. Windows 11 Pro kurulu geldiği için şirket ağına katılmak ya da BitLocker kullanmak için ek lisansa gerek yok.",
+   "Ağırlık 1,59 kg. Ekran 60 Hz, grafik tarafında Intel UHD var, yani oyun ya da görüntü işi için seçilecek bir model değil. Web kamerası 720p, parmak izi okuyucusu ve klavye aydınlatması yok. Gece çalışıyorsanız bunu not edin."
+  ],
+  "kimler": "Okul ve ofis işleri için Windows Pro isteyen kullanıcılara uygun; aydınlatmalı klavye ya da güçlü grafik arayanlara göre değil."
+ },
+ "amazon_20260924_latest_012": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ExpertBook P5 P5405CSA, Intel Core Ultra 5 226V (Lunar Lake) işlemciyle gelen 14 inçlik bir iş dizüstüsü. 2560x1600 çözünürlüklü ekran 144 Hz'e çıkıyor ve 400 nit parlaklıkta. 16 GB LPDDR5X bellek, 512 GB PCIe 4.0 SSD, 63 Wh pil var. Ağırlığı 1,27 kg; parmak izi okuyucu ve 1080p kamera da dahil.",
+   "RAM anakarta lehimli olduğundan sonradan artırılamıyor, 16 GB'ın size yetip yetmeyeceğine baştan karar verin. Depolama 512 GB ile orta düzeyde. FreeDOS ile geldiği için Windows kurulumu ve lisansı size kalıyor. Entegre Arc 130V grafik ağır oyun için tasarlanmış değil."
+  ],
+  "kimler": "Hafif bir iş makinesi isteyen ve ekran çözünürlüğüne önem veren kullanıcılara uygun; RAM'i ileride büyütmek isteyenlere uygun değil."
+ },
+ "amazon_20260924_latest_019": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Cyborg 15 B13WFKG, Core i7-13620H işlemciyi RTX 5060 ekran kartı ve 32 GB DDR5 RAM ile bir araya getiriyor. 15,6 inçlik Full HD IPS ekran 144 Hz çalışıyor. 1 TB PCIe 4.0 SSD ve Windows 11 Home kurulu geliyor. 1,95 kg ağırlığı, bu sınıftaki oyun dizüstülerine göre hafif sayılır.",
+   "Pil 55,2 Wh ile küçük, oyunda prize bağlı kalmak gerekecek. Ekran çözünürlüğü Full HD'de kalıyor, güçlü bir ekran kartına göre ekran biraz mütevazı. Wi-Fi 6E var ama Wi-Fi 7 yok. Kalınlık 22 mm civarında, ince bir gövde beklemeyin."
+  ],
+  "kimler": "Windows kurulumuyla uğraşmadan, bol RAM'li ve görece hafif bir oyun makinesi arayanlara uygun; uzun pil ömrü bekleyenlere değil."
+ },
+ "amazon_20260924_latest_033": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Katana 17 HX B14WGK, 24 çekirdekli Core i9-14900HX ile RTX 5070'i 17,3 inçlik gövdede topluyor. Ekran 2560x1440 çözünürlükte, 240 Hz ve %100 DCI-P3 kapsıyor. 32 GB DDR5 RAM ve 1 TB SSD var, adaptör 240 W. Büyük ekran, yayın ve kurgu gibi uzun işlerde rahatlık sağlıyor.",
+   "Ağırlık 2,7 kg, kalınlık 27,8 mm; çantada taşımak rahat değil. Pil 75 Wh, yük altında prizden uzaklaşmak pek mümkün olmaz. Web kamerası 720p. Bu cihaz masa başında, çoğunlukla prize bağlı kullanılmak üzere kurulmuş."
+  ],
+  "kimler": "Masa başı kurulumda güçlü bir işlemci ve büyük ekran isteyen oyuncular ve içerik üreticileri için; sık taşıyacak olanlara uygun değil."
+ },
+ "comp_20260924_05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Nirvana S500, Core i5-10210U işlemcili ve 15,6 inçlik Full HD IPS ekranlı bir giriş seviyesi dizüstü. Portlar bol: USB-C, iki USB-A, HDMI ve RJ45 ağ girişi var. RAM ve SSD sonradan yükseltilebiliyor, bu da cihazın ömrünü uzatmak için işe yarar bir kapı bırakıyor.",
+   "8 GB RAM ve 240 GB SSD günümüz için dar; ilk iş depolamayı büyütmek gerekebilir. İşlemci birkaç nesil eski. Ekran 250 nit ile loş, parmak izi okuyucusu yok, kamera 720p. Pil kapasitesi 45,6 Wh."
+  ],
+  "kimler": "İnternet, ofis ve video izleme için çok kısıtlı bütçeyle bir makine arayanlara uygun; uzun yıllar sorunsuz kullanım bekleyenlere uygun değil."
+ },
+ "comp_20260924_10": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo IdeaPad Slim 3 82XQ00RWTX, Ryzen 5 7520U işlemci ve 15,6 inçlik Full HD IPS ekran taşıyor. 512 GB SSD ile geliyor ve SSD sonradan değiştirilebiliyor. Ağırlığı 1,62 kg, portlarda USB-C, iki USB-A ve HDMI var. Temel ofis ve video işleri için yeterli bir kurulum.",
+   "RAM 8 GB LPDDR5 ve anakarta lehimli; yükseltme imkanı yok, bu cihazın en büyük sınırı. Ekran 250 nit, kamera 720p, parmak izi okuyucusu yok. Entegre Radeon 610M grafik ağır işler için değil. FreeDOS ile geldiği için Windows kurulumu sizden."
+  ],
+  "kimler": "Bütçesi dar, sadece internet ve ofis için bir dizüstü arayan kullanıcılara uygun; çoklu görev yapıp RAM artırmak isteyenlere değil."
+ },
+ "comp_20260924_15": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Gaming 3 82SA0063TX, Core i5-12500H ve 4 GB belleğli RTX 3050 ile 16 inçlik 1920x1200 ekranı birleştiriyor. Ekran 165 Hz, 350 nit ve %100 sRGB. 71 Wh pil var, Windows 11 Home kurulu geliyor, RAM ve SSD sonradan yükseltilebiliyor.",
+   "8 GB DDR4 RAM bugünün oyunları için sınırda; ilk yükseltme büyük ihtimalle bellek olur. RTX 3050'nin 4 GB video belleği yeni oyunlarda yüksek doku ayarlarını kısıtlar. Ağırlık 2,6 kg ve klavyede sayısal tuş takımı yok. Parmak izi okuyucusu da bulunmuyor."
+  ],
+  "kimler": "Giriş seviyesi oyun ve ders işlerini aynı cihazda yapacak, RAM'i sonradan artırmayı göze alan öğrenciler için; yeni ağır oyunlar oynayacaklara değil."
+ },
+ "h15": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Pro 14 inç M1 Pro, 3024x1964 çözünürlüklü mini-LED ekranıyla 120 Hz ProMotion ve 1000 nit sürekli parlaklık veriyor. Üç Thunderbolt 4, HDMI, SDXC kart yuvası ve MagSafe 3 portu var. 16 GB birleşik bellek ve 512 GB SSD ile geliyor, Apple pil için 17 saate kadar değer veriyor. Ağırlık 1,6 kg.",
+   "Bellek ve SSD sonradan değiştirilemiyor, o yüzden ilk konfigürasyon son konfigürasyon. Kamera 1080p FaceTime HD. Wi-Fi 6 standardında."
+  ],
+  "kimler": "Video kurgu ve yazılım geliştirme yapan, ekran kalitesine önem veren kullanıcılara uygun; Windows'a bağımlı ya da bellek yükseltmek isteyenler için değil."
+ },
+ "laptop_20260924_019": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G915.356H-EN60A-C, Core Ultra 7 356H işlemci, 115 W güç sınırlı RTX 5060 ve 64 GB DDR5 RAM taşıyor. 2 TB SSD ve 16 inçlik 1920x1200 165 Hz IPS ekran var. 80 Wh pil, 20,5 mm kalınlık ve Windows 11 Home ile geliyor.",
+   "Ekran %100 sRGB ve 350 nit; HDR ya da geniş renk gamı aramıyorsanız yeterli. 2,3 kg ağırlık ve 720p kamera göze çarpan sınırlar. RAM hızı 4800 olarak verilmiş, bu belleğin hızı çok yüksek değil. Wi-Fi 6 var, Wi-Fi 7 yok."
+  ],
+  "kimler": "Bol RAM ve depolamayla kurgu, render ve oyunu birlikte yapacaklar için; ince ve hafif bir makine arayanlara uygun değil."
+ },
+ "monster_20260907": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Monster Tulpar T7 V26.5, Core Ultra 9 185H işlemci ve 115 W RTX 5070 ile 17,3 inçlik 2560x1440 165 Hz IPS ekranı birleştiriyor. 16 GB DDR5 RAM, iki M.2 yuvası ve RGB klavye var; RAM ve SSD yükseltilebiliyor. Klavye düzeni Türkçe Q.",
+   "500 GB SSD birkaç büyük oyunla dolabilir, ikinci M.2 yuvasına disk takmayı baştan planlayın. Pil 54 Wh ile küçük ve cihaz 2,65 kg geliyor, taşınabilirlik ikinci planda. FreeDOS ile satılıyor, Windows kurulumu ayrıca gerekecek. 26,8 mm kalınlıkta bir gövde."
+  ],
+  "kimler": "Güçlü bir ekran kartını masa başında kullanacak, depolamayı kendi büyütecek oyuncular için; hafif cihaz ya da hazır Windows isteyenlere uygun değil."
+ },
+ "monster_20260914": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Monster Semruk S8 V1.2.5, 128 GB RAM, 4 TB SSD, Core Ultra 9 275HX ve 175 W güç sınırlı RTX 5090 taşıyan 18 inçlik bir cihaz. Ekran 3840x2400 çözünürlükte, 240 Hz ve %100 DCI-P3 kapsıyor. Dört M.2 yuvası, PCIe 5.0 SSD arayüzü, Wi-Fi 7 ve Windows 11 Pro ile geliyor.",
+   "Ağırlık 3,9 kg ve 28 mm kalınlık; bu bir taşınan değil, masaya kurulan makine. Pil 98 Wh olsa da bu güçte gerçek bir pil ömrü beklemek yanlış olur. Parmak izi okuyucusu yok. Bu kadar iddialı bir donanım için ısınma ve fan sesini satın almadan önce kullanıcı deneyimlerinden araştırın."
+  ],
+  "kimler": "Yerelde yapay zekâ modeli çalıştıran, ağır render ve kurgu yapan profesyoneller için; bütçesi sınırlı ya da taşınabilir arayanlara göre değil."
+ },
+ "p_2026090510": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Precision 5690, Core Ultra 9 185H ve 8 GB belleğli NVIDIA RTX 2000 Ada ekran kartı kullanan 16 inçlik bir mobil iş istasyonu. 3840x2400 dokunmatik OLED ekran %100 DCI-P3 kapsıyor ve 120 Hz çalışıyor. 32 GB DDR5 RAM, 512 GB SSD, 99,5 Wh pil, Thunderbolt 4 ve SD kart yuvası var. Kamera IR özellikli.",
+   "Ağırlık 2 kg ve adaptör 130 W, taşıması hafif iş değil. 512 GB SSD, CAD ve görüntü dosyalarıyla çalışan biri için hızla dolabilir. RAM ve SSD yükseltilebilir olduğundan bunu sonradan çözebilirsiniz. Parmak izi okuyucu yok. Ekran parlaklığı 400 nit."
+  ],
+  "kimler": "CAD, mimari ve mühendislik yazılımı kullanan, renk doğruluğu arayan profesyoneller için; sıradan ofis ya da oyun amaçlı alacaklara göre değil."
+ },
+ "trend_2026090503": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "TUF Gaming A16 FA608UM, Ryzen 9 8940HX işlemciyi 115 W RTX 5060 ile eşliyor. 16 inçlik 2560x1600 IPS ekran 165 Hz, 400 nit parlaklıkta ve G-SYNC destekli. MUX anahtarı ve Advanced Optimus var. 32 GB DDR5 RAM, 1 TB SSD ve 90 Wh pil bir arada geliyor; USB-C şarj desteği de var.",
+   "Ağırlık 2,19 kg ve adaptör 240 W, bu yüzden günlük taşıma için hafif sayılmaz. Renk gamı %100 sRGB ile sınırlı, profesyonel renk işi için geniş gam arayanlar bunu not etsin. Wi-Fi 6 standardında. 25,7 mm kalınlıkta, RAM ve SSD yükseltilebiliyor."
+  ],
+  "kimler": "Yüksek çözünürlükte oynamak isteyen, büyük pilli bir oyun makinesi arayanlar için; en ince cihazı isteyenlere uygun değil."
+ },
+ "trend_2026090511": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Thin 15 B13VE, Core i7-13620H ve RTX 4050 taşıyan, 1,86 kg ağırlığında bir oyun dizüstüsü. 15,6 inçlik Full HD ekran 144 Hz çalışıyor, MUX anahtarı var. 16 GB DDR4 RAM ve 512 GB SSD var, iki M.2 yuvası sayesinde depolama sonradan büyütülebilir. Klavye RGB aydınlatmalı.",
+   "RTX 4050'ye ayrılan güç yalnızca 45 W; kart tam potansiyelini gösteremez, oyunlarda orta ayarlar gerçekçi hedef. Ekran 250 nit parlaklıkta ve renk gamı 45% NTSC, yani sönük kalabilir. Pil 52,4 Wh. FreeDOS ile geliyor, Windows kurulumu size ait."
+  ],
+  "kimler": "Taşınabilir bir oyun makinesi isteyen ve ayarlardan taviz verebilenler için; ekran kalitesine ya da yüksek kare hızına önem verenlere uygun değil."
+ },
+ "trend_2026090520": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo LOQ Essential 15IRX11, Core i5-13450HX işlemci ve 8 GB GDDR7 belleğe sahip RTX 5050 ile geliyor. Full HD ekran 144 Hz, %100 sRGB ve 300 nit. 16 GB DDR5 RAM, 512 GB SSD ve iki M.2 yuvası var, RAM ve SSD yükseltilebilir. DLSS 4 desteği de oyunlarda işe yarıyor.",
+   "RTX 5050'ye ayrılan güç 65 W; standart LOQ modellerinde bu değer daha yüksek, bu da bir miktar kare kaybı demek. Ağırlık 2,3 kg ve pil 60 Wh. Parmak izi okuyucusu yok, kamera 720p. FreeDOS ile satıldığı için Windows kurulumu ayrıca gerekecek."
+  ],
+  "kimler": "Full HD'de, bütçesine göre makul bir oyun makinesi arayan ve sonradan RAM ile SSD ekleyebilecek kullanıcılar için; en yüksek ayarlarda oynamak isteyenlere değil."
+ },
+ "trend_2026090527": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MateBook 14 2024, Core Ultra 5 125H işlemcisi ve 14,2 inçlik 2880x1920 dokunmatik OLED ekranıyla 1,31 kg ağırlığında. Ekran 3:2 oranlı, 120 Hz, 450 nit ve %100 DCI-P3 kapsıyor. 16 GB LPDDR5X RAM, 512 GB SSD ve 70 Wh pil var; gövde 14,5 mm kalınlıkta. Parmak izi okuyucu ve aydınlatmalı klavye de dahil.",
+   "RAM ve SSD sonradan yükseltilemiyor, bu yüzden 16 GB ve 512 GB ile yetinmeniz gerekecek. Cihaz FreeDOS ile geliyor, Windows lisansı ayrıca alınmalı. Grafikte yalnızca Intel Arc entegre çözümü var, oyun bu cihazın işi değil. Wi-Fi 6 standardında."
+  ],
+  "kimler": "Taşınabilirlik ve ekran kalitesine önem veren öğrenciler ve ofis çalışanları için; oyun oynayacak ya da donanımı büyütmek isteyenlere uygun değil."
+ },
+ "trend_2026090532": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP Victus Gaming 15-fb3038nt, Ryzen 7 7445HS işlemci ve 6 GB belleğe sahip RTX 4050 taşıyor. 15,6 inçlik Full HD IPS ekran 144 Hz ve 300 nit. 16 GB DDR5 RAM, 512 GB SSD ve 70 Wh pil var. Windows 11 Home kurulu geliyor, DLSS 3 de desteklenir.",
+   "Ekranın renk gamı yalnızca %62,5 sRGB ve tepki süresi 9 ms; renk işi ya da hızlı rekabetçi oyun için ekran sınırlayıcı olabilir. Ağırlık 2,29 kg. Parmak izi okuyucusu yok ve kamera 720p."
+  ],
+  "kimler": "Full HD'de oyun oynayacak, hazır Windows isteyen ve uygun fiyatlı bir HP arayanlar için; renk doğruluğu arayanlar başka modele bakmalı."
+ },
+ "trend_2026090538": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MSI Raider 16 Max HX B2WJ-022TR, Core Ultra 9 290HX Plus ve 175 W güç sınırlı RTX 5090 ile geliyor. 16 inçlik 2560x1600 OLED ekran 240 Hz çalışıyor ve %100 DCI-P3 kapsıyor. 32 GB DDR5 RAM, 2 TB SSD, 91,8 Wh pil ve Wi-Fi 7 var. Kalınlık 21,9 mm.",
+   "Adaptör 400 W, taşınırken hesaba katılması gereken ciddi bir yük. RTX 5090 gibi bir kartın ısı ve gürültü davranışı da ilan öncesi araştırılmalı. Windows 11 Home kurulu geliyor."
+  ],
+  "kimler": "18 inçlik büyük cihazları istemeyen ama masaüstü sınıfı grafik gücü arayan kullanıcılar için; sessiz ve hafif bir cihaz isteyenlere değil."
+ },
+ "trend_2026090543": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G915.356H-EX70A-C, Core Ultra 7 356H işlemcili ve 12 GB belleğe sahip RTX 5070 taşıyan bir oyun dizüstüsü. 64 GB DDR5 RAM ve 2 TB SSD ile geliyor. 16 inçlik 1920x1200 IPS ekran 165 Hz'de çalışıyor. Alüminyum kasa 20,5 mm kalınlığında, pil 80 Wh, Thunderbolt/USB4 var.",
+   "Ağırlık 2,3 kg ve kamera 720p. Ekran çözünürlüğü RTX 5070'in gücünü tam kullanmak için düşük kalıyor, harici monitörle daha iyi sonuç alınabilir. Wi-Fi 6 standardında, Wi-Fi 7 yok."
+  ],
+  "kimler": "Çok sayıda oyunu ve projeyi aynı anda kurulu tutmak isteyenler için; ince ve hafif bir makine ya da yüksek çözünürlüklü ekran arayanlar için değil."
+ },
+ "trend_2026090552": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ThinkBook 16p G6 21U00013TX, Ryzen 9 8940HX ve RTX 5060 ile 64 GB DDR5 RAM ve 2 TB SSD bir arada getiriyor. 16 inçlik 2560x1600 IPS ekran 240 Hz çalışıyor. 85 Wh pil, 19,3 mm kalınlık ve Wi-Fi 7 var. Parmak izi okuyucu da bulunuyor, Windows 11 Pro kurulu geliyor.",
+   "Ağırlık 2,15 kg, bu yüzden ultrabook gibi taşınmaz. Web kamerası 720p, bu düzeyde bir iş makinesi için biraz sade. RTX 5060'ın 8 GB belleği çok büyük sahnelerde sınır olabilir."
+  ],
+  "kimler": "Büyük dosyalarla ve sanal makinelerle çalışan, oyuncu görünümünden hoşlanmayan yaratıcı profesyoneller için; hafiflik arayanlara uygun değil."
+ },
+ "trend_2026090563": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Lenovo LOQ 15AHP10 83JG00BMTR, Ryzen 7 250 işlemciyi 8 GB belleğe sahip RTX 5060 ile eşleştiriyor. 15,6 inçlik Full HD IPS ekran 144 Hz. 16 GB DDR5 RAM ve 512 GB SSD var; adaptör 170 W. Bu donanım Full HD oyun için dengeli bir başlangıç noktası.",
+   "Ağırlık 2,4 kg ve pil 60 Wh, taşınabilirlik güçlü yanı değil. FreeDOS ile geliyor, Windows kurulumu size kalacak. Depolama 512 GB, büyük oyunlarda kısa sürede dolar."
+  ],
+  "kimler": "Full HD'de RTX 5060 seviyesinde oyun isteyen ve Windows'u kendisi kuracak oyuncular için; hazır sistem arayanlara uygun değil."
+ },
+ "x12": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ASUS Vivobook 15 X1504VA, Core i5-1335U işlemci, 15,6 inçlik Full HD IPS ekran ve 512 GB PCIe 4.0 SSD ile geliyor. 1,7 kg ağırlığında, Windows 11 Home kurulu. Portlarda USB-C, iki USB-A ve HDMI var. USB-C üzerinden şarj da mümkün.",
+   "8 GB DDR4 RAM anakarta lehimli ve yükseltilemiyor, bu en dikkat edilecek sınır. Pil 42 Wh ile küçük; ASUS 7 saat veriyor, prizden uzak çalışmak zor olabilir. Ekran 250 nit ve 45% NTSC, yani sönük. Klavye aydınlatması ve parmak izi okuyucusu yok."
+  ],
+  "kimler": "Ofis, internet ve online ders gibi temel işler için tanıdık bir marka arayan öğrenciler ve aileler için; çoklu görev yapacaklara değil."
+ },
+ "y20": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Huawei MateBook D 14 2024, Core i5-13420H işlemci ve 14 inçlik 1920x1200 IPS ekranla geliyor. 16 GB LPDDR4X RAM, 512 GB SSD ve 56 Wh pil var; Huawei 9 saat pil süresi veriyor. Ağırlık 1,39 kg, kalınlık 15,9 mm. Parmak izi okuyucu ve USB-C şarj desteği var.",
+   "RAM ve SSD sonradan yükseltilemiyor. Ekran 300 nit ve 45% NTSC, yani renk işi için uygun değil; klavye aydınlatması da yok. Kamera 1 MP ve Intel Iris Xe grafikle oyun beklentisi gerçekçi olmaz."
+  ],
+  "kimler": "Hafif ve kompakt bir ofis makinesi isteyen, Huawei telefonla dosya aktarımından yararlanacak kullanıcılara uygun; oyun ya da renk işi yapacaklara değil."
+ },
+ "amazon_20260924_013": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Vivobook S14 S5406SA, Intel Core Ultra 7 258V işlemciyi 14 inçlik, 15,9 mm kalınlığında ve 1,3 kg ağırlığında bir gövdeye yerleştiriyor. 32 GB RAM, 1 TB SSD ve 75 Wh pil, bu boyuttaki bir bilgisayar için cömert bir kombinasyon. Wi-Fi 7 ve Thunderbolt/USB4 desteği de var, klavye aydınlatmalı.",
+   "Ekran 1920x1200 çözünürlükte ve 60 Hz ile sınırlı, yani yüksek yenileme hızı ya da keskin bir panel beklentisi varsa burada karşılanmıyor. Grafik tarafında Intel Arc entegre çözüm bulunuyor, hafif oyunlar ve içerik düzenleme için yeterli ama ağır oyunlar bu cihazın işi değil."
+  ],
+  "kimler": "Sık taşıyan, gün boyu şarjsız çalışmak isteyen öğrenciler ve ofis çalışanları için uygun; oyun odaklı kullanıcılara göre değil."
+ },
+ "amazon_20260924_026": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "IdeaPad Slim 3 16IRH10, 10 çekirdekli Core i7-13620H işlemcisini 16 inçlik geniş bir ekranla birleştiriyor. 16 GB DDR5 bellek (4800 MHz) ve 1 TB SSD, ofis işleri, kodlama ve büyük dosya arşivleri için rahat bir zemin hazırlıyor. Ekran 1920x1080 çözünürlükte.",
+   "Ayrı ekran kartı yok, grafikleri Intel UHD Graphics üstleniyor; bu yüzden oyun beklentisiyle alınmamalı. Cihaz FreeDOS ile geliyor, Windows kurulumu ve lisansı size kalıyor. Ekran yenileme hızı 60 Hz, hızlı panel arayanlar başka modellere bakmalı."
+  ],
+  "kimler": "Büyük ekranda çalışan, bol depolama isteyen ve oyun oynamayan kullanıcılara uyar; hazır Windows bekleyenler için en uygun seçenek değil."
+ },
+ "amazon_20260924_033": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Cyborg 15 A13VE, Core i5-13420H işlemciyi GeForce RTX 4050 (6 GB) ile eşliyor. 15,6 inçlik Full HD ekran 144 Hz çalışıyor, bellek 16 GB, depolama 1 TB. Ağırlığı 1,98 kg, kalınlığı 22,9 mm olduğundan oyun dizüstüleri içinde taşıması görece kolay.",
+   "Pil 53,5 Wh ile küçük kalıyor, bu yüzden prize bağlı kullanım daha gerçekçi. Webcam 720p, Wi-Fi 6 var. FreeDOS ile geliyor, Windows ayrıca kurulacak. 512 GB'lık 2269 koduyla aynı donanımı taşıyor, aradaki fark yalnızca depolama."
+  ],
+  "kimler": "Fazla ağırlıksız bir giriş seviyesi oyun makinesi arayan ve Windows kurmayı sorun etmeyenlere göre; pil ömrü öncelikse başka yere bakılmalı."
+ },
+ "amazon_20260924_latest_002": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Crosshair A16 HX, Ryzen 7 8840HX ve 115 W TGP'li RTX 5070 (12 GB) çiftini 16 inçlik 2560x1600 ekranla bir araya getiriyor. Panel IPS, 240 Hz ve %100 DCI-P3 kapsıyor. 16 GB DDR5 bellek, PCIe 4.0 arayüzlü 1 TB SSD ve 80 Wh pil var, adaptör 240 W.",
+   "2,3 kg ağırlığıyla çantada hissedilir. Cihaz FreeDOS ile geliyor, işletim sistemini kendiniz kurmanız gerekiyor. 16 GB bellek oyun için yeterli ama yayın ya da kurgu gibi işleri aynı anda yapacaksanız ileride yükseltme düşünülebilir. Webcam 720p."
+  ],
+  "kimler": "Yüksek çözünürlüklü ve hızlı bir ekranda oyun oynamak isteyen, Ryzen 9'lu modele para ayırmak istemeyenler için uygun."
+ },
+ "amazon_20260924_latest_008": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Crosshair 16 Max HX E2WGXK, Core Ultra 9 275HX ve RTX 5070 ile 16 inçlik 2560x1600, 165 Hz OLED ekranı yan yana getiriyor. OLED panel koyu sahnelerde IPS'ten belirgin biçimde daha derin siyah veriyor. 32 GB DDR5 bellek, 1 TB SSD, 80 Wh pil ve Thunderbolt bağlantısı var.",
+   "Cihaz 2,2 kg ve 240 W adaptörle geliyor, yani taşınabilirliği orta düzey. Yenileme hızı 165 Hz, rekabetçi oyunculuk için 240 Hz'lik paneller daha cazip olabilir."
+  ],
+  "kimler": "Oyun ve film için OLED ekran isteyen, 32 GB belleği hazır görmek isteyen kullanıcılara hitap ediyor."
+ },
+ "amazon_20260924_latest_014": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G870, Core i7-13620H ve 115 W TGP'li RTX 5060 (8 GB) kombinasyonunu 15,6 inçlik Full HD 165 Hz IPS ekranla veriyor. Panelin tepki süresi 3 ms. Bellek 24 GB DDR5, depolama PCIe 4.0 arayüzlü 1 TB; çoğu rakipteki 16 GB'a göre çoklu görevde pay bırakıyor.",
+   "Ekran parlaklığı 250 nit ile mütevazı, aydınlık odalarda ya da dışarıda zorlanabilir. 2,5 kg ağırlık ve 24 mm kalınlık taşınabilirlik açısından avantaj değil, 61 Wh pil de prizden uzak oyun için yetmez."
+  ],
+  "kimler": "Full HD çözünürlükte akıcı oyun isteyen ve yerli markanın servisini önemseyenler için; hafif cihaz arayanlar için değil."
+ },
+ "amazon_20260924_latest_020": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Vivobook Go 15 E1504TA, Intel N150 işlemcili ve 15,6 inç Full HD ekranlı temel bir dizüstü. 1,63 kg ağırlığı ve 17,9 mm kalınlığı günlük taşıma için fazla yük getirmiyor. Windows 11 yüklü geliyor, Wi-Fi 6 ve 720p webcam bulunuyor.",
+   "8 GB RAM ve 256 GB depolama yalnızca tarayıcı, belge ve video gibi hafif işlere yetiyor; çok sekme ve yoğun uygulamada zorlanması beklenir. Klavye aydınlatması ve parmak izi okuyucu yok. Pil 42 Wh, ekran 60 Hz."
+  ],
+  "kimler": "Çocuğa, ebeveyne ya da ikinci bilgisayar olarak basit işlere alınacak ucuz bir cihaz arayanlara göre; ağır iş yapacaklara göre değil."
+ },
+ "amazon_20260924_latest_027": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HP 2N2N7EA, Core i3-1115G4 işlemcili 15,6 inç Full HD bir dizüstü. 8 GB DDR4 bellek, 256 GB NVMe SSD ve 1,69 kg ağırlık, temel ofis işlerine ve çevrimiçi derslere dönük bir paket çiziyor. Ekran 250 nit parlaklıkta, pil 41 Wh.",
+   "İşlemci birkaç nesil geride, çoklu görevde yavaşlaması muhtemel. Wi-Fi 5 ve Bluetooth 4.2 de bu yaşı gösteriyor. FreeDOS ile geliyor, yani Windows lisansını ayrıca almanız gerekecek; bunu fiyat karşılaştırırken hesaba katın. Thunderbolt/USB4 yok."
+  ],
+  "kimler": "Bütçesi dar olanlar, çocuğa ya da evde ikinci cihaz olarak basit iş görecek bir dizüstü arayanlar içindir; performans bekleyenler uzak durmalı."
+ },
+ "amazon_20260924_latest_034": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Katana 17 HX B14WFK, Core i7-14650HX ve 115 W RTX 5060'ı 17,3 inçlik 2560x1440, 240 Hz IPS ekranla veriyor. Ekran %100 DCI-P3 kapsıyor, bu yüzden oyunun yanında fotoğraf ve video işine de yaklaşılabilir. 16 GB DDR5 (5600 MHz) ile 1 TB SSD geliyor, bellek 32 GB'a çıkarılabiliyor.",
+   "2,7 kg ağırlık ve 27,8 mm kalınlıkla bu cihaz daha çok masada duruyor. 240 W adaptör de çantaya yer ister. Pil 75 Wh, oyunda prizsiz süre kısa kalır. Webcam 720p, Wi-Fi 6E ve Bluetooth 5.3 mevcut."
+  ],
+  "kimler": "Büyük ve yüksek çözünürlüklü ekranda oyun oynamak isteyip RTX 5070 bütçesine çıkmak istemeyenler için; sık taşıyacaklara göre değil."
+ },
+ "comp_20260924_06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Nirvana C550, Core i5-1235U işlemcili 15,6 inç Full HD IPS ekranlı bir günlük dizüstü. Windows 11 Home yüklü, RAM ve SSD yükseltilebilir. Portları geniş: USB-C, iki USB-A, HDMI ve RJ45 var, klavye aydınlatmalı.",
+   "8 GB DDR4 bellek ve 500 GB SSD gündelik iş için yeterli ama yükseltme fırsatı bu yüzden değerli. Ekran %45 NTSC kapsıyor ve 250 nit parlaklıkta, renkler biraz soluk kalır. NumPad, parmak izi ve SD kart yuvası yok. Ağırlık 1,8 kg, pil 45,6 Wh."
+  ],
+  "kimler": "Ofis, internet ve çevrimiçi eğitim için uygun fiyatlı, yerli servisli bir cihaz isteyen aileler ve öğrenciler için; renk doğruluğu arayanlar için değil."
+ },
+ "comp_20260924_11": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Pro 15 Essential, Core i5-1334U işlemciyi 16 GB DDR5 bellek ve 512 GB SSD ile veriyor. 15,6 inç Full HD IPS ekran 120 Hz çalışıyor, iş dizüstüleri arasında nadir görülen bir özellik. Linux yüklü geliyor, RAM ve SSD yükseltilebilir.",
+   "Ağırlık 1,62 kg, adaptör 65 W. Pil 41 Wh ile küçük, tam gün prizsiz çalışma beklememek gerekir. Ekran 250 nit, parlak ışıkta yetersiz kalabilir. Portlar arasında USB-C, USB-A, HDMI ve RJ45 var; NumPad ve SD kart yuvası yok."
+  ],
+  "kimler": "Linux ile rahat eden geliştiriciler ve Windows lisansını kendi yöneten şirketler için; hazır Windows isteyen bireysel kullanıcıya göre değil."
+ },
+ "comp_20260924_18": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Flow Z13, Ryzen AI Max+ 395 işlemci ve entegre Radeon 8060S grafikle ayrı ekran kartı olmadan oyun oynatmaya çalışan bir tablet bilgisayar. 13,4 inç 2560x1600, 180 Hz ekran 500 nit parlaklıkta ve %100 DCI-P3 kapsıyor. 32 GB LPDDR5x bellek, 1 TB SSD, 70 Wh pil ve Wi-Fi 7 var. Klavye çıkarıldığında 1,2 kg.",
+   "Bellek anakarta lehimli, yükseltilemiyor; 32 GB ihtiyacınızı karşılamıyorsa baştan düşünmek gerek. Cihazın fiyatı yüksek bir segmentte."
+  ],
+  "kimler": "Taşınabilir ama güçlü bir oyun ve yaratıcı iş makinesi isteyen meraklılar için; bütçe odaklı alıcılara göre değil."
+ },
+ "laptop_20260924_009": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G915, Core Ultra 7 356H işlemciyle 115 W TGP'li RTX 5060'ı 16 inçlik 1920x1200, 165 Hz IPS ekranla veriyor. 64 GB DDR5 bellek bu sınıfta nadir, video kurgu ve sanal makine işleri için yer açıyor. 1 TB SSD, 80 Wh pil ve Windows 11 Home da pakette.",
+   "Ekran %100 sRGB kapsıyor ve 350 nit parlaklıkta; geniş renk gamı arayanlar için yetersiz kalabilir. 2,3 kg ağırlık ve 20,5 mm kalınlık taşınabilirlik açısından orta seviye. Wi-Fi 6, Thunderbolt/USB4 destekli. Parmak izi yok."
+  ],
+  "kimler": "Bol belleği olan, Windows hazır gelen bir oyun ve iş makinesi isteyenler için; OLED ya da geniş gam arayanlara göre değil."
+ },
+ "laptop_20260924_020": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Casper Excalibur G915 EX60A, Core Ultra 7 356H ve 115 W RTX 5060 ile gelen, FreeDOS yüklü varyant. 64 GB DDR5 bellek ve 2 TB SSD var. Ekran 16 inç, 1920x1200, 165 Hz IPS, parlaklık 350 nit. Pil 80 Wh, ağırlık 2,3 kg, Thunderbolt/USB4 destekli.",
+   "Windows ayrıca kurulacak ve lisanslanacak, bunu toplam maliyete katın. Ekran %100 sRGB ile sınırlı, renk işi yapacaksanız dikkat. Wi-Fi 6 ve 720p webcam bu seviye için sıradan kalıyor. Kardeş modelle aynı işlemci ve bellekte, fark depolama ve işletim sisteminde."
+  ],
+  "kimler": "Windows'u kendisi kuran ya da Linux kullanan, geniş depolamalı oyun ve üretim makinesi isteyenler için; hazır sistem bekleyenler için uygun değil."
+ },
+ "monster_20260910": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Tulpar T7 V26.2.2, 10 çekirdekli Core i7-13620H ve 115 W RTX 5060 (8 GB) ile 17,3 inçlik Full HD, 144 Hz IPS ekranı eşleştiriyor. 32 GB DDR5 bellek (5200 MHz), 1 TB SSD ve iki M.2 slotu var; RAM ve SSD yükseltilebilir. Klavye RGB aydınlatmalı, Türkçe Q.",
+   "Cihaz 2,65 kg ve 26,8 mm kalınlıkta, 54 Wh pil prizsiz kullanıma pek izin vermez. Ekran Full HD, 17,3 inçte piksel yoğunluğu düşük kalır. FreeDOS ile geliyor, Windows kurulumu size ait."
+  ],
+  "kimler": "Büyük ekranda oyun oynayıp aynı anda birçok program açık tutanlar için; taşınabilirlik arayanlar için değil."
+ },
+ "p_1787255489051": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Neo 13, iPhone'larda görülen A18 Pro çipiyle çalışan, fansız ve sessiz bir Mac. 13 inç 2408x1506 Liquid Retina ekran 500 nit parlaklık veriyor. Ağırlık 1,23 kg, kalınlık 12,7 mm; Apple 16 saate kadar pil ömrü belirtiyor. macOS Tahoe yüklü, dört renk seçeneği var.",
+   "8 GB birleşik bellek ve 256 GB depolama sınırlı; ikisi de sonradan yükseltilemiyor, bu yüzden baştan yeterli olup olmadığını tartın. Ekran 60 Hz, adaptör 20 W. SD kart yuvası yok, portlar iki USB-C ile sınırlı."
+  ],
+  "kimler": "Mac'e görece düşük bütçeyle geçmek isteyen öğrenciler ve hafif iş yapanlar için; ağır kurgu ya da çok sayıda uygulama gerektirenlere göre değil."
+ },
+ "p_2026090511": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MateBook D 16 2024, Core i5-12450H işlemcili ve 16 inç 16:10 oranlı, 1920x1200 IPS ekranlı bir ofis dizüstüsü. Ekran 300 nit parlaklıkta. 56 Wh pil, 1,68 kg ağırlık ve 17 mm kalınlık var. NumPad, parmak izi okuyucu ve 1080p kamera dahil, portlar arasında HDMI 2.1 ve RJ45 yer alıyor.",
+   "8 GB DDR4 bellek yoğun çoklu görevde sıkıntı çıkarabilir ve yükseltilemiyor. SSD de değiştirilemiyor olarak işaretli. Ekran %45 NTSC kapsıyor, renk canlılığı sınırlı. FreeDOS yüklü geliyor."
+  ],
+  "kimler": "Büyük ekranda belge ve tablo çalışan, Windows kurmayı sorun etmeyen ofis kullanıcıları için; bellek ihtiyacı yüksek olanlar için değil."
+ },
+ "trend_2026090504": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nitro 16 AN16-51, Core i5-13420H ve RTX 4050'yi 16 inçlik 1920x1200, 165 Hz ekranla birleştiriyor. GPU 140 W'a kadar güç alıyor, MUX anahtarı ve 90 Wh pil var. Ekran %100 sRGB kapsıyor. 16 GB DDR5 ve 1 TB SSD, iki M.2 slotu ve SD kart yuvası da dikkat çekiyor.",
+   "2,7 kg ağırlık ve 27,9 mm kalınlık, taşımayı zorlaştırır. GPU belleği 6 GB, ileride ağır oyunlarda sınır olabilir. Webcam yalnızca HD. FreeDOS yüklü, Windows ayrıca kurulacak."
+  ],
+  "kimler": "Pil ve güç dengesini önemseyen, bütçeyi geniş tutmak istemeyen oyuncular için; hafif cihaz arayanlar için değil."
+ },
+ "trend_2026090513": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix G18 G814PP, Ryzen 9 8940HX ve 115 W RTX 5070'i 18 inçlik 2560x1600, 240 Hz ekranla veriyor. Panel 500 nit parlaklıkta, %100 DCI-P3 kapsıyor, tepki süresi 3 ms. MUX anahtarı, G-SYNC, RGB klavye, 32 GB DDR5 ve 1 TB SSD var. İki M.2 slotu ve 90 Wh pil de pakette.",
+   "2,85 kg ağırlık, 30,8 mm kalınlık ve 280 W adaptör cihazı masaüstü gibi kullanmayı gerektirir. Thunderbolt/USB4 yok, SD kart okuyucu da yok. 1080p IR webcam var. FreeDOS yüklü geliyor."
+  ],
+  "kimler": "Büyük ekran ve güçlü işlemci isteyip RTX 5080 fiyatına çıkmayanlar için; taşınabilirlik arayanlar için değil."
+ },
+ "trend_2026090522": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix G16 G614PH, Ryzen 9 8940HX ile RTX 5050'yi (8 GB) 16 inçlik 1920x1200, 165 Hz ekranla birleştiren giriş yapılandırması. Ekran 300 nit, tepki süresi 3 ms, G-SYNC destekli. Dört bölgeli RGB klavye, 90 Wh pil, 16 GB DDR5 ve 1 TB SSD var. İki M.2 slotu ile RAM ve SSD yükseltilebilir.",
+   "2,5 kg ağırlık ve 30,4 mm kalınlık ile hafif sayılmaz. Ekran parlaklığı 300 nitle orta düzeyde. FreeDOS yüklü, Windows kurulumu size kalıyor. RTX 5050 Full HD+ için makul, daha yüksek çözünürlük düşünenler bir üst GPU'ya bakmalı."
+  ],
+  "kimler": "Güçlü işlemciyi ROG markasıyla görece düşük maliyetle almak isteyen oyuncular ve yayıncılar için."
+ },
+ "trend_2026090528": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Game Garaj Slayer R9T-5070Ti C2, Ryzen 9 9955HX ve 140 W RTX 5070 Ti'yi (12 GB) 16 inçlik 2560x1600, 300 Hz ekranla bir araya getiriyor. Ekran 500 nit, 64 GB DDR5 bellek ve 2 TB SSD var. İki M.2 slotundan biri PCIe 5.0, SD kart yuvası mevcut. Pil 99 Wh, ağırlık 2,3 kg.",
+   "Ekran %100 sRGB ile sınırlı, geniş renk gamı gerekiyorsa yetmeyebilir. FreeDOS yüklü, Windows ayrıca kurulacak."
+  ],
+  "kimler": "Yüksek yenileme hızlı ekranda güçlü donanım isteyen oyuncular için; ofis düzeyinde iş görecekler için gereğinden fazla."
+ },
+ "trend_2026090533": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Titan 18 HX Dragon Edition Draco Epic, Core Ultra 9 290HX Plus ve 175 W RTX 5090'ı (24 GB) 18 inç 3840x2400, 240 Hz Mini LED ekranla veriyor. 96 GB DDR5 bellek, 2 TB SSD, 99,9 Wh pil, Wi-Fi 7 ve Thunderbolt/USB4 var. Windows 11 Home yüklü.",
+   "3,6 kg ağırlık ve 400 W adaptörle cihaz çantada değil masada yaşar. Ejderha temalı özel tasarım sürüm olduğu için standart Titan 18 HX'ten farkı büyük ölçüde görünümde olabilir."
+  ],
+  "kimler": "En üst düzey donanımı koleksiyon ya da maksimum performans için isteyenler; makul fiyat arayanlara göre değil."
+ },
+ "trend_2026090539": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Raider 16 Max HX B2WI, Core Ultra 9 290HX Plus ile 175 W RTX 5080'i (16 GB) 16 inçlik 2560x1600, 240 Hz OLED ekranla veriyor. 32 GB DDR5 bellek, 2 TB SSD, 91,8 Wh pil, Wi-Fi 7 ve Thunderbolt/USB4 destekli. Windows 11 Home yüklü.",
+   "Adaptör 400 W, bu da büyük bir şarj cihazı demek. RTX 5090'lı B2WJ'ye göre daha ucuz seçenek."
+  ],
+  "kimler": "OLED ekranlı üst düzey bir oyun makinesi isteyenler için; ince ve hafif bir cihaz arayanlar için değil."
+ },
+ "trend_2026090544": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Stealth A16 AI+ B3WI, Core Ultra 9 386H ve 105 W RTX 5080'i (16 GB) 1,99 kg ağırlık ve 16,65 mm kalınlığındaki gövdeye sığdırıyor. 2560x1600, 240 Hz OLED ekran %100 DCI-P3 kapsıyor. 32 GB DDR5 bellek, 1 TB SSD, 90 Wh pil, parmak izi okuyucu ve Thunderbolt/USB4 var.",
+   "İnce gövde nedeniyle GPU gücü 105 W'ta kalıyor, kalın RTX 5080'li modellerin altında performans beklenir. Adaptör 240 W."
+  ],
+  "kimler": "Hem oyun hem içerik üretimi yapıp taşıma kolaylığından vazgeçmek istemeyenler için; en yüksek performansı arayanlara göre değil."
+ },
+ "trend_2026090553": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Dell Pro Max 18 Plus, Core Ultra 9 285HX ve profesyonel RTX 5000 Ada (16 GB) ile mühendislik ve bilimsel işlere dönük bir iş istasyonu. 18 inç 2560x1600, 120 Hz IPS ekran, 64 GB DDR5 bellek, 4 TB SSD ve 96 Wh pil var. Windows 11 Pro yüklü, Thunderbolt/USB4 destekli.",
+   "Bu sınıfta ISV sertifikalı yazılımlar için tasarlandığından oyun amaçlı seçilmemeli. Webcam 1080p. Fiyat yüksek olacağı için kullanacağınız yazılımın GPU gereksinimini önceden kontrol edin."
+  ],
+  "kimler": "3D CAD, simülasyon ve yapay zekâ işleriyle uğraşan mühendis ve araştırmacılar için; oyun ya da gündelik kullanım için gereksiz."
+ },
+ "trend_2026090564": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Game Garaj Slayer R9M3D XL-5070, 3D V-Cache'li Ryzen 9 9955HX3D ve RTX 5070'i (8 GB) 17 inçlik 2560x1600, 240 Hz IPS ekranla veriyor. 3D V-Cache, işlemcinin sınırlayıcı olduğu rekabetçi oyunlarda fark yaratır. 32 GB DDR5 bellek ve 2 TB SSD var, klavye aydınlatmalı.",
+   "FreeDOS ile geliyor, Windows ayrıca kurulmalı. Yerli marka olduğu için satış sonrası koşullarına da bakmakta fayda var."
+  ],
+  "kimler": "Oyunda işlemci performansını öne çıkaran, büyük ekran isteyen oyuncular için; hafif cihaz arayanlara göre değil."
+ },
+ "trend_2026090569": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Core i7-13620H ve RTX 5060 ile 17,3 inç Full HD, 144 Hz ekranda oyun oynanıyor. Windows 11 Pro yüklü, ağırlık 2,5 kg, pil 55,2 Wh.",
+   "RTX 5060'a ayrılan güç 55 W ile düşük, i7-13620H de orta seviye; 128 GB bellek bu donanım için çoğu kullanıcıya fazla. Bu kapasite ancak sanal makine ya da büyük veri setleri için anlamlı."
+  ],
+  "kimler": "Bellek ve depolamaya özellikle ihtiyaç duyan, oyunu ikinci planda tutan kullanıcılar için; yalnızca oyun isteyenler için gereksiz."
+ },
+ "x13": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Strix G16 (Ultra 9 290HX Plus, RTX 5080), 175 W RTX 5080 (16 GB) ile 16 inçlik 2560x1600, 300 Hz IPS ekranı birleştiriyor. Ekran 1100 nit tepe parlaklık ve %100 DCI-P3 değerinde. Thunderbolt 5, MUX anahtarı, tuş başı RGB, 32 GB DDR5, 1 TB SSD ve 90 Wh pil var. İki M.2 slotu bulunuyor.",
+   "İşletim sistemi yüklü gelmiyor, kurulum ve lisans size ait. Ağırlık 2,65 kg ve adaptör 240 W. SD kart okuyucu ve parmak izi yok. 1100 nit değeri tepe parlaklığı, sürekli parlaklıkla karıştırılmamalı."
+  ],
+  "kimler": "Rekabetçi oyunda en yüksek kare hızı ve parlak ekran isteyenler için; taşınabilirlik ve hazır Windows arayanlar için değil."
+ },
+ "y21": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "MacBook Pro 16 (M3 Pro), 18 çekirdekli GPU ve 18 GB birleşik belleğiyle video kurgu, müzik ve yazılım geliştirme için kurulmuş. 16,2 inç Liquid Retina XDR ekran 1000 nit sürekli parlaklık ve 120 Hz ProMotion sağlıyor. Pil 100 Wh, Apple 22 saate kadar kullanım belirtiyor. Üç Thunderbolt 4, HDMI, SD kart yuvası ve MagSafe 3 var.",
+   "Bellek ve depolama sonradan yükseltilemiyor, 512 GB SSD hacimli projelerde çabuk dolar. Cihaz 2,16 kg ağırlığında. macOS Sonoma yüklü geliyor, daha yeni M4 Pro ve M5 Pro nesilleri çıktığı için karşılaştırma yapmakta fayda var."
+  ],
+  "kimler": "Mac ekosisteminde profesyonel iş yapan, büyük ve parlak ekran isteyen kullanıcılar için; Windows oyunculara uygun değil."
+ },
+ "ac01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galea 570, Acer'ın Predator serisindeki kablosuz modeli. 2.4 GHz alıcı bilgisayarda düşük gecikmeli oyun sesi taşıyor, Bluetooth ise telefonla bağlantı kurmaya yarıyor. Pil ömrü 30 saat ve hızlı şarj desteği var. Siyah gövdesi ve keskin hatlı tasarımı, masasını Predator dizüstü ya da monitörle kuranlara görsel olarak uyum sağlıyor.",
+   "Aktif gürültü engelleme yok, kablosuz şarj ve su ya da ter direnci de bulunmuyor. Spor sırasında kullanmayı düşünüyorsanız bu eksiği hesaba katın. Fiyat bandı SteelSeries ve Razer'ın orta segment modelleriyle çakışıyor, bu yüzden almadan önce onların ses ve mikrofon özelliklerine de bakmak mantıklı."
+  ],
+  "kimler": "Predator ekipmanıyla uyumlu bir masa kurmak ve hem bilgisayarda hem telefonda tek kulaklık kullanmak isteyen oyuncular için; ANC arayanlara göre değil."
+ },
+ "ac05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 365 kablolu çalışan bir model ve iki bağlantı yolu var: USB ve 3,5 mm jak. USB'ye takıldığında bilgisayarda sanal surround ve aydınlatma gibi yazılım özellikleri açılıyor. 3,5 mm ile konsol kolu ya da telefona bağlamak mümkün. Kablolu olduğundan pil takibi, şarj ve kablosuz gecikme gibi konular hiç gündeme gelmiyor.",
+   "Bluetooth yok, ANC yok. Kablo, odada serbestçe dolaşmak isteyenler için bir sınır olacaktır. Yazılım özellikleri yalnızca USB ile devreye giriyor; konsolda ya da telefonda 3,5 mm kullandığınızda bunlardan yararlanamazsınız. Satın almadan önce masanızdaki kablo uzunluğunun yeterli olup olmadığını düşünün."
+  ],
+  "kimler": "Hem bilgisayarda hem konsolda oynayıp kablosuz kulaklığın fiyat farkını ödemek istemeyenlere uygun; gezinerek oynayanlar kablosuz bir modele bakmalı."
+ },
+ "ac09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galea 330, Galea serisinin kablosuz modelleri içinde fiyatı en düşük olanı. Amacı masadaki kabloyu kaldırıp oyun sırasında odada rahatça hareket etmeyi mümkün kılmak. Bluetooth bağlantısı var, rengi siyah.",
+   "ANC bulunmuyor, hızlı şarj, kablosuz şarj ve su direnci de yok. Ses ve mikrofon kalitesini fiyat seviyesine göre değerlendirmek gerekir. Daha uzun pil ve ek özellik isteyenler için seride Galea 550 ve 570 bir üst basamağı oluşturuyor."
+  ],
+  "kimler": "Kablodan kurtulmak isteyip kablosuz oyun kulaklığına yüksek bütçe ayırmayanlara göre; ses konusunda iddialı olanlar üst modellere bakmalı."
+ },
+ "g03": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 5 Wireless, oyunda da telefonda da aynı kulaklığı kullanmak isteyenler için hazırlanmış. 2.4 GHz alıcı ve Bluetooth birlikte hazır bekliyor; üzerindeki düğmeyle ikisi arasında hemen geçiş yapılıyor ve her modun ekolayzır ayarı ayrı saklanıyor. Pil ömrü 60 saate kadar çıkıyor. Geri çekilebilir ClearCast 2.X mikrofon ile uygulamadaki hazır oyun ses ayarları da dikkat çeken yanları.",
+   "ANC yok. Hızlı şarj ve kablosuz şarj desteği de bulunmuyor, yani pil bittiğinde kısa bir şarjla devam etmek mümkün değil. Xbox kullanıyorsanız SteelSeries bu kulaklığın Nova 5X adlı ayrı bir sürümünü yapıyor, almadan önce platformunuza uygun sürümü seçin."
+  ],
+  "kimler": "Oyun ve günlük telefon kullanımını tek kulaklıkta toplamak isteyenlere uygun; Xbox oyuncuları 5X sürümüne bakmalı."
+ },
+ "g07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Kraken V4 Pro'nun ayırt edici yanı Razer Sensa HD haptik geri bildirimi: patlama ve bas vuruşlarını kulaklarda titreşim olarak duyuyorsunuz. Masaya konan OLED ekranlı kontrol ünitesinden ses, haptik ve aydınlatma ayarları kulaklığa dokunmadan değiştirilebiliyor. Bağlantı seçenekleri geniş: 2.4 GHz, Bluetooth 5.3, USB ve 3,5 mm. Ağırlığı 397 gram.",
+   "ANC yok ve hızlı şarj bulunmuyor. Üreticinin belirttiği 50 saatlik pil ömrü 2.4 GHz bağlantıda haptik ve ışık kapalıyken geçerli; bunlar açıkken süre kısalacaktır. 397 gram uzun oturumlarda hissedilebilecek bir ağırlık. Fiyatı yüksek bir model olduğu için özelliklerin gerçekten işinize yarayıp yaramayacağını düşünün."
+  ],
+  "kimler": "Sürükleyici, tek oyunculu oyunlarda titreşimli geri bildirim denemek isteyenlere göre; hafif ve sade kulaklık arayanlar başka modellere bakmalı."
+ },
+ "g11": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "PC ve konsolda 2.4 GHz alıcıyla oynanıyor, telefonda müzik ve görüşme için Bluetooth 5.3 kullanılıyor. Pil ömrü 2.4 GHz bağlantıda 120, Bluetooth'ta 200 saat olarak belirtilmiş. Ağırlığı 358 gram, hafıza köpüklü yastıkları ve sağlam çerçevesi Cloud çizgisinden geliyor.",
+   "ANC yok, hızlı şarj ve kablosuz şarj da yok. 358 gram hafif sayılmaz, bu yüzden uzun oturumlarda başınıza nasıl oturduğuna dikkat edin. Pil süreleri üretici değerleri, gerçek kullanım ses seviyesine göre değişir. Kulaklığı yalnızca bilgisayarda kullanacaksanız Bluetooth için ekstra bir şey ödemeye gerek olmayabilir."
+  ],
+  "kimler": "Bilgisayar ve telefonda tek kulaklık kullanmak isteyip çok uzun pil arayanlara göre; hafif gövde ya da ANC isteyenlere göre değil."
+ },
+ "g16": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ROG Delta II, ROG serisinin üst seviye kablosuz oyun kulaklığı. 2.4 GHz alıcı ve Bluetooth birlikte kullanılabiliyor. Alıcı USB-C olduğu için PC'nin yanında ROG Ally gibi taşınabilir cihazlara ve telefonlara da takılabiliyor. Yapay zekâ destekli gürültü önleyici mikrofon sesli sohbette arka plan gürültüsünü bastırmaya çalışıyor, hafif yapı ve dayanıklı çerçeve uzun oturumlara göre tasarlanmış.",
+   "Aktif gürültü engelleme yok; mikrofondaki gürültü önleme yalnızca konuşma yönünde çalışır, dinlediğiniz ortam sesini kesmez. Hızlı şarj ve kablosuz şarj da bulunmuyor."
+  ],
+  "kimler": "ROG Ally ya da başka ROG cihazlarla birlikte kullanacak oyunculara uygun; ortam sesini kesen bir kulaklık arayanlar için değil."
+ },
+ "g21": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Atlas Air, kulağa değmeyen ve kulak kepçesinin üzerinde duran açık arkalı bir tasarım kullanıyor. Bu yapı kulakta ısınmayı azaltıyor ve ses sahnesini kapalı kulaklıklara göre daha geniş, doğal kılıyor. Bağlantı olarak 2.4 GHz alıcı ve Bluetooth var, rengi siyah.",
+   "Açık yapının bedeli yalıtımsızlık: dış ses içeri giriyor, sizin dinlediğiniz ses de çevreye yayılıyor. Ortak bir odada ya da gürültülü bir ortamda oynuyorsanız rahatsız edebilir. ANC yok, hızlı şarj ve kablosuz şarj da yok."
+  ],
+  "kimler": "Sessiz bir odada uzun süre oynayıp konforu yalıtıma tercih eden PC oyuncuları için; kalabalık ortamda kullanacaklara uygun değil."
+ },
+ "g25": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Stealth 600 Gen 3, Turtle Beach'in bütçeye yakın kablosuz kulaklığı. Üreticinin belirttiği pil ömrü 80 saate kadar çıkıyor. 2.4 GHz alıcı ve Bluetooth birlikte çalıştığı için oyun sırasında telefondaki sesi de dinleyebiliyorsunuz. PC, PlayStation, Switch ve mobil için olan sürümü ayrı, Xbox için ayrı bir model satılıyor.",
+   "Gövde ağırlıklı olarak plastik ve ANC yok. Hızlı şarj ve kablosuz şarj da bulunmuyor. Satın alırken platformunuza uygun sürümü seçmeniz gerekiyor, aksi halde Xbox'ta çalışmayabilir. Ses ve mikrofon beklentisini fiyat sınıfına göre ayarlamak doğru olur."
+  ],
+  "kimler": "Konsolda oynayıp şarj etmeyi sık hatırlamak istemeyenlere uygun; metal ve premium his arayanlar üst segmentte bakmalı."
+ },
+ "g31": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "G321 LIGHTSPEED, Logitech'in LIGHTSPEED kablosuz teknolojisini taşıyan düşük fiyatlı kulaklıklarından biri. 210 gramlık gövdesi hafif, bağlantı 2.4 GHz alıcı ve Bluetooth ile yapılıyor. Siyah ve beyaz seçenekleri var, tasarım G733'ün renkli çizgisinden daha sade tutulmuş. Hızlı şarj destekleniyor.",
+   "Pil ömrü 20 saat civarında; uzun pilli rakiplerin yanında kısa kalıyor. ANC, kablosuz şarj ve su direnci yok. Günlük kullanımda şarj ritmini buna göre kurmanız gerekecek. Hafifliği ve kablosuzluğu ön planda tutan bir tercih, ek özellik beklentisi olanlar daha pahalı modellere bakmalı."
+  ],
+  "kimler": "Hafif ve kablosuz bir Logitech kulaklık arayıp bütçesini zorlamak istemeyen oyunculara uygun; uzun pil isteyenlere göre değil."
+ },
+ "g37": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Fuxi-H3, Havit'in Fuxi kablosuz serisindeki en uygun fiyatlı kulaklığı. 2.4 GHz alıcıyla bilgisayarda, Bluetooth'la telefonda kullanılabiliyor. Pil ömrü 26 saat ve hızlı şarj var. Hafif yapısı uzun süre takılmaya elverişli, rengi siyah.",
+   "ANC yok, kablosuz şarj ve su direnci de yok. Bu fiyat sınıfında ses ve mikrofon kalitesinden büyük beklenti içine girmemek doğru olur. Bilinen markaların kablosuz modellerine kıyasla daha mütevazı bir seçenek."
+  ],
+  "kimler": "İlk kablosuz oyun kulaklığına geçmek isteyen, bütçesi sınırlı öğrenciler için; üst düzey ses arayanlar başka modellere bakmalı."
+ },
+ "g45": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Quantum 100M2, kablolu giriş seviyesi bir oyun kulaklığı. 3,5 mm jakla PC, PlayStation, Xbox, Switch ve telefona bağlanıyor. Mikrofonu çıkarılabildiği için müzik dinlerken de rahat kullanılıyor. 220 gram ağırlığındaki gövdede hafızalı köpük yastıklar var.",
+   "Bluetooth ve kablosuz bağlantı yok, ANC de yok. Kablo uzunluğu ve jak uyumu gündelik kullanımda hesaba katılmalı; bazı yeni telefonlarda jak bulunmadığı için adaptör gerekebilir. Pil ya da şarj derdi olmaması bu modelin tek büyük avantajı, ek özellik beklemek doğru olmaz."
+  ],
+  "kimler": "Birden fazla platformda kullanılacak, sade ve hafif bir kablolu kulaklık arayanlar için; kablosuz isteyenlere uygun değil."
+ },
+ "n05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "AirPods 4 ANC, açık tasarımlı AirPods 4'ün aktif gürültü engellemeli sürümü. Kulak kanalını tıkamadığı için ANC'si AirPods Pro kadar güçlü değil, ama ofis ve ulaşımdaki uğultuyu belirgin biçimde azaltıyor. Ortama göre ayarlanan Uyarlanabilir Ses, şeffaf mod ve konuşma algılama var. Şarj kutusu kablosuz şarjı destekliyor ve kaybolursa bulunabilsin diye hoparlör taşıyor. Bluetooth 5.3 kullanıyor.",
+   "Tıkaç tipi kulaklıklar kadar yalıtım beklemeyin; çok gürültülü ortamda ANC sınırlı kalır. Uyarlanabilir Ses ve konuşma algılama gibi özellikler Apple cihazlarla en iyi çalışır, bu yüzden Android kullanıcıları bu avantajların bir kısmını kaçırabilir."
+  ],
+  "kimler": "Tıkaç sevmeyip yine de ANC isteyen iPhone kullanıcıları için; en güçlü yalıtımı arayanlar Pro serisine bakmalı."
+ },
+ "n09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore Liberty 5 Pro, markanın TWS serisindeki en donanımlı modeli. Liberty 5'in üzerine daha gelişmiş gürültü engelleme, arama kalitesi ve ses kişiselleştirme ekliyor. Android'de LDAC ile yüksek çözünürlüklü ses aktarılabiliyor. Bluetooth 5.4 kullanıyor, su direnci IPX4.",
+   "Bu model artık Sony WF-1000XM serisi ve Bose QC Ultra Earbuds ile aynı fiyat bandında yer alıyor. Marka olarak bu rakipler kadar yerleşik olmadığı için karar vermeden önce doğrudan karşılaştırmak gerekir. IPX4 yalnızca ter ve su sıçramasına karşı koruma anlamına geliyor, yoğun yağmurda ya da duşta kullanmayın."
+  ],
+  "kimler": "Android'de LDAC'den yararlanmak isteyen ve üst segment modelleri karşılaştırarak seçmeye hazır olanlar için; bütçesi dar olanlara göre değil."
+ },
+ "n21": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Baseus Bass BP1 Pro, bas ağırlıklı ses karakteri için ayarlanmış, uygun fiyatlı bir TWS. Bluetooth 5.4 ile bağlanıyor, IPX5 sınıfında ter ve su sıçramasına karşı korumalı. Baseus'un aksesuar ve şarj ürünleriyle tanınan bir marka olması, bu modeli ilk kablosuz kulaklığı olarak seçenlere tanıdık gelebilir.",
+   "Bas vurgusu, vokal ve ince ayrıntıları arka planda bırakabilir. Hızlı şarj ve kablosuz şarj bilgisi de yok, pil süresi için üreticinin sayfasına bakın. Ucuz bir model olduğundan kaybetmekten çekinmeden spor ve günlük işlerde kullanılır."
+  ],
+  "kimler": "Bas seven öğrenciler ve spor için ucuz bir kulaklık arayanlara göre; ayrıntılı ses ya da güçlü ANC isteyenler için değil."
+ },
+ "n29": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "WH-1000XM6, Sony'nin kulak üstü amiral gemisinin yeni nesli. Yeni QN3 işlemci ve artan mikrofon sayısıyla gürültü engellemesini bir üst seviyeye taşımayı hedefliyor. XM5'te kaldırılan katlanır menteşe geri gelmiş, bu da seyahatte taşımayı kolaylaştırıyor. Android'de LDAC, gelişmiş arama kalitesi ve 30 saate kadar pil ömrü var. Bluetooth 5.3 kullanıyor.",
+   "Fiyatı yüksek. Su direnci yok, yani yağmurda ve sporda dikkatli kullanmak gerek. Rakibi Bose QC Ultra ile doğrudan karşılaştırılması gerekir; ses imzası ve konfor kişiden kişiye değiştiği için mümkünse denemek iyi olur."
+  ],
+  "kimler": "Uzun uçuşlarda ve açık ofiste güçlü ANC isteyenler için; bütçesi dar olanlara ve spor yapacaklara göre değil."
+ },
+ "n39": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tour Pro 3'ün öne çıkan yanı dokunmatik ekranlı şarj kutusu. Telefona dokunmadan ses, ANC ve ekolayzır kutudan ayarlanabiliyor. Kutu uçaktaki eğlence sistemine kablolu bağlanıp sesi kulaklıklara kablosuz aktaran verici olarak da kullanılabiliyor. Hibrit çift sürücülü yapı ve güçlü ANC var, kablosuz şarj destekleniyor. Bluetooth 5.3 ve IP55 koruma sağlıyor.",
+   "Fiyatı yüksek. Kutudaki ekranın işe yarayıp yaramayacağı kullanım alışkanlığınıza bağlı; sık seyahat etmiyorsanız bu özelliğe ödenen fark gereksiz kalabilir."
+  ],
+  "kimler": "Sık uçan ve teknolojik ayrıntıdan hoşlanan kullanıcılara uygun; sade ve ucuz bir kulaklık arayanlar için değil."
+ },
+ "n43": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "EarFun Air Pro 4+, Air Pro serisinin en donanımlı modeli. Bluetooth 6.0 desteği daha kararlı bağlantı ve ileride LE Audio özellikleri açısından avantaj olabilir. Aktif gürültü engelleme ve şeffaf mod var, IP55 koruma sağlıyor. Air Pro 4i'nin üstünde olarak daha gelişmiş ANC ve ses ayarı hedefliyor.",
+   "Büyük markalara göre daha uygun fiyatlı, ama marka güvencesi ve uygulama olgunluğu konusunda onlarla birebir kıyaslanmamalı."
+  ],
+  "kimler": "Güncel donanımı daha düşük fiyata arayan ve kulak içi bir kulaklıkta ANC isteyenler için; büyük markanın ekosistemine bağlı olanlara göre değil."
+ },
+ "n53": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nothing Ear (a), markanın şeffaf tasarımını daha ulaşılabilir hale getiren model. Sarı, beyaz ve siyah renkleri var. İçinde ortama göre ayarlanan ANC, Android'de LDAC desteği ve 11 mm sürücü bulunuyor. Kulaklıkta 9,5 saat, kutuyla 42,5 saate kadar kullanım mümkün. Tanesi 4,8 gram, IP54 korumalı, hızlı şarj var.",
+   "Kablosuz şarj yok ve Ear (ANC)'deki bazı ses iyileştirmeleri bu modelde bulunmuyor. Bu farkları umursamıyorsanız Ear (a) daha uygun bir tercih olabilir. IP54 toz ve su sıçramasına karşı koruma demek, suya sokmayın."
+  ],
+  "kimler": "Şık tasarımlı, ANC'li ve LDAC destekli bir kulaklığı makul bütçeyle arayan Android kullanıcıları için; kablosuz şarj arayanlara göre değil."
+ },
+ "n57": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "WH-CH720N, 192 gramla Sony'nin ANC'li kulak üstü kulaklıkları arasında en hafiflerinden. Üst modellerde kullanılan V1 işlemci sayesinde bu fiyat bandında ANC'si iyi seviyede. Kontrol ve ekolayzır Sony Headphones uygulamasından yapılıyor. Pil ömrü 35 saat, 3 dakikalık şarjla 1 saat kullanım sağlayan hızlı şarj ve iki cihaza bağlanma desteği var. Bluetooth 5.2 kullanıyor.",
+   "Malzemeler XM serisi kadar premium değil. Su direnci ve kablosuz şarj yok. Siyah ve beyaz renkleri var. Katlanabilirliği ve en yeni özellikleri için üst modellerle karşılaştırmak gerekebilir."
+  ],
+  "kimler": "Uzun süre takınca baş yormayan hafif bir ANC'li kulaklık arayanlara uygun; premium malzeme ve en güçlü ANC isteyenler için değil."
+ },
+ "n68": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Shokz OpenFit Air, kulak kanalını açık bırakan, kancayla kulağın üzerine oturan bir kulaklık. Kemik iletimli değil, hoparlörü kulağa yönlendiren bir yapı kullanıyor; bu yüzden ses kemik iletimli modellere göre daha dolgun. Tanesi 8,7 gram ve IP54 korumalı. Kulaklıkta 6, kutuyla 28 saat çalışıyor, kanca esnek yapıda.",
+   "ANC yok ve olması da mümkün değil, çünkü kulak açık. Gürültülü ortamda ses kaybolur. Kablosuz şarj yok. Çevre sesini sürekli duymak şart olmayan biri için bu tasarımın mantığı zayıf kalır, o durumda kapalı kulaklık daha iyi iş görür."
+  ],
+  "kimler": "Koşarken ve bisiklette çevre sesini duymak zorunda olanlara ve kulak içi kulaklıkla rahatsız olanlara uygun; gürültülü ortamda dinleyenler için değil."
+ },
+ "n75": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore K20i, yarı kulak içi tasarımıyla kulağı tıkamadan kullanılıyor. Tanesi 5 gram, Bluetooth 5.3 kullanıyor. Kulaklıkta 8, kutuyla 36 saat dayanıyor. Soundcore uygulamasından ekolayzır ayarı yapılabiliyor, hızlı şarj var. Siyah, beyaz ve mor renkleri bulunuyor.",
+   "ANC yok, kablosuz şarj ve su direnci de yok. Yarı kulak içi yapı yalıtım sağlamadığı için gürültülü ortamda ses kaybolabilir."
+  ],
+  "kimler": "Bütçesi çok sınırlı olup tanınan bir markadan kulaklık almak isteyenlere uygun; ANC ya da ses ayrıntısı isteyenler için değil."
+ },
+ "p07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 680BT NC, Tune serisinin aktif gürültü engellemeli kulak üstü modeli. 174 gram ağırlığında, pil ömrü 50 saate kadar çıkıyor ve Bluetooth 5.3 kullanıyor. Gürültü engelleme metro ve otobüs uğultusunu azaltmada etkili; dışarıyı duymak gerektiğinde Ambient Aware moduna geçiliyor. Hızlı şarj var, siyah ve beyaz seçenekleri sunuluyor.",
+   "Kulak üstü yapı olduğundan kulağı saran modeller kadar iyi yalıtmıyor, bu da ANC performansını sınırlayabilir. Kablosuz şarj ve su direnci yok. En güçlü gürültü engellemeyi arıyorsanız üst segment modellere bakın."
+  ],
+  "kimler": "Bütçeye uygun ANC'li bir JBL arayan, toplu taşımada sık dinleyenler için; en güçlü yalıtımı bekleyenlere göre değil."
+ },
+ "p12": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Soundgear Clips, kulak kenarına klipsle takılan açık tasarımlı bir kulaklık. Kulak kanalı açık kaldığı için trafik ve ofis sesleri duyulmaya devam ediyor, uzun süre takıldığında kulağa baskı yapmıyor. Tanesi 5,4 gram, IP54 korumalı ve Bluetooth 5.4 kullanıyor. Kulaklıkta 8, kutuyla 32 saate kadar dayanıyor, hızlı şarj var.",
+   "ANC yok. Kulak açık olduğu için gürültülü ortamda ses zayıf kalır ve yanınızdakiler de sesi duyabilir. Kablosuz şarj yok. Huawei FreeClip ve Shokz OpenDots One gibi rakipleri var, bu yüzden karar vermeden önce karşılaştırmak iyi olur."
+  ],
+  "kimler": "Çevresini duymak isteyip JBL'in ses karakterini açık tasarımda arayanlar için; sessiz ortam ve yalıtım isteyenler için değil."
+ },
+ "p19": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Jabra Evolve2 85, gün boyu toplantıya giren ev ve açık ofis çalışanlarına yönelik profesyonel bir kulaklık. Güçlü ANC ve çok mikrofonlu yapı sesi net aktarıyor; kulaklık üzerindeki meşgul ışığı iş arkadaşlarına görüşmede olduğunuzu gösteriyor. USB-A alıcıyla bilgisayara, Bluetooth'la telefona bağlanıyor. Pil ömrü 37 saate kadar, ağırlığı 286 gram, hızlı şarj var.",
+   "Bu sürüm USB-A alıcılı; bilgisayarınızda yalnızca USB-C varsa adaptör ya da farklı sürüm gerekir. Kablosuz şarj ve su direnci yok. Fiyatı yüksek, bu yüzden eğlence için değil iş için kullanılacaksa mantıklı bir yatırım."
+  ],
+  "kimler": "Teams ve Zoom'u yoğun kullanan iş profesyonelleri için; oyun ya da hafif günlük müzik dinleyenlere göre değil."
+ },
+ "p24": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore P40i, ortama göre ayarlanan ANC'li orta segment bir TWS. Şarj kutusunun kapağı telefon standı olarak kullanılabiliyor. Kulaklıkta 12, kutuyla 60 saate kadar pil ömrü sunuyor. Tanesi 5,8 gram, IPX5 korumalı, Bluetooth 5.3 kullanıyor ve iki cihaza aynı anda bağlanabiliyor. Siyah, beyaz, mor ve lacivert seçenekleri var.",
+   "Kablosuz şarj yok. IPX5 ter ve su sıçramasına karşı koruma demek, suya daldırmamak gerekir. Orta segment olduğu için üst modellerin ses ve ANC düzeyini beklememek doğru olur."
+  ],
+  "kimler": "Yolda video izleyen ve uzun pil arayan, ANC'yi makul fiyata isteyenler için; en iyi ses kalitesini arayanlara göre değil."
+ },
+ "rz03": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "BlackShark V2 Pro (2023), esporda sıkça kullanılan kulaklığın güncellenmiş sürümü. Yenilenen HyperClear Super Wideband mikrofon sesi net aktarıyor. 2.4 GHz HyperSpeed alıcıya Bluetooth da eklenmiş. Pil ömrü 70 saate kadar çıkıyor, ağırlığı 320 gram, hızlı şarj var. Siyah ve beyaz seçenekleri bulunuyor.",
+   "ANC yok, ama kulağı iyi saran yastıklar pasif olarak dış sesi azaltıyor. 320 gram çok uzun oturumlarda hissedilebilir. Kablosuz şarj ve su direnci yok. Rekabetçi oyun dışında Bluetooth ile müzik dinleme amacıyla alınacaksa daha uygun alternatifler olabilir."
+  ],
+  "kimler": "Rekabetçi FPS oyuncuları ve net mikrofon arayanlar için; ANC ya da hafif gövde isteyenler için değil."
+ },
+ "rz09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Kraken V4 X, Kraken serisinin kablolu giriş modeli. USB bağlantıyla bilgisayara takılıyor; RGB aydınlatma ve 7.1 sanal surround yazılım üzerinden ayarlanabiliyor. 290 gram ağırlığındaki gövdede yumuşak yastıklar var. Pil ya da şarj derdi yok. Gövde yumuşak yastıklı olduğundan uzun süre takmaya uygun bir yapıda.",
+   "Bluetooth yok, ANC yok. RGB ve surround ayarları bilgisayardaki yazılım üzerinden yapıldığı için konsolda ya da telefonda bu özelliklere erişemeyebilirsiniz. Kablolu olduğundan hareket alanı sınırlı, kablosuz şarj ya da hızlı şarj gibi kavramlar da bu modelde söz konusu değil. 290 gram hafif sayılmaz, uzun oturumlarda denemek gerekebilir."
+  ],
+  "kimler": "Razer'ın Kraken tasarımını kablolu ve aydınlatmalı olarak uygun fiyata isteyen bilgisayar oyuncuları için; mobil ya da kablosuz kullanacaklara göre değil."
+ },
+ "ss01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova Elite, SteelSeries'in en donanımlı kulaklığı. Aktif gürültü engelleme, Bluetooth 5.3 ve 60 saatlik pil ömrü var, hızlı şarj da destekleniyor. Premium malzemeler ve yüksek çözünürlüklü ses odaklı sürücüler Nova Pro'nun üzerine çıkıyor. Baz istasyonu birden fazla cihazı yönetmeyi kolaylaştırıyor. Siyah ve altın renkleri var.",
+   "380 gram ağırlığıyla hafif değil. Fiyat-performans odaklı bir model olmadığı için maliyeti hesaba katmak gerekir. Kablosuz şarj ve su direnci yok."
+  ],
+  "kimler": "En iyisini isteyen oyuncu ve ses meraklıları için; hafif ve ucuz bir kulaklık arayanlara göre değil."
+ },
+ "ss06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 1, SteelSeries'in kablolu giriş modeli ve 3,5 mm girişi olan PC, konsol ve telefonla çalışıyor. Pil, sürücü ya da eşleştirme gerekmiyor, tak ve oyna. 253 gram ağırlığında, askılı kafa bandı uzun oturumlarda baskı yapmıyor. Uyumlu platformlarda 360° mekansal ses kullanılabiliyor. Siyah ve beyaz seçenekleri var.",
+   "Mikrofon kalitesi ve malzemeler üst modeller kadar iyi değil. Bluetooth ve ANC yok. Kablolu olduğu için hareket alanı sınırlı. Şarj derdi olmaması rahatlık ama kablosuz özgürlük arayanlar başka modele bakmalı."
+  ],
+  "kimler": "Ucuz ama markalı, sağlam ve kolay bir oyun kulaklığı isteyenlere uygun; mikrofon kalitesine önem verenler için değil."
+ },
+ "x21": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 510BT, uzun süredir uygun fiyatlı kulak üstü kulaklıklar arasında sıkça tercih ediliyor. Pil ömrü 40 saate kadar, 5 dakikalık şarjla 2 saat kullanım mümkün ve iki cihaza aynı anda bağlanılabiliyor. Katlanabilir, 160 gramlık gövdesi çantada rahat taşınıyor. JBL Pure Bass ses karakteri var.",
+   "Bluetooth 5.0 kullanıyor, bu eski bir sürüm. ANC yok, su direnci ve kablosuz şarj da yok. Bas vurgulu ses karakteri herkesin zevkine uymayabilir."
+  ],
+  "kimler": "İlk Bluetooth kulaklığını alacak öğrenciler ve basit bir günlük kulaklık arayanlar için; ANC isteyenlere göre değil."
+ },
+ "y28": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Apple AirPods 4, açık tasarımlı AirPods'un dördüncü nesli. Kulak kanalına tıkaç gibi girmediği için uzun süre takılınca baskı yapmıyor. H2 çipi, kişiselleştirilmiş mekansal ses, USB-C ve düğmesiz küçük şarj kutusu var. IP54 korumalı, Bluetooth 5.3 kullanıyor. Kulaklıkta 5, kutuyla 30 saate kadar dayanıyor.",
+   "Bu ANC'siz sürüm; gürültü engelleme isteyenler için AirPods 4 ANC adlı ayrı bir model var. Açık yapı yalıtım sağlamadığı için gürültülü ortamda ses kaybolabilir."
+  ],
+  "kimler": "Tıkaç tarzı kulaklıklardan rahatsız olan iPhone kullanıcıları için; ANC isteyenler için değil."
+ },
+ "y33": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Huawei FreeBuds Pro 3, markanın üst segment TWS modeli. Çift sürücülü ses yapısı, Huawei'nin kendi L2HC kodeği ve Android'de LDAC desteği var. Ortama göre ayarlanan ANC ve gelişmiş arama gürültü azaltma da sunuluyor. Bluetooth 5.2 kullanıyor, IP54 korumalı. Kulaklıkta 6,5, kutuyla 31 saate kadar dayanıyor.",
+   "Kablosuz şarj yok. Bluetooth 5.2 yeni modellere göre geride. Daha yeni Pro 5 çıktığı için bu modelin güncel fiyatını rakiplerle karşılaştırmak mantıklı. L2HC kodeği yalnızca Huawei cihazlarla çalışır, bu avantajdan herkes yararlanamaz."
+  ],
+  "kimler": "Ses kalitesi ve ANC arayan, özellikle Huawei telefon kullananlar için; en yeni özellikleri isteyenlere göre değil."
+ },
+ "ac02": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 550 aynı kulaklıkta hem 2.4 GHz alıcıyla hem Bluetooth ile bağlanabiliyor. Bilgisayarda oyun oynarken telefondan gelen müziği ya da aramayı da aynı kulaklıktan dinlemek mümkün, ayrı bir kulaklık taşımak gerekmiyor. Hızlı şarj desteği de var.",
+   "Pil ömrü 12 saat, yani yoğun oyun maratonlarında gün sonunda şarja koymak gerekecek. ANC bulunmuyor, kablosuz şarj ve su direnci de yok."
+  ],
+  "kimler": "Hem PC'de hem telefonda tek kulaklık kullanmak isteyen oyuncular için; haftalarca şarj düşünmeden kullanım bekleyenlere göre değil."
+ },
+ "ac06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 350 yalnızca USB ile bilgisayara bağlanan kablolu bir model. Kendi ses kartını taşıdığı için anakartın ses çıkışına bağlı kalmıyor, sanal 7.1 surround ve aydınlatma yazılım üzerinden yönetiliyor.",
+   "Bluetooth ve 3,5 mm seçeneği olmadığı için konsolda ve telefonda kullanımı sınırlı kalıyor. ANC yok, pil de yok, dolayısıyla şarj derdi de yok. Alacaksanız masaüstü bilgisayarınızda boş bir USB portu olduğundan emin olun. Bluetooth olmadığı için telefonla eşleşmez; kablo boyunu ve USB portunun yerini masanızın düzenine göre düşünmeniz yeterli olur, başka bir şart aranmıyor."
+  ],
+  "kimler": "Masaüstü PC'de oynayan ve kablodan rahatsız olmayanlar için; konsol ya da telefonla da kullanmak isteyenlere uygun değil."
+ },
+ "ac10": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nitro Gaming Headset II NHW200, Acer'ın Nitro serisindeki giriş seviyesi kulaklık. USB ve 3,5 mm kablolu bağlantıyla PC, konsol ve telefonda kullanılabiliyor. Gövdesi hafif ve tasarımı sade tutulmuş.",
+   "Kablosuz bağlantı, Bluetooth ve ANC yok. Ses ile mikrofon kalitesine dair beklentiyi fiyat sınıfına göre ayarlamak gerekiyor. Rekabetçi oyunda ya da yayında kullanacaksanız bir üst segmente bakmak daha doğru olabilir. Rengi siyah."
+  ],
+  "kimler": "İlk oyun kulaklığını arayanlar ve yedek kulaklık isteyenler için; ses kalitesine yüksek beklentisi olanlara göre değil."
+ },
+ "g04": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 5X Wireless, Nova 5'in Xbox ile uyumlu çalışan sürümü. Xbox kablosuz protokolünü destekleyen alıcı sayesinde Xbox Series X|S ve PC'ye, Bluetooth ile de telefona bağlanıyor. Bir düğmeyle bu iki kaynak arasında geçiş yapılabiliyor.",
+   "Pil ömrü 60 saat, mikrofon geri çekilebilir ClearCast 2.X ve oyuna özel ses ayarları SteelSeries uygulamasından yapılıyor. ANC yok, hızlı şarj ve kablosuz şarj da yok. Kulaklığı PlayStation'da kullanmayı düşünüyorsanız önce uyumluluğu kontrol edin. Rengi siyah. Bluetooth ile telefon, 2.4 GHz alıcıyla Xbox ve PC aynı anda bağlı kalabildiği için çok cihazlı kullanımda pratik bir düzen kuruyor."
+  ],
+  "kimler": "Xbox ve PC'de oynayıp arada telefondan müzik dinleyenler için; ANC arayanlar başka modellere bakmalı."
+ },
+ "g08": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "G PRO X 2 LIGHTSPEED, bağlantı konusunda esnek bir kablosuz kulaklık. LIGHTSPEED alıcısı 30 metreye varan menzil veriyor, Bluetooth ve 3,5 mm kablolu kullanım da aynı pakette. 50 mm grafen sürücüler müzik ve oyun seslerini ayrıntılı vermeyi hedefliyor.",
+   "Pil 50 saate kadar gidiyor. Çıkarılabilir kardiyoid mikrofon ile Blue VO!CE, tıklama ve fısıltı gibi gürültüleri sesli sohbetten ayıklıyor. ANC, hızlı şarj ve kablosuz şarj yok. Fiyatı üst segmentte olduğundan, tek bir cihazda kullanacaksanız ödediğiniz farkın karşılığını düşünmek gerekir."
+  ],
+  "kimler": "PC, konsol ve telefon arasında geçiş yapan, uzun pil ömrü isteyen oyuncular için; tek platformda oynayanlara pahalı gelebilir."
+ },
+ "g18": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Virtuoso MAX Wireless alüminyum gövdeli, grafen kaplı sürücülere sahip bir Corsair kulaklığı. Aktif gürültü engelleme taşıması, oyun kulaklıklarında hâlâ sık görülmeyen bir özellik. 2.4 GHz SLIPSTREAM ve Bluetooth bağlantısı aynı anda çalışabiliyor.",
+   "Bu sayede bilgisayarda oyun oynarken telefondan gelen ses de kulaklığa düşebiliyor. Hızlı şarj ve kablosuz şarj yok. Fiyatı yüksek bir kulaklık, ANC ile ev ofisinde toplantı yapmayı da düşünüyorsanız bu fark daha anlamlı hale geliyor. Bu kulaklıkta Bluetooth ve 2.4 GHz birlikte çalıştığı için, ANC'yi toplantılarda kullanacaksanız mikrofon deneyimini de önceden bir kez denemek iyi olur."
+  ],
+  "kimler": "Oyunu, müziği ve toplantıyı tek kulaklıkta toplamak isteyenler için; yalnızca oyun oynayanlara fazla pahalı kalabilir."
+ },
+ "g22": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Astro A50 X'in asıl farkı kulaklıktan çok baz istasyonunda. HDMI geçişli istasyon PS5, Xbox ve PC'yi aynı anda bağlı tutuyor, PLAYSYNC düğmesi de kulaklığı yeniden eşleştirmeden kaynaklar arasında geçmeye izin veriyor.",
+   "Kulaklık istasyona LIGHTSPEED ile bağlanıyor, Bluetooth ile telefon da eklenebiliyor ve istasyon aynı zamanda şarj standı olarak çalışıyor. ANC yok. Fiyatı çok yüksek, tek konsolda oynuyorsanız bu düzeneğin getirdiği rahatlığa ihtiyacınız olmayabilir. Kulaklığı kullanmak için istasyonun masada yer kaplayacağını ve HDMI bağlantısı kurulacağını hesaba katın, çünkü kurulum tek başına bir kulaklık takmaktan daha fazla iş."
+  ],
+  "kimler": "Masasında birden fazla konsol ve bilgisayar bulunan, tek kulaklıkla hepsini yönetmek isteyenler için; tek platformdakiler daha ucuz modellere bakabilir."
+ },
+ "g27": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Barracuda X, 250 gram ağırlığıyla hafif sayılabilecek bir kablosuz kulaklık. USB-C 2.4 GHz alıcısı PC, PlayStation, Switch ve Android telefonlarda çalışıyor, Bluetooth ile de telefona bağlanıyor. Hızlı şarj var ve pil 50 saate kadar gidiyor.",
+   "Tasarımı gösterişsiz olduğundan dışarıda takıldığında oyun kulaklığı gibi görünmüyor. ANC, kablosuz şarj ve su direnci yok. Mikrofon ve ses ayarı için uygulama özelliklerini satın almadan önce kontrol etmenizi öneririm. Pil 50 saate kadar gittiği için haftada birkaç kez şarj etmek bile çoğu kullanıcı için yeterli olabilir, gerekirse hızlı şarj da devrede."
+  ],
+  "kimler": "Oyun ve günlük müzik için tek kulaklık arayan, abartılı görünüm istemeyen kullanıcılar için; ANC isteyenler başka yöne bakmalı."
+ },
+ "g32": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HyperX Cloud Jet, 2.4 GHz ve Bluetooth bağlantıyı bir arada veren kablosuz bir kulaklık. 25 saatlik pil ömrü günlük oyun ve müzik oturumları için yeterli görünüyor, hızlı şarj da destekleniyor. Cloud serisinin yastık ve kafa bandı yaklaşımı bu modelde de var.",
+   "ANC yok, kablosuz şarj ve su direnci de yok. Uzun maratonlarda 25 saat sınırına dikkat etmek, şarj kablosunu yakın tutmak gerekiyor. Kulaklığın rengi siyah. Çift bağlantı seçeneği ek bir alıcıya ihtiyaç duymadan telefon ve bilgisayar arasında kolay geçiş yapılmasına izin veriyor."
+  ],
+  "kimler": "Telefonda müzik, bilgisayarda oyun için tek ve kablosuz bir kulaklık arayan bütçe odaklı kullanıcılar için; çok uzun pil isteyenlere göre değil."
+ },
+ "g38": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Gamepower Aero Ultra 7.1, 2.4 GHz alıcıyla kablosuz, USB ile kablolu çalışabilen yerli markalı bir oyun kulaklığı. Bilgisayarda 7.1 sanal surround destekliyor. Pil ömrü 15 saat ve hızlı şarj var.",
+   "Bluetooth ve ANC bulunmuyor, yani telefonla doğrudan eşleşmiyor. Konsolda kullanacaksanız uyumluluğu önceden öğrenmek iyi olur. Rengi siyah. Bilgisayar dışında kullanım planı varsa USB ve 2.4 GHz alıcı gerektiğini, doğrudan telefon bağlantısının olmadığını bilmelisiniz."
+  ],
+  "kimler": "Yerli marka servis kolaylığını önemseyen, bilgisayarda oynayan ve bütçesi kısıtlı oyuncular için; telefonla da kullanmak isteyenlere uygun değil."
+ },
+ "g46": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Quantum 50 Type-C, USB-C girişli telefon, tablet ve taşınabilir konsollar için üretilmiş kulak içi bir oyun kulaklığı. Kablo üzerinde mikrofon ve ses kontrolü bulunuyor, bu da mobil oyunda takım konuşmasını kolaylaştırıyor. Ağırlığı 21 gram.",
+   "Kablolu olduğu için Bluetooth gecikmesi yaşanmıyor, ama aynı nedenle pil de şarj da söz konusu değil. ANC yok. USB-C çıkışı olmayan bir cihazla kullanılamayacağını akılda tutun. Siyah renkte, kablolu ve çok hafif olduğundan çantada ya da cepte taşımak kolay; bu fiyatta mobil oyuncular için basit bir yardımcı olarak düşünülmüş."
+  ],
+  "kimler": "USB-C'li telefonda ya da el konsolunda rekabetçi oyun oynayanlar için; masaüstünde ya da 3,5 mm çıkışlı cihazda kullanacaklara göre değil."
+ },
+ "n01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galaxy Buds 4 Pro Bluetooth 6.1 kullanıyor. SSC HiFi, SSC UHQ, AAC, SBC ve LC3 kodeklerini destekliyor, uyarlanabilir ANC var. Tanesi 5,1 gram, şarj kutusu 44,3 gram.",
+   "Kulaklıkta ANC kapalıyken 7, açıkken 6 saat; kutuyla birlikte 30 ve 26 saat çalışıyor. Yüksek çözünürlüklü ses ve Galaxy'ye özel özelliklerden tam verim almak için Samsung telefon gerekiyor. Renk seçenekleri siyah, beyaz ve pembe altın. Bluetooth 6.1 gibi yeni bir standardın faydasını görmek için telefonun da uyumlu olması gerekiyor."
+  ],
+  "kimler": "Galaxy telefon kullanıp Samsung'un ekosistem özelliklerinden yararlanmak isteyenler için; başka marka telefonu olanlar bazı özellikleri kaçırabilir."
+ },
+ "n06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "AirPods Max 2, Apple'ın kulak üstü kulaklığının USB-C'li güncel sürümü. Alüminyum kulak kapları, örgü kafa bandı ve ses kontrolü için Digital Crown düğmesi tasarımın belirgin yanları. Bluetooth 5.3 kullanıyor.",
+   "Aktif gürültü engelleme, şeffaf mod ve baş hareketini izleyen kişiselleştirilmiş mekansal ses var; iPhone, iPad ve Mac arasında geçiş otomatik oluyor. Ağırlığı rakiplerine göre fazla, fiyatı da çok yüksek. Su direnci yok. iPhone, iPad ve Mac arasındaki otomatik geçiş, bu cihazların hepsine sahipseniz günlük kullanımı kolaylaştıran asıl artı olacaktır."
+  ],
+  "kimler": "Apple cihazlarını yoğun kullanıp premium bir kulak üstü kulaklık isteyenler için; Android kullanıcıları ve hafif model arayanlar başka seçeneklere bakabilir."
+ },
+ "n14": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "FreeBuds Pro 5, Huawei'nin Pro serisinin yeni üyesi. Seri, çift sürücülü yapısı ve Huawei'nin kendi yüksek çözünürlüklü kodeği L2HC ile biliniyor. Bluetooth 5.4 kullanıyor ve IP54 korumalı.",
+   "Kablosuz şarj yok. En iyi ses deneyimi Huawei telefonlarda alınıyor, diğer Android telefonlarda bazı özellikler sınırlı kalabilir. Kodek desteğini telefonunuzla birlikte kontrol edin. Bluetooth 5.4 ve IP54 korumasıyla günlük kullanıma uygun, ama kutunun kablosuz şarjı olmadığından kabloyla doldurmanız gerekecek, ona göre karar verin."
+  ],
+  "kimler": "Huawei telefonu olan ve ses kalitesine önem verenler için; başka marka telefon kullananlar özellik kaybı yaşayabilir."
+ },
+ "n22": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Momentum True Wireless 4, Snapdragon Sound ve aptX Lossless desteğiyle uyumlu Android telefonlarda kayıpsıza yakın ses hedefliyor. LE Audio ve Auracast'e de hazır. Uyarlanabilir ANC, Bluetooth 5.4 ve Qi kablosuz şarj mevcut.",
+   "IP54 koruması var, yani yağmur ve ter sorun değil ama su altına uygun değil. Fiyatı yüksek, aptX Lossless'ın faydasını görmek için telefonunuzun bunu desteklemesi gerekiyor. Qi şarj desteği kutuyu kabloyla uğraşmadan doldurmanızı sağlıyor."
+  ],
+  "kimler": "Müzik dinlemeyi önceleyen ve uyumlu Android telefonu olanlar için; iPhone kullanıcıları kodek avantajından yararlanamaz."
+ },
+ "n26": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Technics EAH-AZ100'ün manyetik sıvılı sürücüsü bozulmayı azaltarak daha temiz ses vermeyi hedefliyor. Android'de LDAC ile yüksek çözünürlüklü ses destekleniyor, aynı anda üç cihaza bağlanılabiliyor. Bluetooth 5.3 ve Qi kablosuz şarj var.",
+   "IPX4 koruması terden ve hafif yağmurdan koruyor, ama sert spor ya da su altı için uygun değil. Fiyatı yüksek bir model, LDAC avantajını iPhone'da alamayacağınızı unutmayın. Üç cihaza aynı anda bağlanmak ve Qi şarj, masa başında çalışıp telefonla dolaşanlar için günlük akışı kolaylaştıran özellikler olarak öne çıkıyor."
+  ],
+  "kimler": "İş ve kişisel cihazları arasında sık geçiş yapan, ses kalitesini önemseyen Android kullanıcıları için; bütçesi sınırlı olanlara göre değil."
+ },
+ "n40": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Powerbeats Pro 2, kulak kancalı yapısıyla spor sırasında yerinde duracak şekilde tasarlanmış. Bu nesilde ANC ve kalp atış hızı sensörü geldi, ölçümler uyumlu fitness uygulamalarına aktarılabiliyor. Bluetooth 5.3 kullanıyor ve şarj kutusu kablosuz şarjı destekliyor.",
+   "IPX4 koruması terden korur, ama yüzme için uygun değil. Apple'ın H2 çipi iPhone'da hızlı eşleşme ve mekansal ses getiriyor, Android'de de çalışıyor. Fiyatı yüksek. Kulak kancalı yapı sporda sabit durmak için tasarlandı, kablosuz şarjlı kutu ise antrenman sonrası şarj etmeyi pratik hale getiriyor."
+  ],
+  "kimler": "Düzenli antrenman yapan ve kalp atışını kulaklıktan izlemek isteyenler için; yalnızca müzik dinleyecekler daha ucuz modellere bakabilir."
+ },
+ "n54": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nothing Ear (ANC), markanın şeffaf gövde ve ışıklı kutu tasarımıyla geliyor. LDAC sayesinde Android telefonlarda yüksek çözünürlüklü ses alınabiliyor, uygulamadaki gelişmiş ekolayzır sesi kişiye göre ayarlamayı kolaylaştırıyor. ANC ortam gürültüsüne göre seviye değiştirebiliyor.",
+   "Tanesi 4,8 gram, IP54 korumalı. Kulaklıkta 8,5, kutuyla 40,5 saate kadar dayanıyor, hızlı şarj var ama kablosuz şarj yok. Ear (a) modeline göre ek ses özelliklerinin fark ettiği fiyata değip değmediğini karşılaştırmak gerekir. Ağırlık ve pil değerleri dengeli görünüyor, ama LDAC'nin faydası yalnızca uyumlu Android telefonlarda ortaya çıkıyor, iPhone'da standart kodek kullanılır."
+  ],
+  "kimler": "LDAC'li Android telefonla kaliteli ses ve farklı tasarım arayanlar için; kablosuz şarj isteyenlere uygun değil."
+ },
+ "n58": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 770NC, katlanabilir kulak üstü bir kulaklık. ANC ortam sesine göre ayarlanıyor, Ambient Aware ile gerektiğinde dışarıyı duymak da mümkün. ANC açıkken 44, kapalıyken 70 saate kadar çalışıyor; hızlı şarj da var.",
+   "Ağırlığı 232 gram, Bluetooth 5.3 ile iki cihaza aynı anda bağlanabiliyor. Su direnci ve kablosuz şarj yok. Ses karakteri JBL'in bası ağır basan çizgisinde, daha düz bir ses isteyenler uygulamadaki ayarlara bakmalı. Pil ömrü bu sınıftaki en güçlü yanı, ANC açıkken bile 44 saat gitmesi haftalarca şarj düşünmeden kullanım sağlayabilir."
+  ],
+  "kimler": "İşe gidip gelirken uzun pilli, ANC'li kulak üstü kulaklık arayanlar için; spor yapacaklara göre değil."
+ },
+ "n69": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Shokz OpenDots One, kulağa klipsle takılan ilk Shokz modeli. OpenRun serisindeki kemik iletiminin aksine hava iletimli hoparlör kullanıyor, Dolby Audio desteği daha dolgun bir ses hedefliyor. Tanesi 6,5 gram, kulak kanalını kapatmadığı için trafik ve konuşmalar duyulmaya devam ediyor.",
+   "IP54 korumalı, Bluetooth 5.4 kullanıyor, kulaklıkta 10, kutuyla 40 saat çalışıyor. ANC yok, kablosuz şarj da yok. Açık yapı gürültülü ortamlarda sesin kaybolmasına yol açabilir. Fiyatı yüksek, Bose Ultra Open Earbuds ve Huawei FreeClip ile kıyaslanmalı."
+  ],
+  "kimler": "Koşu ve yürüyüşte çevresini duymak isteyenler için; kalabalık ve gürültülü yerde ses yalıtımı arayanlara göre değil."
+ },
+ "p01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Redmi Buds 8 Pro, ANC'li ve uygun fiyatlı TWS'ler arasında yer alıyor. Aktif gürültü engelleme ve şeffaf mod var, Xiaomi telefonlarla hızlı eşleşme bekleniyor. Tanesi 5,5 gram, IP54 korumalı ve Bluetooth 5.4 kullanıyor.",
+   "Kulaklıkta 8,5, kutuyla 36 saate kadar dayanıyor, hızlı şarj var. Kablosuz şarj yok. Buds 5 Pro'nun yerini alıyor. Xiaomi dışı telefonlarda eşleşme kolaylığı ve uygulama özellikleri değişebilir, bunu kontrol etmekte fayda var. Bluetooth 5.4 ve IP54 koruması bu fiyat sınıfında hoş bir ayrıntı. Renk seçenekleri siyah, beyaz ve mor olarak listelenmiş."
+  ],
+  "kimler": "ANC'li bir kulaklığı bütçeyi zorlamadan almak isteyen Android kullanıcıları için; kablosuz şarj arayanlar başka modellere bakmalı."
+ },
+ "p09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune Beam 2, saplı yapısıyla telefon görüşmelerinde mikrofonu ağza yaklaştırıyor. Ortama göre ayarlanan ANC ve Ambient Aware modu var. Tanesi 5 gram, IP54 korumalı, Bluetooth 5.3 kullanıyor.",
+   "Kulaklıkta 10, kutuyla 48 saate kadar çalışıyor ve hızlı şarj destekleniyor. Kablosuz şarj yok. Tune Buds 2 ile aynı donanımı farklı formda veriyor. Sap kulakta fazla yer kaplayabilir, uzun süre takmadan önce rahatlığını denemek iyi olur. Renkleri siyah ve beyaz. Kulaklıkta 10, kutuyla 48 saat değeri üreticinin verdiği süre, gerçek kullanımda ses seviyesine ve ANC kullanımına göre değişebilir."
+  ],
+  "kimler": "Sık görüşme yapan ve sapsız modelleri sevmeyenler için; en küçük gövdeyi arayanlara göre değil."
+ },
+ "p20": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Havit H652BT, kulak üstü tasarımlı çok bütçeli bir Bluetooth kulaklık. 185 gram ağırlığıyla hafif, Bluetooth 5.0 bağlantısı kullanıyor, pili 23 saat dayanıyor ve hızlı şarj var.",
+   "ANC yok, su direnci ve kablosuz şarj da yok. Malzeme ve ses kalitesi, fiyat sınıfının gerektirdiği düzeyde tutulmalı. Daha yeni Bluetooth sürümü ya da gelişmiş mikrofon bekleyenler daha üst modellere bakmalı. Rengi siyah. Bu fiyat sınıfında yedek kulaklık ya da ilk kablosuz kulaklık olarak değerlendirmek makul, ama ses konusunda büyük beklenti kurmayın."
+  ],
+  "kimler": "Çocuklar, ikinci kulaklık arayanlar ve çok düşük bütçeyle kablosuz kulak üstü isteyenler için; ses kalitesi önceliği olanlara göre değil."
+ },
+ "p25": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 660NC, katlanabilir kulak üstü bir model ve 166 gramla hafif. ANC açıkken 44 saate kadar çalışıyor, hızlı şarj var. Bluetooth 5.0 ile bağlanıyor ve ses kablosu kutudan çıkıyor.",
+   "Kulak üstü yapı kulağı tam sarmadığı için ANC performansı orta seviyede kalıyor. Su direnci ve kablosuz şarj yok. Tune 680BT NC'nin önceki kuşağı olduğundan, fiyat farkı küçükse yeni modele bakmak mantıklı olabilir. Renk seçenekleri siyah ve beyaz. Pil 44 saate kadar gittiği için haftalık şarj düzeni çoğu kullanıcı için yeterli olacaktır."
+  ],
+  "kimler": "Hafif, uzun pilli ve ANC'li bir kulak üstü kulaklığı düşük bütçeyle arayanlar için; güçlü gürültü yalıtımı isteyenlere göre değil."
+ },
+ "rz04": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "BlackShark V2 HyperSpeed, espor kulaklığı olarak tanınan V2 tasarımının kablosuz hali. 2.4 GHz HyperSpeed alıcı ve Bluetooth ile bağlanıyor, pil 70 saate kadar gidiyor, hızlı şarj da var. Ağırlığı 280 gram, yastıklar nefes alan türden.",
+   "ANC, kablosuz şarj ve su direnci yok. Mikrofonun sesi net aktardığı belirtiliyor. V3 serisi çıktıktan sonra fiyatı düşerse daha anlamlı, aksi halde yeni nesille kıyaslamak gerekir. Siyah renkli bu modelde hem 2.4 GHz hem Bluetooth olduğu için bilgisayar ve telefon arasında geçiş yapabilirsiniz, pil de uzun oyunlara yetiyor."
+  ],
+  "kimler": "Turnuva temposunda uzun süre oynayan rekabetçi oyuncular için; ANC ya da daha hafif model arayanlara göre değil."
+ },
+ "rz10": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Kraken Kitty V3 Pro, kedi kulaklı serinin kablosuz ve en donanımlı modeli. RGB ışıklı kulaklar ve kaplar yazılımla özelleştirilebiliyor, Razer Sensa HD haptik geri bildirimi basları ve patlamaları titreşim olarak hissettiriyor.",
+   "2.4 GHz HyperSpeed ve Bluetooth bağlantısı var, pil 40 saate kadar gidiyor ve hızlı şarj destekleniyor. Ağırlığı 332 gram, bu yüzden uzun oturumlarda takınca nasıl hissettirdiğini denemek iyi olur. ANC ve kablosuz şarj yok. Görünümü ön planda bir model, fiyatı da ona göre yüksek."
+  ],
+  "kimler": "Kamerada dikkat çekmek isteyen yayıncılar ve görsel şovu sevenler için; hafif ve sade kulaklık arayanlara göre değil."
+ },
+ "ss03": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova Pro, Nova Pro ailesinin kablolu sürümü ve asıl gücünü GameDAC adlı harici ses kartından alıyor. Bu cihaz yüksek çözünürlüklü ses, ayrıntılı ekolayzır ve oyun ile sohbet sesini dengeleyen ChatMix veriyor. İki USB girişi sayesinde PC ve PlayStation aynı anda bağlı kalabiliyor.",
+   "Ağırlığı 298 gram. ANC yok (kablosuz sürümde mevcut), Bluetooth da yok. Kablolu olduğu için pil derdi yok, ama masadaki DAC için yer ayırmanız gerekiyor. Fiyatı yüksek. Bluetooth olmadığından telefonla doğrudan kullanılamıyor. Masa başı düzeni kurup DAC'i yanınızda tutacaksanız bu sınırlama sorun yaratmaz."
+  ],
+  "kimler": "Kablosuz özellik aramayan, ses kalitesini ve ayar esnekliğini önceleyen masa başı oyuncuları için; hareketli kullanıma göre değil."
+ },
+ "ss07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 5 Wireless South Park Edition, standart Nova 5 Wireless ile aynı donanımı koyuyor. 2.4 GHz ve Bluetooth arasında hızlı geçiş düğmesi, 60 saatlik pil, geri çekilebilir ClearCast 2.X mikrofon ve 265 gram ağırlık var. Hızlı şarj da mevcut.",
+   "ANC yok, kablosuz şarj ve su direnci de yok. Fark tamamen görünümde ve fiyatta. Diziyi seviyorsanız ve farkı ödemeye razıysanız anlamlı, değilseniz standart Nova 5 daha akılcı olabilir. Pil süresi 60 saat. Rengi siyah ve beyaz. Standart modelle aynı olduğundan oyun deneyimi bakımından bir fark beklememek lazım."
+  ],
+  "kimler": "South Park hayranları ve koleksiyon amacıyla alacaklar için; yalnızca performans arayanlar standart sürüme bakabilir."
+ },
+ "x24": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Sony WF-C510 çok küçük gövdeli bir TWS, küçük kulaklara da rahat oturuyor. Tanesi 4,6 gram, IPX4 korumalı ve Bluetooth 5.3 kullanıyor. Kulaklıkta 11, kutuyla 22 saat çalışıyor, Sony uygulamasında ekolayzır ayarlanabiliyor.",
+   "ANC yok, dışarıyı duymak için ortam sesi modu var. Kablosuz şarj yok. Pil süresi bu boyuta göre iyi, ama kutu pili sınırlı. Gürültü engelleme istiyorsanız Sony'nin bir üst modellerine bakmalısınız. Renk seçenekleri siyah, beyaz, mavi ve sarı olduğu için tarz arayanlara da hitap ediyor, bütçe odaklı bir Sony tercihi gibi duruyor."
+  ],
+  "kimler": "Sony'nin ses ayarlarını isteyen, küçük ve hafif bir kulaklık arayanlar için; ANC'yi ön planda tutanlara göre değil."
+ },
+ "y29": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Beats Studio Buds+, iPhone ve Android'de tek dokunuşla eşleşebiliyor. Şeffaf kasa seçeneğiyle iç bileşenler görünüyor. Aktif gürültü engelleme, şeffaf mod ve USB-C şarj kutusu var, Bluetooth 5.3 kullanıyor.",
+   "ANC açıkken kulaklıkta 6, kutuyla 36 saate kadar dayanıyor. IPX4 koruması var, kablosuz şarj yok. Her kulaklık 5 gram. Kulaklıktaki 6 saatlik süre uzun yolculuklarda kutuya dönmeyi gerektirebilir. Şeffaf kasa seçeneği tasarım arayanlara hoş bir ek."
+  ],
+  "kimler": "Apple ve Android cihaz arasında geçiş yapanlar ya da AirPods'tan farklı bir tasarım isteyenler için; uzun pil arayanlara göre değil."
+ },
+ "ac03": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 530, Predator serisinin Bluetooth ile bağlanan kablosuz modeli. Ayrı bir alıcı gerekmediği için telefon, tablet ve dizüstü bilgisayarla hızlıca eşleşiyor. Pil ömrü 12 saat ve hızlı şarj var, yani günlük kullanımı rahat karşılar.",
+   "Bluetooth bağlantısı rekabetçi oyunlarda 2.4 GHz alıcılı modellere göre daha fazla gecikme yaratabilir, bu yüzden hız isteyen oyuncular bunu hesaba katmalı. Aktif gürültü engelleme yok. Uzun oyun maratonlarında 12 saat yetmeyebilir, şarj molası planlamak gerekir."
+  ],
+  "kimler": "Telefonla ve laptopla gündelik kullanımda Predator görünümü isteyenlere uygun; turnuva düzeyinde düşük gecikme arayanlara göre değil."
+ },
+ "ac07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 311, 3,5 mm jaklı, tamamen pasif çalışan giriş seviyesi bir oyun kulaklığı. Sürücü, yazılım ya da şarj gerektirmiyor. PlayStation ve Xbox kolu, Switch, telefon ya da laptopa takıp doğrudan kullanılıyor. Bükülebilir mikrofonu oyun içi sesli sohbet için yeterli.",
+   "Kablosuz bağlantı ve aktif gürültü engelleme yok; ses ayarı, ekolayzır ya da mekansal ses gibi yazılım tarafı özellikler de beklememek gerekir. Kablo her cihazda sorunsuz çalışır ama hareket özgürlüğünü kısıtlar. Alırken kolunuzun ya da telefonunuzun 3,5 mm girişi olduğundan emin olun."
+  ],
+  "kimler": "İlk oyun kulaklığını arayan öğrenciler için basit bir başlangıç; kablosuz rahatlık isteyenler başka modele bakmalı."
+ },
+ "g01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova Pro Wireless 2, masadaki baz istasyonuyla gelen bir SteelSeries modeli. Sırayla değiştirilebilen iki pil sayesinde şarj beklemeden kullanım mümkün. Aktif gürültü engelleme var, 2.4 GHz alıcı ile Bluetooth aynı anda çalışabiliyor; yani oyun sesini PC'den, telefon bildirimlerini Bluetooth'tan alabilirsiniz.",
+   "Baz istasyonu masada yer kaplar ve bu kulaklık taşınabilir bir set gibi düşünülmemeli. Hızlı şarj ve kablosuz şarj yok, çünkü yedek pil mantığıyla çalışıyor. Fiyatı serinin üst ucunda, bu yüzden basit bir oyun kulaklığı arayan biri için gereğinden fazla olabilir."
+  ],
+  "kimler": "Uzun oturumlarda oynayan, şarj beklemek istemeyen PC ve konsol oyuncuları için; kısa süre ve bütçeli kullanım için değil."
+ },
+ "g05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "BlackShark V3 Pro, serinin ilk hibrit aktif gürültü engellemeli modeli. Aynı kulaklıkta 2.4 GHz HyperSpeed alıcı, Bluetooth ve USB kablolu bağlantı bir arada. THX Spatial Audio, çıkarılabilir HyperClear mikrofon ve hafif gövde rekabetçi FPS oyunları için ayarlanmış.",
+   "Standart V3'e göre farkı gürültü engelleme ve daha iyi mikrofon; bu farkın fiyata yansıdığını görmek gerekir. Hızlı şarj ve kablosuz şarj yok. ANC'yi önemsemiyorsanız V3 serisinin daha ucuz modelleri aynı çizgiyi daha düşük bütçeyle verebilir."
+  ],
+  "kimler": "Kalabalık ortamlarda oynayan ve dış sesi bastırmak isteyen esporcular için; gürültü engelleme ihtiyacı olmayanlar ucuz modele bakabilir."
+ },
+ "g09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Logitech G522 LIGHTSPEED, hafif ve rahat yapıya odaklanan bir kablosuz kulaklık. LIGHTSPEED alıcıyla düşük gecikme sağlanırken Bluetooth ile telefon bağlantısı da aynı anda kullanılabiliyor. Yüksek örnekleme oranlı mikrofonu Discord ve yayın kullanımında net ses aktarımı için tasarlanmış.",
+   "RGB aydınlatma ve G HUB yazılımıyla ekolayzır ayarı yapılabiliyor, ancak yazılım kurmak istemeyenler için bu bir ek adım. Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da bulunmuyor. PRO X 2 kadar üst segmentte olmadığını bilerek alın."
+  ],
+  "kimler": "PRO X 2'ye fazla ödemeden Logitech kablosuz bağlantısı isteyen oyuncular ve yayıncılar için; ANC arayanlar için uygun değil."
+ },
+ "g13": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Audeze Maxwell 2, oyun kulaklığı kalıbında gelen ses meraklısı bir model. Audeze'nin stüdyo kulaklıklarında kullandığı 90 mm planar manyetik sürücüler ayrıntı ve bas kontrolünü dinamik sürücülü oyun kulaklıklarının üstüne çıkarıyor. 2.4 GHz düşük gecikmeli bağlantı ve Bluetooth aynı anda çalışıyor.",
+   "Gövde ağır sayılır, uzun süre takanlar bunu hissedebilir. Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da yok. Fiyatı yüksek, yani yalnızca oyun için bakan biri bu farkı kulağında her zaman duymayabilir."
+  ],
+  "kimler": "Oyunun yanında müzik de dinleyen ve ses kalitesinden taviz vermek istemeyenler için; hafif ve ucuz bir kulaklık arayanlar için değil."
+ },
+ "g19": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HS80 MAX Wireless'ın en güçlü yanı 65 saate kadar çıkan pil ömrü. 2.4 GHz SLIPSTREAM bağlantısı ile Bluetooth bir arada, PC'de Dolby Atmos destekleniyor. Askılı kafa bandı ve nefes alan kumaş yastıklar uzun oturumlarda sıcaklığı azaltmaya yönelik. Mikrofon yukarı çevrilince sessize alınıyor.",
+   "Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da bulunmuyor, ama pil ömrü zaten haftalarca şarj düşünmeyi gerektirmiyor. Dolby Atmos desteği PC ile sınırlı olduğundan konsolda aynı deneyimi beklemeyin."
+  ],
+  "kimler": "Virtuoso MAX bütçesine çıkmadan Corsair'in kablosuz kulaklığını isteyen, uzun pil arayan oyuncular için; ANC isteyenler için değil."
+ },
+ "g23": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Quantum 910 Wireless, kafa takibi yapan QuantumSPHERE 360 mekansal ses sistemiyle öne çıkıyor. Başınızı çevirdiğinizde ses kaynağı yerinde kalıyor ve bu özellikle tek oyunculu, sürükleyici oyunlarda yön algısını güçlendirmeyi hedefliyor. 2.4 GHz alıcı ile Bluetooth aynı anda bağlanabiliyor, RGB aydınlatma ve çıkarılabilir mikrofon var.",
+   "Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da yok. Fiyatı yüksek ve kafa takibi gibi bir özellik her oyuncunun ihtiyacı değil; rekabetçi oyunlarda yön tespiti için kullanıp kullanmayacağınızı önceden düşünün."
+  ],
+  "kimler": "Mekansal sese ve sürükleyiciliğe önem veren PC oyuncuları için; sadece sade bir kablosuz kulaklık arayanlara fazla gelebilir."
+ },
+ "g29": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 3X Wireless, Nova 3'ün Xbox uyumlu sürümü. Xbox kablosuz protokolünü destekleyen alıcı Xbox Series X|S ve PC'de çalışıyor, Bluetooth ise telefon içindir. Pil ömrü 40 saat, ağırlığı 260 gram ve hızlı şarj desteği var.",
+   "Alıcı Xbox protokolüne göre yapıldığı için PlayStation tarafında kullanım için bu sürüm yerine standart Nova 3'e bakmak daha mantıklı olur."
+  ],
+  "kimler": "Xbox'ta oynayıp SteelSeries kalitesinde ilk kablosuz kulaklığını almak isteyenler için; PlayStation kullanıcıları için uygun değil."
+ },
+ "g33": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Quantum 360 Wireless, Quantum serisinin giriş seviyesine yakın kablosuz modeli. 2.4 GHz alıcı ve Bluetooth bağlantısı var, gövdesi 252 gram. JBL QuantumSURROUND mekansal ses ve çıkarılabilir mikrofon da pakette. Hızlı şarj destekleniyor.",
+   "Pil ömrü 22 saat ve rakiplerine göre kısa kalıyor; yoğun kullanımda hemen her gün şarj gerekebilir. Aktif gürültü engelleme ve kablosuz şarj yok. Su ya da ter direnci de bulunmuyor. Çıkarılabilir mikrofon sesli sohbet için işinizi görür, ancak mobil kullanımda şarj sıklığı can sıkabilir."
+  ],
+  "kimler": "Şarj alışkanlığı sorun olmayan ve JBL sesiyle kablosuz bir oyun kulaklığı isteyenler için; uzun pil arayanlar daha dayanıklı modellere bakmalı."
+ },
+ "g39": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Baseus Z1 AeQur GH02'nin öne çıkan yanı 70 saate varan pil ömrü. 2.4 GHz alıcı oyunda düşük gecikme için, Bluetooth ise telefonda müzik dinlemek için kullanılıyor. Hızlı şarj var ve kulaklık beyaz ya da siyah renkte alınabiliyor.",
+   "Baseus şarj aleti ve aksesuarlarıyla tanınan bir marka, oyun kulaklığı tarafında ise büyük markalar kadar bilinmiyor; ses ve mikrofon performansını kendi beklentinizle karşılaştırın."
+  ],
+  "kimler": "Uzun pil ve çift bağlantıyı uygun bütçeyle isteyenler için; ANC ya da marka güveni öncelikli olanlar için değil."
+ },
+ "g47": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "SteelSeries TusQ, mobil oyunlar için tasarlanmış kulak içi bir kulaklık. Çıkarılabilir bom mikrofonu oyunda takılıyor, müzik dinlerken çıkarılıyor. 3,5 mm jakla telefon, tablet ve konsol kollarına bağlanıyor, ağırlığı yalnızca 20 gram.",
+   "Kablolu olduğundan ses gecikmesi yok ama kablo hareket sırasında dolaşabilir. Bluetooth ve aktif gürültü engelleme yok. Telefonunuzda 3,5 mm giriş yoksa ayrı bir adaptör gerekir. Kulak içi yapı uzun süre takınca bazı kullanıcıları rahatsız edebilir, mikrofon takılıyken kablo yönetimine de dikkat edin."
+  ],
+  "kimler": "Mobil oyunlarda net sesli sohbet isteyen ve kablo derdi olmayanlar için; kablosuz kullanım arayanlar için değil."
+ },
+ "n03": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galaxy Buds 3 FE, Buds3 serisinin saplı tasarımını daha ulaşılabilir bir modelde topluyor. Aktif gürültü engelleme var, Bluetooth 5.4 kullanıyor ve IP54 koruması sayesinde toza ve hafif suya karşı korunuyor. Galaxy telefonlarla hızlı eşleşme ve Galaxy AI çeviri gibi özelliklerden yararlanıyor.",
+   "Bu ekosistem özellikleri Galaxy dışı telefonlarda sınırlı kalabilir. Buds3 Pro'nun fiyatını vermeden Samsung'un güncel tasarımını istiyorsanız mantıklı, ama Pro ile birebir aynı kutudan çıkmış bir ürün beklemeyin."
+  ],
+  "kimler": "Samsung Galaxy kullanıp güncel tasarım ve ANC isteyenler için; iPhone ya da farklı marka telefon kullananlar için daha az mantıklı."
+ },
+ "n07": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore Liberty 5, Anker'in Liberty serisinde küçük kutusuyla öne çıkan bir model. Ortama göre sürekli ayarlanan ANC, Android'de LDAC ile yüksek çözünürlüklü ses aktarımı ve Bluetooth 5.4 var. Kutu küçük olduğu için cepte kolay taşınıyor, kulaklık IPX4 korumalı.",
+   "Kablosuz şarj desteği yok. LDAC avantajı yalnızca uyumlu Android telefonlarda çalışır; iPhone'da bu özellikten yararlanılamaz. Sony ve Samsung'un orta segment modelleriyle karşılaştırıp ses imzasını tercih etmek iyi olur."
+  ],
+  "kimler": "LDAC destekli Android telefon kullananlar için; iPhone kullanıcıları LDAC faydasını görmeyecektir."
+ },
+ "n19": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "QCY T13 ANC, popüler T13 serisine aktif gürültü engellemeyi ilk kez getiriyor. Bluetooth 5.3 kullanıyor ve IPX5 ile terden ve sıçramadan korunuyor. ANC'nin etkisi üst marka modellerle kıyaslanamaz ama klima ve trafik uğultusu gibi düşük frekanslı sesleri azaltması bekleniyor.",
+   "Çok düşük bütçeyle bu özelliği denemek için mantıklı bir giriş, fakat güçlü bir izolasyon bekleyenler hayal kırıklığı yaşayabilir. Yeni nesil T13 ANC 2 bir üst seçenek."
+  ],
+  "kimler": "Gürültü engellemeyi çok düşük bütçeyle denemek isteyenler için; güçlü ANC arayanlar için değil."
+ },
+ "n23": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Sennheiser Momentum 4 Wireless SE, kulak üstü Momentum 4'ün özel sürümü. Momentum 4 en çok 60 saate varan pil ömrüyle tanınıyor; 30 saatlik rakiplerinin iki katı. Uyarlanabilir ANC, Sennheiser'ın ayrıntılı ses karakteri ve kişiselleştirilebilir ekolayzır var. Bluetooth 5.2 kullanıyor.",
+   "Kulak üstü form taşımayı kulak içiye göre zorlaştırır. Su ve ter direnci ve kablosuz şarj yok. Fiyatı yüksek olduğundan Sony ve Bose rakipleriyle de karşılaştırın. Kulak üstü yapı ve 60 saatlik pil yolculukta şarj kaygısını azaltır ama kulaklık çantada daha çok yer tutar."
+  ],
+  "kimler": "Ses kalitesini ve çok uzun pil ömrünü ANC ile birlikte isteyenler için; spor yapanlar ya da küçük kulaklık arayanlar için değil."
+ },
+ "n27": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Bowers & Wilkins Pi8, karbon koni sürücüleri ve Snapdragon Sound ile aptX Lossless desteği taşıyan bir TWS. Uyumlu Android telefonlarda kayıpsıza yakın kablosuz ses mümkün. Şarj kutusu kabloyla uçaktaki eğlence sistemine ya da bilgisayara bağlanıp sesi kulaklıklara kablosuz aktaran verici olarak da kullanılabiliyor. Bluetooth 5.4, Qi kablosuz şarj ve IP54 koruma var.",
+   "Fiyatı çok yüksek. aptX Lossless faydası için hem telefonun hem de kaynağın uyumlu olması gerekir."
+  ],
+  "kimler": "Ses kalitesi her şeyden önce gelen ve uyumlu Android telefonu olanlar için; bütçe odaklı alıcılar için değil."
+ },
+ "n36": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Sony WF-1000XM6, XM5'in halefi olan Sony TWS modeli. Seride öne çıkan alanlar güçlü aktif gürültü engelleme, Android'de LDAC ile yüksek çözünürlüklü ses ve gelişmiş arama kalitesi. Bluetooth 5.3, kablosuz şarj ve IPX4 koruma var.",
+   "LDAC faydası yalnızca uyumlu Android telefonlarda görülür. Fiyatı yüksek; Bose QuietComfort Ultra Earbuds ve AirPods Pro ile aynı sınıfta yarışıyor, bu yüzden kulağa oturuşunu ve ses karakterini kıyaslamak gerekir. Mümkünse deneyip kulak uçlarının size uyup uymadığına bakın, çünkü ANC başarısı sızdırmaz oturuşa bağlıdır."
+  ],
+  "kimler": "Kulak içi formda ANC ve ses kalitesini birlikte isteyenler için; bütçesi sınırlı olanlar ya da basit bir kulaklık arayanlar için değil."
+ },
+ "n41": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore Liberty 4 Pro, dokunmatik ekranlı şarj kutusuyla ayrışıyor. Kutudaki ekrandan ANC modu, ses seviyesi ve ekolayzır telefona dokunmadan değiştirilebiliyor. Ortama göre ayarlanan ANC, Android'de LDAC ve kablosuz şarj destekleniyor. Bluetooth 5.3 kullanıyor, IPX5 korumalı.",
+   "LDAC iPhone'da çalışmaz. Dokunmatik ekranlı kutu ilginç ama kutuyu büyütebilir ve cepte daha fazla yer tutabilir; bunu taşıma alışkanlığınıza göre değerlendirin. Kutudan ekolayzır ayarı yapabilmek telefonu çıkarmaya gerek bırakmadığı için pratik, ama kutunun ekranına alışmanız gerekir."
+  ],
+  "kimler": "Özellik dolu bir TWS isteyen, Android ve LDAC kullananlar için; sade ve küçük kutuyu tercih edenler için değil."
+ },
+ "n45": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Shokz OpenRun Pro 2, kemik iletimli spor kulaklıkların yeni nesli. Bu nesilde kemik iletimine ek olarak bas için hava iletimli bir sürücü var ve kemik iletimli kulaklıkların en zayıf yanı olan bas daha dolgun. Boyun arkasından dolanan bant koşarken yerinden oynamıyor. Kulak kanalı açık kaldığı için trafik duyulmaya devam ediyor. IP55 korumalı, Bluetooth 5.3 kullanıyor.",
+   "Aktif gürültü engelleme yok ve kulak kanalı açık olduğu için dış gürültüyü azaltmaz. Kalabalık ortamda müzik dinlemek için ideal değil."
+  ],
+  "kimler": "Dışarıda koşan ve bisiklete binen, çevresini duymak isteyen kullanıcılar için; gürültüden yalıtılmak isteyenler için değil."
+ },
+ "n55": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Google Pixel Buds 2a, Google'ın uygun fiyatlı kulaklık serisine aktif gürültü engellemeyi ilk kez getiriyor. Tensor A1 çipi ANC ve şeffaf modu çalıştırıyor, Gemini asistanına sesle erişim var. Tanesi 4,7 gram, IP54 korumalı ve Bluetooth 5.4 kullanıyor. Hızlı şarj destekleniyor.",
+   "Pil ömrü kulaklıkta 7 saat, kutuyla 20 saat ve rakiplerine göre kısa. Kablosuz şarj yok."
+  ],
+  "kimler": "Pixel telefon kullanan ve ANC'li kompakt bir kulaklık isteyenler için; uzun pil arayanlar için değil."
+ },
+ "n59": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Live 770NC, Tune serisinin bir üstündeki Live ailesinin kulak üstü modeli. True Adaptive ANC ortam sesini sürekli ölçüp engelleme seviyesini ayarlıyor, JBL Spatial Sound ile ses sahnesi genişletiliyor. ANC açıkken 50, toplamda 65 saate kadar pil ömrü var. 256 gram, katlanabilir ve iki cihaza aynı anda bağlanabiliyor.",
+   "Su ve ter direnci ile kablosuz şarj yok. Tune 770NC'ye göre farkı mekansal ses ve yastık kalitesinde; bu farkın ek ödemeye değip değmediğini kendi kullanımınıza göre tartın. Bluetooth 5.3 kullanıyor."
+  ],
+  "kimler": "Uzun pil ve ANC'yi birlikte isteyen, ofis ve seyahatte kulak üstü tercih edenler için; spor için uygun değil."
+ },
+ "n70": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "SoundPEATS Capsule3 Pro, hibrit ANC, LDAC desteği ve 12 mm sürücüyle uygun fiyatlı TWS'ler arasında zengin donanımlı. Pil ömrü kulaklıkta 8, kutuyla 52 saate kadar. Tanesi 5 gram, IPX4 ile terden korunuyor ve Bluetooth 5.3 kullanıyor. Hızlı şarj var.",
+   "Kablosuz şarj yok. ANC ve ses ayarı üst marka modellerin seviyesine ulaşmıyor. LDAC faydası yalnızca uyumlu Android telefonlarda görülür; iPhone'da bu avantaj kaybolur. Kutudaki 52 saatlik toplam süre cazip, fakat kulaklık tek seferde 8 saat dayanıyor; uzun uçuşlarda kutuyu yanınıza almak gerekir."
+  ],
+  "kimler": "LDAC'li Android telefonu olan ve bütçeli bir ANC'li kulaklık isteyenler için; iPhone kullanıcıları için daha az uygun."
+ },
+ "p05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 525BT, kulak üstü giriş serisinin güncel modeli. Pil ömrü 57 saate kadar çıkıyor, 5 dakikalık hızlı şarjla da birkaç saat kullanım sağlıyor. 157 gram hafif ve katlanabilir. Bluetooth 5.3 ile iki cihaza aynı anda bağlanıyor, JBL Pure Bass karakteri bas sevenlere hitap ediyor.",
+   "Aktif gürültü engelleme yok ve kulak üstü yapısı dış sesi fazla kesmiyor. Kablosuz şarj ile su ya da ter direnci de yok. Bas ağırlıklı ses karakteri her müzik türüne uymayabilir."
+  ],
+  "kimler": "Öğrenciler ve uzun pil isteyenler için; gürültü engelleme ya da spor kullanımı arayanlar için değil."
+ },
+ "p10": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Wave Beam 2, Wave serisinin saplı TWS modeli. Sap tasarımı kulakta dengeli oturuyor ve telefon görüşmelerinde mikrofonu ağza yaklaştırıyor. Tanesi 4,3 gram, IP54 korumalı ve Bluetooth 5.3 kullanıyor. Kulaklıkta 10, kutuyla 40 saat kullanım var. JBL Headphones uygulamasından ekolayzır ayarlanabiliyor.",
+   "Aktif gürültü engelleme ve kablosuz şarj yok. Hızlı şarj destekleniyor. Dış sesi kesmek isteyen biri için bu model yetersiz kalır. Sap tasarımı kulakta herkese aynı rahatlığı vermeyebilir, önce denemek iyi olur."
+  ],
+  "kimler": "Uzun pil ve güvenilir marka isteyen, bütçesi sınırlı kullanıcılar için; ANC arayanlar için değil."
+ },
+ "p17": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Honor Choice Earbuds X7, Honor'un bütçe TWS kulaklığı. Tanesi 4,8 gram, IP54 korumalı ve Bluetooth 5.3 kullanıyor. Kulaklıkta 9, kutuyla 40 saatlik pil ömrü bu sınıf için iyi bir değer. Hızlı şarj var.",
+   "Aktif gürültü engelleme ve kablosuz şarj yok. Ses kalitesinde beklentiyi fiyatla orantılı tutmak gerekir; detaylı ya da güçlü bas isteyenler daha üst modellere bakmalı. Kutuyla 40 saat dayanması avantaj, ama kulaklıktaki 9 saat uzun yolculukta kutuya dönmeyi gerektirir."
+  ],
+  "kimler": "Honor ve diğer Android telefonlarla günlük müzik, video ve görüşme için ucuz bir kulaklık arayanlar için; ses kalitesi öncelikli olanlar için değil."
+ },
+ "p21": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Baseus Bowie MA10, ANC'li bir TWS ve en büyük iddiası pil ömrü. Kulaklıkta 8 saat, şarj kutusuyla birlikte 140 saate varan toplam kullanım var. Tanesi 5 gram, IPX6 ile yağmura ve tere dayanıklı. Bluetooth 5.3 kullanıyor ve hızlı şarj destekleniyor.",
+   "Kablosuz şarj yok. Pil rakamı kutuyla birlikte verilen toplam süre, kulaklığın tek seferde dayandığı süre 8 saat. Büyük kutu cebe girse de ince bir kutuya göre daha fazla yer tutabilir, taşınabilirliği de düşünün. ANC performansını büyük markalarla birebir kıyaslamayın."
+  ],
+  "kimler": "Seyahat eden, şarj aletini sık unutan ve pil kaygısını azaltmak isteyenler için; güçlü ANC bekleyenler için değil."
+ },
+ "rz01": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "BlackShark V3 X HyperSpeed, V3 serisinin en uygun fiyatlı kablosuz modeli. 2.4 GHz HyperSpeed alıcı ve Bluetooth var, pil ömrü 70 saate kadar çıkıyor. Gövdesi 280 gram, esporcu tarzı yastıklar ve bükülebilir mikrofon takılı. Hızlı şarj da destekleniyor.",
+   "V3 Pro'daki gürültü engelleme ve üst seviye mikrofon yok. Kablosuz şarj ile su ya da ter direnci de bulunmuyor. Karşılığında 70 saatlik pil şarj kablosunu günlerce unutmanıza izin verir."
+  ],
+  "kimler": "Razer'ın rekabetçi kulaklık tasarımını düşük fiyatla almak isteyenler için; ANC ya da stüdyo kalitesinde mikrofon isteyenler için değil."
+ },
+ "rz06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Barracuda Pro, hibrit ANC'li, oyuncu kulaklığına benzemeyen sade bir tasarıma sahip. Uçakta, ofiste ve oyun masasında aynı kulaklık kullanılabiliyor. Biyo-selülozik sürücüler ve THX Spatial Audio desteği var. 2.4 GHz alıcı ve Bluetooth aynı anda çalışıyor, pil ömrü 40 saate kadar. Hızlı şarj da var.",
+   "340 gram ağırlığıyla uzun süre takınca hissedilebilir. Kablosuz şarj ve su direnci yok. Fiyatı yüksek; yalnızca oyun oynayacaksanız daha ucuz ve oyun odaklı modeller yeterli olabilir."
+  ],
+  "kimler": "Sony ya da Bose yerine oyunu da iyi yapan ANC'li bir kulaklık isteyenler için; hafif kulaklık arayanlar için değil."
+ },
+ "rz11": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Kraken Kitty V3 X, kedi kulaklı tasarımıyla yayıncıların sık tercih ettiği Kraken Kitty serisinin kablolu ve daha ulaşılabilir sürümü. USB ile bilgisayara bağlanıyor, kulaklık kaplarındaki ve kedi kulaklarındaki RGB ışıklar yazılımla özelleştirilebiliyor. Siyah ve pembe renk seçenekleri var. Kablolu USB bağlantı olduğu için şarj derdi yok, karşılığında kablo masanızda yer alacak.",
+   "Ağırlığı 310 gram. Kablosuz bağlantı, Bluetooth ve aktif gürültü engelleme yok. USB ile çalıştığı için 3,5 mm girişli cihazlarda ve konsol kollarında kullanılıp kullanılamayacağını önceden kontrol edin."
+  ],
+  "kimler": "Kamerada görünür bir kulaklık isteyen yayıncılar ve oyun masasını süslemek isteyenler için; sade ve taşınabilir bir kulaklık arayanlar için değil."
+ },
+ "ss04": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 3 Wireless, Nova serisinin en ucuz kablosuz modeli. 2.4 GHz alıcı ve Bluetooth var; alıcı USB-C olduğu için PC'nin yanında PlayStation, Switch ve telefonlarda da çalışıyor. Pil ömrü 40 saat, hızlı şarj var ve gövdesi 260 gram. Siyah, beyaz ve lila renkleri mevcut.",
+   "Nova 7'deki eşzamanlı bağlantı ve geri çekilebilir mikrofon gibi özellikler yok. Aktif gürültü engelleme ve kablosuz şarj da bulunmuyor. Üst modellerdeki ince ayarları beklemeyin. Bluetooth telefona bağlanmak için artı, ama oyun için alıcıyı takmanız gerekir."
+  ],
+  "kimler": "SteelSeries kalitesinde ilk kablosuz oyun kulaklığını arayanlar için; ANC ya da eşzamanlı bağlantı isteyenler için değil."
+ },
+ "ss09": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis 7P+ Wireless, Nova serisinden önceki Arctis 7 kuşağının PlayStation odaklı modeli. USB-C 2.4 GHz alıcıyla PS5, PC ve Switch'te çalışıyor. Pil ömrü 30 saat ve hızlı şarj var. Askılı kafa bandı ve nefes alan yastıklar uzun kullanımda rahat. Ağırlığı 348 gram.",
+   "Aktif gürültü engelleme yok, bağlantı teknolojisi yalnızca 2.4 GHz olarak listelenmiş; telefonla kullanım için Bluetooth beklemeyin. Nova serisine göre daha eski bir tasarım. Rahat bir PlayStation kulaklığı için hâlâ mantıklı, ama güncel özellik arayanlar yeni seriye bakmalı."
+  ],
+  "kimler": "PS5'te rahat bir kablosuz kulaklık isteyenler için; telefon bağlantısı ya da yeni nesil özellik arayanlar için değil."
+ },
+ "y30": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Live Pro 2, saplı ve ANC'li bir TWS. Kulaklık başına üç mikrofon arama kalitesini artırmayı hedefliyor, True Adaptive ANC ortama göre ayarlanıyor. Qi kablosuz şarj var, IPX5 korumalı ve Bluetooth 5.2 kullanıyor. Kulaklıkta 8, kutuyla 40 saate kadar pil ömrü sağlıyor.",
+   "Bluetooth sürümü 5.2 olduğundan daha yeni 5.3 ve 5.4 modellere göre bir adım geride. Sap tasarımı herkesin kulağına uymayabilir. Qi kablosuz şarj artı olsa da kutuyla 40 saatlik süre daha yeni modellerdeki uzun pil rakamlarının gerisinde kalıyor."
+  ],
+  "kimler": "Telefon görüşmelerini sık yapan ve ANC'yi dengeli bir pakette isteyenler için; en yeni Bluetooth sürümünü arayanlar için değil."
+ },
+ "ac04": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 370 iki girişli bir kablolu oyun kulaklığı. USB bağlantısıyla bilgisayarda sanal surround ve yazılım ayarlarına erişiliyor, 3,5 mm jakla da konsol ve mobil cihazlara takılabiliyor. Kablolu olduğu için ses gecikmesi yaşanmıyor ve şarj etmeniz gerekmiyor. Acer, Galea 365'in bir üst konumundaki model olarak sunuyor.",
+   "Kablosuz ve Bluetooth bağlantı yok, aktif gürültü engelleme de bulunmuyor. Telefonla dolaşırken ya da masadan uzakken kullanmak isteyenler kablonun sınırını hemen hissedecektir. Yalnızca 3,5 mm üzerinden bağlanınca sanal surround ve yazılım ayarları devreye girmediği için bu özellikleri istiyorsanız USB ile kullanmanız gerekir."
+  ],
+  "kimler": "Masasının başından kalkmadan oynayan ve kablosuz modele fazla ödemek istemeyen oyunculara göre; sık yer değiştirenler başka yöne bakmalı."
+ },
+ "ac08": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Predator Galea 315, 3,5 mm jaklı, giriş seviyesindeki Predator kulaklığı. Telefona, konsol koluna ya da laptopa takıp doğrudan kullanıyorsunuz; şarj etmek veya yazılım kurmak gerekmiyor. Mikrofonu sesli sohbet için yeterli seviyede tanımlanıyor.",
+   "Bağlantı yalnızca kablolu, Bluetooth ve aktif gürültü engelleme yok. USB girişi olmadığı için sanal surround gibi yazılım tabanlı ayarlara da kapalı. Aynı fiyat bandındaki Galea 311 ile arasındaki fark genelde tasarım ve o günkü fiyatta kalıyor, bu yüzden almadan önce ikisinin güncel fiyatına bakmak mantıklı."
+  ],
+  "kimler": "Pratik, kablolu ve kurulumsuz bir oyun kulaklığı isteyenlere uygun; kablosuz özgürlük ya da ses efektleri arayanlara değil."
+ },
+ "g02": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 7 Wireless Gen 2'nin en belirgin tarafı 2.4 GHz alıcı ile Bluetooth'u aynı anda kullanabilmesi. Oyun sesi alıcıdan gelirken telefon aramasını ya da Discord sohbetini de duyabiliyorsunuz. Sonar yazılımı ve geri çekilebilen ClearCast mikrofonu PC tarafında işi kolaylaştırıyor. PC, PlayStation, Switch ve mobil cihazlarla uyumlu.",
+   "Aktif gürültü engelleme yok, dolayısıyla kalabalık ortamlarda dış sesi yalnızca kulaklığın yapısı kısmen kesiyor. Sonar'ın sunduğu ayarlardan tam verim almak için PC gerekiyor. Serinin Nova Pro modeliyle kıyaslayıp farkı fiyat açısından tartmak iyi olur."
+  ],
+  "kimler": "Tek kulaklıkla hem konsolda hem PC'de oynayıp telefonu da bağlı tutmak isteyenlere göre; gürültü bastırma arayanlar başka modele baksın."
+ },
+ "g06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer BlackShark V3 270 gramla esporcu kulaklıkları arasında hafif kalan kablosuz bir model. 50 mm TriForce Titanium sürücüler, THX Spatial Audio ve çıkarılabilir HyperClear mikrofon rekabetçi oyunlar düşünülerek ayarlanmış. USB alıcıyla 2.4 GHz, ayrıca Bluetooth ve kablolu kullanım mümkün; 70 saate varan pil ömrü var.",
+   "Hızlı şarjda 15 dakika yaklaşık 6 saatlik kullanım sağlıyor, bu da uzun bir günün ortasında işe yarıyor. Aktif gürültü engelleme bulunmuyor; dış sesi yalnızca kulaklık gövdesi pasif olarak keserek azaltıyor. Gürültülü bir odada oynuyorsanız bunu hesaba katın."
+  ],
+  "kimler": "Hafif, uzun pilli ve çok bağlantılı bir yarışmacı kulaklık arayan oyunculara uygun; ANC bekleyenler için değil."
+ },
+ "g10": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "HyperX Cloud III Wireless, 53 mm açılı sürücüleri, hafıza köpüklü suni deri kulak yastıkları ve çıkarılabilir gürültü önleyici mikrofonuyla konfora ağırlık veriyor. 2.4 GHz bağlantıda 120 saate kadar pil süresi bu sınıfta en uzun olanlardan. PC ve PlayStation ile çalışıyor.",
+   "Karşılığında Bluetooth yok; kulaklık yalnızca USB-C alıcı üzerinden tek cihaza bağlanıyor, yani telefonla eş zamanlı kullanım mümkün değil. 330 gram ağırlığı hafif sayılmaz, yumuşak yastıklar bunu bir ölçüde dengeliyor ama deneyip karar vermek iyi olur."
+  ],
+  "kimler": "Tek cihazda uzun oturumlar oynayıp şarjı unutmak isteyenlere uygun; telefonla aynı anda kullanmak isteyenlere uygun değil."
+ },
+ "g14": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "INZONE H9 II, Sony'nin WH-1000X serisinden gelen gürültü engelleme anlayışını oyun kulaklığına taşıyor. Öncekine göre daha hafif ve esporcularla birlikte ayarlanmış bir yapı hedefleniyor. 2.4 GHz ile Bluetooth aynı anda çalışıyor, PS5 uyumluluğu da güçlü. 360 Spatial Sound konum takibini destekliyor.",
+   "Fiyatı kulaklık sınıfında yüksek tarafta kalıyor. ANC'nin işe yaraması için ortamınızın gerçekten gürültülü olması gerekir; sessiz bir odada bu farkı fark etmeyebilirsiniz. Satın almadan önce kullanacağınız platformla uyumlu alıcı ve ayarları kontrol edin."
+  ],
+  "kimler": "PS5 ve PC'de gürültü engellemeli bir oyun kulaklığı isteyenlere göre; bütçesi sınırlı olanlar için pahalı kalır."
+ },
+ "g20": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Stealth 700 Gen 3, Turtle Beach'in üst segmentteki kablosuz kulaklığı. 60 mm'lik büyük sürücüleri geniş bir ses alanı veriyor. 2.4 GHz alıcı ile Bluetooth aynı anda çalışabildiği için oyun sesiyle telefon görüşmesini birlikte duyabiliyorsunuz. Kaldırınca susan geniş bant mikrofonu ve uzun pil ömrü de listenin artıları.",
+   "Aktif gürültü engelleme yok. PlayStation ile PC için ve Xbox için ayrı sürümleri satılıyor; yanlış sürümü almamak için konsolunuza göre seçin."
+  ],
+  "kimler": "Konsolda ağırlıklı oynayıp şarjla uğraşmak istemeyenlere uygun; gürültü bastırma bekleyenlere değil."
+ },
+ "g24": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Quantum 810 Wireless, aktif gürültü engellemesi olan kablosuz bir oyun kulaklığı. 2.4 GHz alıcı ve Bluetooth birlikte bağlanabiliyor. JBL QuantumSURROUND mekansal ses ve çıkarılabilir mikrofon da var. Gövde plastik ağırlıklı ama hafif ve katlanabiliyor.",
+   "Plastik yapı, premium malzemeli rakiplerin dayanıklılık hissini vermeyebilir. ANC'yi oyun içinde işe yarar kılan şey ortamın gürültüsü, sessiz odada farkı sınırlı kalır."
+  ],
+  "kimler": "Kalabalık evde ya da yurt odasında dış sesi bastırıp oynamak isteyen, üst segment fiyata çıkmak istemeyen oyunculara göre."
+ },
+ "g30": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Logitech G733 LIGHTSPEED, farklı renk seçenekleri ve kafa bandındaki esnek askı bandıyla tanınıyor. 278 gramla hafif, LIGHTSPEED alıcıyla düşük gecikmeyle çalışıyor. Pil ömrü yaklaşık 29 saat, RGB kapatılırsa daha uzun. Blue VO!CE filtreleri sesli sohbette sesi temiz aktarmaya yarıyor.",
+   "Bluetooth yok, aktif gürültü engelleme de yok. Bu yüzden yalnızca alıcı takılabilen PC ve PlayStation gibi cihazlarda kullanılabiliyor; telefonla eşleştirmek mümkün değil. Hızlı şarj var. RGB ışıkları açıkken pil ömrünün kısaldığını unutmayın."
+  ],
+  "kimler": "Hafif ve renkli bir kablosuz oyun kulaklığı isteyen PC ve PlayStation oyuncularına göre; telefonla da kullanmak isteyenlere göre değil."
+ },
+ "g35": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "PULSE 3D, Sony'nin PlayStation 5 için kendi tasarladığı kablosuz kulaklık. PS5'in Tempest 3D Audio sistemiyle uyumlu çalışıyor ve oyunlarda yön algısını güçlendiriyor. Çift gürültü önleyici mikrofonu var, konsolla kurulumu kolay. USB alıcıyla PS5 ve PC'de kullanılıyor.",
+   "Bluetooth olmadığı için telefona bağlanmıyor. 292 gram ağırlığı ve 12 saatlik pil ömrü rakiplerine göre kısa kalıyor, hızlı şarj bunu kısmen telafi ediyor. Aktif gürültü engelleme yok. Yeni nesil PULSE Elite çıktığı için güncel fiyatı karşılaştırmakta fayda var."
+  ],
+  "kimler": "PS5'te sorunsuz, resmî bir kablosuz kulaklık isteyenlere uygun; telefonla da kullanmak ya da uzun pil bekleyenler için değil."
+ },
+ "g44": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "USB ve 3,5 mm bağlantısıyla bilgisayara, konsola ve telefona takılabiliyor. Kablolu olduğu için kurulumu ve kullanımı basit, pil ya da şarj derdi de yok. Fiyat etiketi çok düşük olduğundan kırılsa ya da kaybolsa yerine yenisini almak kolay.",
+   "Aktif gürültü engelleme ve kablosuz bağlantı yok. Bu fiyat seviyesinde ses ve mikrofon kalitesinden yüksek beklenti oluşturmamak gerekiyor. Uzun süre ana kulaklık olarak kullanacaksanız bir üst fiyat bandına bakmak daha sağlıklı olur."
+  ],
+  "kimler": "Sık kıran çocuklar, internet kafeler ya da yedek kulaklık arayanlar için bir çözüm; ses kalitesine önem verenlere göre değil."
+ },
+ "g49": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "ASUS TUF Gaming H3, TUF serisinin dayanıklılığa odaklanan kablolu oyun kulaklığı. 3,5 mm jakla PC, konsol ve telefonla çalışıyor. 50 mm sürücüleri güçlü bas verecek şekilde ayarlanmış. Uzun ömür için tasarlanan çelik kafa bandı var, ağırlığı 294 gram.",
+   "Kablosuz bağlantı ve aktif gürültü engelleme yok. 3,5 mm olduğu için USB ile gelen sanal surround gibi yazılım özelliklerinden de yararlanılmıyor. 294 gram hafif bir kulaklık sayılmaz, uzun oturumlarda bunu bir kez denemek yararlı."
+  ],
+  "kimler": "Sağlam, uzun süre kullanılacak kablolu bir oyun kulaklığı arayanlara göre; hafiflik ya da kablosuz rahatlık isteyenlere göre değil."
+ },
+ "n04": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Galaxy Buds Core, Samsung'un Buds ailesinde giriş noktasındaki model. Fiyatına göre aktif gürültü engelleme sağlıyor. Kulak kanalını sabitleyen kanatçıklar sporda kulaklığın yerinde kalmasına yardım ediyor, IP54 koruması da terli antrenmanlara yetiyor. Bluetooth 5.4 kullanıyor. Fiyatı Buds ailesinin girişinde duruyor, bu yüzden ilk gürültü engellemeli kulaklığını almak isteyenler için kapıyı açıyor.",
+   "Galaxy telefonlarla hızlı eşleşme ve otomatik geçiş gibi özellikler Samsung ekosistemine bağlı; başka marka telefonlarda bu kolaylıklar çalışmayabilir."
+  ],
+  "kimler": "Samsung telefon kullanıp Buds FE'ye bile bütçe ayırmak istemeyenlere uygun; Samsung dışı telefon kullananlar için avantajı azalır."
+ },
+ "n08": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Soundcore Liberty 4 NC, markanın çok satan gürültü engellemeli TWS modellerinden biri. Ortama göre ayarlanan gürültü engellemesi kendi fiyat bandında iyi kabul ediliyor. Android'de LDAC ile yüksek çözünürlüklü ses destekleniyor. Kulaklıkta 10, kutuyla 50 saate kadar pil, IPX4 koruma ve Bluetooth 5.3 var.",
+   "LDAC avantajı yalnızca Android'de geçerli, iPhone kullanıyorsanız bu özellikten yararlanılamıyor. IPX4 koruma sadece ter ve sıçramaya karşı, yağmurda ya da yoğun sporda dikkatli olun. Yeni Liberty 5 çıktığı için güncel fiyatları karşılaştırmak mantıklı."
+  ],
+  "kimler": "Güçlü ANC'yi orta bütçeyle isteyen Android kullanıcılarına uygun."
+ },
+ "n28": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Shokz OpenFit Pro, açık kulak tasarımlı kancalı serinin en üst modeli. Kulak kanalını kapatmadan müzik dinlemeyi sağlıyor, bu yüzden çevre seslerini duymaya devam ediyorsunuz. Ses kalitesinde OpenFit ve OpenFit Air'in üzerine çıkmayı hedefliyor. Bluetooth 5.4 kullanıyor, IP55 koruması var.",
+   "Açık tasarımın doğası gereği gürültülü ortamlarda sesi bastırmaz, ses kaçağı da olabilir. Bu yüzden toplu taşıma ya da çok gürültülü bir ofiste aktif gürültü engelleme arayanlara uygun olmaz."
+  ],
+  "kimler": "Ofiste, sporda ve şehirde gün boyu takıp çevre sesini de duymak isteyenlere uygun; ses yalıtımı isteyenlere değil."
+ },
+ "n37": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Nothing Ear (3), markanın TWS serisinin üçüncü nesil amiral gemisi. Şeffaf tasarım dili bu nesilde daha olgun ve daha premium malzemelerle sürüyor. Ortama göre ayarlanan aktif gürültü engelleme, Bluetooth 5.4 ve Nothing X uygulamasıyla ayrıntılı ses kişiselleştirmesi var.",
+   "Kişiselleştirme için Nothing X uygulamasını kullanmanız gerekiyor, uygulamadan ayar yapmak istemeyenler bu avantajı kullanmayacaktır. Tasarım dili herkesin zevkine uymayabilir; şeffaf görünümü sevmiyorsanız farklı bir modele bakın."
+  ],
+  "kimler": "Samsung ve Apple'ın amiral gemilerine farklı tasarımlı bir alternatif arayanlara, özellikle Nothing telefon kullananlara uygun."
+ },
+ "n42": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Buds 2, kompakt bir TWS gövdesinde aktif gürültü engelleme ve Bluetooth 5.4 getiriyor. IP55 koruması ter ve yağmura karşı yeterli. Orta segmentte konumlanıyor; şehir içi ulaşım, spor salonu ve ofiste dış gürültüyü azaltmak isteyenlere yönelik.",
+   "Bluetooth 5.4 daha kararlı ve verimli bağlantı sağlıyor. Satın almadan önce eşlik eden uygulamanın sunduğu ekolayzır ve ANC ayarlarını kontrol etmek faydalı olur."
+  ],
+  "kimler": "Orta bütçeyle ANC'li, spora da girebilecek bir TWS isteyenlere uygun."
+ },
+ "n52": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Huawei FreeBuds SE 3, SE serisinin aktif gürültü engellemesiz yeni nesli. IP54 korumalı ve Bluetooth 5.4 kullanıyor. Kulaklıkta 9, kutuyla 42 saatlik pil ömrü fiyatına göre uzun, hızlı şarj da var.",
+   "ANC olmadığı için dış sesi kesmesini beklemeyin. Huawei ve diğer Android telefonlarla günlük müzik, video ve görüşmede rahat bir seçenek. Gürültü engelleme istiyorsanız serinin SE 4 ANC modeli bir üst basamak olarak duruyor."
+  ],
+  "kimler": "Ucuz ve hafif bir kulaklık arayan Android kullanıcılarına uygun; ANC isteyenlere uygun değil."
+ },
+ "n56": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Pixel Buds Pro 2, Google'ın kendi Tensor A1 çipini kullanan üst segment TWS modeli. Bir önceki nesle göre küçülen gövde kulağa daha iyi oturuyor. ANC bu çip sayesinde öncekinin neredeyse iki katı etkili. Tanesi 4,7 gram, IP54 korumalı ve kablosuz şarj destekliyor.",
+   "Kulaklıkta 8, kutuyla 30 saate kadar pil dayanıyor. Gemini asistanıyla konuşarak etkileşim ve Pixel telefonlarla entegrasyon bu modelin güçlü yanı. Pixel dışındaki telefonlarda bu entegrasyonun bir kısmı kaybolur, bunu göz önünde bulundurun."
+  ],
+  "kimler": "Pixel kullanıcıları için en doğal seçenek; başka marka telefon kullananlar bu fiyata başka seçeneklere bakabilir."
+ },
+ "n66": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Bose QuietComfort Ultra Headphones 2, markanın kulak üstü amiral gemisinin ikinci nesli. Bose'un en güçlü gürültü engellemesi, kafa hareketini takip eden Immersive Audio ve USB-C üzerinden kayıpsız ses desteği bir arada. 30 saate kadar pil ömrü ve hızlı şarj var, Bluetooth 5.4 ile bağlanıyor.",
+   "260 gramlık gövde, katlanabilir menteşeler ve yumuşak yastıklar uzun süre takmaya uygun. Fiyatı yüksek, bu yüzden her kullanıcının ihtiyacına oranla pahalı kalabilir. Kayıpsız ses USB-C üzerinden destekleniyor, yani bu özellik için kablo kullanmanız gerekecek."
+  ],
+  "kimler": "Uçakta ve açık ofiste en sessiz ortamı isteyenlere uygun; bütçesi sınırlı olanlar için değil."
+ },
+ "n72": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Wave Flex, saplı ve yarı açık tasarımlı, uygun fiyatlı bir TWS modeli. Kulak kanalına tıkaç gibi girmediği için uzun süre takıldığında rahat. Tanesi 7,6 gram, IP54 korumalı, Bluetooth 5.2 kullanıyor. Kulaklıkta 8, kutuyla 32 saat dayanıyor. JBL Deep Bass sesi ve uygulama üzerinden ekolayzır var.",
+   "ANC yok; yarı açık tasarım olduğu için de dış sesi kesmiyor. Gürültülü ortamda müziği duymak için ses seviyesini yükseltmek zorunda kalabilirsiniz. Hızlı şarj var."
+  ],
+  "kimler": "AirPods tarzı bir kulaklığı çok düşük fiyata isteyenlere uygun; yalıtım isteyenler farklı bir model aramalı."
+ },
+ "p06": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Tune 730BT, Tune serisinin kulağı daha geniş saran, orta segmentteki Bluetooth kulaklığı. 220 gramlık gövdesi uzun süre takmaya uygun. Bluetooth 5.3 kullanıyor, hızlı şarj da var. Pil ömrü kulaklıkta 50 saat olarak verilmiş.",
+   "Aktif gürültü engelleme yok, ancak kulağı saran yastıklar dış sesi pasif olarak bir miktar kesiyor. Gürültülü yerlerde müziği duymak için ses seviyesini artırmanız gerekebilir."
+  ],
+  "kimler": "ANC'ye ihtiyaç duymayan, konfor ve pil ömrüne odaklanan kullanıcılar için; ses yalıtımı isteyenlere göre değil."
+ },
+ "p11": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "JBL Endurance Peak 4, sporcular için tasarlanmış, kulak kancalı bir TWS modeli. Kancalar koşu, bisiklet ve antrenman sırasında kulaklığı yerinde tutuyor. Bluetooth 5.3, hızlı şarj var.",
+   "Aktif gürültü engelleme var, ama spor sırasında güvenlik için Ambient Aware ile dışarıyı duymak da mümkün. Kulaklıkta 12, kutuyla 60 saate kadar dayanıyor. Kancalı yapı herkesin kulağına aynı rahatlıkta oturmayabilir, mümkünse denemek iyi olur."
+  ],
+  "kimler": "Koşu, bisiklet ve spor salonu için sağlam kulaklık arayanlara göre; kancalı yapıyı sevmeyenlere göre değil."
+ },
+ "p18": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Honor Choice Earbuds Clip 2 Pro, Huawei FreeClip ve Shokz OpenDots One gibi klipsli açık tasarımlı kulaklıklara daha uygun fiyatlı bir alternatif. Kulak kenarına takılıyor, kulak kanalını açık bırakıyor. Tanesi 5,5 gram, IP54 korumalı, Bluetooth 5.4 kullanıyor. Kulaklıkta 8, kutuyla 36 saat çalışıyor.",
+   "Açık tasarım olduğu için dış sesi kesmiyor, gürültülü ortamda müziğin duyulması zorlaşabilir. Hızlı şarj var, kutu da kulaklığı birkaç kez şarj edecek kapasitede. Klips tasarımı herkesin kulağına aynı oturmayabilir, mümkünse bir kez takıp deneyin."
+  ],
+  "kimler": "Açık tasarımı denemek isteyip yüksek fiyat ödemek istemeyenler için; yalıtım arayanlar için değil."
+ },
+ "p23": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "QCY T20 AilyPods, kulak kanalına tam girmeyen yarı açık tasarımlı bir model. Uzun süre takıldığında kulakta baskı yapmıyor. Tanesi 3,8 gram, IPX4 korumalı, Bluetooth 5.3 kullanıyor. AirPods'un açık tasarımını sevenler için çok düşük fiyatlı bir seçenek.",
+   "Kulaklıkta 5,5, kutuyla 20 saatlik pil ömrü kısa sayılır. ANC yok ve yarı açık yapı dış sesi kesmiyor. Hızlı şarj var, bu da kısa pil ömrünü biraz tolere ettiriyor. IPX4 yalnızca sıçramaya karşı koruma sağlıyor."
+  ],
+  "kimler": "Düşük bütçeyle rahat takılan bir kulaklık arayanlara uygun; uzun pil ya da yalıtım isteyenlere uygun değil."
+ },
+ "rz02": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer BlackShark V3 X HyperSpeed for PlayStation, V3 X'in Sony lisanslı PlayStation sürümü. PS5 uyumlu USB-C alıcısı konsola takılıp hemen kullanılabiliyor, Bluetooth ile de telefona bağlanabiliyor. 70 saate kadar pil ömrü, 280 gramlık hafif gövde ve bükülebilir mikrofon var.",
+   "Aktif gürültü engelleme yok. Hızlı şarj destekleniyor. Kulaklık PlayStation sürümü olarak satıldığı için hangi sürümü aldığınızı kontrol edin; Xbox ya da başka platform düşünüyorsanız uygun alıcılı modeli seçmek gerekir. Bükülebilir mikrofon sohbet için pratik."
+  ],
+  "kimler": "PS5 oyuncuları için uygun fiyatlı, uzun pilli bir kablosuz seçenek."
+ },
+ "rz08": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Kraken V4, Kraken serisinin kablosuz, aydınlatmalı modeli. Kulaklık kaplarındaki Chroma RGB ışıkları ve geniş yastıklar oyun masasında görünür olmayı hedefliyor. 2.4 GHz alıcı ve Bluetooth ile bağlanıyor, 45 saatlik pil ömrü var. 350 gramlık gövdesi geniş yapısıyla uzun oturumlarda rahat.",
+   "ANC yok, Kraken V4 Pro'daki haptik geri bildirim de yok. 350 gram hafif sayılmaz. Hızlı şarj var. Işıklı ve iri tasarım herkesin masasına ya da zevkine uymaz; sade görünüm istiyorsanız aynı markanın daha sakin modellerine bakın."
+  ],
+  "kimler": "RGB görünümü ve konforu kablosuz isteyen oyunculara uygun; hafif kulaklık arayanlara göre değil."
+ },
+ "rz13": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Razer Kaira HyperSpeed, Xbox için lisanslı bir kablosuz kulaklık. Xbox kablosuz protokolü ve 2.4 GHz HyperSpeed alıcısıyla Xbox, PC ve PlayStation'da, Bluetooth ile de telefonda çalışıyor. 30 saatlik pil ömrü ve hızlı şarj var, ağırlığı 365 gram. Sade görünümüyle Barracuda'ya benziyor.",
+   "ANC yok. Kaira Pro'dan daha uygun fiyatlı bir seçenek olarak konumlanıyor, yani bazı üst özelliklerden vazgeçmeniz gerekebilir. Üç platformda alıcıyla, telefonda Bluetooth ile çalışması esnek bir yapı sağlıyor."
+  ],
+  "kimler": "Xbox oyuncuları için Kaira Pro'dan daha uygun fiyatlı bir kablosuz seçenek; hafif kulaklık arayanlar için değil."
+ },
+ "ss05": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Arctis Nova 7X Wireless, Nova 7'nin Xbox uyumlu sürümü. Xbox'a özel kablosuz protokolü destekleyen alıcısı Xbox Series ve PC'de, Bluetooth ise telefonda kullanılıyor; ikisi aynı anda çalışabiliyor. 50 saatlik pil ömrü, hızlı şarj ve geri çekilebilir ClearCast mikrofon var.",
+   "Ağırlığı 325 gram, ANC yok. Xbox sürümü olduğundan PlayStation için ayrı bir model düşünmek gerekir. Mikrofon geri çekilebilir olduğu için kullanmadığınızda gövdede gizlenir. 50 saatlik pil günlük oyun için fazlasıyla yeterli."
+  ],
+  "kimler": "Xbox'ta oynayıp aynı kulaklıkla telefon görüşmesi de yapmak isteyenler için Nova 7'nin doğru sürümü."
+ },
+ "y27": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Sony WF-1000XM5, Sony'nin bir önceki nesil TWS amiral gemisi. Öncekine göre çok daha küçük ve hafif, tanesi 5,9 gram. Güçlü aktif gürültü engellemesi ve Android'de LDAC ile yüksek çözünürlüklü ses var. Bluetooth 5.3 ve Qi kablosuz şarj destekliyor.",
+   "Kulaklıkta 8, kutuyla 24 saate kadar dayanıyor. IPX4 koruma yalnızca ter ve sıçramaya karşı. Arama kalitesi ve uygulama üzerinden ayrıntılı ses ayarı güçlü yanları. XM6 çıktığı için güncel fiyatı karşılaştırıp düştüyse değerlendirin."
+  ],
+  "kimler": "ANC'li, küçük ve iyi ses isteyen Android kullanıcılarına uygun."
+ },
+ "y31": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "Bose QuietComfort Ultra Earbuds, markanın kulak içi amiral gemisinin ilk nesli. Sınıf lideri sayılan gürültü engellemesi, kulağa göre otomatik ayarlanan CustomTune ve kafa takipli Immersive Audio mekansal ses var. Bluetooth 5.3 kullanıyor. Kulaklıkta 6, kutuyla 24 saate kadar dayanıyor.",
+   "IPX4 koruma ter ve sıçramaya karşı. Kulaklıkta 6 saat pil çoğu gün için yeterli ama uzun uçuşlarda kutuyu yanınızda taşımanız gerekir. Kulağa göre otomatik ayarlanan CustomTune, kulak tipine takılıp kalmadan dengeli bir sonuç hedefliyor. Yeni nesil çıktığı için güncel fiyatları kıyaslamak mantıklı."
+  ],
+  "kimler": "Bose ANC'sini daha uygun fiyata almak isteyenlere göre; çok uzun kulaklık içi pil bekleyenlere göre değil."
+ },
+ "y36": {
+  "tarih": "2026-12-13",
+  "metin": [
+   "X3, yaklaşık 1.000 TL bandında temel kablosuz müzik ihtiyacını karşılamayı hedefleyen bir TWS. Bluetooth 5.0 ile bağlanıyor, IP55 koruması var. Kulaklıkta 10, kutuyla 35 saatlik pil ömrü bu fiyata göre iyi. Tanesi 4,6 gram.",
+   "Bluetooth 5.0 daha yeni sürümlere göre eski bir standart. Ses kalitesinde beklenti fiyatla orantılı tutulmalı. Bu fiyat bandında ayrıntılı ses ayarı gibi özellikleri beklemeyin. Kaybolduğunda üzülmeyeceğiniz bir kulaklık olması asıl avantajı. Pil ve bağlantı değerleri fiyatına göre iyi, ama ses konusunda mucize aramayın."
+  ],
+  "kimler": "Çok sınırlı bütçeyle kulaklık arayanlara ya da spor salonu ve iş yeri gibi kaybetme riski yüksek ortamlarda yedek kulaklık isteyenlere göre."
  }
 }

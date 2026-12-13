@@ -105,6 +105,19 @@
    ]
   },
   {
+   "h": "Hangi tipi seçerseniz seçin: ses seviyesi",
+   "p": [
+    "Kulaklık tipi işitme sağlığını tek başına belirlemiyor; asıl belirleyici, ne kadar yüksek sesle ve ne kadar uzun dinlediğiniz. Dünya Sağlık Örgütü, yetişkinler için haftada toplam 40 saate kadar 80 desibel düzeyini güvenli sınır olarak gösteriyor. Ses 90 desibele çıktığında aynı haftalık güvenli süre dört saate iniyor. Yani ses biraz açıldığında güvenli süre orantısız biçimde kısalıyor.",
+    "Bunun pratik karşılığı şu: Gürültülü bir ortamda kulaklıkla müzik dinlerken insan farkında olmadan sesi açıyor. İyi yalıtan bir kulak içi model ya da ANC'li bir kulak çevresi kulaklık, dış gürültüyü azalttığı için müziği daha kısık sesle dinlemeyi kolaylaştırıyor. Yalıtımı zayıf bir kulaklıkla metroda ya da otobüste sesi sonuna kadar açmak ise risklidir."
+   ],
+   "list": [
+    "iPhone'da Ayarlar uygulamasının ses bölümündeki Kulaklık Güvenliği ayarından yüksek sesleri otomatik azaltma seçeneğini açıp bir üst sınır belirleyebilirsiniz.",
+    "Android telefonların çoğunda ses ayarlarında benzer bir medya ses sınırı ya da yüksek ses uyarısı bulunur; menü adı markaya göre değişir.",
+    "Çocuklar için daha düşük bir sınır önerilir: WHO-ITU standardı çocuk modu için 75 desibeli esas alıyor."
+   ],
+   "note": "Kulakta çınlama, dinlemeden sonra sesleri boğuk duyma gibi belirtiler sık tekrarlıyorsa bir kulak burun boğaz uzmanına görünmek gerekir."
+  },
+  {
    "h": "Satın almadan önce kontrol listesi",
    "ol": [
     "Kullanım senaryonuzu belirleyin.",
@@ -132,8 +145,26 @@
   {
    "q": "Gözlükle kulak çevresi kulaklık rahat mı?",
    "a": "Yumuşak yastıklı ve düşük baskı kuvvetli modeller daha rahattır. Bazı kişiler gözlük sapında baskı hissedebilir; mümkünse denemek iyi olur."
+  },
+  {
+   "q": "Kulaklıkla günde ne kadar müzik dinlemek güvenli?",
+   "a": "WHO, yetişkinler için 80 desibelde haftada toplam 40 saati güvenli sınır olarak veriyor. Ses yükseldikçe bu süre hızla kısalıyor; 90 desibelde haftada yaklaşık dört saate iniyor."
   }
  ],
- "sources": [],
- "slug": "kulak-ici-mi-kulak-ustu-mu"
+ "sources": [
+  {
+   "t": "Dünya Sağlık Örgütü (WHO): Güvenli dinleme, soru ve cevaplar",
+   "u": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+  },
+  {
+   "t": "WHO-ITU H.870: Güvenli dinleme cihazları ve sistemleri standardı",
+   "u": "https://www.who.int/publications/i/item/9789241515276"
+  },
+  {
+   "t": "Apple Destek: iPhone, iPad ve Apple Watch'ta kulaklık bildirimleri",
+   "u": "https://support.apple.com/HT211903"
+  }
+ ],
+ "slug": "kulak-ici-mi-kulak-ustu-mu",
+ "updated": "2026-12-13"
 }

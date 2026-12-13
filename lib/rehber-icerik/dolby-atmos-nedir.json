@@ -72,7 +72,7 @@
   {
    "h": "Netflix ve diğer platformlarda Atmos'u bulmak",
    "p": [
-    "Platformlar Atmos destekleyen içerikleri genellikle başlık sayfasında 'Dolby Atmos' etiketiyle gösteriyor. Netflix'te Atmos için en üst üyelik paketi, uyumlu bir cihaz ve uyumlu bir ses sistemi gerekiyor. Uygulamanın ses ayarlarında 'İngilizce 5.1 (Dolby Atmos)' gibi bir seçenek görüyorsanız sisteminiz Atmos'u algılıyor demektir.",
+    "Platformlar Atmos destekleyen içerikleri genellikle başlık sayfasında 'Dolby Atmos' etiketiyle gösteriyor. Netflix'in yardım sayfasına göre Atmos için dört şey gerekiyor: Ultra HD yayını destekleyen bir üyelik paketi, Atmos oynatabilen bir cihaz, Atmos destekli bir ses sistemi ve yayın kalitesinin \"Yüksek\" ya da \"Otomatik\" olarak ayarlanması. Ayrıca Atmos'lu bir dizinin her bölümünde ya da her dil seçeneğinde Atmos bulunmayabiliyor; Türkçe dublajda Atmos görmemeniz bu yüzden olabilir.",
     "Görmüyorsanız TV'nin ses çıkışı ayarlarını, HDMI kablosunun eARC portuna takılı olduğunu ve soundbar'ın güncel yazılıma sahip olduğunu kontrol edin."
    ]
   },
@@ -113,7 +113,11 @@
   {
    "t": "Dolby: Dolby Atmos nasıl dinlenir?",
    "u": "https://www.dolby.com/en-in/experience/home-entertainment/how-to-get-dolby-atmos/"
+  },
+  {
+   "t": "Netflix Yardım Merkezi: Netflix'te Dolby Atmos",
+   "u": "https://help.netflix.com/en/node/64066"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

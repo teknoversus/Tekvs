@@ -93,6 +93,15 @@
    ]
   },
   {
+   "h": "Tabletlerde çoklu pencere artık daha güçlü",
+   "p": [
+    "Tablet ile laptop arasındaki farkın bir kısmı son iki yılda kapandı. Apple, Haziran 2025'te tanıttığı iPadOS 26 ile iPad'e yeni bir pencere sistemi getirdi: Uygulama pencereleri serbestçe boyutlandırılabiliyor, istenen yere konabiliyor ve aynı anda daha fazla pencere açılabiliyor. Ekranın üstünden aşağı kaydırınca ya da imleci yukarı götürünce açılan bir menü çubuğu da eklendi.",
+    "Bu, iPad'i Mac'e dönüştürmüyor. Masaüstü programları hâlâ çalışmıyor ve dosya yönetimi bilgisayar kadar esnek değil. Ama klavyeli bir iPad ile belge yazıp yanda tarayıcı ve not uygulaması açık tutmak artık eskisine göre çok daha rahat.",
+    "Android tarafında Samsung'un Galaxy Tab serisinde DeX modu benzer bir masaüstü düzeni sunuyor. Uygulamalar pencere olarak açılıyor ve harici monitöre bağlanabiliyor. Diğer markalarda çoklu pencere desteği modele ve arayüze göre değişiyor; satın almadan önce inceleme videolarında bu özelliği görmek faydalı olur."
+   ],
+   "note": "Çoklu pencere desteği güçlense de belirleyici soru değişmedi: Kullanmanız gereken program tablette çalışıyor mu?"
+  },
+  {
    "h": "Klavyeli tablet laptopun yerini tutar mı?",
    "p": [
     "Kısmen. Klavye kılıfı ve kalemle bir tablet; yazı, not ve web tabanlı işlerin çoğunu karşılar. Ancak masaüstü yazılım desteği, dosya yönetimi ve çoklu pencere esnekliğinde laptopun gerisinde kalır. Ayrıca kaliteli klavye ve kalem aksesuarlarının fiyatı eklendiğinde toplam maliyet bir laptopa yaklaşabilir."
@@ -127,6 +136,16 @@
    "a": "Küçük yaşlarda eğitim uygulamaları ve video için tablet daha pratiktir. Ödev ve kodlama gibi işler başladığında laptop gerekir."
   }
  ],
- "sources": [],
- "slug": "tablet-mi-laptop-mu"
+ "sources": [
+  {
+   "t": "Apple Newsroom: iPadOS 26 yeni pencere sistemi (9 Haziran 2025)",
+   "u": "https://www.apple.com/newsroom/2025/06/ipados-26-introduces-powerful-new-features-that-push-ipad-even-further/"
+  },
+  {
+   "t": "Samsung: Samsung DeX (uyumlu Galaxy Tab modelleri)",
+   "u": "https://www.samsung.com/uk/apps/samsung-dex/"
+  }
+ ],
+ "slug": "tablet-mi-laptop-mu",
+ "updated": "2026-12-13"
 }

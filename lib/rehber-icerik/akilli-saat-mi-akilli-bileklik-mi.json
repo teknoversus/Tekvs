@@ -63,6 +63,18 @@
    ]
   },
   {
+   "h": "\"Onaylı\" sağlık özellikleri ne demek?",
+   "p": [
+    "Bazı sağlık özellikleri, ülkeden ülkeye değişen sağlık otoritesi onayı gerektiriyor. Bu yüzden aynı saat bir ülkede EKG ya da tansiyon uyarısı verirken başka bir ülkede bu özellik kapalı olabiliyor. Örneğin Apple, Apple Watch'taki hipertansiyon (yüksek tansiyon) bildirimlerini Ocak 2026'da Türkiye'de de kullanıma açtı.",
+    "Bu özellik tansiyonu ölçmüyor. Saat, optik nabız sensörünün verisini 30 günlük dönemler boyunca inceliyor ve kronik yüksek tansiyon örüntüsü görürse bildirim gönderiyor. Bildirim gelirse Apple, bir tansiyon aletiyle yedi gün boyunca ölçüm yapıp sonucu hekimle konuşmayı öneriyor. Apple özelliğin her hipertansiyon vakasını yakalamayacağını da açıkça belirtiyor; yani bildirim gelmemesi tansiyonunuzun normal olduğu anlamına gelmiyor.",
+    "Bilekliklerde bu tür onaylı uyarı özellikleri çok daha nadir. Sağlık takibinde sizin için kritik bir özellik varsa, satın almadan önce üreticinin Türkiye'deki özellik listesine bakın."
+   ],
+   "list": [
+    "Özellik Apple Watch Series 9 ve sonrası ile Ultra 2 ve sonrasında çalışıyor; Apple Watch SE modellerinde yok.",
+    "22 yaşından küçükler, hamileler ve daha önce hipertansiyon tanısı almış kişiler için tasarlanmadı."
+   ]
+  },
+  {
    "h": "Kime hangisi?",
    "list": [
     "Günlük adım, uyku ve nabız takibi isteyen, şarjla uğraşmak istemeyen: akıllı bileklik.",
@@ -153,7 +165,19 @@
   {
    "t": "TeknoVersus akıllı saat karşılaştırmaları",
    "u": "https://teknoversus.com.tr/akilli-saat.html"
+  },
+  {
+   "t": "MacRumors: Apple Watch hipertansiyon bildirimleri Türkiye dahil yedi ülkede (27 Ocak 2026)",
+   "u": "https://www.macrumors.com/2026/01/27/hypertension-alerts-expansion-six-countries/"
+  },
+  {
+   "t": "Apple Newsroom: Apple Watch hipertansiyon bildirimleri",
+   "u": "https://www.apple.com/sa/newsroom/2025/12/hypertension-notifications-available-today-on-apple-watch/"
+  },
+  {
+   "t": "Apple Destek: Apple Watch'ta hipertansiyon bildirimleri",
+   "u": "https://support.apple.com/117296"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

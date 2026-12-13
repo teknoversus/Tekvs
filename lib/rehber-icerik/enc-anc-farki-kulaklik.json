@@ -75,6 +75,14 @@
    ]
   },
   {
+   "h": "ANC ve kulak sağlığı",
+   "p": [
+    "ANC'nin en az konuşulan ama en önemli faydası, sesi düşük tutmayı kolaylaştırması. Dünya Sağlık Örgütü'nün güvenli dinleme ölçüsüne göre yetişkinler 80 desibelde haftada toplam 40 saate kadar dinleyebilir; ses 90 desibele çıktığında bu süre dört saate düşüyor. Otobüs ya da metro uğultusunu bastırmak için sesi açmak yerine ANC'yi açmak, aynı müziği daha kısık sesle duyulur hâle getiriyor.",
+    "ENC'nin ise bu konuda bir katkısı yok, çünkü sizin duyduğunuz gürültüyü değiştirmiyor. Gürültülü ortamda ENC'li bir kulaklıkla müzik dinleyen biri, büyük olasılıkla sesi daha fazla açacaktır.",
+    "iPhone ve Apple Watch, kulaklıkla dinlediğiniz sesin son yedi gündeki toplam düzeyini takip edip sınır aşıldığında bildirim gönderebiliyor. Bu bildirimleri ve yüksek sesleri otomatik azaltma ayarını, Ayarlar uygulamasının ses bölümündeki Kulaklık Güvenliği ayarında bulabilirsiniz."
+   ]
+  },
+  {
    "h": "Katalogdan örnekler",
    "urunler": {
     "head": [
@@ -148,7 +156,15 @@
   {
    "t": "TeknoVersus: ANC nedir rehberi",
    "u": "https://teknoversus.com.tr/rehber/anc-nedir.html"
+  },
+  {
+   "t": "Dünya Sağlık Örgütü (WHO): Güvenli dinleme, soru ve cevaplar",
+   "u": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+  },
+  {
+   "t": "Apple Destek: iPhone, iPad ve Apple Watch'ta kulaklık bildirimleri",
+   "u": "https://support.apple.com/HT211903"
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

@@ -274,6 +274,7 @@ async function main(){
 
   console.log('→ Konu kümesi destek makaleleri üretiliyor...');
   generateClusterArticles({ rootDir });
+  require('./lib/generate-guide-hub').generateGuideHub({ rootDir }); // /rehberler.html: tüm rehberlerin merkezi
 
 
   console.log('→ İnceleme sayfaları üretiliyor...');

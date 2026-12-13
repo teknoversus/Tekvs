@@ -315,7 +315,7 @@ async function main(){
   applyTrafficNoindex({ rootDir, products, productSlug: helpers.productSlug });
 
   // ---- Sayfalama + tekrar haber noindex, kırık liste linkleri (lib/site-quality.js) ----
-  applySiteQuality({ rootDir });
+  applySiteQuality({ rootDir, news: news || [] });
 
   // ---- Sitemap lastmod: build tarihi yerine gerçek içerik değişikliği (lib/sitemap-lastmod.js) ----
   await applyContentLastmod({ rootDir });

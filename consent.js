@@ -70,7 +70,30 @@
     document.body.appendChild(el);
   }
 
-  function boot(){ if(read() === null) show(); }
+  // 13 Aralık 2026: AB/BK/İsviçre ziyaretçileri için Google'ın sertifikalı mesajı (AdSense > Gizlilik ve
+  // mesajlaşma > Avrupa tüzükleri) zaten yayında. Orada ikinci bir banner göstermek hem çift pencere hem de
+  // çelişen izin kaydı demek. Google'ın TCF API'si (__tcfapi) bu ziyaretçide GDPR uyguluyorsa kendi
+  // banner'ımızı göstermeyiz; Türkiye ve diğer bölgelerde (veya Google betiği yüklenmediğinde) gösteririz.
+  function googleCmpHandles(cb){
+    var done = false, tries = 0;
+    function fin(v){ if(done) return; done = true; cb(v); }
+    setTimeout(function(){ fin(false); }, 3500); // Google yanıt vermezse kendi banner'ımıza dön
+    (function poll(){
+      if(done) return;
+      if(typeof window.__tcfapi === 'function'){
+        try{ window.__tcfapi('getTCData', 2, function(d, ok){ fin(!!(ok && d && d.gdprApplies === true)); }); }
+        catch(e){ fin(false); }
+        return;
+      }
+      if(++tries >= 12) return fin(false);
+      setTimeout(poll, 250);
+    })();
+  }
+
+  function boot(){
+    if(read() !== null) return;
+    googleCmpHandles(function(handled){ if(!handled && read() === null) show(); });
+  }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 
   window.tvConsent = {

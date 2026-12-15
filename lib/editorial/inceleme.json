@@ -1393,5 +1393,54 @@
   "kimlerAlmali": "Uygun fiyatlı ANC isteyenler; hafif kulaklık arayanlar; uzun pil ömrü önemseyenler.",
   "kimlerAlmamali": "En güçlü ANC ve en yüksek ses kalitesi arayanlar. Onlar için daha üst segment modeller daha uygun.",
   "sonKarar": "FreeBuds SE 4 ANC, fiyatına göre cesur bir paket. ANC beklentinizi makul tutarsanız memnun kalırsınız."
+ },
+ "poco-c81-pro": {
+  "tarih": "2026-12-15",
+  "kisa": "POCO C81 Pro, 6,9 inç 120 Hz ekranı ve 6.000 mAh pili olan bir giriş seviyesi telefon. Oyun, yoğun çoklu görev ve iyi kamera beklemiyorsanız ilk telefon ya da yedek cihaz olarak mantıklı.",
+  "metin": [
+   "C81 Pro'nun öne çıkan tarafı ekran ve pil. 6,9 inçlik panel 120 Hz'e kadar çıkıyor, 6.000 mAh pil ise bu fiyat bandında büyük bir kapasite. Ekran LCD ve çözünürlüğü 1600x720, yani keskinlik AMOLED ve Full HD ekranlı rakiplerinin gerisinde kalıyor. Buna karşılık günlük kaydırmada akıcılık hissi yüksek. Telefon HyperOS 3 ile geliyor.",
+   "İşlemci UNISOC T7250, bellek 4 GB RAM ve depolama 128 GB. Bu kombinasyon mesajlaşma, sosyal medya, video izleme ve temel uygulamalar için yeterli. Ağır oyunlarda, çok sayıda uygulama arasında hızlı geçişte ve uzun süreli kullanımda yavaşlama beklemek gerekir. Hücresel bağlantı 4G, yani 5G desteği yok.",
+   "Arkada iki kamera var. Ana kamera 13 MP, ön kamera 8 MP. Gündüz ışığında belge ve anı fotoğrafı için idare eder, düşük ışıkta ve zoom'da beklentiyi düşük tutmak lazım. Kulaklık girişi, USB Type-C bağlantısı ve microSD desteği var. 208 gram ağırlığı ve 8,15 mm kalınlığıyla büyük ekranına göre makul bir gövdesi var.",
+   "POCO C81 Pro, Redmi A7 Pro ile neredeyse aynı donanımı paylaşıyor. İkisinde kararsız kalan biri, o gün hangisi daha uygun fiyatla satılıyorsa onu seçebilir."
+  ],
+  "kimlerAlmali": "Telefonu ağırlıklı olarak mesajlaşma, sosyal medya ve video için kullananlar, uzun pil ömrü ve büyük ekran isteyenler, çocuğa ya da aile büyüğüne ilk telefon veya yedek cihaz arayanlar.",
+  "kimlerAlmamali": "Mobil oyun oynayanlar, kamera kalitesine önem verenler, 5G isteyenler ve telefonu üç dört yıl akıcı kullanmayı planlayanlar.",
+  "sonKarar": "POCO C81 Pro, bütçesi sınırlı ve beklentisi temel kullanım olan biri için alınır. 5G, güçlü kamera ya da oyun performansı gerekiyorsa bir üst segmentteki modellere bakmak daha doğru olur."
+ },
+ "tv24": {
+  "tarih": "2026-12-15",
+  "kisa": "LG 65QNED87B6A, Mini LED aydınlatmayı ve 144 Hz'e kadar yenileme hızını 65 inçte bir araya getiriyor. OLED'e bütçe ayırmadan parlak odada izleyen ve oyun oynayanlar için dengeli bir seçim.",
+  "metin": [
+   "Bu model LG'nin 2026 QNED Mini LED serisinin 65 inçlik versiyonu. Panel 4K (3840x2160), aydınlatma Mini LED, renk katmanı ise LG'nin QNED dediği yapı. Mini LED sayesinde parlak sahnelerde ve gündüz izlemede kontrast klasik LED televizyonlardan daha iyi. Karanlık odada siyahlar OLED kadar derin olmuyor, bunu baştan bilmek lazım.",
+   "HDR tarafında Dolby Vision, HDR10 ve HLG destekleniyor. Yenileme hızı 100, 120 ve 144 Hz seçeneklerini kapsıyor, yani konsol ya da PC bağlayan biri için akıcı bir oyun deneyimi mümkün. Arayüz webOS, dahili ses çıkışı 20 W. Hoparlörler film ve dizi için yeterli, sinema hissi isteyen biri bir soundbar eklemeyi düşünebilir.",
+   "Aynı seride 55 inçlik kardeşi de var. Oda küçükse ya da koltuğa yakın oturuyorsanız 55 inç yeterli olabilir, uzaktan izliyorsanız 65 inç daha rahat. İki boyutun güncel fiyat farkına bakıp karar vermek mantıklı."
+  ],
+  "kimlerAlmali": "Parlak oturma odasında izleyenler, konsolda ya da PC'de 120 Hz ve üzeri oyun oynayanlar, webOS arayüzünü sevenler.",
+  "kimlerAlmamali": "Karanlık odada sinema gibi film izleyip OLED derinliğinde siyah isteyenler, yalnızca yayın izleyip fiyatı öncelikli tutanlar.",
+  "sonKarar": "LG 65QNED87B6A, OLED'e çıkmak istemeyip Mini LED ve 144 Hz isteyenler için alınır. Karanlık oda ve en iyi siyah seviyesi öncelikse OLED modellere, bütçe öncelikliyse daha sade QLED televizyonlara bakmak daha doğru olur."
+ },
+ "poco-f9-pro-2026": {
+  "tarih": "2026-12-15",
+  "kisa": "POCO F9 Pro, Snapdragon 8 Elite Gen 5 işlemciyi, 185 Hz AMOLED ekranı ve 6.330 mAh pili 6,59 inçlik bir gövdede topluyor. Oyun performansı ve pil öncelikliyse alınır.",
+  "metin": [
+   "F9 Pro'nun merkezinde amiral gemisi seviyesi Snapdragon 8 Elite Gen 5 işlemci var. 12 GB RAM ve 512 GB depolamayla birlikte ağır oyunlarda ve çoklu görevde gücü bol bir telefon. POCO bu modelle amiral gemisi işlemciyi orta-üst segment fiyatına sunmayı hedefliyor.",
+   "Ekran 6,59 inç AMOLED ve 185 Hz'e kadar çıkıyor. Bu normal kullanımda akıcı kaydırma, oyunlarda ise yüksek kare hızı demek. F9 Ultra'nın 6,9 inçlik panelinden küçük olduğu için tek elle kullanım daha rahat. Pil 6.330 mAh, bu boyuttaki bir telefon için büyük bir kapasite.",
+   "Kamera tarafında 200 MP ana sensör, arkada toplam üç kamera ve 32 MP ön kamera var. Yüksek çözünürlük kâğıt üzerinde etkileyici, ama kamera öncelikli bir alım yapacaksanız örnek fotoğraflara ve bağımsız testlere de bakın. Wi-Fi 7, Bluetooth 6.0, NFC, 5G ve çift SIM desteği var, telefon Android 16 ile geliyor."
+  ],
+  "kimlerAlmali": "Mobil oyun oynayanlar, güçlü işlemci ve uzun pil ömrü isteyenler, ama en üst fiyatlı modellere bütçe ayıramayanlar.",
+  "kimlerAlmamali": "Telefonda önceliği kameraya verenler ve her ışıkta en iyi çekimi bekleyenler.",
+  "sonKarar": "POCO F9 Pro, işlemci ve pil odaklı alım yapacak oyuncular için alınır. Daha büyük ekran ve 8.050 mAh pil istiyorsanız F9 Ultra'ya bakın, kamera ve dengeli kullanım öncelikliyse rakip modellerin örnek çekimlerini karşılaştırın."
+ },
+ "poco-f9-ultra-2026": {
+  "tarih": "2026-12-15",
+  "kisa": "POCO F9 Ultra, F serisinin en üst modeli: Snapdragon 8 Elite Gen 5, 16 GB RAM, 6,9 inç 185 Hz AMOLED ekran ve 8.050 mAh pil. Pil ve oyun performansı birlikte isteniyorsa alınır, ama 235 gram ağırlığı herkese göre değil.",
+  "metin": [
+   "F9 Ultra, POCO'nun F serisindeki en güçlü modeli. Snapdragon 8 Elite Gen 5 işlemci, 16 GB RAM ve 512 GB depolama, ağır oyunlar ve yoğun kullanım için yer bırakıyor. Üstüne 6,9 inç AMOLED ekran 185 Hz'e kadar çıkıyor.",
+   "Asıl farkı 8.050 mAh pil yaratıyor. Aynı serideki F9 Pro'nun 6.330 mAh pilinden belirgin biçimde büyük. Bunun bedeli gövdede ödeniyor: telefon 235 gram geliyor ve büyük gövdesi uzun süre elde tutulunca yorabiliyor. Tek elle kullanım isteyenler için F9 Pro daha uygun.",
+   "Kamerada 200 MP ana sensör, arkada üç kamera ve 32 MP ön kamera var. Wi-Fi 7, Bluetooth 6.0 ve NFC destekleniyor, telefon Android 16 ile geliyor. Kamera kalitesi için örnek çekimlere ve bağımsız testlere bakmak, yalnızca megapiksel sayısına güvenmekten daha sağlıklı."
+  ],
+  "kimlerAlmali": "Oyun performansı ve gün boyu pil ömrünü bir arada isteyenler, büyük ekranda video ve oyun keyfi arayanlar.",
+  "kimlerAlmamali": "Tek elle ve cepte rahat taşıyacağı bir telefon isteyenler, kamerayı öncelik yapanlar.",
+  "sonKarar": "POCO F9 Ultra, pil ve performansı en üste koyanlar için alınır. Daha hafif ve küçük bir telefon istiyorsanız F9 Pro'yu düşünün."
  }
 }

@@ -74,7 +74,7 @@
   {
    "h": "Ses kalitesini gerçekte ne belirler?",
    "p": [
-    "Kutudaki sayılar ses kalitesi hakkında sanıldığı kadar bilgi vermez. Sürücü (driver) çapı tek başına belirleyici değildir; küçük bir sürücü iyi ayarlanmış bir yapı içinde büyük bir sürücüden daha dengeli ses verebilir. “20 Hz – 20 kHz frekans aralığı” ifadesi neredeyse her kulaklıkta yazar ve hangi frekansların ne kadar güçlü verildiğini söylemez.",
+    "Kutudaki sayılar ses kalitesi hakkında sanıldığı kadar bilgi vermez. Sürücü (driver) çapı tek başına belirleyici değildir; küçük bir sürücü iyi ayarlanmış bir yapı içinde büyük bir sürücüden daha dengeli ses verebilir. “20 Hz-20 kHz frekans aralığı” ifadesi neredeyse her kulaklıkta yazar ve hangi frekansların ne kadar güçlü verildiğini söylemez.",
     "Pratikte sesi en çok etkileyen üç şey; üreticinin ses ayarı (bas ağırlıklı, dengeli ya da tiz vurgulu), kulağa oturma ve sızdırmazlık, ve uygulama üzerinden yapılabilen ekolayzer ayarıdır. Mümkünse satın almadan önce kendi bildiğiniz birkaç şarkıyla deneyin. Bağımsız incelemelerde yayımlanan frekans yanıtı grafikleri de farklı modelleri karşılaştırmak için kutu üzerindeki rakamlardan daha anlamlıdır.",
     "Açık arkalı (open-back) kulak çevresi modeller sesi daha ferah ve geniş verir, ama hem dışarıya ses sızdırır hem de dış sesi engellemez. Bu yüzden ev ve sessiz stüdyo kullanımı içindir; ofiste ve toplu taşımada uygun değildir."
    ]

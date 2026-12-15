@@ -156,7 +156,7 @@
       "id": "x33",
       "cells": [
        "Pulse Ox (uyku sırasında)",
-       "—"
+       "-"
       ]
      }
     ],
@@ -188,15 +188,15 @@
  ],
  "sources": [
   {
-   "t": "Wikipedia — Pulse oximetry",
+   "t": "Wikipedia: Pulse oximetry",
    "u": "https://en.wikipedia.org/wiki/Pulse_oximetry"
   },
   {
-   "t": "FDA — Nabız oksimetrelerinin sınırlılıkları ve doğruluğu hakkında uyarı",
+   "t": "FDA: Nabız oksimetrelerinin sınırlılıkları ve doğruluğu hakkında uyarı",
    "u": "https://www.fda.gov/news-events/fda-brief/fda-brief-fda-warns-about-limitations-and-accuracy-pulse-oximeters"
   },
   {
-   "t": "Apple — Apple Watch'ta Kan Oksijeni uygulaması",
+   "t": "Apple: Apple Watch'ta Kan Oksijeni uygulaması",
    "u": "https://support.apple.com/en-me/guide/watch/apdaf17aa5ef/watchos"
   }
  ],

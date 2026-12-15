@@ -61,7 +61,7 @@
    "h": "Sensör boyutu sonucu nasıl etkiler?",
    "p": [
     "Sensör, ışığı görüntüye dönüştüren parçadır. Büyük sensör aynı koşulda daha fazla ışık toplar; bu genellikle yüksek ISO'da daha az gren, daha geniş dinamik aralık ve aynı kadrajda daha sığ alan derinliği, yani arka planın daha kolay bulanıklaşması anlamına gelir. Bunun karşılığında gövde ve özellikle lensler büyür, ağırlaşır ve daha pahalı hâle gelir.",
-    "Kırpma faktörü, bir sensörün 36 × 24 mm'lik tam kare (full frame) sensöre göre ne kadar küçük olduğunu gösterir. APS-C sensörlü bir kamerada 50 mm'lik lens, tam kare bir kameradaki yaklaşık 75–80 mm'lik lensin görüş açısını verir. Bu, uzak konular için avantaj, geniş açı çekimlerde ise dezavantajdır."
+    "Kırpma faktörü, bir sensörün 36 × 24 mm'lik tam kare (full frame) sensöre göre ne kadar küçük olduğunu gösterir. APS-C sensörlü bir kamerada 50 mm'lik lens, tam kare bir kameradaki yaklaşık 75-80 mm'lik lensin görüş açısını verir. Bu, uzak konular için avantaj, geniş açı çekimlerde ise dezavantajdır."
    ],
    "table": {
     "head": [

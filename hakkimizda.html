@@ -47,8 +47,8 @@
     },
     {
       "@type": "Question",
-      "name": "Fiyat/performans skoru nasıl hesaplanıyor?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Skor, her kategori içinde ayrı hesaplanır. Kategorinin belirleyici özellikleri (örneğin telefonda işlemci sınıfı, RAM, pil, ekran paneli, kamera) önem derecesine göre ağırlıklandırılır ve 0-1 arasında bir performans puanı elde edilir. Bu puanın 1,5. kuvveti, kategorinin uygun fiyat referansının ürün fiyatına oranının 0,35. kuvveti ve çıkış tarihine bağlı bir güncellik çarpanı ile çarpılır. Sonuç, kategorinin en yüksek puanı 100 olacak şekilde ölçeklenir." }
+      "name": "Performans ve fiyat/performans puanı nasıl hesaplanıyor?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Her ürün için iki puan hesaplanır, ikisi de kategori içinde. Performans puanı yalnızca teknik özelliklerden çıkar: belirleyici özellikler önem derecesine göre ağırlıklandırılır, işlemcide üreticinin segment sınıfı ve çipin nesli birlikte kullanılır. Fiyat/performans puanı ise ürünün performansını aynı fiyattaki ürünlerden beklenen performansla kıyaslar: 50 fiyatına göre tipik, 70 üstü fiyatına göre güçlü demektir." }
     },
     {
       "@type": "Question",
@@ -117,21 +117,24 @@
   <p style="font-size:14px;line-height:1.7;">TeknoVersus, telefon, dizüstü bilgisayar, kulaklık, fotoğraf makinesi, akıllı saat, tablet ve televizyon kategorilerinde ürünleri özellik özellik karşılaştıran bir katalog ve inceleme sitesidir. Amacımız, "hangisini almalıyım?" sorusuna somut verilerle cevap vermek.</p>
   <p style="font-size:14px;line-height:1.7;">Her ürün için tam teknik özellik tablosu, fiyat/performans skoru, alım rehberi ve inceleme sayfası bulunur. Ayrıca herhangi iki ürünü anında yan yana karşılaştırabileceğin bir araç sunuyoruz.</p>
 
-  <h2 style="font-size:15px;margin:24px 0 8px;">Fiyat/Performans Skoru Nasıl Hesaplanır?</h2>
-  <p style="font-size:14px;line-height:1.7;">Skor otomatik hesaplanır ve elle müdahale edilmez. Yöntem şu adımlardan oluşur:</p>
+  <h2 id="skor" style="font-size:15px;margin:24px 0 8px;">Puanlar Nasıl Hesaplanır?</h2>
+  <p style="font-size:14px;line-height:1.7;">Her ürün için iki ayrı puan hesaplıyoruz. İkisi de otomatiktir, elle müdahale edilmez ve yalnızca aynı kategorideki ürünlerle kıyaslanır: bir telefon sadece diğer telefonlarla.</p>
+  <p style="font-size:14px;line-height:1.7;"><strong>Performans puanı (0-100)</strong> ürünün ne kadar güçlü olduğunu gösterir ve fiyatı hiç hesaba katmaz.</p>
   <ol style="font-size:13.5px;line-height:1.9;padding-left:20px;">
-    <li>Hesaplama <strong>her kategori içinde ayrı</strong> yapılır. Bir telefon sadece diğer telefonlarla kıyaslanır.</li>
-    <li>Her kategoride yalnızca <strong>gerçekten belirleyici özellikler</strong> hesaba katılır ve bunlar <strong>önem derecesine göre ağırlıklandırılır</strong>. Örneğin telefonda işlemci sınıfı en yüksek ağırlığa sahiptir; ardından RAM, pil, kamera, yenileme hızı ve ekran paneli gelir. Kulaklıkta aktif gürültü engelleme, televizyonda panel türü, kamerada sensör boyutu en ağır kalemlerdir.</li>
-    <li>Sayısal özellikler (pil, RAM, depolama vb.) kategorideki en düşük ve en yüksek değere göre 0 ile 1 arasında normalize edilir. RAM ve depolama gibi katlanarak artan değerlerde logaritmik ölçek kullanılır.</li>
-    <li>İşlemci ve ekran kartı için <strong>benchmark puanı uydurulmaz</strong>; üreticinin kendi segment sınıflandırması esas alınır (örneğin Snapdragon 8 serisi amiral gemisi, 7 serisi üst-orta, 6 serisi orta, 4 serisi giriş sınıfıdır).</li>
-    <li>Ekran boyutu, ürün ağırlığı ve kamera sayısı gibi <strong>tercihe bağlı</strong> değerler çoğu kategoride skora dahil edilmez; bunlar yalnızca bilgi amaçlı gösterilir.</li>
-    <li>Bir ürünün bir özelliği girilmemişse o özellik <strong>kategori ortalamasının biraz altında</strong> varsayılır; özelliklerinin büyük kısmı bilinmeyen ürünün puanı ayrıca düşürülür. Böylece verisi eksik bir ürün, yalnızca ucuz olduğu için öne çıkamaz. Açıkça hatalı görünen değerler (akla yatkın aralığın dışındakiler) hesaba katılmaz.</li>
-    <li>Ağırlıklı ortalama ürünün performans puanını verir. Bu puan <strong>1,5. kuvvete</strong> yükseltilir; böylece gerçekten güçlü ürünler öne çıkar.</li>
-    <li>Sonuç, <strong>kategorinin uygun fiyat referansı (fiyatların alt %10'luk dilimi) ÷ ürünün fiyatı</strong> oranının <strong>0,35. kuvvetiyle</strong> çarpılır. Fiyat etkisi bilerek yumuşatılmıştır: aynı performansı daha ucuza veren ürün avantaj kazanır, ama tek bir çok ucuz ürün tüm kategoriyi ezmez.</li>
-    <li><strong>Güncellik çarpanı</strong> uygulanır: çıkış tarihi kategorinin en yeni ürününden 1 yıldan eskiyse her yıl için küçük bir indirim yapılır (kategoriye göre yılda %3 ile %7 arası, en fazla %40).</li>
-    <li>Son olarak kategorideki en yüksek sonuç 100 kabul edilerek tüm puanlar ölçeklenir.</li>
+    <li>Her kategoride <strong>belirleyici özellikler</strong> önem derecesine göre ağırlıklandırılır. Telefonda en yüksek ağırlık işlemcidedir; ardından pil, ekran paneli, yenileme hızı, RAM, su geçirmezlik ve kamera gelir. Kulaklıkta aktif gürültü engelleme, televizyonda panel türü, kamerada sensör boyutu en ağır kalemlerdir.</li>
+    <li>İşlemci için <strong>benchmark puanı uydurulmaz</strong>. Üreticinin kendi segment sınıfı (amiral gemisi, üst-orta, orta, giriş) ile çipin duyurulduğu yıl birlikte kullanılır. Mobil işlemciler her yıl belirgin şekilde hızlandığı için her nesil için yaklaşık %14 indirim yapılır: birkaç yıl önceki bir amiral gemisi çipi, bugünün orta-üst segment çipi seviyesinde sayılır.</li>
+    <li>Megapiksel ve mAh gibi kâğıt üzerinde büyüyen sayıların ağırlığı bilerek düşük tutulur. Kamera çözünürlüğü 64 MP üzerinde ek puan getirmez.</li>
+    <li>Sayısal özellikler kategorideki değer aralığına göre 0 ile 1 arasında ölçeklenir; RAM ve depolama gibi katlanarak artan değerlerde logaritmik ölçek kullanılır. Akla yatkın aralığın dışındaki değerler veri hatası sayılıp hesaba katılmaz.</li>
+    <li>Bir özelliği girilmemiş ürün o özellikte kategori ortalamasının biraz altında varsayılır; özelliklerinin büyük kısmı bilinmeyen ürünün puanı ayrıca düşürülür.</li>
   </ol>
-  <p style="font-size:13.5px;line-height:1.7;color:var(--ink-soft);">Bu yöntemin doğal sonucu: skor <strong>göreli</strong>dir. 100 puan "kusursuz ürün" demek değil, "bu kategoride fiyatına göre en verimli" demektir. Kategoriye yeni ürün eklendiğinde tüm skorlar yeniden hesaplanır.</p>
+  <p style="font-size:14px;line-height:1.7;"><strong>Fiyat/performans puanı (0-100)</strong> ürünün fiyatına göre ne kadar güçlü olduğunu gösterir.</p>
+  <ol style="font-size:13.5px;line-height:1.9;padding-left:20px;">
+    <li>Kategorideki tüm fiyatlı ürünlerden, fiyata göre beklenen performansı gösteren bir eğri çıkarılır. Pahalı ürünlerden doğal olarak daha yüksek performans beklenir.</li>
+    <li>Ürünün performansı bu beklentinin ne kadar üstünde ya da altında, ona bakılır. <strong>50 puan</strong> "fiyatına göre tipik" demektir. 70 üstü fiyatına göre belirgin güçlü, 30 altı fiyatına göre zayıf bir ürünü gösterir.</li>
+    <li>Çok zayıf bir ürün yalnızca ucuz olduğu için en üste çıkmasın diye fiyat/performans puanı, performans puanının 40 fazlasını geçemez.</li>
+    <li>Fiyatı bilinmeyen ürüne fiyat/performans puanı verilmez. Bu, ürünün kötü olduğu anlamına gelmez; yalnızca değerlendirilemediğini gösterir.</li>
+  </ol>
+  <p style="font-size:13.5px;line-height:1.7;color:var(--ink-soft);">İki puan farklı soruları cevaplar. Pahalı bir amiral gemisinin performansı yüksek, fiyat/performansı orta olabilir; uygun fiyatlı bir model ise tersine. Karşılaştırma sayfalarında ikisini yan yana görürsün. Kategoriye yeni ürün eklendiğinde ya da fiyat değiştiğinde puanlar yeniden hesaplanır. Puanlar yalnızca üreticilerin açıkladığı teknik verilere dayanır; ürünü elimizde test ettiğimiz anlamına gelmez.</p>
 
   <h2 style="font-size:15px;margin:24px 0 8px;">Veri Kaynaklarımız</h2>
   <ul style="font-size:13.5px;line-height:1.9;padding-left:20px;">

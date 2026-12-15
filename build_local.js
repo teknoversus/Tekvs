@@ -38,6 +38,7 @@ const ICONS = vm.runInContext('ICONS', context);
 const colorFor = vm.runInContext('colorFor', context);
 const fmtDate = vm.runInContext('fmtDate', context);
 const computeScores = vm.runInContext('computeScores', context);
+const computePerfScores = vm.runInContext('computePerfScores', context);
 const productSlug = vm.runInContext('productSlug', context);
 const prosConsFor = vm.runInContext('prosConsFor', context);
 
@@ -49,11 +50,11 @@ const FAZ3_TARGET_IDS = SEED.filter(p => !p.upcoming).map(p => p.id);
 const subcatMap = buildSubcatMap(SEED);
 
 (async () => {
-generateSite({ products: SEED, CATS, ICONS, colorFor, fmtDate, computeScores, productSlug, prosConsFor, rootDir: __dirname,
+generateSite({ products: SEED, CATS, ICONS, colorFor, fmtDate, computeScores, computePerfScores, productSlug, prosConsFor, rootDir: __dirname,
   reviewedIds: new Set(FAZ3_TARGET_IDS), guidedIds: new Set(FAZ2_TARGET_IDS), subcatMap });
 
 const categories = [...new Set(SEED.filter(p => !p.upcoming).map(p => p.cat))];
-generateComparisons({ products: SEED, colorFor, computeScores, categories, neighborCount: 2, rootDir: __dirname });
+generateComparisons({ products: SEED, colorFor, computeScores, computePerfScores, categories, neighborCount: 2, rootDir: __dirname });
 
 await generateNews({ news: NEWS_SEED, products: SEED, productSlug, rootDir: __dirname });
 

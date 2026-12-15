@@ -74,6 +74,7 @@ function loadHelpers(){
     colorFor: vm.runInContext('colorFor', context),
     fmtDate: vm.runInContext('fmtDate', context),
     computeScores: vm.runInContext('computeScores', context),
+    computePerfScores: vm.runInContext('computePerfScores', context),
     productSlug: vm.runInContext('productSlug', context),
     prosConsFor: vm.runInContext('prosConsFor', context),
     cardSpecEntries: vm.runInContext('cardSpecEntries', context),
@@ -243,7 +244,7 @@ async function main(){
     productUrl: p => `/urun/${helpers.productSlug(p)}.html` });
   let lastGeneratedPairs = [];
   generateComparisons({
-    products, colorFor: helpers.colorFor, computeScores: helpers.computeScores,
+    products, colorFor: helpers.colorFor, computeScores: helpers.computeScores, computePerfScores: helpers.computePerfScores,
     categories, neighborCount: 2, rootDir, illustrationFor, productImageFor, productPhotoFor, prosConsFor: helpers.prosConsFor,
     stickyPairs: pairPlan.sticky, registryRedirects: pairPlan.redirects,
     onGenerated: gp => { lastGeneratedPairs = gp; },

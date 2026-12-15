@@ -685,44 +685,110 @@ function scoreYesNo(v){
   if(/^yok/.test(t)) return 0;
   return null;
 }
-// Mobil işlemci — üreticinin kendi segment sınıfı (0-1)
-function scoreCpuMobile(v){
-  const t = String(v||'').toLowerCase();
-  if(!t) return null;
-  if(/apple\s*a\d+/.test(t)) return 1;
-  if(/apple\s*m\d+/.test(t)) return 1;
+// ------------------------------------------------------------
+// Mobil işlemci (telefon/tablet) — 15 Aralık 2026 yeniden yazıldı.
+// Eski yöntem yalnızca SEGMENTE bakıyordu: Snapdragon 801 (2014) ile 8 Elite Gen 5
+// aynı tam puanı alıyordu, yaş cezası da ürünün çıkış tarihine değil veritabanına
+// eklendiği güne bakıyordu. Artık puan = üreticinin segment sınıfı × nesil indirimi.
+// Nesil = çipin duyurulduğu yıl (üreticinin kendi takvimi; benchmark uydurulmaz).
+// Mobil çip performansı yılda kabaca %15-20 arttığı için her yıl ×0,86 sayılır:
+// 2019 amiral gemisi bugün üst-orta segment seviyesine düşer.
+// Referans yıl, katalogdaki en yeni çipin yılıdır (computeScores belirler) —
+// takvim yılı değişince tüm puanlar birden düşmesin diye.
+// ------------------------------------------------------------
+const SCORE_CHIP_DECAY = 0.86;
+let SCORE_CHIP_REF_YEAR = 2026;
+const SCORE_SEG = { amiral: 1, ust: 0.78, ustorta: 0.6, orta: 0.42, giris: 0.25 };
+const SD3 = { // Snapdragon 3 haneli: duyuru yılı
+  800:2013,801:2014,805:2014,808:2015,810:2015,820:2016,821:2016,835:2017,845:2018,855:2019,860:2021,865:2020,870:2021,888:2021,
+  710:2018,712:2019,720:2020,730:2019,732:2020,750:2020,765:2019,768:2020,778:2021,780:2021,
+  615:2015,616:2015,617:2015,625:2016,626:2016,630:2017,632:2018,636:2017,650:2015,652:2015,653:2016,660:2017,662:2020,665:2019,670:2019,675:2019,678:2020,680:2021,685:2023,690:2020,695:2021,
+  400:2013,410:2014,412:2015,415:2015,425:2017,427:2017,429:2018,430:2016,435:2016,439:2018,450:2017,460:2020,480:2021
+};
+function chipInfoMobile(v){
+  const t = String(v||'').toLowerCase().replace(/qualcomm|mediatek|samsung|google|hisilicon/g, ' ').replace(/\s+/g, ' ');
+  if(!t.trim()) return null;
+  let m;
+  if((m = t.match(/apple\s*a(\d{1,2})\b/))) return { seg: 'amiral', year: 2006 + (+m[1]) };
+  if((m = t.match(/apple\s*m(\d)\b/))) return { seg: 'amiral', year: ({1:2020,2:2022,3:2023,4:2024,5:2025,6:2026})[+m[1]] || 2026, m: true };
   if(/snapdragon/.test(t)){
-    if(/8\s*elite/.test(t)) return 1;
-    if(/8s\s*gen/.test(t)) return 0.85;
-    if(/8\+?\s*gen/.test(t)) return 1;
-    if(/7\+\s*gen/.test(t)) return 0.75;
-    if(/7s\s*gen/.test(t)) return 0.55;
-    if(/7\s*gen/.test(t)) return 0.65;
-    if(/6s?\s*gen/.test(t)) return 0.4;
-    if(/4s?\s*gen/.test(t)) return 0.2;
-    const m = t.match(/snapdragon\s*(\d)\d{2}/);
-    if(m){ const s = +m[1]; return s >= 8 ? 1 : s === 7 ? 0.6 : s === 6 ? 0.35 : s === 4 ? 0.15 : 0.05; }
+    if((m = t.match(/8\s*elite(?:\s*extreme)?\s*gen\s*(\d)/))) return { seg: 'amiral', year: 2020 + (+m[1]) };
+    if(/8\s*elite/.test(t)) return { seg: 'amiral', year: 2024 };
+    if((m = t.match(/8s\s*gen\s*(\d)/))) return { seg: 'ust', year: 2021 + (+m[1]) };
+    if((m = t.match(/8\+?\s*gen\s*(\d)/))) return { seg: 'amiral', year: 2020 + (+m[1]) };
+    if((m = t.match(/7\+\s*gen\s*(\d)/))) return { seg: 'ust', year: 2021 + (+m[1]) };
+    if((m = t.match(/7s\s*gen\s*(\d)/))) return { seg: 'ustorta', year: 2021 + (+m[1]) };
+    if((m = t.match(/7\s*gen\s*(\d)/))) return { seg: 'ustorta', year: 2021 + (+m[1]) };
+    if((m = t.match(/6s?\s*(?:4g\s*)?gen\s*(\d)/))) return { seg: 'orta', year: 2021 + (+m[1]) };
+    if((m = t.match(/4s?\s*gen\s*(\d)/))) return { seg: 'giris', year: 2021 + (+m[1]) };
+    if(/s4\s*pro/.test(t)) return { seg: 'amiral', year: 2012 };
+    if((m = t.match(/snapdragon\s*(\d)(\d{2})/))){
+      const n = +(m[1] + m[2]), s = +m[1];
+      const seg = s >= 8 ? 'amiral' : s === 7 ? 'ustorta' : s === 6 ? 'orta' : 'giris';
+      return { seg, year: SD3[n] || (s >= 8 ? 2017 : 2018) };
+    }
     return null;
   }
-  let m = t.match(/dimensity\s*(\d+)/);
-  if(m){ const n = +m[1]; return n >= 9000 ? 1 : n >= 8000 ? 0.75 : n >= 7000 ? 0.55 : n >= 6000 ? 0.35 : n >= 1000 ? 0.7 : n >= 900 ? 0.5 : 0.4; }
-  m = t.match(/(?:helio|mediatek)\s*g(\d+)/);
-  if(m){ const n = +m[1]; return n >= 90 ? 0.3 : n >= 70 ? 0.25 : 0.15; }
-  if(/helio/.test(t)) return 0.15;
-  m = t.match(/exynos\s*(\d+)/);
-  if(m){ const n = +m[1]; if((n >= 2000 && n < 3000) || n >= 9000 || (n >= 980 && n < 1000)) return 1; if(n >= 1000 && n < 2000) return (n % 100) >= 80 ? 0.55 : 0.4; return 0.2; }
-  if(/tensor/.test(t)) return 0.9;
-  m = t.match(/kirin\s*(\d+)/);
-  if(m){ const n = +m[1]; return (n >= 9000 || (n >= 950 && n < 1000)) ? 1 : n >= 800 ? 0.5 : n >= 700 ? 0.35 : 0.2; }
-  if(/unisoc|spreadtrum|tiger|sc98/.test(t)) return /t[78]\d\d/.test(t) ? 0.25 : 0.15;
+  if((m = t.match(/dimensity\s*(\d{3,4})/))){
+    const n = +m[1], h = Math.floor(n / 100);
+    if(n >= 9000) return { seg: 'amiral', year: ({90:2021,92:2022,93:2023,94:2024,95:2025,96:2026})[h] || 2024 };
+    if(n >= 8000) return { seg: 'ust', year: ({80:2021,81:2021,82:2022,83:2023,84:2024,85:2025,86:2026})[h] || 2023 };
+    if(n >= 7000) return { seg: 'ustorta', year: ({70:2023,71:2025,72:2023,73:2024,74:2025,75:2026})[h] || 2024 };
+    if(n >= 6000) return { seg: 'orta', year: ({60:2023,61:2022,62:2025,63:2024,64:2025})[h] || 2024 };
+    if(n >= 1000) return { seg: n >= 1200 ? 'ust' : 'ustorta', year: n >= 1300 ? 2022 : n >= 1080 && n < 1100 ? 2022 : 2021 };
+    if(n >= 900) return { seg: 'ustorta', year: 2021 };
+    if(n >= 800) return { seg: 'orta', year: 2020 };
+    return { seg: 'orta', year: 2020 };
+  }
+  if((m = t.match(/(?:helio\s*)?\bg(\d{2})\b/)) && /helio|\bg\d{2}\b/.test(t)){
+    const n = +m[1], ult = /ultra|ultimate/.test(t);
+    if(n >= 99) return { seg: 'orta', year: ult ? 2024 : 2022 };
+    if(n >= 90) return { seg: 'orta', year: n >= 96 ? 2021 : n === 91 ? 2024 : 2019 };
+    if(n >= 70) return { seg: 'giris', year: n >= 88 ? 2021 : 2020 };
+    return { seg: 'giris', year: n >= 36 ? 2022 : 2020 };
+  }
+  if(/helio\s*p(\d+)/.test(t)) return { seg: 'giris', year: 2018 };
+  if(/helio\s*a\d+|helio/.test(t)) return { seg: 'giris', year: 2018 };
+  if((m = t.match(/mt\s?65(\d\d)/))) return { seg: 'giris', year: +m[1] >= 70 ? 2016 : 2013 };
+  if((m = t.match(/mt\s?67(\d\d)/))) return { seg: 'giris', year: 2016 };
+  if((m = t.match(/exynos\s*(\d{3,4})/))){
+    const n = +m[1];
+    const Y = {2600:2025,2500:2025,2400:2024,2200:2022,2100:2021,990:2020,9825:2019,9820:2019,9810:2018,8895:2017,8890:2016,7420:2015,5433:2014,5430:2014,5422:2014,5420:2013,5410:2013,5260:2014,4412:2012,4210:2011,
+               1580:2025,1480:2024,1380:2023,1330:2022,1280:2022,9611:2019,9610:2019,9609:2019,7904:2019,7885:2018,7884:2018,7880:2017,7870:2016,7580:2015,7578:2015,7570:2016,850:2020,880:2020};
+    const amiral = (n >= 2000 && n < 3000) || (n >= 8000 && n < 10000) || n === 990 || n === 7420 || (n >= 5000 && n < 6000) || (n >= 4000 && n < 5000);
+    const seg = amiral ? 'amiral' : (n >= 1000 && n < 2000) ? 'orta' : (n >= 9600 && n < 9700) ? 'orta' : 'giris';
+    return { seg, year: Y[n] || (amiral ? 2017 : 2018) };
+  }
+  if((m = t.match(/tensor\s*g(\d)/))) return { seg: 'amiral', year: 2020 + (+m[1]), tensor: true };
+  if(/tensor/.test(t)) return { seg: 'amiral', year: 2021, tensor: true };
+  if((m = t.match(/kirin\s*(\d{3,4})/))){
+    const n = +m[1];
+    const Y = {9030:2025,9020:2024,9010:2024,9000:2021,990:2019,985:2020,980:2018,970:2017,960:2016,8020:2024,8000:2023,810:2019,820:2020,710:2018,659:2017};
+    const seg = (n >= 9000 || (n >= 950 && n < 1000)) ? 'amiral' : n >= 8000 ? 'ustorta' : n >= 800 ? 'orta' : 'giris';
+    return { seg, year: Y[n] || 2019 };
+  }
+  if((m = t.match(/\bt(\d{3,4})\b/)) && /unisoc|spreadtrum|tiger|\bt\d{3,4}\b/.test(t)){
+    const n = +m[1];
+    return { seg: 'giris', year: n >= 7000 ? 2025 : n >= 800 ? 2022 : n >= 700 ? 2022 : 2021 };
+  }
+  if(/unisoc|spreadtrum|sc98/.test(t)) return { seg: 'giris', year: 2020 };
+  if(/hummingbird/.test(t)) return { seg: 'amiral', year: 2010 };
+  if(/novathor/.test(t)) return { seg: 'orta', year: 2012 };
   return null;
 }
-// Tablet: Apple M masaüstü sınıfı çip (1), A-serisi bir alt sınıf
+function chipLevel(info){
+  if(!info) return null;
+  const base = SCORE_SEG[info.seg] * (info.tensor ? 0.9 : 1);
+  const age = Math.max(0, SCORE_CHIP_REF_YEAR - info.year);
+  return Math.max(0.02, Math.min(1, base * Math.pow(SCORE_CHIP_DECAY, age)));
+}
+function scoreCpuMobile(v){ return chipLevel(chipInfoMobile(v)); }
+// Tablet: Apple M masaüstü sınıfı çip; A-serisi bir alt sınıf (×0,85)
 function scoreCpuTablet(v){
-  const t = String(v||'').toLowerCase();
-  if(/apple\s*m\d+/.test(t)) return 1;
-  if(/apple\s*a\d+/.test(t)) return 0.85;
-  return scoreCpuMobile(v);
+  const info = chipInfoMobile(v);
+  if(!info) return null;
+  const lv = chipLevel(info);
+  return /apple\s*a\d/i.test(String(v)) ? lv * 0.85 : lv;
 }
 // Dizüstü işlemci — seri (i5/i7/Ryzen 7...) × güç sınıfı (U/P/H/HX)
 function scoreCpuLaptop(v){
@@ -877,6 +943,11 @@ function scoreFastCharge(v){
   const m = String(v||'').replace(/,/g, '.').match(/([\d.]+)\s*dk\s*=\s*([\d.]+)\s*saat/i);
   return m && +m[1] > 0 ? (+m[2] * 60) / (+m[1]) : null;
 }
+// Kablolu şarj gücü (W): "67 W", "100 W kablolu, 80 W kablosuz" → ilk sayı
+function scoreChargeWatt(v){
+  const m = String(v||'').replace(',', '.').match(/(\d+(?:\.\d+)?)\s*w/i);
+  return m ? +m[1] : null;
+}
 function scorePen(v){
   const t = String(v||'').toLowerCase();
   if(/^\s*var/.test(t)) return /dahil/.test(t) ? 1 : 0.7;
@@ -897,16 +968,20 @@ function scoreWeather(v){
 //   inv: düşük olan daha iyi
 const SCORE_FEATURES = {
   'Telefon': [
-    { k:/^İşlemci/i, w:3, x:scoreCpuMobile, s:'abs' },
-    { k:/^RAM \(GB\)/i, w:1.5, s:'log', ok:[1,32] },
-    { k:/^Depolama/i, w:1, s:'log', ok:[8,2048] },
-    { k:/^Pil \(mAh\)/i, w:1.5, s:'lin', ok:[1000,15000] },
-    { k:/^(Arka )?Kamera \(MP\)/i, w:1, s:'log', ok:[2,250] },
-    { k:/^Ön Kamera \(MP\)/i, w:0.5, s:'log', ok:[1,100] },
+    // 15 Aralık 2026: işlemci (nesil dahil) en belirleyici özellik; megapiksel ve mAh gibi
+    // kâğıt üstü sayıların ağırlığı düşürüldü (200 MP kamera iPhone'u geçmesin diye MP 64'te kırpılır).
+    { k:/^İşlemci/i, w:4, x:scoreCpuMobile, s:'abs' },
+    { k:/^RAM \(GB\)/i, w:1, s:'log', ok:[1,32] },
+    { k:/^Depolama/i, w:0.75, s:'log', ok:[8,2048] },
+    { k:/^Pil \(mAh\)/i, w:1.25, s:'lin', ok:[1000,15000] },
+    { k:/^Şarj$/i, w:0.5, x:scoreChargeWatt, s:'log', ok:[5,240] },
+    { k:/^(Arka )?Kamera \(MP\)/i, w:0.5, x:v => { const n = scoreNum(v); return n == null ? null : Math.min(n, 64); }, s:'log', ok:[2,250] },
+    { k:/^Arkaya Bakan Kamera Sayısı/i, w:0.5, s:'lin', ok:[1,5] },
+    { k:/^Ön Kamera \(MP\)/i, w:0.25, s:'log', ok:[1,100] },
     { k:/^Yenileme Hızı/i, w:1, s:'lin', ok:[30,240] },
     { k:/^Ekran Türü/i, w:1, x:scorePanelMobile, s:'abs' },
-    { k:/^Piksel Yoğunluğu/i, w:0.5, s:'lin', ok:[100,900] },
-    { k:/^Su Geçirmezlik/i, w:0.5, x:scoreIp, s:'abs' },
+    { k:/^Çözünürlük/i, w:0.5, x:scorePixels, s:'log' },
+    { k:/^Su Geçirmezlik/i, w:0.75, x:scoreIp, s:'abs' },
     { k:/^Hücresel Teknoloji/i, w:0.5, x:scoreCellular, s:'abs' }
   ],
   'Dizüstü': [
@@ -955,7 +1030,7 @@ const SCORE_FEATURES = {
   'Televizyon': [
     { k:/^Ekran Türü/i, w:3, x:scorePanelTv, s:'abs' },
     { k:/^Yenileme Hızı/i, w:2, s:'lin' },
-    { k:/^Ekran \(inç\)/i, w:2, s:'lin' },
+    { k:/^Ekran \(inç\)/i, w:1, s:'lin' }, // 15 Aralık 2026: boyut kalite değil, ağırlık 2 → 1
     { k:/^HDR/i, w:1, x:scoreHdr, s:'abs' },
     { k:/^Ses Çıkış Gücü/i, w:0.75, s:'lin' }
   ],
@@ -1092,16 +1167,50 @@ function scoreGenericPerf(list){
   return out;
 }
 
-function computeScores(products){
+// ============================================================
+// Skor (15 Aralık 2026 yeniden düzenlendi)
+// Her ürün için İKİ ayrı puan üretilir:
+//  - perf  (Performans puanı, 0-100): yalnızca teknik özellikler. Fiyattan bağımsız,
+//    mutlak ölçek: 90+ güncel amiral gemisi seviyesi, 40 civarı giriş seviyesi.
+//  - value (Fiyat/Performans puanı, 0-100): ürünün performansı, AYNI FİYATTAKİ ürünlerden
+//    beklenene göre ne kadar yüksek? Kategori içinde log(fiyat) → performans eğrisi çizilir,
+//    ürünün bu eğriden sapması (z) normal dağılım yüzdeliğine çevrilir. 50 = fiyatına göre
+//    tipik, 80+ = fiyatına göre belirgin güçlü, 20- = fiyatına göre zayıf.
+// Eski tek skor (performans^1,5 × fiyat^0,35, kategorinin en iyisi = 100) iki şeyi
+// karıştırıyordu; ayrıca çip neslini ve ürünün gerçek yaşını görmüyordu.
+// computeScores() geriye dönük uyumluluk için value'yu döndürür (sayfalardaki
+// "F/P skoru" ve fiyat/performans sıralamaları); computePerfScores() perf'i döndürür.
+// ============================================================
+function scoreNormCdf(z){
+  // Abramowitz-Stegun 26.2.17 yaklaşımı (hata < 7.5e-8)
+  const t = 1 / (1 + 0.2316419 * Math.abs(z));
+  const d = 0.3989423 * Math.exp(-z * z / 2);
+  const q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+  return z > 0 ? 1 - q : q;
+}
+// Çip nesli olan kategorilerde (telefon, tablet) yaş zaten işlemci puanında; ekleme tarihine
+// dayalı yaş indirimi uygulanmaz (eklenme tarihi ürünün çıkış tarihi değildir).
+const SCORE_CHIP_CATS = { 'Telefon': 1, 'Tablet': 1 };
+let SCORE_DETAILS_CACHE = null;
+function computeScoreDetails(products){
+  if(SCORE_DETAILS_CACHE && SCORE_DETAILS_CACHE.src === products && SCORE_DETAILS_CACHE.n === products.length) return SCORE_DETAILS_CACHE.out;
   const scored = products.filter(p => !p.upcoming);
+  // Çip referans yılı: katalogdaki en yeni mobil çipin yılı (en az 2026)
+  let refYear = 2026;
+  scored.forEach(p => {
+    if(!SCORE_CHIP_CATS[p.cat]) return;
+    const k = Object.keys(p.specs || {}).find(x => /^İşlemci/i.test(x));
+    const info = k ? chipInfoMobile(p.specs[k]) : null;
+    if(info && info.year > refYear && info.year <= 2040) refYear = info.year;
+  });
+  SCORE_CHIP_REF_YEAR = refYear;
+
   const byCat = {};
   scored.forEach(p => { (byCat[p.cat] = byCat[p.cat] || []).push(p); });
-
-  const scores = {};
+  const out = {};
   Object.keys(byCat).forEach(cat => {
     const list = byCat[cat];
-    // fiyatı bul ve ayıkla. 0 ve altı fiyat "bilinmiyor" sayılır (27 Eylül 2026
-    // düzeltmesi: tek bir 0 ₺'lik kayıt tüm kategoriyi sıfırlıyordu).
+    // Fiyat: 0 ve altı "bilinmiyor" sayılır.
     list.forEach(p => {
       const specs = p.specs || {};
       const priceKey = Object.keys(specs).find(k => /fiyat/i.test(k));
@@ -1109,39 +1218,60 @@ function computeScores(products){
       const num = raw ? parseFloat(raw.toString().replace(/[^\d.,]/g,'').replace(',','.')) : NaN;
       p.__price = (isNaN(num) || num <= 0) ? null : num;
     });
-    const prices = list.map(p => p.__price).filter(v => v != null).sort((x,y) => x-y);
-    const refPrice = prices.length ? prices[Math.floor(prices.length * 0.1)] : null;
-
     const perf = SCORE_FEATURES[cat] ? scoreWeightedPerf(list, SCORE_FEATURES[cat]) : scoreGenericPerf(list);
 
-    // Güncellik: kategorinin en yeni ürününe göre yaş (build ve tarayıcı aynı
-    // sonucu versin diye "bugün" değil, verinin kendisi referans alınır).
+    // Çip nesli olmayan kategorilerde eski güncellik indirimi korunur (kategorinin en yenisine göre).
     const times = list.map(p => p.addedAt ? new Date(p.addedAt).getTime() : NaN).filter(t => !isNaN(t));
     const newest = times.length ? Math.max(...times) : null;
     const ageRate = SCORE_AGE_RATE[cat] != null ? SCORE_AGE_RATE[cat] : 0.05;
-
     list.forEach(p => {
-      // Fiyatı bilinmeyen ürün "fiyat/performans değerlendirilemez" → 0 (Faz 7C).
-      let priceFactor = 1;
-      if(refPrice != null) priceFactor = p.__price ? Math.min(1, refPrice / p.__price) : 0;
       let ageFactor = 1;
       const t = p.addedAt ? new Date(p.addedAt).getTime() : NaN;
-      if(newest != null && !isNaN(t)){
+      if(!SCORE_CHIP_CATS[cat] && newest != null && !isNaN(t)){
         const years = (newest - t) / (365.25 * 24 * 3600 * 1000);
         ageFactor = Math.max(SCORE_AGE_FLOOR, 1 - ageRate * Math.max(0, years - 1));
       }
-      p.__rawScore = Math.pow(perf[p.id], SCORE_PERF_EXP) * Math.pow(priceFactor, SCORE_PRICE_EXP) * ageFactor;
+      p.__perf = Math.max(0, Math.min(1, (perf[p.id] || 0) * ageFactor));
+      out[p.id] = { perf: Math.max(1, Math.round(p.__perf * 100)), coverage: p.__scoreCoverage };
     });
 
-    // 6 Aralık 2026 (Faz 2): Kategoride fiyatlı ürünler varken fiyatı olmayan ürüne
-    // "0/100" yazmak yanıltıcıydı (fiyat/performans DEĞERLENDİRİLEMEZ ≠ kötü). Bu
-    // ürünler puanlanmaz: scores[id] tanımsız kalır, sayfalar puanı hiç göstermez
-    // ve ürün kategori sıralamasına/en iyi seçimlere girmez.
-    const rated = list.filter(p => refPrice == null || p.__price);
-    const maxRaw = Math.max(...rated.map(p => p.__rawScore), 0.0001);
-    rated.forEach(p => { scores[p.id] = Math.round((p.__rawScore / maxRaw) * 100); });
+    // Fiyat/performans: log(fiyat) → performans doğrusal eğrisi (en küçük kareler).
+    // Fiyatı bilinmeyen ürün puanlanmaz (değerlendirilemez ≠ kötü).
+    const priced = list.filter(p => p.__price);
+    if(priced.length >= 5){
+      const xs = priced.map(p => Math.log(p.__price)), ys = priced.map(p => p.__perf);
+      const n = xs.length, mx = xs.reduce((a,b) => a+b, 0) / n, my = ys.reduce((a,b) => a+b, 0) / n;
+      let sxy = 0, sxx = 0;
+      for(let i = 0; i < n; i++){ sxy += (xs[i]-mx) * (ys[i]-my); sxx += (xs[i]-mx) * (xs[i]-mx); }
+      const slope = sxx > 0 ? Math.max(0, sxy / sxx) : 0, icpt = my - slope * mx;
+      const res = priced.map((p, i) => ys[i] - (icpt + slope * xs[i]));
+      const sd = Math.sqrt(res.reduce((a,r) => a + r*r, 0) / Math.max(1, n - 2)) || 0.05;
+      priced.forEach((p, i) => {
+        const z = res[i] / sd;
+        // Çok zayıf ürün, ucuz diye "en iyi fiyat/performans" olmasın: F/P en fazla perf + 40.
+        out[p.id].value = Math.max(1, Math.min(99, out[p.id].perf + 40, Math.round(scoreNormCdf(z / 1.3) * 100)));
+        out[p.id].expected = Math.max(0, Math.min(100, Math.round((icpt + slope * xs[i]) * 100)));
+      });
+    } else {
+      // Çok az fiyatlı ürün: eğri çizilemez, performansın fiyata oranı kullanılır.
+      const ratios = priced.map(p => p.__perf / Math.log(p.__price + 1));
+      const mxr = Math.max(...ratios, 1e-6);
+      priced.forEach((p, i) => { out[p.id].value = Math.max(1, Math.round(ratios[i] / mxr * 100)); });
+    }
   });
-
+  SCORE_DETAILS_CACHE = { src: products, n: products.length, out };
+  return out;
+}
+// Fiyat/performans puanı (eski adıyla "skor"). Fiyatı bilinmeyen ürünler yok (tanımsız).
+function computeScores(products){
+  const d = computeScoreDetails(products), scores = {};
+  Object.keys(d).forEach(id => { if(d[id].value != null) scores[id] = d[id].value; });
+  return scores;
+}
+// Performans puanı (fiyattan bağımsız). Tüm puanlanabilir ürünler.
+function computePerfScores(products){
+  const d = computeScoreDetails(products), scores = {};
+  Object.keys(d).forEach(id => { scores[id] = d[id].perf; });
   return scores;
 }
 

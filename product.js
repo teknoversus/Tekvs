@@ -56,9 +56,15 @@ async function initProductPage(){
   }
 
   const s = scores[PRODUCT_ID];
+  // Performans puanı (fiyattan bağımsız) — statik sayfadaki değeri güncel veriyle tazeler
+  try{
+    const ps = typeof computePerfScores === 'function' ? computePerfScores(products)[PRODUCT_ID] : null;
+    const perfEl = document.getElementById('perfPill');
+    if(perfEl && ps != null){ perfEl.textContent = 'Performans: ' + ps + '/100'; perfEl.style.background = pdScoreColor(ps) + '22'; perfEl.style.color = pdScoreColor(ps); }
+  }catch(e){}
   const scoreEl = document.getElementById('scorePill');
   if(scoreEl && s != null){
-    scoreEl.textContent = 'Fiyat/Performans Skoru: ' + s;
+    scoreEl.textContent = 'Fiyat/Performans: ' + s + '/100';
     scoreEl.style.background = pdScoreColor(s) + '22';
     scoreEl.style.color = pdScoreColor(s);
     scoreEl.style.display = 'inline-block';

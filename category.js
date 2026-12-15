@@ -277,7 +277,7 @@ async function finderSetPriority(p){
   box.innerHTML = results.map(p => `
     <a class="finder-result-card" href="${tvEsc(productUrl(p))}">
       <div style="font-weight:700;font-size:14.5px;">${tvEsc(p.name)}</div>
-      <div style="font-size:12px;color:var(--ink-soft);margin-top:2px;">${tvEsc(p.cat)}${scores[p.id]!=null ? ' · Skor: '+tvEsc(scores[p.id]) : ''}</div>
+      <div style="font-size:12px;color:var(--ink-soft);margin-top:2px;">${tvEsc(p.cat)}${scores[p.id]!=null ? ' · Fiyat/Performans: '+tvEsc(scores[p.id]) : ''}</div>
     </a>`).join('');
 }
 
@@ -622,7 +622,7 @@ function openCompare(){
     winnerBox.style.border = `1px solid ${wColor}40`;
     winnerBox.innerHTML = sameScore
       ? `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada <b>birden fazla ürün</b> aynı skora sahip — aşağıdaki tabloya göz at.<span class="note">Fiyat/performans skoruna göre</span></div>`
-      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${tvEsc(winner.name)}</b> (Skor: ${tvEsc(scores[winner.id])})<span class="note">Fiyat/performans skoruna göre — kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
+      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${tvEsc(winner.name)}</b> (Fiyat/Performans: ${tvEsc(scores[winner.id])})<span class="note">Fiyat/performans skoruna göre — kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
     winnerBox.style.display = '';
   } else {
     winnerBox.style.display = 'none';
@@ -717,7 +717,7 @@ async function openDetail(id){
     </div>
     <h4 style="font-size:14px;margin-bottom:4px;">Bunlara da bak</h4>
     <div class="similar-row">
-      ${similar.map(x=>`<div class="similar-card" onclick="openDetail('${x.id}')"><div class="n">${x.name}</div><div class="s">Skor: ${scores[x.id]??'—'}</div></div>`).join('') || '<p style="font-size:12.5px;color:var(--ink-soft);">Bu kategoride başka ürün yok.</p>'}
+      ${similar.map(x=>`<div class="similar-card" onclick="openDetail('${x.id}')"><div class="n">${x.name}</div><div class="s">Fiyat/Performans: ${scores[x.id]??'—'}</div></div>`).join('') || '<p style="font-size:12.5px;color:var(--ink-soft);">Bu kategoride başka ürün yok.</p>'}
     </div>
   `;
   document.getElementById('detailOverlay').classList.add('show');

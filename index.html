@@ -301,6 +301,43 @@
   .tvh-cmp-vs{margin:2px auto;}
   .tvh-cmp-go{width:100%;}
 }
+/* kategoriler menüsü */
+.tvh-dd{position:relative;}
+.tvh-dd-b{background:none;border:0;padding:2px 0;font:inherit;color:inherit;cursor:pointer;}
+.tvh-dd-b:hover{color:var(--ink);}
+.tvh-dd-p{display:none;position:absolute;top:calc(100% + 12px);left:-12px;min-width:240px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 12px 32px rgba(28,25,23,.12);z-index:60;}
+.tvh-dd.open .tvh-dd-p{display:block;}
+.tvh-dd-p a{display:flex;justify-content:space-between;gap:16px;padding:10px 12px;border-radius:9px;color:var(--ink);font-size:14px;}
+.tvh-dd-p a::after{display:none;}
+.tvh-dd-p a:hover{background:#f5f5f4;}
+.tvh-dd-p a b{font-weight:500;color:var(--ink-soft);}
+@media (max-width:900px){.tvh-dd-p{position:static;box-shadow:none;border:0;padding:0 0 0 8px;min-width:0;}}
+/* otomatik tamamlama */
+.tvh-ac{position:relative;}
+.tvh-ac-l{display:none;position:absolute;left:0;right:0;top:100%;margin-top:4px;background:#fff;border:1px solid var(--line-strong);border-radius:12px;box-shadow:0 12px 32px rgba(28,25,23,.14);z-index:50;max-height:320px;overflow:auto;}
+.tvh-ac-l.on{display:block;}
+.tvh-ac-i{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;cursor:pointer;font-size:14px;color:var(--ink);}
+.tvh-ac-i small{color:var(--ink-soft);font-size:12px;white-space:nowrap;}
+.tvh-ac-i.sel,.tvh-ac-i:hover{background:#f5f5f4;}
+.tvh-ac-i mark{background:none;font-weight:700;color:inherit;}
+.tvh-ac-h{padding:9px 14px;font-size:12px;color:var(--ink-soft);border-bottom:1px solid var(--line);}
+/* puan bölümü */
+.tvh-sk-note{margin:-8px 0 20px;font-size:15px;color:var(--ink-soft);max-width:72ch;line-height:1.55;}
+.tvh-sk-note a{text-decoration:underline;}
+.tvh-sk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.tvh-sk-c{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;color:var(--ink);text-decoration:none;transition:border-color .15s ease;}
+.tvh-sk-c:hover{border-color:var(--line-strong);}
+.tvh-sk-c h3{font-family:'Inter',sans-serif;margin:0;font-size:17px;font-weight:700;}
+.tvh-sk-p{margin:2px 0 14px;font-size:14px;color:var(--ink-soft);}
+.tvh-sk-r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.tvh-sk-s{background:#f5f5f4;border-radius:11px;padding:10px 12px;}
+.tvh-sk-s span{font-size:12px;color:var(--ink-soft);}
+.tvh-sk-s strong{display:block;font-size:24px;font-weight:700;margin:2px 0 6px;}
+.tvh-sk-s strong small{font-size:13px;font-weight:400;color:var(--ink-soft);}
+.tvh-sk-b{height:5px;border-radius:3px;background:#e7e5e4;}
+.tvh-sk-b i{display:block;height:5px;border-radius:3px;background:#2563eb;}
+.tvh-sk-s.fp .tvh-sk-b i{background:#16a34a;}
+@media (max-width:900px){.tvh-sk-grid{grid-template-columns:minmax(0,1fr);}}
 </style>
 </head>
 <body>
@@ -309,7 +346,8 @@
   <div class="wrap nav">
     <div class="brand"><a href="index.html"><span class="brand-text"><span class="tekno">TEKNO</span><span class="versus">VERSUS</span></span></a></div>
     <nav class="nav-links" id="navLinks">
-      <a href="#kategoriler">Kategoriler</a>
+      <div class="tvh-dd" id="ddWrap"><button type="button" class="tvh-dd-b" id="ddBtn" aria-expanded="false" aria-haspopup="true" aria-controls="ddPanel">Kategoriler <span aria-hidden="true">▾</span></button>
+        <div class="tvh-dd-p" id="ddPanel"><!-- HOME_MENU_START --><!-- HOME_MENU_END --></div></div>
       <a href="karsilastirmalar.html">Karşılaştırmalar</a>
       <a href="haberler.html">Haberler</a>
       <a href="yakinda-cikacak.html">Yakında Çıkacak</a>
@@ -343,16 +381,16 @@
     </div>
     <form class="tvh-cmp-form" id="cmpForm" autocomplete="off" novalidate>
       <div class="tvh-cmp-row">
-        <div class="tvh-cmp-f"><label for="cmpA">1. ürün</label><input id="cmpA" list="cmpList" placeholder="Örn. iPhone 17" /></div>
+        <div class="tvh-cmp-f tvh-ac"><label for="cmpA">1. ürün</label><input id="cmpA" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="acA" placeholder="Örn. iPhone 17" /><div class="tvh-ac-l" id="acA" role="listbox"></div></div>
         <span class="tvh-cmp-vs" aria-hidden="true">VS</span>
-        <div class="tvh-cmp-f"><label for="cmpB">2. ürün</label><input id="cmpB" list="cmpList" placeholder="Örn. Galaxy S26" /></div>
+        <div class="tvh-cmp-f tvh-ac"><label for="cmpB">2. ürün</label><input id="cmpB" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="acB" placeholder="Örn. Galaxy S26" /><div class="tvh-ac-l" id="acB" role="listbox"></div></div>
         <button type="submit" class="tvh-cmp-go">Karşılaştır</button>
       </div>
-      <datalist id="cmpList"></datalist>
       <div class="tvh-cmp-msg" id="cmpMsg" role="status" aria-live="polite"></div>
       <nav class="tvh-cmp-pop" aria-label="Hazır karşılaştırma listeleri"><span>Hazır listeler:</span><a href="turkiye-populer.html">Türkiye'de en çok arananlar</a><a href="populer-karsilastirmalar.html">Popüler karşılaştırmalar</a><a href="karsilastirmalar.html">Tüm karşılaştırmalar</a></nav>
     </form>
   </section>
+<!-- HOME_SKOR_START --><!-- HOME_SKOR_END -->
 <!-- HOME_KATEGORI_START --><!-- HOME_KATEGORI_END -->
 <!-- HOME_URUNLER_START --><!-- HOME_URUNLER_END -->
 <!-- HOME_HABER_START --><!-- HOME_HABER_END -->
@@ -470,11 +508,45 @@
   // (adres build'deki comparisonFileName() ile aynı kural), yoksa kategori
   // sayfasındaki karşılaştırma penceresini açar (?compare=id1,id2).
   var CAT_PAGE={'Telefon':'telefon.html','Televizyon':'televizyon.html','Dizüstü':'dizustu.html','Tablet':'tablet.html','Kulaklık':'kulaklik.html','Akıllı Saat':'akilli-saat.html','Kamera':'kamera.html'};
-  var cmpForm=document.getElementById('cmpForm'), cA=document.getElementById('cmpA'), cB=document.getElementById('cmpB'), cMsg=document.getElementById('cmpMsg'), cList=document.getElementById('cmpList');
+  var cmpForm=document.getElementById('cmpForm'), cA=document.getElementById('cmpA'), cB=document.getElementById('cmpB'), cMsg=document.getElementById('cmpMsg'), cList=null;
   var cmpReady=false;
+  var cmpProds=[];
+  function acNorm(t){ return String(t||'').toLocaleLowerCase('tr-TR').replace(/[^a-z0-9çğıöşü ]/g,' ').replace(/\s+/g,' ').trim(); }
+  function acMark(t,q){ var i=acNorm(t).indexOf(q); return (!q||i<0)?esc(t):esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length)); }
+  function acSetup(inp,box,other){
+    var cur=[], sel=-1;
+    function close(){ box.classList.remove('on'); inp.setAttribute('aria-expanded','false'); sel=-1; }
+    function pick(p){ inp.value=p.name; inp.dataset.cat=p.cat; close(); }
+    function draw(){
+      var q=acNorm(inp.value), oc=other?other.dataset.cat:'', toks=q.split(' ').filter(Boolean);
+      var r=cmpProds.filter(function(p){ var h=acNorm(p.name+' '+p.cat); return toks.every(function(t){ return h.indexOf(t)>=0; })&&(!oc||p.cat===oc); });
+      r.sort(function(x,y){ return (acNorm(x.name).indexOf(q)===0?0:1)-(acNorm(y.name).indexOf(q)===0?0:1)||priceOf(y)-priceOf(x); });
+      cur=r.slice(0,6); sel=-1;
+      var head=oc?'<div class="tvh-ac-h">Sadece '+esc(oc)+' kategorisi gösteriliyor</div>':'';
+      box.innerHTML=cur.length?head+cur.map(function(p,i){ var pr=priceOf(p); return '<div class="tvh-ac-i" role="option" data-i="'+i+'"><span>'+acMark(p.name,q)+'</span><small>'+esc(p.cat)+(pr?' · '+Math.round(pr).toLocaleString('tr-TR')+' TL':'')+'</small></div>'; }).join(''):'<div class="tvh-ac-h">Eşleşen ürün yok</div>';
+      box.classList.add('on'); inp.setAttribute('aria-expanded','true');
+    }
+    inp.addEventListener('input',function(){ inp.dataset.cat=''; draw(); });
+    inp.addEventListener('focus',function(){ cmpInit(); draw(); });
+    box.addEventListener('mousedown',function(e){ var el=e.target.closest('.tvh-ac-i'); if(!el) return; e.preventDefault(); pick(cur[+el.getAttribute('data-i')]); });
+    inp.addEventListener('blur',function(){ setTimeout(close,120); });
+    inp.addEventListener('keydown',function(e){
+      var it=box.querySelectorAll('.tvh-ac-i');
+      if(e.key==='ArrowDown'){ sel=Math.min(it.length-1,sel+1); }
+      else if(e.key==='ArrowUp'){ sel=Math.max(0,sel-1); }
+      else if(e.key==='Enter'&&sel>=0){ e.preventDefault(); pick(cur[sel]); return; }
+      else if(e.key==='Escape'){ close(); return; }
+      else return;
+      e.preventDefault(); it.forEach(function(x,i){ x.classList.toggle('sel',i===sel); });
+    });
+  }
   function cmpInit(){ if(cmpReady) return; cmpReady=true; loadProducts().then(function(list){
-    var names=(list||[]).filter(function(p){ return !p.upcoming; }).map(function(p){ return p.name; }).sort(function(a,b){ return a.localeCompare(b,'tr'); });
-    var frag=document.createDocumentFragment(); names.forEach(function(n){ var o=document.createElement('option'); o.value=n; frag.appendChild(o); }); cList.appendChild(frag); }); }
+    cmpProds=(list||[]).filter(function(p){ return !p.upcoming; }); }); }
+  acSetup(cA,document.getElementById('acA'),null); acSetup(cB,document.getElementById('acB'),cA);
+  var ddW=document.getElementById('ddWrap'), ddB=document.getElementById('ddBtn');
+  if(ddB){ ddB.addEventListener('click',function(e){ e.stopPropagation(); var o=ddW.classList.toggle('open'); ddB.setAttribute('aria-expanded',o?'true':'false'); });
+    document.addEventListener('click',function(){ ddW.classList.remove('open'); ddB.setAttribute('aria-expanded','false'); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ ddW.classList.remove('open'); ddB.setAttribute('aria-expanded','false'); } }); }
   function slug(t){ return String(t).toLowerCase().replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ç/g,'c').replace(/[^a-z0-9]/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,''); }
   function pairUrl(a,b){
     if(!(window.crypto&&crypto.subtle&&window.TextEncoder)) return Promise.resolve(null);

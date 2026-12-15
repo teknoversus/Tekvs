@@ -294,7 +294,7 @@ async function main(){
 
   // Anasayfa blokları en sonda: inceleme, liste ve rehber sayfaları artık üretilmiş olduğu için
   // bağlantılar yalnızca gerçekten var olan sayfalara verilir.
-  updateHomeBlocks({ rootDir, news: homeNews, products, computeScores: helpers.computeScores,
+  updateHomeBlocks({ rootDir, news: homeNews, products, computeScores: helpers.computeScores, computePerfScores: helpers.computePerfScores,
     productSlug: helpers.productSlug, colorFor: helpers.colorFor, productImageFor });
 
   // ---- sitemap.xml'i WAF limiti altında kalacak parçalara böl ----

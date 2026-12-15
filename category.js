@@ -657,7 +657,7 @@ function openCompare(){
       const color = colorMap[r.p.id];
       const isBest = best != null && r.num && r.v === best;
       const nameCell = `<span style="font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"><span class="dot" style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:${color}"></span>${tvEsc(r.p.name)}</span>`;
-      const valText = r.missing ? '—' : tvEsc(r.raw);
+      const valText = r.missing ? '—' : (/fiyat/i.test(key) && r.num ? tvEsc(Math.round(r.v).toLocaleString('tr-TR') + ' ₺') : tvEsc(r.raw));
       if(!r.num){
         // Sayısal değil (veya eksik): çubuk yok, değer metin olarak.
         return `<div class="cmp-bar-row" style="display:grid;grid-template-columns:minmax(90px,32%) 1fr;align-items:center;gap:8px;">${nameCell}<span style="font-family:'Inter',sans-serif;font-size:12.5px;color:var(--ink-soft);">${valText}</span></div>`;

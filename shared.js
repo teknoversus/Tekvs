@@ -1318,7 +1318,9 @@ function cardSpecEntries(p, limit){
 // Hem tarayıcıda hem build.js'te aynı fonksiyon çalışır — statik HTML ile
 // tarayıcıda çizilen kartlar birbirini tutar.
 // ============================================================
-const INTERNAL_SPEC_KEY_RE = /^(yeni alanlar notu|kaynak|kaynak notu|not|notlar|doğrulama notu|asin)$/i;
+// 15 Aralık 2026: 'Doğrulama Durumu/Tarihi/Kaynağı' (628 üründe, iç kayıt alanı) ürün ve karşılaştırma tablolarında görünüyordu.
+// Skor bu alanları kullanmaz (SCORE_FEATURES regex'leri ^ ile başlar); ham veri admin panelinde kalır.
+const INTERNAL_SPEC_KEY_RE = /^(yeni alanlar notu|kaynak|kaynak notu|not|notlar|doğrulama notu|doğrulama durumu|doğrulama tarihi|doğrulama kayna[gğ][ıi]|asin)$/i;
 const NUMERIC_UNIT_KEY_RE = /\((gb|tb|mb|wh|mah|w|mp|nit|mm|g|kg|hz|inç|ms|tops|ppi|saat)\)\s*$/i;
 
 // Değer, bulunduğu sütuna ait olamayacak kadar bozuk mu? (hücre kayması)

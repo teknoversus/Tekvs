@@ -102,10 +102,10 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "TeknoVersus ürün satıyor mu?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. TeknoVersus bir karşılaştırma ve inceleme sitesidir. Satın alma bağlantıları Amazon'a yönlendirir; satış, kargo ve iade süreçleri satıcıya aittir." } },
-    { "@type": "Question", "name": "Fiyat/performans skoru nasıl hesaplanıyor?", "acceptedAnswer": { "@type": "Answer", "text": "Her kategoride belirleyici özellikler (örneğin telefonda işlemci sınıfı, pil, ekran paneli ve kamera) önem derecesine göre ağırlıklandırılarak bir performans puanı çıkarılır. Bu puan, yumuşatılmış bir fiyat oranı ve ürünün güncelliğiyle birleştirilir; kategorinin en iyi sonucu 100 olacak şekilde ölçeklenir." } },
+    { "@type": "Question", "name": "Performans ve fiyat/performans puanı nasıl hesaplanıyor?", "acceptedAnswer": { "@type": "Answer", "text": "Her ürünün iki puanı var. Performans puanı fiyata bakmaz: kategorinin belirleyici özellikleri (telefonda işlemci sınıfı ve çipin yılı, pil, ekran paneli, kamera gibi) önem derecesine göre ağırlıklandırılır. Fiyat/performans puanı ise aynı performanstaki ürünlerin kategoride tipik olarak kaça satıldığına bakar ve ürünün fiyatını buna göre değerlendirir. 50 puan tipik değer demektir; yükseldikçe ürün fiyatına göre daha güçlüdür. Fiyatı bilinmeyen ürünler yalnızca performans puanı alır." } },
     { "@type": "Question", "name": "Ürünler test ediliyor mu?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Değerlendirmeler üreticinin resmi teknik verilerinin kategori ortalamasıyla karşılaştırılmasına dayanır; laboratuvar testi yapılmaz." } },
     { "@type": "Question", "name": "Fiyatlar ne sıklıkla güncelleniyor?", "acceptedAnswer": { "@type": "Answer", "text": "Fiyatlar Türkiye perakende piyasasından elle doğrulanarak güncellenir. Anlık piyasa hareketlerini yansıtmayabilir." } },
-    { "@type": "Question", "name": "Markalar sıralamayı etkileyebilir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Skor tamamen otomatik hesaplanır. Hiçbir ticari anlaşma bir ürünün skorunu veya listelerdeki sırasını değiştiremez." } }
+    { "@type": "Question", "name": "Markalar sıralamayı etkileyebilir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Puanlar tamamen otomatik hesaplanır. Hiçbir ticari anlaşma bir ürünün puanını veya listelerdeki sırasını değiştiremez." } }
   ]
 }
 </script>
@@ -311,7 +311,7 @@
 .tvh-dd-p a::after{display:none;}
 .tvh-dd-p a:hover{background:#f5f5f4;}
 .tvh-dd-p a b{font-weight:500;color:var(--ink-soft);}
-@media (max-width:900px){.tvh-dd-p{position:static;box-shadow:none;border:0;padding:0 0 0 8px;min-width:0;}}
+@media (max-width:720px){.tvh-dd-p{position:static;box-shadow:none;border:0;padding:0 0 0 8px;min-width:0;}}
 /* otomatik tamamlama */
 .tvh-ac{position:relative;}
 .tvh-ac-l{display:none;position:absolute;left:0;right:0;top:100%;margin-top:4px;background:#fff;border:1px solid var(--line-strong);border-radius:12px;box-shadow:0 12px 32px rgba(28,25,23,.14);z-index:50;max-height:320px;overflow:auto;}
@@ -399,10 +399,10 @@
     <div class="tvh-bh"><h2 id="sssTitle">Sık sorulan sorular</h2></div>
     <div class="tvh-faq">
       <details class="tvh-faq-i"><summary>TeknoVersus ürün satıyor mu?</summary><p>Hayır. TeknoVersus bir karşılaştırma ve inceleme sitesidir. Satın alma bağlantıları Amazon'a yönlendirir; satış, kargo ve iade süreçleri satıcıya aittir.</p></details>
-      <details class="tvh-faq-i"><summary>Fiyat/performans skoru nasıl hesaplanıyor?</summary><p>Her kategoride belirleyici özellikler (örneğin telefonda işlemci sınıfı, pil, ekran paneli ve kamera) önem derecesine göre ağırlıklandırılarak bir performans puanı çıkarılır. Bu puan, yumuşatılmış bir fiyat oranı ve ürünün güncelliğiyle birleştirilir; kategorinin en iyi sonucu 100 olacak şekilde ölçeklenir. Yöntemin tamamı <a href="hakkimizda.html">Hakkımızda</a> sayfasında.</p></details>
+      <details class="tvh-faq-i"><summary>Performans ve fiyat/performans puanı nasıl hesaplanıyor?</summary><p>Her ürünün iki puanı var. Performans puanı fiyata bakmaz: kategorinin belirleyici özellikleri (telefonda işlemci sınıfı ve çipin yılı, pil, ekran paneli, kamera gibi) önem derecesine göre ağırlıklandırılır. Fiyat/performans puanı ise aynı performanstaki ürünlerin kategoride tipik olarak kaça satıldığına bakar ve ürünün fiyatını buna göre değerlendirir. 50 puan tipik değer demektir; yükseldikçe ürün fiyatına göre daha güçlüdür. Fiyatı bilinmeyen ürünler yalnızca performans puanı alır. Yöntemin tamamı <a href="hakkimizda.html#skor">Hakkımızda</a> sayfasında.</p></details>
       <details class="tvh-faq-i"><summary>Ürünler test ediliyor mu?</summary><p>Hayır. Değerlendirmeler üreticinin resmi teknik verilerinin kategori ortalamasıyla karşılaştırılmasına dayanır; laboratuvar testi yapılmaz. Bu, her inceleme sayfasında açıkça belirtilir.</p></details>
       <details class="tvh-faq-i"><summary>Fiyatlar ne sıklıkla güncelleniyor?</summary><p>Fiyatlar Türkiye perakende piyasasından elle doğrulanarak güncellenir. Anlık piyasa hareketlerini yansıtmayabilir; kesin fiyat için satıcı sayfasına bakmanızı öneririz.</p></details>
-      <details class="tvh-faq-i"><summary>Markalar sıralamayı etkileyebilir mi?</summary><p>Hayır. Skor tamamen otomatik hesaplanır. Hiçbir ticari anlaşma bir ürünün skorunu veya listelerdeki sırasını değiştiremez.</p></details>
+      <details class="tvh-faq-i"><summary>Markalar sıralamayı etkileyebilir mi?</summary><p>Hayır. Puanlar tamamen otomatik hesaplanır. Hiçbir ticari anlaşma bir ürünün puanını veya listelerdeki sırasını değiştiremez.</p></details>
     </div>
 <!-- HOME_GUNCELLEME_START --><!-- HOME_GUNCELLEME_END -->
   </section>
@@ -510,15 +510,18 @@
   var CAT_PAGE={'Telefon':'telefon.html','Televizyon':'televizyon.html','Dizüstü':'dizustu.html','Tablet':'tablet.html','Kulaklık':'kulaklik.html','Akıllı Saat':'akilli-saat.html','Kamera':'kamera.html'};
   var cmpForm=document.getElementById('cmpForm'), cA=document.getElementById('cmpA'), cB=document.getElementById('cmpB'), cMsg=document.getElementById('cmpMsg'), cList=null;
   var cmpReady=false;
-  var cmpProds=[];
+  var cmpProds=[], cmpLoaded=false, acDraws=[];
   function acNorm(t){ return String(t||'').toLocaleLowerCase('tr-TR').replace(/[^a-z0-9çğıöşü ]/g,' ').replace(/\s+/g,' ').trim(); }
   function acMark(t,q){ var i=acNorm(t).indexOf(q); return (!q||i<0)?esc(t):esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length)); }
   function acSetup(inp,box,other){
     var cur=[], sel=-1;
     function close(){ box.classList.remove('on'); inp.setAttribute('aria-expanded','false'); sel=-1; }
     function pick(p){ inp.value=p.name; inp.dataset.cat=p.cat; close(); }
+    acDraws.push(function(){ if(document.activeElement===inp) draw(); });
     function draw(){
       var q=acNorm(inp.value), oc=other?other.dataset.cat:'', toks=q.split(' ').filter(Boolean);
+      if(!q){ close(); return; }
+      if(!cmpProds.length){ box.innerHTML='<div class="tvh-ac-h">'+(cmpLoaded?'Ürün listesi yüklenemedi':'Ürünler yükleniyor…')+'</div>'; box.classList.add('on'); inp.setAttribute('aria-expanded','true'); return; }
       var r=cmpProds.filter(function(p){ var h=acNorm(p.name+' '+p.cat); return toks.every(function(t){ return h.indexOf(t)>=0; })&&(!oc||p.cat===oc); });
       r.sort(function(x,y){ return (acNorm(x.name).indexOf(q)===0?0:1)-(acNorm(y.name).indexOf(q)===0?0:1)||priceOf(y)-priceOf(x); });
       cur=r.slice(0,6); sel=-1;
@@ -541,7 +544,7 @@
     });
   }
   function cmpInit(){ if(cmpReady) return; cmpReady=true; loadProducts().then(function(list){
-    cmpProds=(list||[]).filter(function(p){ return !p.upcoming; }); }); }
+    cmpProds=(list||[]).filter(function(p){ return !p.upcoming; }); cmpLoaded=true; acDraws.forEach(function(f){ f(); }); }); }
   acSetup(cA,document.getElementById('acA'),null); acSetup(cB,document.getElementById('acB'),cA);
   var ddW=document.getElementById('ddWrap'), ddB=document.getElementById('ddBtn');
   if(ddB){ ddB.addEventListener('click',function(e){ e.stopPropagation(); var o=ddW.classList.toggle('open'); ddB.setAttribute('aria-expanded',o?'true':'false'); });

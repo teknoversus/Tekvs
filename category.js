@@ -55,6 +55,9 @@ async function init(){
   try{ renderBrandChips(); }catch(e){ console.error('renderBrandChips() başarısız:', e); }
   try{ injectViewToggle(); }catch(e){ console.error('injectViewToggle() başarısız:', e); }
   try{ injectFinder(); }catch(e){ console.error('injectFinder() başarısız:', e); }
+  // 15 Aralık 2026: menüdeki "Bulucu" artık aynı sayfaya `?finder=1` ile dönüyor;
+  // JS bağlantıyı yakalayamadan tıklanırsa sayfa bu parametreyle yeniden açılır.
+  try{ if(new URLSearchParams(location.search).get('finder') === '1'){ openFinder(); try{ history.replaceState(null, '', location.pathname + location.hash); }catch(e){} } }catch(e){ console.error('finder=1 otomatik açılış başarısız:', e); }
   try{ render(); }catch(e){ console.error('render() başarısız:', e); }
   try{ renderRecentlyViewedInto('recentlyViewedStrip', products, null); }catch(e){ console.error('renderRecentlyViewedInto() başarısız:', e); }
 }
@@ -71,6 +74,95 @@ async function init(){
 // ============================================================
 let finderState = { budget: null, priority: null };
 
+// ============================================================
+// 15 Aralık 2026: ortak pencere (dialog) yardımcıları — Karşılaştırma
+// (#cmpOverlay) ve Bulucu (#finderOverlay) için. Açılışta role="dialog",
+// aria-modal, aria-labelledby; odak içeri taşınır, Tab içeride tutulur,
+// Esc / karartmaya tıklama kapatır, kapanınca odak açan öğeye döner, arka
+// sayfa kaydırması kilitlenir. Kategori HTML'leri DEĞİŞTİRİLMEDEN, JS ile.
+// ============================================================
+function tvEsc(v){
+  return String(v == null ? '' : v)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+const TV_FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+let tvDialogStack = []; // [{overlay, box, opener, onClose}] — en üstteki son eleman
+let tvBodyOverflowPrev = '';
+
+function tvVisibleFocusables(box){
+  return [...box.querySelectorAll(TV_FOCUSABLE)].filter(el => el.getClientRects().length > 0);
+}
+
+function tvOpenDialog(overlay, onClose){
+  if(!overlay) return;
+  if(tvDialogStack.some(d => d.overlay === overlay)) return; // zaten açık: açanı yeniden kaydetme
+  const box = overlay.querySelector('.modal, .finder-box') || overlay.firstElementChild || overlay;
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  const title = box.querySelector('h1, h2, h3, h4');
+  if(title){
+    if(!title.id) title.id = (overlay.id || 'tvDialog') + 'Title';
+    box.setAttribute('aria-labelledby', title.id);
+  }
+  if(!box.hasAttribute('tabindex')) box.setAttribute('tabindex', '-1'); // odaklanacak öğe yoksa yedek
+  box.querySelectorAll('.modal-close').forEach(b => {
+    if(!b.hasAttribute('aria-label')) b.setAttribute('aria-label', 'Kapat');
+    if(!b.hasAttribute('type')) b.setAttribute('type', 'button');
+  });
+  if(!overlay.dataset.tvDialogBound){
+    overlay.dataset.tvDialogBound = '1';
+    // Basış da karartmada başlamış olmalı: pencerede metin seçip fareyi dışarıda bırakmak kapatmasın.
+    let downOnOverlay = false;
+    overlay.addEventListener('mousedown', e => { downOnOverlay = e.target === overlay; });
+    overlay.addEventListener('click', e => {
+      if(e.target !== overlay || !downOnOverlay) return;
+      const d = tvDialogStack.find(x => x.overlay === overlay);
+      if(d) d.onClose();
+    });
+  }
+  if(!tvDialogStack.length){
+    tvBodyOverflowPrev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+  }
+  tvDialogStack.push({ overlay, box, opener: document.activeElement, onClose });
+  const first = box.querySelector('.modal-close') || tvVisibleFocusables(box)[0] || box;
+  try{ first.focus(); }catch(e){}
+}
+
+function tvCloseDialog(overlay){
+  const i = tvDialogStack.findIndex(d => d.overlay === overlay);
+  if(i < 0) return;
+  const d = tvDialogStack.splice(i, 1)[0];
+  if(!tvDialogStack.length) document.body.style.overflow = tvBodyOverflowPrev;
+  const op = d.opener;
+  if(op && op !== document.body && document.contains(op) && typeof op.focus === 'function'){
+    try{ op.focus(); }catch(e){}
+  }
+}
+
+document.addEventListener('keydown', e => {
+  if(!tvDialogStack.length) return; // pencere kapalıyken hiçbir şey yapma
+  const top = tvDialogStack[tvDialogStack.length - 1];
+  if(e.key === 'Escape' || e.key === 'Esc'){
+    e.preventDefault();
+    top.onClose();
+    return;
+  }
+  if(e.key !== 'Tab') return;
+  const items = tvVisibleFocusables(top.box);
+  if(!items.length){ e.preventDefault(); top.box.focus(); return; }
+  const first = items[0], last = items[items.length - 1];
+  const act = document.activeElement;
+  const inside = top.box.contains(act);
+  if(e.shiftKey){
+    if(!inside || act === first || act === top.box){ e.preventDefault(); last.focus(); }
+  } else {
+    if(!inside || act === last){ e.preventDefault(); first.focus(); }
+  }
+});
+
 function injectFinder(){
   if(document.getElementById('finderOverlay')) return;
   const overlay = document.createElement('div');
@@ -79,22 +171,22 @@ function injectFinder(){
   overlay.innerHTML = `
   <div class="finder-box">
     <div class="modal-head" style="margin-bottom:10px;">
-      <h3>${CATEGORY_FIXED} — Bana Uygun Ürünü Bul</h3>
-      <button class="modal-close" onclick="closeFinder()">×</button>
+      <h3 id="finderTitle">${tvEsc(CATEGORY_FIXED)} — Bana Uygun Ürünü Bul</h3>
+      <button type="button" class="modal-close" aria-label="Kapat" onclick="closeFinder()">×</button>
     </div>
-    <div class="finder-step active" data-step="2">
+    <div class="finder-step active" data-step="2" tabindex="-1">
       <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">Bütçen nasıl?</p>
       <button class="finder-opt" onclick="finderSetBudget('low')">Uygun fiyatlı — bütçe öncelikli</button>
       <button class="finder-opt" onclick="finderSetBudget('mid')">Orta seviye — dengeli</button>
       <button class="finder-opt" onclick="finderSetBudget('high')">Bütçe önemli değil — en iyisi</button>
     </div>
-    <div class="finder-step" data-step="3">
+    <div class="finder-step" data-step="3" tabindex="-1">
       <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">Senin için en önemlisi ne?</p>
       <button class="finder-opt" onclick="finderSetPriority('score')">Genel fiyat/performans</button>
       <button class="finder-opt" onclick="finderSetPriority('new')">En güncel model</button>
       <button class="finder-opt" onclick="finderSetPriority('popular')">En çok tercih edilen</button>
     </div>
-    <div class="finder-step" data-step="4">
+    <div class="finder-step" data-step="4" tabindex="-1">
       <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">Sana en uygun olanlar:</p>
       <div id="finderResults"></div>
       <button class="btn btn-outline" style="margin-top:6px;" onclick="resetFinder()">Baştan başla</button>
@@ -102,25 +194,47 @@ function injectFinder(){
   </div>`;
   document.body.appendChild(overlay);
 
-  // Sayfadaki mevcut "Bulucu" linkini (nav'da index.html?finder=1'e giden)
-  // yakalayıp yerinde açılan bu anketle değiştir — kategori bağlamı korunur.
-  document.querySelectorAll('a[href="index.html?finder=1"]').forEach(a => {
+  // Sayfadaki "Bulucu" linkini yakalayıp yerinde açılan bu anketle değiştir —
+  // kategori bağlamı korunur. Yeni href `?finder=1` (lib/site-chrome.js), eski
+  // `index.html?finder=1` de henüz yeniden üretilmemiş sayfalar için yakalanıyor.
+  document.querySelectorAll('a[href="index.html?finder=1"], a[href="?finder=1"]').forEach(a => {
+    if(!a.hasAttribute('aria-haspopup')) a.setAttribute('aria-haspopup', 'dialog');
     a.addEventListener('click', e => { e.preventDefault(); openFinder(); });
   });
 }
 
 function openFinder(){
+  const overlay = document.getElementById('finderOverlay');
+  if(!overlay) return;
   finderState = { budget: null, priority: null };
   goToFinderStep(2);
-  document.getElementById('finderOverlay').classList.add('open');
+  overlay.classList.add('open');
+  tvOpenDialog(overlay, closeFinder);
 }
 function closeFinder(){
-  document.getElementById('finderOverlay').classList.remove('open');
+  const overlay = document.getElementById('finderOverlay');
+  if(!overlay) return;
+  overlay.classList.remove('open');
+  tvCloseDialog(overlay);
 }
-function resetFinder(){ openFinder(); }
+function resetFinder(){
+  openFinder();
+  // Bulucu zaten açıkken "Baştan başla": odağı 1. adıma taşı (gizlenen düğmede kalmasın).
+  const step = document.querySelector('#finderOverlay .finder-step.active');
+  if(step) step.focus();
+}
 
 function goToFinderStep(n){
-  document.querySelectorAll('.finder-step').forEach(el => el.classList.toggle('active', el.getAttribute('data-step') == n));
+  let active = null;
+  document.querySelectorAll('.finder-step').forEach(el => {
+    const on = el.getAttribute('data-step') == n;
+    el.classList.toggle('active', on);
+    if(on) active = el;
+  });
+  // Adım değişince tıklanan düğme gizlenir ve odak body'ye düşerdi; açık
+  // pencerede odağı yeni adımın kendisine taşı (ekran okuyucu soruyu okur).
+  const overlay = document.getElementById('finderOverlay');
+  if(active && overlay && overlay.classList.contains('open') && overlay.contains(document.activeElement)) active.focus();
 }
 
 function finderSetBudget(b){ finderState.budget = b; goToFinderStep(3); }
@@ -161,9 +275,9 @@ async function finderSetPriority(p){
     return;
   }
   box.innerHTML = results.map(p => `
-    <a class="finder-result-card" href="${productUrl(p)}">
-      <div style="font-weight:700;font-size:14.5px;">${p.name}</div>
-      <div style="font-size:12px;color:var(--ink-soft);margin-top:2px;">${p.cat}${scores[p.id]!=null ? ' · Skor: '+scores[p.id] : ''}</div>
+    <a class="finder-result-card" href="${tvEsc(productUrl(p))}">
+      <div style="font-weight:700;font-size:14.5px;">${tvEsc(p.name)}</div>
+      <div style="font-size:12px;color:var(--ink-soft);margin-top:2px;">${tvEsc(p.cat)}${scores[p.id]!=null ? ' · Skor: '+tvEsc(scores[p.id]) : ''}</div>
     </a>`).join('');
 }
 
@@ -495,7 +609,7 @@ function openCompare(){
   list.forEach((p,i)=> colorMap[p.id] = palette[i % palette.length]);
 
   const legend = document.getElementById('cmpLegend');
-  legend.innerHTML = list.map(p=>`<span><span class="dot" style="background:${colorMap[p.id]}"></span>${p.name}</span>`).join('');
+  legend.innerHTML = list.map(p=>`<span><span class="dot" style="background:${colorMap[p.id]}"></span>${tvEsc(p.name)}</span>`).join('');
 
   // En yüksek fiyat/performans skoruna sahip ürünü öne çıkar
   const winnerBox = document.getElementById('cmpWinner');
@@ -508,33 +622,65 @@ function openCompare(){
     winnerBox.style.border = `1px solid ${wColor}40`;
     winnerBox.innerHTML = sameScore
       ? `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada <b>birden fazla ürün</b> aynı skora sahip — aşağıdaki tabloya göz at.<span class="note">Fiyat/performans skoruna göre</span></div>`
-      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${winner.name}</b> (Skor: ${scores[winner.id]})<span class="note">Fiyat/performans skoruna göre — kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
+      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${tvEsc(winner.name)}</b> (Skor: ${tvEsc(scores[winner.id])})<span class="note">Fiyat/performans skoruna göre — kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
     winnerBox.style.display = '';
   } else {
     winnerBox.style.display = 'none';
   }
 
-  const allKeys = [...new Set(list.flatMap(p=>Object.keys(p.specs||{})))].filter(key => list.some(p => !specValueMissing(p.specs[key])));
+  const allKeys = [...new Set(list.flatMap(p=>Object.keys(p.specs||{})))].filter(key => list.some(p => !specValueMissing((p.specs||{})[key])));
   const body = document.getElementById('cmpBody');
+  // 15 Aralık 2026: özellik çubukları sıfırdan başlayan ölçekte. Eski hâli
+  // min-max normalize edip segmentleri tek kutuda yan yana diziyordu (8 GB vs
+  // 8,5 GB → 6:100). Artık her ürün kendi satırında, uzunluk = değer / satırdaki
+  // en büyük değer * 100. Yön: lowerBetter satırlarında kazanan en düşük değer,
+  // yön belirsiz satırlarda (ekran boyutu vb.) kazanan vurgusu yok.
   body.innerHTML = allKeys.map(key=>{
-    const nums = list.map(p=>({id:p.id, v:parseFloat((p.specs[key]||'').toString().replace(',','.'))})).filter(x=>!isNaN(x.v));
-    const lowerBetter = /fiyat|ağırlık/i.test(key);
-    let min=0,max=0;
-    if(nums.length){ min=Math.min(...nums.map(n=>n.v)); max=Math.max(...nums.map(n=>n.v)); }
-    const segs = list.map(p=>{
-      const raw = p.specs[key];
-      const n = nums.find(x=>x.id===p.id);
-      let pct = 8;
-      if(n){ pct = max===min ? 100 : ((n.v-min)/(max-min))*100; if(lowerBetter) pct = 100-pct; pct = Math.max(pct,6); }
-      return `<div class="cmp-seg" style="flex:${pct};background:${colorMap[p.id]};opacity:${!specValueMissing(raw)?0.35+0.65*pct/100:0.15}"></div>`;
+    const neutral = /boyut|ekran\s*\(in[çc]\)/i.test(key);
+    const lowerBetter = !neutral && /fiyat|ağırlık|kalınlık/i.test(key);
+    const rows = list.map(p=>{
+      const raw = (p.specs||{})[key];
+      const missing = specValueMissing(raw);
+      const px = missing ? null : String(raw).match(/(\d{3,5})\s*[x×*]\s*(\d{3,5})/i); // çözünürlük: piksel sayısı
+      const v = missing ? NaN : (px ? Number(px[1]) * Number(px[2]) : parseFloat(String(raw).replace(',','.')));
+      return { p, raw, missing, v, num: !missing && isFinite(v) };
+    });
+    const nums = rows.filter(r=>r.num).map(r=>r.v);
+    const max = nums.length ? Math.max(...nums) : 0;
+    let best = null;
+    if(!neutral && nums.length >= 2){
+      const b = lowerBetter ? Math.min(...nums) : Math.max(...nums);
+      if(nums.some(v => v !== b)) best = b; // hepsi eşitse kazanan yok
+    }
+    const hint = lowerBetter ? `<span style="font-size:11.5px;font-weight:400;color:var(--ink-soft);margin-left:6px;">(düşük olan daha iyi)</span>` : '';
+    const bars = rows.map(r=>{
+      const color = colorMap[r.p.id];
+      const isBest = best != null && r.num && r.v === best;
+      const nameCell = `<span style="font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"><span class="dot" style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:${color}"></span>${tvEsc(r.p.name)}</span>`;
+      const valText = r.missing ? '—' : tvEsc(r.raw);
+      if(!r.num){
+        // Sayısal değil (veya eksik): çubuk yok, değer metin olarak.
+        return `<div class="cmp-bar-row" style="display:grid;grid-template-columns:minmax(90px,32%) 1fr;align-items:center;gap:8px;">${nameCell}<span style="font-family:'Inter',sans-serif;font-size:12.5px;color:var(--ink-soft);">${valText}</span></div>`;
+      }
+      let pct = max > 0 ? (Math.max(r.v, 0) / max) * 100 : 0;
+      if(r.v > 0 && pct < 2) pct = 2; // çok küçük pozitif değer görünür kalsın
+      const opacity = best == null ? 0.75 : (isBest ? 1 : 0.45);
+      const mark = isBest ? ` <span style="color:${color};font-weight:700;" aria-label="bu özellikte önde" title="Bu özellikte önde">✓</span>` : '';
+      return `<div class="cmp-bar-row" style="display:grid;grid-template-columns:minmax(90px,32%) 1fr auto;align-items:center;gap:8px;">${nameCell}<div class="cmp-track" style="margin-top:0;" aria-hidden="true"><div class="cmp-seg" style="flex:0 0 ${pct.toFixed(1)}%;background:${color};opacity:${opacity}"></div></div><span style="font-family:'Inter',sans-serif;font-size:12.5px;white-space:nowrap;${isBest ? 'font-weight:700;color:var(--ink);' : 'color:var(--ink-soft);'}">${valText}${mark}</span></div>`;
     }).join('');
-    const vals = list.map(p=>`<span style="font-family:'Inter',sans-serif;font-size:12.5px;color:var(--ink-soft);margin-right:14px;">${specValueMissing(p.specs[key]) ? '—' : p.specs[key]}</span>`).join('');
-    return `<div class="cmp-row"><strong style="font-size:13.5px;">${key}</strong><div style="margin:4px 0;">${vals}</div><div class="cmp-track">${segs}</div></div>`;
+    return `<div class="cmp-row"><strong style="font-size:13.5px;">${tvEsc(key)}</strong>${hint}<div class="cmp-bars" style="display:flex;flex-direction:column;gap:6px;margin-top:6px;">${bars}</div></div>`;
   }).join('');
 
-  document.getElementById('cmpOverlay').classList.add('show');
+  const overlay = document.getElementById('cmpOverlay');
+  overlay.classList.add('show');
+  tvOpenDialog(overlay, closeCompare);
 }
-function closeCompare(){ document.getElementById('cmpOverlay').classList.remove('show'); }
+function closeCompare(){
+  const overlay = document.getElementById('cmpOverlay');
+  if(!overlay) return;
+  overlay.classList.remove('show');
+  tvCloseDialog(overlay);
+}
 
 async function openDetail(id){
   const p = products.find(x=>x.id===id);

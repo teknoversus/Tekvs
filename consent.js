@@ -27,6 +27,7 @@
   function removeBanner(){
     var el = document.querySelector('.cookie-banner');
     if(el && el.parentNode) el.parentNode.removeChild(el);
+    release();
   }
 
   function set(accepted){
@@ -47,7 +48,9 @@
     el.className = 'cookie-banner';
     el.setAttribute('role', 'dialog');
     el.setAttribute('aria-label', 'Çerez tercihleri');
-    el.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:760px;margin:0 auto;' +
+    // 15 Aralık 2026: z-index 75. Eskiden ~2,1 milyardı ve karşılaştırma penceresini (80) ve toast'u (100) örtüyordu.
+    // Alt 'Karşılaştır' çubuğu (60) --cookie-h kadar yukarı itilir (styles.css), böylece düğmeleri örtülmez.
+    el.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:75;max-width:760px;margin:0 auto;' +
       'background:#1c1917;color:#f5f5f4;border-radius:12px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.35);' +
       'display:flex;gap:12px;align-items:center;flex-wrap:wrap;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;';
     var txt = document.createElement('span');
@@ -68,6 +71,21 @@
     wrap.appendChild(btn('Kabul Et', true, true));
     el.appendChild(txt); el.appendChild(wrap);
     document.body.appendChild(el);
+    reserve(el);
+  }
+
+  // Banner görünürken yüksekliğini --cookie-h olarak yayınla; sayfa sonu ve alt çubuk onun altında kalmasın.
+  var ro = null;
+  function reserve(el){
+    var root = document.documentElement;
+    function upd(){ root.style.setProperty('--cookie-h', el.isConnected ? (el.offsetHeight + 24) + 'px' : '0px'); }
+    upd();
+    if(window.ResizeObserver){ ro = new ResizeObserver(upd); ro.observe(el); }
+    else window.addEventListener('resize', upd);
+  }
+  function release(){
+    if(ro){ ro.disconnect(); ro = null; }
+    document.documentElement.style.removeProperty('--cookie-h');
   }
 
   // 13 Aralık 2026: AB/BK/İsviçre ziyaretçileri için Google'ın sertifikalı mesajı (AdSense > Gizlilik ve

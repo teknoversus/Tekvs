@@ -149,8 +149,8 @@
 .tvh-dots button{width:6px;height:6px;border-radius:3px;background:#57534e;border:0;padding:0;cursor:pointer;transition:width .25s,background .25s;}
 .tvh-dots button[aria-current="true"]{width:18px;background:#fb923c;}
 .tvh-slides{display:grid;}
-.tvh-slide{grid-area:1/1;display:flex;flex-direction:column;gap:14px;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s;}
-.tvh-slide.on{opacity:1;visibility:visible;}
+.tvh-slide{grid-area:1/1;display:flex;flex-direction:column;gap:14px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s .25s;}
+.tvh-slide.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .25s ease .25s,visibility 0s;}
 .tvh-duo{position:relative;display:grid;grid-template-columns:1fr 1fr;border:1px solid #3a3532;border-radius:16px;overflow:hidden;}
 .tvh-side{padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0;}
 .tvh-side.l{background:#26221f;}

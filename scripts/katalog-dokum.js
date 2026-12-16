@@ -18,7 +18,7 @@ async function all(table, select, extra = '') {
   fs.mkdirSync('dokum', { recursive: true });
   const products = await all('products', '*');
   fs.writeFileSync('dokum/products.json', JSON.stringify(products));
-  const news = await all('news', 'id,title,cat,date,related_product_id,deleted,claim_status,published_at');
+  const news = await all('news', '*');
   fs.writeFileSync('dokum/news.json', JSON.stringify(news));
   fs.writeFileSync('dokum/zaman.txt', new Date().toISOString() + `\nproducts=${products.length} news=${news.length}\n`);
   console.log('ürün', products.length, 'haber', news.length);

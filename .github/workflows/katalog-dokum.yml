@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "teknoversus-bot"
           git config user.email "bot@teknoversus.com.tr"
-          git checkout -B katalog-dokum
+          git checkout -B katalog-dokum-tam
           git add -f dokum
           git commit -m "katalog dökümü [skip ci]"
-          git push -f origin katalog-dokum
+          git push -f origin katalog-dokum-tam

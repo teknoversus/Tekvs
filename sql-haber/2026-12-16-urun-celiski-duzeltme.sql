@@ -1,0 +1,22 @@
+-- 16 Aralık 2026: resmi üretici sayfalarıyla çelişen ürün özellikleri düzeltildi (Apple, Samsung, Sony, Soundcore, SteelSeries).
+update products set specs = specs || $j${"Hızlı Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$g02$v$;
+update products set specs = specs || $j${"Hızlı Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$g03$v$;
+update products set specs = specs || $j${"Hızlı Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$g04$v$;
+update products set specs = specs || $j${"Kablosuz Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$n05$v$;
+update products set specs = specs || $j${"Kablosuz Şarj": "Yok"}$j$::jsonb, updated_at = now() where id = $v$n06$v$;
+update products set specs = specs || $j${"Ürünün Ağırlığı (g)": "4.6", "Pil Ömrü (Kulaklık)": "6 saat", "Pil Ömrü (Kutu ile Toplam)": "30 saat"}$j$::jsonb, updated_at = now() where id = $v$y32$v$;
+update products set specs = specs || $j${"Aktif Gürültü Engelleme (ANC)": "Var", "Bluetooth Versiyonu": "5.3", "Su Geçirmezlik": "IP57"}$j$::jsonb, updated_at = now() where id = $v$p14$v$;
+update products set specs = specs || $j${"Aktif Gürültü Engelleme (ANC)": "Var", "Bluetooth Versiyonu": "5.3", "Su Geçirmezlik": "IP57", "Kablosuz Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$p15$v$;
+update products set specs = specs || $j${"Pil Ömrü (Kulaklık)": "12 saat"}$j$::jsonb, updated_at = now() where id = $v$y27$v$;
+update products set specs = specs || $j${"Pil (saat)": "40", "Hızlı Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$h18$v$;
+update products set specs = specs || $j${"Pil (saat)": "50 saat"}$j$::jsonb, updated_at = now() where id = $v$n57$v$;
+update products set specs = specs || $j${"Su/Ter Direnci": "IP55"}$j$::jsonb, updated_at = now() where id = $v$n07$v$;
+update products set specs = specs || $j${"Su/Ter Direnci": "IP55", "Bluetooth Versiyonu": "6.1"}$j$::jsonb, updated_at = now() where id = $v$n09$v$;
+update products set specs = specs || $j${"Kablosuz Şarj": "Var"}$j$::jsonb, updated_at = now() where id = $v$n08$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2016_apple_watch_series_2$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2017_apple_watch_series_3$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2018_apple_watch_series_4$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2019_apple_watch_series_5$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2020_apple_watch_se_1_nesil$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2026_apple_watch_series_12$v$;
+update products set specs = specs || $j${"Android Uyumluluğu": "Yok"}$j$::jsonb, updated_at = now() where id = $v$p_apple_2026_apple_watch_ultra_4$v$;

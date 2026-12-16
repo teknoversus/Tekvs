@@ -1,0 +1,20 @@
+-- 16 Aralık 2026: ajan araştırması ile ürün fiyat ve özellik güncellemeleri (resmi kaynak / Akakçe).
+-- Mevcut özelliklerin üzerine yazılmaz; sadece eksik anahtarlar eklenir. Fiyatı kaldırılanlar: Türkiye'de yeni satılmayan modeller.
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$apple-iphone-se-2020$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$h6$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$huawei-nova-9$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$huawei-p30$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$huawei-p30-pro$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$poco-f3-gt$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$poco-m2-pro$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$redmi-1$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$redmi-6a$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$redmi-9a$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$redmi-note$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$redmi-note-6-pro$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$samsung-galaxy-j3-2016$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$samsung-galaxy-j7$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$samsung-galaxy-s3$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$samsung-galaxy-s3-mini$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$xiaomi-mi-4$v$;
+update products set specs = specs - $v$Fiyat (₺)$v$, updated_at = now() where id = $v$xiaomi-mi-5$v$;

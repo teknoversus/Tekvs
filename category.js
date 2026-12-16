@@ -1,5 +1,5 @@
 // ============================================================
-// TeknoVersus — tek kategori sayfası motoru
+// TeknoVersus, tek kategori sayfası motoru
 // Her kategori sayfası (telefon.html, dizustu.html, ...) bu dosyayı
 // shared.js'den SONRA yükler ve öncesinde şu değişkeni tanımlar:
 //   const CATEGORY_FIXED = 'Telefon';
@@ -43,7 +43,7 @@ async function init(){
   // 2 Ekim 2026: HER adım kendi try/catch'inde, veri yükleme adımları da
   // dahil. Hosting WAF'ı bu sayfanın bağımlı scriptlerinden birini (shared.js,
   // product-filter.js, ...) ara sıra kesiyor; kesinti NEREYE denk gelirse
-  // gelsin (brandFor, cardHTML, computeScores, getFavorites — hangisi
+  // gelsin (brandFor, cardHTML, computeScores, getFavorites, hangisi
   // tanımsız kalırsa), o fonksiyonu çağıran adım artık SADECE kendini
   // durduruyor, diğer BAĞIMSIZ adımlar yine de çalışıyor. Önceden TEK bir
   // yakalanmamış hata init()'in TAMAMINI durduruyordu.
@@ -64,18 +64,18 @@ async function init(){
 
 // ============================================================
 // Faz 14: Ürün Bulucu (mini anket). index.html'deki "Bana Uygun Ürünü Bul"
-// akışıyla AYNI mantık (bütçe terzili + öncelik sıralaması) — kategori
+// akışıyla AYNI mantık (bütçe terzili + öncelik sıralaması), kategori
 // sayfasında kategori zaten sabit olduğu için 1. adım (kategori seçimi)
 // atlanıyor, doğrudan bütçe sorusuyla başlıyor. Önceden kategori
 // sayfalarındaki "Bulucu" linki kullanıcıyı index.html'e yönlendirip
 // kategori bağlamını kaybettiriyordu (index.html?finder=1 kategori
-// bilgisi taşımıyordu) — artık sayfadan hiç çıkmadan, doğrudan bu
+// bilgisi taşımıyordu), artık sayfadan hiç çıkmadan, doğrudan bu
 // kategorinin ürünleri arasında çalışıyor.
 // ============================================================
 let finderState = { budget: null, priority: null };
 
 // ============================================================
-// 15 Aralık 2026: ortak pencere (dialog) yardımcıları — Karşılaştırma
+// 15 Aralık 2026: ortak pencere (dialog) yardımcıları, Karşılaştırma
 // (#cmpOverlay) ve Bulucu (#finderOverlay) için. Açılışta role="dialog",
 // aria-modal, aria-labelledby; odak içeri taşınır, Tab içeride tutulur,
 // Esc / karartmaya tıklama kapatır, kapanınca odak açan öğeye döner, arka
@@ -88,7 +88,7 @@ function tvEsc(v){
 }
 
 const TV_FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-let tvDialogStack = []; // [{overlay, box, opener, onClose}] — en üstteki son eleman
+let tvDialogStack = []; // [{overlay, box, opener, onClose}], en üstteki son eleman
 let tvBodyOverflowPrev = '';
 
 function tvVisibleFocusables(box){
@@ -171,14 +171,14 @@ function injectFinder(){
   overlay.innerHTML = `
   <div class="finder-box">
     <div class="modal-head" style="margin-bottom:10px;">
-      <h3 id="finderTitle">${tvEsc(CATEGORY_FIXED)} — Bana Uygun Ürünü Bul</h3>
+      <h3 id="finderTitle">${tvEsc(CATEGORY_FIXED)}, Bana Uygun Ürünü Bul</h3>
       <button type="button" class="modal-close" aria-label="Kapat" onclick="closeFinder()">×</button>
     </div>
     <div class="finder-step active" data-step="2" tabindex="-1">
       <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">Bütçen nasıl?</p>
-      <button class="finder-opt" onclick="finderSetBudget('low')">Uygun fiyatlı — bütçe öncelikli</button>
-      <button class="finder-opt" onclick="finderSetBudget('mid')">Orta seviye — dengeli</button>
-      <button class="finder-opt" onclick="finderSetBudget('high')">Bütçe önemli değil — en iyisi</button>
+      <button class="finder-opt" onclick="finderSetBudget('low')">Uygun fiyatlı, bütçe öncelikli</button>
+      <button class="finder-opt" onclick="finderSetBudget('mid')">Orta seviye, dengeli</button>
+      <button class="finder-opt" onclick="finderSetBudget('high')">Bütçe önemli değil, en iyisi</button>
     </div>
     <div class="finder-step" data-step="3" tabindex="-1">
       <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">Senin için en önemlisi ne?</p>
@@ -325,7 +325,7 @@ function clearAllFilters(){
 }
 
 // Kart gridinin hemen üstüne "Kart / Tablo" görünüm anahtarı ve tablonun
-// kendi konteynerini ekler — 7 kategori sayfasının statik HTML'i elle
+// kendi konteynerini ekler, 7 kategori sayfasının statik HTML'i elle
 // DEĞİŞTİRİLMEDEN (her sayfada birebir aynı olduğu için tek noktadan,
 // JS'ten) enjekte edilir.
 function injectViewToggle(){
@@ -356,7 +356,7 @@ function setViewMode(mode){
 }
 
 // Tablodaki tüm ürünlerin spec sütunlarının birleşimini değil, kategori
-// genelinde en yaygın (en çok üründe dolu) ilk birkaç spec'i seçer — aksi
+// genelinde en yaygın (en çok üründe dolu) ilk birkaç spec'i seçer, aksi
 // halde tablo çok geniş/boş hücre dolu olurdu.
 function topSpecKeys(list, n){
   const counts = {};
@@ -408,14 +408,14 @@ async function runSmartSearch(){
   // ============================================================
   // Faz 6B: index.html'deki Faz 2-6A ücretsiz/yerel mimarisiyle
   // BİREBİR AYNI akış. Eski davranış (bu dosyaya özgü) doğrudan
-  // tarayıcıdan api.anthropic.com'a fetch atıyordu — CSP tarafından
+  // tarayıcıdan api.anthropic.com'a fetch atıyordu, CSP tarafından
   // engelleniyordu, hiç çalışmıyordu. Artık nlp-parser.js +
   // product-filter.js + performance-data.js + recommendation-reason.js
   // kullanılıyor, hiçbir ağ isteği yok.
   //
   // KATEGORİ BAĞLAMI KORUMASI: kullanıcı ne yazarsa yazsın (örn.
   // "laptop" kelimesi geçse bile), kriterin category alanı HER ZAMAN
-  // bu sayfanın CATEGORY_FIXED'ine zorlanıyor — kategori sayfasının
+  // bu sayfanın CATEGORY_FIXED'ine zorlanıyor, kategori sayfasının
   // bağlamı asla kırılmıyor, kategori dışı ürün hiç gösterilmiyor.
   // ============================================================
   try{
@@ -433,7 +433,7 @@ async function runSmartSearch(){
       statusEl.innerHTML = `Aradığınız kriterlere uygun ürün bulunamadı. <button onclick="clearSmartSearch()">Aramayı temizle</button>`;
     }
   }catch(e){
-    // Ham JS/teknik hata kullanıcıya ASLA gösterilmez — temiz bir
+    // Ham JS/teknik hata kullanıcıya ASLA gösterilmez, temiz bir
     // mesajla, arama öncesi duruma güvenle dönülür (index.html ile
     // birebir aynı davranış, teknik hata product_requests'e yazılmaz).
     searchIds = null;
@@ -463,9 +463,9 @@ function toggleFavOnly(){
 }
 
 // parsePrice/sortProducts/scoreColor/heartIcon artık shared.js'te (Faz 13,
-// 27 Eylül 2026) — index.html ile birebir aynı kopya buradaydı, tekilleştirildi.
+// 27 Eylül 2026), index.html ile birebir aynı kopya buradaydı, tekilleştirildi.
 
-// cardHTML() artık shared.js'te (Faz 13, 27 Eylül 2026) — index.html ile aynı,
+// cardHTML() artık shared.js'te (Faz 13, 27 Eylül 2026), index.html ile aynı,
 // tek bir kart tasarımı kullanılıyor. Bu sayfadaki çağrılar akıllı arama
 // gerekçelerini `{reasons}` opts nesnesiyle iletiyor.
 
@@ -482,7 +482,7 @@ function render(){
   if(priceMax != null) base = base.filter(p => { const v = parsePrice(p); return v != null && v <= priceMax; });
   if(activeBrands.size) base = base.filter(p => activeBrands.has(brandFor(p)));
 
-  // Faz 11C: filtrele/sırala TAMAMLANDIKTAN sonra sayfala — DOM'a hiçbir
+  // Faz 11C: filtrele/sırala TAMAMLANDIKTAN sonra sayfala, DOM'a hiçbir
   // zaman tüm kategori değil, sadece aktif sayfanın PAGE_SIZE kadar
   // ürünü yazılır (önceki davranış: 200+ ürün aynı anda DOM'daydı).
   const totalPages = Math.max(1, Math.ceil(base.length / PAGE_SIZE));
@@ -494,7 +494,7 @@ function render(){
     ? pageItems.map(p => cardHTML(
         p,
         // Faz 6B: gerekçeler SADECE akıllı arama sonuçlarında (index.html
-        // ile birebir aynı mantık) — normal kategori gezinmesinde hiç
+        // ile birebir aynı mantık), normal kategori gezinmesinde hiç
         // hesaplanmaz, mevcut görünüm korunur.
         { reasons: searchIds ? generateRecommendationReasons(p, lastSearchCriteria, scores[p.id]) : null }
       )).join('')
@@ -553,7 +553,7 @@ function toggleSelect(id){
     if(selected.size>0 && p){
       const firstP = products.find(x=>x.id===[...selected][0]);
       if(firstP && firstP.cat !== p.cat){
-        showToast(`Sadece aynı kategorideki ürünler karşılaştırılabilir — önce "${firstP.cat}" seçimini temizle.`);
+        showToast(`Sadece aynı kategorideki ürünler karşılaştırılabilir, önce "${firstP.cat}" seçimini temizle.`);
         render();
         return;
       }
@@ -597,7 +597,7 @@ function openCompare(){
 
   const cats = [...new Set(list.map(p=>p.cat))];
   if(cats.length>1){
-    showToast('Farklı kategorideki ürünler karşılaştırılamaz — lütfen sadece tek bir kategoriden ürün seç.');
+    showToast('Farklı kategorideki ürünler karşılaştırılamaz, lütfen sadece tek bir kategoriden ürün seç.');
     selected = new Set(list.filter(p=>p.cat===cats[0]).map(p=>p.id));
     updateCompareBar();
     render();
@@ -621,8 +621,8 @@ function openCompare(){
     winnerBox.style.background = wColor + '14';
     winnerBox.style.border = `1px solid ${wColor}40`;
     winnerBox.innerHTML = sameScore
-      ? `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada <b>birden fazla ürün</b> aynı skora sahip — aşağıdaki tabloya göz at.<span class="note">Fiyat/performans skoruna göre</span></div>`
-      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${tvEsc(winner.name)}</b> (Fiyat/Performans: ${tvEsc(scores[winner.id])})<span class="note">Fiyat/performans skoruna göre — kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
+      ? `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada <b>birden fazla ürün</b> aynı skora sahip, aşağıdaki tabloya göz at.<span class="note">Fiyat/performans skoruna göre</span></div>`
+      : `<span class="trophy">🏆</span><div class="txt">Bu karşılaştırmada en iyisi: <b>${tvEsc(winner.name)}</b> (Fiyat/Performans: ${tvEsc(scores[winner.id])})<span class="note">Fiyat/performans skoruna göre, kategori içi göreli hesaplamadır, mutlak bir "en iyi ürün" garantisi değildir.</span></div>`;
     winnerBox.style.display = '';
   } else {
     winnerBox.style.display = 'none';
@@ -713,7 +713,7 @@ async function openDetail(id){
     </div>
     <div class="chart-wrap" id="priceChartWrap" style="display:none;">
       <canvas id="priceChart" height="140"></canvas>
-      <div class="chart-note" id="chartNote">Gerçek fiyat geçmişi — TeknoVersus tarafından haftalık kaydedilen fiyat verisine dayanır.</div>
+      <div class="chart-note" id="chartNote">Gerçek fiyat geçmişi, TeknoVersus tarafından haftalık kaydedilen fiyat verisine dayanır.</div>
     </div>
     <h4 style="font-size:14px;margin-bottom:4px;">Bunlara da bak</h4>
     <div class="similar-row">

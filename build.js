@@ -30,7 +30,7 @@ const { generatePopulerKarsilastirmalar } = require('./lib/generate-populer-kars
 const { generateTurkiyePopuler } = require('./lib/generate-turkiye-populer');
 const { generateLandingPages } = require('./lib/generate-landing-pages');
 const { generateFiyatPerformansIndeksi } = require('./lib/generate-fiyat-performans-indeksi');
-const { pingIndexNow, extractSitemapUrls } = require('./scripts/indexnow-ping');
+const { applyOrphanLinks } = require('./lib/yetim-baglanti');
 const { injectPwaTags } = require('./lib/pwa-inject');
 const { planFromRegistry, writeRegistry } = require('./lib/pair-registry');
 const { writeDeletedProductRedirects } = require('./lib/deleted-redirects');
@@ -127,6 +127,14 @@ async function fetchProductsFromSupabase(){
 // Supabase'deki image_url her zaman önceliklidir.
 let HABER_GORSEL_EK = {};
 try{ HABER_GORSEL_EK = JSON.parse(fs.readFileSync(path.join(__dirname, 'lib', 'haber-gorsel-ek.json'), 'utf8')); }catch(e){}
+// tldr alanı düz metin ya da JSON dizisi ('["madde","madde"]') olabiliyor; dizi
+// sayfada köşeli parantez ve tırnaklarla görünüyordu (22 Aralık 2026).
+function kisaCevap(v){
+  if(Array.isArray(v)) return v.map(x => String(x).trim()).filter(Boolean).join(' ');
+  const s = String(v || '').trim();
+  if(!s.startsWith('[')) return s;
+  try{ const a = JSON.parse(s); return Array.isArray(a) ? kisaCevap(a) : s; }catch(e){ return s; }
+}
 function rowToNews(row){
   const ek = (!row.image_url && HABER_GORSEL_EK[row.id]) || null;
   if(ek) row = Object.assign({}, row, { image_url: ek.url, image_alt: ek.alt || '', image_credit: ek.credit || '' });
@@ -135,7 +143,7 @@ function rowToNews(row){
     date: row.date, summary: row.summary || '',
     body: Array.isArray(row.body) ? row.body : [],
     relatedProductId: row.related_product_id || null,
-    tldr: row.tldr || '',
+    tldr: kisaCevap(row.tldr),
     table: Array.isArray(row.table_data) ? row.table_data : [],
     faq: Array.isArray(row.faq) ? row.faq : [],
     conclusion: row.conclusion || '',
@@ -318,6 +326,9 @@ async function main(){
   // ---- Sayfalama + tekrar haber noindex, kırık liste linkleri (lib/site-quality.js) ----
   applySiteQuality({ rootDir, news: news || [] });
 
+  // ---- Link almayan indeksli sayfalar + index.html linkleri (lib/yetim-baglanti.js; tüm noindex kararlarından sonra) ----
+  applyOrphanLinks({ rootDir, products, productSlug: helpers.productSlug });
+
   // ---- Sitemap lastmod: build tarihi yerine gerçek içerik değişikliği (lib/sitemap-lastmod.js) ----
   await applyContentLastmod({ rootDir });
 
@@ -331,14 +342,9 @@ async function main(){
   splitSitemap({ rootDir });
 
   // ---- IndexNow bildirimi ----
-  // Sitemap tamamen üretildikten sonra Bing/Yandex'e "işte güncel URL
-  // listesi" diye bildiriyoruz. Bu, Google'ı etkilemez (IndexNow'u
-  // kullanmıyor) ama Bing'in hızlı taraması üzerinden ChatGPT arama ve
-  // Copilot görünürlüğüne doğrudan katkı sağlıyor. Başarısız olursa build'i
-  // DURDURMUYORUZ — ikincil bir sinyal, deploy'u engellememeli.
-  console.log('→ IndexNow\'a bildiriliyor...');
-  const sitemapUrls = extractSitemapUrls(rootDir);
-  await pingIndexNow(sitemapUrls);
+  // 22 Aralık 2026: Bildirim artık burada DEĞİL, FTP yüklemesi bittikten sonra
+  // (deploy.yml → scripts/indexnow-ping.js). Yalnızca eklenen, değişen ve
+  // silinen adresler gider; listeyi lib/sitemap-lastmod.js çıkarır.
 
   console.log('✓ Build tamamlandı.');
 }

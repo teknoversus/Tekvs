@@ -7,10 +7,8 @@ Allow: /
 # https://teknoversus.com.tr/llms.txt
 
 # ---- AI crawlers explicitly welcomed ----
-# Goal: visibility in ChatGPT, Perplexity, Google AI Overviews and similar
-# surfaces. Both "training" and "live search/citation" bots are allowed -
-# blocking training bots while allowing only search bots would reduce
-# overall visibility.
+# Both "live search/citation" bots and "training" bots are allowed.
+# Allowing training bots is a content-use choice; it is not a ranking signal.
 
 # OpenAI
 User-agent: GPTBot

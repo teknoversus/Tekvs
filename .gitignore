@@ -36,3 +36,4 @@ node_modules/
 
 # egress: build her seferinde üretir
 assets/urunler.json
+lib/indexnow-kuyruk.json

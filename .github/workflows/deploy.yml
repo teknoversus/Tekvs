@@ -266,6 +266,12 @@ jobs:
             exit 1
           fi
 
+      # 22 Aralık 2026: IndexNow, dosyalar canlıya çıktıktan sonra ve yalnızca
+      # eklenen/değişen/silinen adreslerle bildirilir. Hata deploy'u durdurmaz.
+      - name: IndexNow'a değişen adresleri bildir
+        continue-on-error: true
+        run: node scripts/indexnow-ping.js
+
       # ============================================================
       # 22 Ekim 2026: Yayındaki karşılaştırma kaydını (lib/yayinda-ciftler.txt)
       # repoya geri yaz. Bir sonraki build bu listedeki ikilileri yine üretir

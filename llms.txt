@@ -1,10 +1,21 @@
 # TeknoVersus
 
-> TeknoVersus, Türkiye pazarındaki teknoloji ürünlerini (telefon, dizüstü bilgisayar, tablet, kulaklık, kamera, akıllı saat, televizyon) gerçek fiyat ve teknik özellik verilerine dayanan bir fiyat/performans skoruyla karşılaştıran bir tüketici elektroniği sitesidir.
+> TeknoVersus, Türkiye pazarındaki teknoloji ürünlerini (telefon, dizüstü bilgisayar, tablet, kulaklık, kamera, akıllı saat, televizyon) fiyat ve teknik özellik verilerinden hesaplanan performans ve fiyat/performans puanlarıyla karşılaştıran bir tüketici elektroniği sitesidir.
 
-TeknoVersus'ta her ürün, kendi kategorisi içindeki diğer ürünlere göre hesaplanan 0-100 arası bir fiyat/performans skoruna sahiptir. Skorlar; fiyat, teknik özellikler (işlemci, RAM, ekran, pil, kamera gibi kategoriye özgü kriterler) kullanılarak nesnel olarak hesaplanır — editöryal veya sübjektif bir değerlendirme değildir. Fiyatı henüz açıklanmamış ürünler için skor veya fiyat asla uydurulmaz, "fiyat bilgisi yok" olarak belirtilir.
+TeknoVersus iki ayrı puan kullanır, ikisi de 0-100 arasındadır ve yalnızca teknik özelliklerden ve fiyattan algoritmayla hesaplanır:
+
+- Performans puanı: yalnızca teknik özelliklere bakar, fiyatı hesaba katmaz. Ürünün kendi kategorisindeki donanım gücünü gösterir.
+- Fiyat/performans puanı: ürünü benzer fiyattaki modellerle kıyaslar. 50, fiyatına göre tipik; 70 üstü, fiyatına göre güçlü demektir.
+
+İki puan farklı ürünleri öne çıkarabilir. Bunlar kullanıcı puanı, laboratuvar ölçümü veya elle verilmiş editör notu değildir; TeknoVersus ürün testi yapmaz. Fiyatı açıklanmamış ürünler için fiyat veya fiyat/performans puanı uydurulmaz.
 
 Site tamamen Türkçedir ve Türkiye pazarına (TL fiyatları, Türkiye'de satılan modeller, Türkçe teknik terimler) odaklıdır.
+
+## Hakkında ve Metodoloji
+
+- [Hakkımızda](https://teknoversus.com.tr/hakkimizda.html): Sitenin kim tarafından ve nasıl hazırlandığı
+- [Puanlar Nasıl Hesaplanıyor?](https://teknoversus.com.tr/hakkimizda.html#skor): Puanlama metodolojisi
+- [Yayın İlkeleri](https://teknoversus.com.tr/hakkimizda.html#yayin-ilkeleri): Kaynak, doğrulama ve düzeltme kuralları
 
 ## Kategoriler
 
@@ -18,6 +29,7 @@ Site tamamen Türkçedir ve Türkiye pazarına (TL fiyatları, Türkiye'de satı
 
 ## Rehberler
 
+- [Tüm Rehberler](https://teknoversus.com.tr/rehberler.html): Bütün satın alma rehberlerinin listesi
 - [Telefon Nasıl Seçilir?](https://teknoversus.com.tr/rehber/telefon-nasil-secilir.html): Telefon satın alırken dikkat edilmesi gereken kriterler ve terim açıklamaları
 - [Dizüstü Bilgisayar Nasıl Seçilir?](https://teknoversus.com.tr/rehber/dizustu-bilgisayar-nasil-secilir.html): Dizüstü seçim rehberi, ayrıca yaygın bakım/sorun giderme makalelerine bağlantılar içerir
 - [Tablet Nasıl Seçilir?](https://teknoversus.com.tr/rehber/tablet-nasil-secilir.html): Tablet seçim rehberi

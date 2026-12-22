@@ -28,3 +28,17 @@ fujifilm-vs-canon-kamera
 tcl-vs-huawei-telefon
 general-mobile-vs-apple-telefon
 nikon-vs-canon-kamera
+# 23 Aralık 2026: Search Console 404 raporundan eklenenler.
+casper-vs-apple-dizustu
+nubia-vs-apple-telefon
+casper-vs-asus-dizustu
+casper-vs-acer-dizustu
+nubia-vs-huawei-telefon
+nikon-vs-fujifilm-kamera
+nubia-vs-casper-telefon
+monster-vs-lenovo-dizustu
+tcl-vs-apple-telefon
+asus-vs-acer-dizustu
+google-vs-redmi-kulaklik
+apple-vs-acer-dizustu
+msi-vs-monster-dizustu

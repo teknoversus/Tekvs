@@ -1091,3 +1091,13 @@ rehber/dell-pro-max-18-plus-trend_2026090553-alinir-mi.html
 rehber/msi-cyborg-15-a13ve-1479xtr-dizustu-bilgisayar-core-i7-13620h-15-6-fhd-144hz-16gb-ram-rtx4050-gddr6-6gb-512gb-ssd-dos-amazon_20260924_latest_005-fiyat-performans.html
 urun/casper-excalibur-g915-1362-8n70a-c-x17.html
 inceleme/casper-excalibur-g915-1362-8n70a-c-x17-inceleme.html
+# 23 Aralık 2026: Search Console 404 raporundan eklenenler.
+rehber/asus-rog-strix-scar-18-g835lxg-tq547-laptop_20260924_013-fiyat-performans.html
+rehber/asus-rog-zephyrus-tuf-yeni-nesil-amd-intel-cipli-modeller-p_1787255555718-fiyat-performans.html
+rehber/apple-airpods-pro-3-s5-fiyat-performans.html
+inceleme/lenovo-loq-15ahp10-amd-ryzen-7-250-16gb-1tb-ssd-rtx-5050-8gb-100w-15-6-fhd-ips-panel-144hz-freedos-tasinabilir-bilgisayar-amazon_20260924_latest_029-inceleme.html
+rehber/dell-vostro-3530-n3404pvnb3530u08-i5-1334u-16gb-512ssd-15-6-fhd-w11p-dizustu-bilgisayar-cnt009-amazon_20260924_040-alinir-mi.html
+inceleme/msi-cyborg-17-b13wfkg-092xtr-dizustu-bilgisayar-geforce-rtx5060-gddr7-8gb-intel-core-i7-13620h-17-3-fhd-144hz-32gb-ram-dd-amazon_20260924_latest_003-inceleme.html
+urun/hp-ai-15-fd2026nta70-amazon_20260924_029.html
+rehber/redmi-buds-6-play-n11-alinir-mi.html
+rehber/marshall-minor-iii-y34-alinir-mi.html

@@ -2956,6 +2956,7 @@ t33|xia_redmipro	honor-pad-v9-vs-xiaomi-redmi-pad-pro-a113838b82a1.html
 hon_x8a|t32	honor-pad-x8a-vs-honor-pad-10-0111ec5b2e36.html
 hon_x8a|hon_x8c	honor-pad-x8a-vs-honor-pad-x8c-5b44983dfea0.html
 hon_x8a|t34	honor-pad-x8a-vs-huawei-matepad-11-5-s-2026-a4f4d7d9607e.html
+hon_x8a|huawei-matepad-air-z	honor-pad-x8a-vs-huawei-matepad-air-z-deffd6734632.html
 hon_x8a|poco_pad_x1	honor-pad-x8a-vs-poco-pad-x1-208f8acf050d.html
 hon_x8a|ree_m11pro	honor-pad-x8a-vs-reeder-m11-pro-max-9854d7d21314.html
 hon_x8a|tcl_11gen2	honor-pad-x8a-vs-tcl-tab-11-gen2-2e7ae2145569.html
@@ -3295,6 +3296,9 @@ huawei_matepad_air12_2026|y48	huawei-matepad-air-12-2026-vs-huawei-matepad-pro-1
 huawei_matepad_air12_2026|huawei_matepad_pro_max_132	huawei-matepad-air-12-2026-vs-huawei-matepad-pro-max-13-2-15ec2ffd2540.html
 huawei_matepad_air12_2026|lenovo-p12	huawei-matepad-air-12-2026-vs-lenovo-tab-p12-54c4591d7207.html
 huawei_matepad_air12_2026|t31	huawei-matepad-air-12-2026-vs-xiaomi-pad-mini-ec0779de3828.html
+huawei-matepad-air-z|t32	huawei-matepad-air-z-vs-honor-pad-10-fdb4e962b9b8.html
+huawei-matepad-air-z|t34	huawei-matepad-air-z-vs-huawei-matepad-11-5-s-2026-91d54945d1a9.html
+huawei-matepad-air-z|poco_pad_x1	huawei-matepad-air-z-vs-poco-pad-x1-749cf1f8541a.html
 huawei-matepad-pro-10-8-2021|t24	huawei-matepad-pro-10-8-2021-vs-apple-ipad-pro-13-m5-9a4393f4aa9b.html
 huawei-matepad-pro-10-8-2021|huawei-matepad-pro-11-2022	huawei-matepad-pro-10-8-2021-vs-huawei-matepad-pro-11-2022-af2508f9deab.html
 huawei-matepad-pro-10-8-2021|huawei-matepad-pro-12-6-2021	huawei-matepad-pro-10-8-2021-vs-huawei-matepad-pro-12-6-2021-e57f4bd39750.html

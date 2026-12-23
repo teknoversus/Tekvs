@@ -1387,5 +1387,617 @@
    }
   ],
   "sonuc": "Galaxy telefonunuz varsa Buds3 FE; yoksa daha uzun pil ve daha düşük fiyatıyla Soundcore P31i daha akıllıca bir seçim."
+ },
+ "hon_pad20|hua12x8": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İki tabletin ekranı ve pili kağıt üstünde birbirine yakın: ikisi de 12 inç civarında ve 10.100 mAh. Aradaki yaklaşık dokuz bin liralık farkı MatePad 12 X tarafında iki kat depolama, 8 GB RAM ve 144 Hz ekran açıklıyor. HONOR Pad 20'nin 6 GB RAM'i ve 128 GB alanı ders ve video için yeter, çok uygulamayla çalışırken dar gelir.",
+   "Asıl ayrım yazılımda. HONOR'da Google Play hazır geliyor, Huawei'de gelmiyor. Gmail, Drive, Classroom gibi uygulamalarla çalışıyorsanız bu madde donanım farkından önemli. MatePad'in güçlü olduğu yer not alma ve kendi ofis uygulamaları."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad20",
+    "metin": "Google uygulamalarını kullanan, video ve ders için uygun fiyatlı büyük tablet arayanlar."
+   },
+   {
+    "urun": "hua12x8",
+    "metin": "Kalemle not alan, daha çok depolama isteyen ve Google hizmetlerine bağlı olmayanlar."
+   }
+  ],
+  "sonuc": "Çoğu kişi için HONOR Pad 20 daha rahat bir tercih. MatePad 12 X, yazılımını bilerek alana iyi bir çalışma tableti olur."
+ },
+ "p_new_027|p_new_052": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Fiyatları birbirine çok yakın, bu yüzden kararı ekran ve pil veriyor. Redmi Watch 6 daha büyük, 2,07 inç bir ekran taşıyor ve üretici 24 güne kadar pil ömrü açıklıyor. Honor Watch 5'te bu değerler 1,85 inç ve 15 gün.",
+   "Koşu ve yürüyüşte konum takibi yapacaklar için Redmi'nin çift frekanslı GPS'i ayrıca anlamlı; yüksek binaların arasında rotanın kaymasını azaltır. Honor'un 1,85 inç ekranı ise ince bileklerde daha derli toplu durur. Üreticinin pil süresi hafif kullanıma göre verilir, GPS'le spor yaptıkça ikisinde de belirgin kısalır."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_052",
+    "metin": "İnce bilekli olanlar, HONOR telefon kullananlar, saatini daha uygun fiyata bulanlar."
+   },
+   {
+    "urun": "p_new_027",
+    "metin": "Büyük ekran, uzun pil ve açık havada daha tutarlı rota kaydı isteyenler."
+   }
+  ],
+  "sonuc": "Aradaki fark birkaç yüz lirayı geçmiyorsa Redmi Watch 6 parasını daha iyi karşılıyor."
+ },
+ "hon_pad20_paper|t33": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Aynı markanın iki tableti, iki ayrı iş için yapılmış. Pad 20 Paperlike Edition'da parlamayı azaltan mat ekran var; uzun okuma ve kalemle yazma için rahat. Pad V9 ise 144 Hz ekranı ve Dimensity 8350 Elite işlemcisiyle oyun ve hızlı kullanım tarafında.",
+   "Mat yüzeyin bedeli renklerin biraz sönük görünmesi, film izlerken V9'un klasik paneli daha canlı durur. V9 aynı zamanda 50 gram daha hafif ve daha küçük. Pil kapasitesi ikisinde de 10.100 mAh, yani dayanma süresini kapasite değil kullanım belirler."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad20_paper",
+    "metin": "Çok okuyan, not alan, ışık altında çalışan öğrenciler."
+   },
+   {
+    "urun": "t33",
+    "metin": "Oyun oynayan, dizi izleyen ve tableti elde tutan kullanıcılar."
+   }
+  ],
+  "sonuc": "Ders ve okuma için Paperlike, eğlence ve performans için Pad V9. Kararsızsanız V9 daha genel amaçlı."
+ },
+ "hon_pad_x9b_max|poco_pad_m1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Neredeyse aynı fiyata satılan bu iki tablet arasında donanım farkı büyük. POCO Pad M1'de 12.000 mAh pil, 8 GB RAM ve 256 GB depolama var. HONOR Pad X9b Max'te bu değerler 10.100 mAh, 6 GB ve 128 GB.",
+   "HONOR'un tek açık üstünlüğü 13 inçlik ekranı. Film izlerken ya da iki sayfayı yan yana açarken bu boyut fark edilir. Buna karşılık büyük tablet elde ağır gelir, çoğunlukla masada ya da standda kullanılır. POCO da hafif değil, 610 gram. HONOR'un işlemcisini resmi kaynaktan doğrulayamadığımız için tabloda boş duruyor, oyun planınız varsa almadan önce öğrenin."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad_x9b_max",
+    "metin": "En büyük ekranı isteyip tableti yalnızca video ve okuma için kullanacaklar."
+   },
+   {
+    "urun": "poco_pad_m1",
+    "metin": "Uzun pil, daha çok depolama ve genel kullanım için tablet arayanlar."
+   }
+  ],
+  "sonuc": "Ekran boyutu tek ölçütünüz değilse POCO Pad M1 bu bütçede daha dolu."
+ },
+ "poco-x8-pro-max-2026|x_17t": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Fiyatları yakın ama iki farklı telefon. POCO X8 Pro Max 8.500 mAh pil, daha güçlü işlemci ve 512 GB depolama veriyor. Xiaomi 17T ise 6,59 inç ekranı ve 200 gram ağırlığıyla elde daha rahat, arkasında da üç kamera var.",
+   "POCO'da arka kamera sayısı iki. Fotoğraf sizin için telefonun ana işlerinden biriyse 17T daha çok seçenek sunar, ön kamerası da 32 MP. Oyun oynuyor ve gün içinde şarj aramak istemiyorsanız POCO'nun 2.000 mAh fazlası günlük hayatta hemen fark edilir."
+  ],
+  "secim": [
+   {
+    "urun": "poco-x8-pro-max-2026",
+    "metin": "Oyuncular, pil ömrünü öne koyanlar, 256 GB'ı yetmeyenler."
+   },
+   {
+    "urun": "x_17t",
+    "metin": "Daha küçük ve hafif telefon isteyenler, kamera çeşitliliği arayanlar."
+   }
+  ],
+  "sonuc": "Güç ve pil için POCO, kamera ve taşıma rahatlığı için 17T. Aynı fiyattaysalar depolama farkı POCO'yu bir adım öne çıkarıyor."
+ },
+ "p_a26_5g|redmi-note-15-pro-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Arada yaklaşık beş bin lira var ve bu fark donanıma net biçimde yansıyor. Redmi Note 15 Pro 5G daha büyük pil, 8 GB RAM, iki kat depolama ve daha güçlü su koruması sunuyor. Galaxy A26 5G'nin 6 GB RAM'i ve 128 GB alanı bugün idare eder, iki yıl sonra zorlar.",
+   "Samsung'un savunması başka yerde: yaygın servis, uzun güncelleme sözü ve ikinci elde daha kolay satılması. Hafif kullanan ve telefonunu uzun süre değiştirmeyen biri için bunlar gerçek değer. Samsung'un arayüzünde reklam ve öneri bildirimi de daha az çıkıyor."
+  ],
+  "secim": [
+   {
+    "urun": "p_a26_5g",
+    "metin": "Sade kullanım, uzun güncelleme ve yakın servis isteyenler, bütçesi 20 bin liranın altında olanlar."
+   },
+   {
+    "urun": "redmi-note-15-pro-5g-2026",
+    "metin": "Pil, depolama ve performansı birlikte isteyenler, telefonu yoğun kullananlar."
+   }
+  ],
+  "sonuc": "Beş bin liralık farkı verebiliyorsanız Redmi. Bütçe sınırlıysa A26 işini görür."
+ },
+ "poco-x8-pro-2026|samsung-galaxy-s25-fe": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "POCO X8 Pro daha ucuz ve kağıt üstünde daha dolu: 12 GB RAM, 512 GB depolama, 6.500 mAh pil. Galaxy S25 FE'de 8 GB RAM, 256 GB depolama ve 4.900 mAh pil bulunuyor. Yalnızca bu satırlara bakan biri için karar kolay.",
+   "FE'yi savunan iki şey var. Birincisi kamera: üç arka kameranın arasında optik yakınlaştırma yapan bir telefoto bulunuyor, POCO'da yok. İkincisi yazılım: Samsung bu modele yedi yıl güncelleme sözü verdi. Telefonu dört beş yıl kullanacaksanız ya da ikinci elde satacaksanız bu iki madde fiyat farkını kapatabilir."
+  ],
+  "secim": [
+   {
+    "urun": "poco-x8-pro-2026",
+    "metin": "Oyun oynayan, çok dosya saklayan, pili uzun gitsin diyenler."
+   },
+   {
+    "urun": "samsung-galaxy-s25-fe",
+    "metin": "Uzak çekim yapanlar, uzun yıllar güncelleme ve yaygın servis isteyenler."
+   }
+  ],
+  "sonuc": "İki üç yıllık kullanım için POCO, daha uzun vade ve kamera için S25 FE."
+ },
+ "poco-x8-pro-2026|x_17t": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Bu iki telefon aynı ailenin parçaları gibi: aynı boyutta ekran, aynı pil kapasitesi, birbirine çok yakın işlemciler. Fark, POCO X8 Pro'nun yaklaşık yedi bin lira ucuz olması ve buna rağmen iki kat depolamayla gelmesi.",
+   "Xiaomi 17T'nin fazladan istediği para kameraya gidiyor. Arkada üç, önde 32 MP kamera var; POCO'da arkada iki, önde 20 MP. Günlük fotoğrafını sosyal medyada paylaşan biri için bu fark her zaman yedi bin lira etmez. Portre ve yakınlaştırma sık kullanıyorsanız eder."
+  ],
+  "secim": [
+   {
+    "urun": "poco-x8-pro-2026",
+    "metin": "Aynı hızı daha ucuza isteyenler, 512 GB depolamayı kullanacaklar."
+   },
+   {
+    "urun": "x_17t",
+    "metin": "Fotoğrafa ve özçekime önem verenler."
+   }
+  ],
+  "sonuc": "Kamera öncelik değilse POCO X8 Pro almamak için pek sebep yok."
+ },
+ "tv46|tv50": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İkisi de 144 Hz ve ikisi de Dolby Vision ile HDR10+ destekliyor. Yaklaşık yirmi bin liralık farkın sebebi arka aydınlatma: C6K'da QD-Mini LED, P8K'da klasik QLED var.",
+   "Bu fark gündüz haber izlerken neredeyse görünmez. Karanlık odada film açtığınızda ise P8K'da siyah alanlar hafif griye çalar, C6K'da daha koyu kalır ve parlak nesnelerin etrafı daha temiz durur. Konsolu olup akşamları ışıkları açık oynayan biri P8K ile gayet mutlu olur, artan parayla da iyi bir soundbar alabilir."
+  ],
+  "secim": [
+   {
+    "urun": "tv50",
+    "metin": "Akşam film izleyenler, HDR içeriğin farkını görmek isteyenler."
+   },
+   {
+    "urun": "tv46",
+    "metin": "Maç, genel yayın ve konsol için uygun fiyatlı 144 Hz ekran arayanlar."
+   }
+  ],
+  "sonuc": "Film ağırlıklıysa C6K, bütçe ağırlıklıysa P8K. P8K'nın fiyat/performansı şaşırtıcı derecede iyi."
+ },
+ "act01|act04": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Osmo Action 6 daha büyük sensör taşıyor, 20 metreye kadar kılıfsız suya giriyor ve daha hafif. Insta360 Ace Pro 2 ise yaklaşık sekiz bin lira daha ucuz ve yukarı kalkan ekranı var. Video çözünürlükleri aynı: 8K30 ve 4K120.",
+   "Kendini çekenler için ekran konusu göründüğünden önemli. Ace Pro 2'nin 2,5 inç ekranı açılıp öne dönüyor, kadrajı büyük ekrandan görüyorsunuz. Action 6'da önde küçük ikinci bir ekran var. Dalış ve şnorkel yapan, sabah erken ya da akşam çekim yapan biri için ise büyük sensör ve su derinliği DJI'ı öne taşır."
+  ],
+  "secim": [
+   {
+    "urun": "act01",
+    "metin": "Dalış, su sporu ve düşük ışıkta çekim yapanlar, DJI mikrofon kullananlar."
+   },
+   {
+    "urun": "act04",
+    "metin": "Vlog çekenler, kendini kadrajda görmek isteyenler, bütçesini korumak isteyenler."
+   }
+  ],
+  "sonuc": "Su ve düşük ışık için Action 6, vlog ve fiyat için Ace Pro 2."
+ },
+ "p_huawei_2025_huawei_watch_gt_7|p_recent_2026_008": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Watch GT 7'nin fiyatı Xiaomi Watch S5'in neredeyse iki katı. Karşılığında çift frekanslı GPS, barometre, kablosuz şarj ve daha kapsamlı spor özellikleri geliyor. Haftada birkaç kez koşan ya da doğada yürüyen biri bunları kullanır.",
+   "Saatini bildirim, uyku ve adım için takan biri için bu fark büyük ölçüde boşa gider, Watch S5 aynı işi yarı fiyatına yapar. Watch S5'in ağırlık ve pil gibi bazı değerlerini resmi kaynaktan doğrulayamadığımız için tabloda boş bıraktık. İkisi de hem Android hem iPhone ile çalışıyor. Temassız ödeme özelliği ikisinde de yazsa da Türkiye'de bankanızın desteklediğini baştan kontrol edin."
+  ],
+  "secim": [
+   {
+    "urun": "p_huawei_2025_huawei_watch_gt_7",
+    "metin": "Düzenli spor yapanlar, rota kaydı ve irtifa verisi isteyenler."
+   },
+   {
+    "urun": "p_recent_2026_008",
+    "metin": "Günlük takip ve şık bir saat için daha az harcamak isteyenler."
+   }
+  ],
+  "sonuc": "Spor yapıyorsanız GT 7, yapmıyorsanız Watch S5 yeter."
+ },
+ "hon_pad20_pro_paper|huawei-pro122-2025": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İkisi de mat ekranlı, ikisi de not ve okuma için düşünülmüş. MatePad Pro 12.2'nin ekranı ise başka bir sınıfta: Tandem OLED panel hem siyahı tam kapatıyor hem de mat yüzeyin yol açtığı renk solgunluğunu daha iyi dengeliyor. Ayrıca 12 GB RAM ve 512 GB depolama var.",
+   "HONOR Pad 20 Pro Paperlike on bin liradan fazla daha ucuz ve Google Play hazır geliyor. Snapdragon 8s Gen 4 işlemci ve 165 Hz ekranla oyun tarafında da rahat. Huawei'de Google hizmetleri olmadan yaşamak gerekiyor, bu kişiye göre küçük ya da çok büyük bir sorun."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad20_pro_paper",
+    "metin": "Google uygulamalarını kullanan, okuma ile oyunu tek tablette birleştirmek isteyenler."
+   },
+   {
+    "urun": "huawei-pro122-2025",
+    "metin": "Ekran kalitesini her şeyin önüne koyan, çizim yapan ve Huawei ekosistemini kullananlar."
+   }
+  ],
+  "sonuc": "En iyi ekran Huawei'de, en sorunsuz kullanım HONOR'da. Çoğu kişiye HONOR daha uygun."
+ },
+ "p_1787255590831|p_new_016": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İlk soru telefonunuz. Android kullanıyorsanız Apple Watch Ultra 3 çalışmaz ve karar burada biter. iPhone kullanıyorsanız mesajlara yanıt verme, uygulama sayısı ve telefonla uyum konusunda Apple belirgin önde.",
+   "Watch Ultimate 2'nin güçlü tarafı su ve pil. 20 ATM dayanıklılıkla daha derine iniyor ve yoğun kullanımda 4,5 gün, tasarruflu kullanımda çok daha uzun gidiyor. Ultra 3 iki güne varmadan şarj istiyor. Ağırlıkta ise tablo tersine dönüyor: Apple 61,6 gram, Huawei 80 gram. Uyurken saat takanlar bu 18 gramı hisseder."
+  ],
+  "secim": [
+   {
+    "urun": "p_1787255590831",
+    "metin": "iPhone kullanan sporcular, uygulama ve bildirim zenginliği isteyenler."
+   },
+   {
+    "urun": "p_new_016",
+    "metin": "Android kullananlar, dalış yapanlar, birkaç günlük geziye şarj cihazsız çıkanlar."
+   }
+  ],
+  "sonuc": "iPhone varsa Ultra 3, yoksa ya da pil önceliğinizse Watch Ultimate 2."
+ },
+ "n46|p14": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Bu karşılaştırmada kulaklığın sesinden önce telefonunuz belirleyici. AirPods 5 iPhone ile, Buds3 Pro Galaxy telefonla en iyi halini gösteriyor. Ters eşleşmede cihazlar arası geçiş ve bazı ses özellikleri devre dışı kalıyor.",
+   "Kulak yapısı ikinci soru. Buds3 Pro silikon uçlu, kulağı kapattığı için uçak ve otobüste gürültüyü daha iyi keser. AirPods 5 uçsuz tasarımıyla kulağı doldurmuyor, uzun süre takınca daha az yoruyor ama dış sesi aynı ölçüde kesmesi beklenmez. Pilde Buds3 Pro önde: gürültü engelleme açıkken 6 saat veriyor. Standart AirPods 5'te 6 saat ancak gürültü engelleme kapalıyken geçerli, açıkken 4 saate iniyor."
+  ],
+  "secim": [
+   {
+    "urun": "p14",
+    "metin": "iPhone kullananlar, silikon uçtan rahatsız olanlar."
+   },
+   {
+    "urun": "n46",
+    "metin": "Galaxy telefon kullananlar, yolculukta güçlü gürültü engelleme arayanlar."
+   }
+  ],
+  "sonuc": "Telefonunuzun markasını takip edin. Marka fark etmiyorsa gürültü engelleme için Buds3 Pro."
+ },
+ "p_new_021|p_new_024": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "T-Rex Ultra 2 yaklaşık sekiz bin lira daha pahalı. Fazladan aldığınız şey 30 güne uzanan pil ve harita için iki kattan fazla dahili alan. T-Rex 3 Pro 21 günle zaten çoğu kullanıcının ihtiyacını aşıyor ve ondan 20 gram daha hafif.",
+   "89 gram ağırlığı küçümsemeyin. Uyku takibi için saati gece takacaksanız ya da koşuyorsanız 68,8 gramlık Pro daha rahat eder. Ultra 2 çok günlük trekking, bisiklet turu ve kamp için anlamlı; hafta sonu yürüyüşü için fazla. İkisinde de çift bantlı GPS ve 10 ATM su direnci var."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_021",
+    "metin": "Koşan, salona giden, saatini gece de takanlar."
+   },
+   {
+    "urun": "p_new_024",
+    "metin": "Çok günlük doğa gezilerine çıkanlar, geniş harita alanı isteyenler."
+   }
+  ],
+  "sonuc": "Neredeyse herkes için T-Rex 3 Pro. Ultra 2'yi pil süresine gerçekten ihtiyacınız varsa alın."
+ },
+ "huawei_matepad_air12_2026|t22": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Donanım tablosu Huawei'yi gösteriyor: OLED mat ekran, 144 Hz, 12 GB RAM ve 256 GB depolama. iPad Air 11'de 60 Hz LCD ve 128 GB var. Buna rağmen satışta iPad'in önde olmasının sebebi uygulamalar. Procreate, LumaFusion ve benzeri üretim uygulamalarının en olgun halleri iPadOS'ta.",
+   "M3 işlemci bu tablet için fazlasıyla güçlü ve Apple Pencil Pro desteği çizim yapanlar için önemli. Huawei'de kağıda yakın yazma hissi ve daha büyük ekran var, ama Google hizmetleri hazır gelmiyor. Yaklaşık dokuz bin liralık farkı da eklerseniz MatePad Air daha çok ekran ve okuma deneyimi için alınacak bir tablet."
+  ],
+  "secim": [
+   {
+    "urun": "t22",
+    "metin": "Çizim, kurgu ve müzik uygulamalarıyla çalışanlar, iPhone ve Mac kullananlar."
+   },
+   {
+    "urun": "huawei_matepad_air12_2026",
+    "metin": "Uzun okuyan, kalemle not tutan, akıcı ve parlamayan ekran isteyenler."
+   }
+  ],
+  "sonuc": "Uygulama için iPad Air, ekran için MatePad Air 12."
+ },
+ "poco-f9-ultra-2026|xiaomi-15t-pro-2025": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Arada yirmi altı bin lira civarında fark var. F9 Ultra daha yeni işlemci, 16 GB RAM, 8.050 mAh pil ve 185 Hz ekranla geliyor. Xiaomi 15T Pro bir önceki yılın modeli olsa da gündelik kullanımda yavaş hissettirecek bir telefon değil.",
+   "Kararı kolaylaştıran soru şu: telefonda ağır oyun oynuyor musunuz? Oynuyorsanız F9 Ultra'nın pili ve işlemcisi karşılığını verir. Oynamıyorsanız farkın büyük kısmını fark etmezsiniz, üstelik 15T Pro 25 gram daha hafif. İkisinde de 512 GB depolama ve üç arka kamera bulunuyor."
+  ],
+  "secim": [
+   {
+    "urun": "poco-f9-ultra-2026",
+    "metin": "Mobil oyuncular, iki güne yakın pil arayanlar, telefonu uzun yıllar kullanacaklar."
+   },
+   {
+    "urun": "xiaomi-15t-pro-2025",
+    "metin": "Amiral gemisine yakın deneyimi daha makul fiyata isteyenler."
+   }
+  ],
+  "sonuc": "Çoğu kullanıcı için 15T Pro yeterli. F9 Ultra gücünü kullanacak kişiye göre."
+ },
+ "p_1787680633621_81|redmi-15c-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Biri eski nesil orta sınıf, diğeri yeni nesil giriş modeli. Redmi Note 13 Pro'nun AMOLED ekranı, Full HD+ çözünürlüğü ve işlemcisi Redmi 15C 5G'den belirgin iyi. Yeni olan her zaman daha iyi değildir sözünün güzel bir örneği.",
+   "15C 5G'nin üstün olduğu iki nokta 6.000 mAh pil ve daha uzun sürecek güncelleme desteği. 6,9 inç ekranı büyük ama çözünürlüğü düşük, yazılar pürüzlü görünür. Note 13 Pro Android 13 ile çıktığı için yazılım ömrünün önemli bir kısmını kullandı."
+  ],
+  "secim": [
+   {
+    "urun": "p_1787680633621_81",
+    "metin": "Ekran kalitesi, fotoğraf ve akıcılık arayanlar."
+   },
+   {
+    "urun": "redmi-15c-5g-2026",
+    "metin": "Pil süresini ve büyük yazıyı öne koyanlar, telefonu yalnızca temel işler için kullananlar."
+   }
+  ],
+  "sonuc": "Üç dört bin liralık fark için Note 13 Pro daha keyifli bir telefon. Temel kullanımda 15C 5G yeter."
+ },
+ "h21|s3": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "M2'li iPad Pro bugün de çoğu iş için fazlasıyla hızlı. M5'in getirdiği en görünür yenilik işlemci değil ekran: Tandem OLED panel siyahları tam karartıyor ve HDR içerikte çok daha parlak çıkıyor. Kasa da 444 grama inmiş.",
+   "M5 modelde başlangıç depolaması 256 GB, M2'de 128 GB. Fiyatları karşılaştırırken bunu hesaba katın, aynı depolamaya geldiğinizde fark biraz daralıyor. Kalem de değişiyor: ikinci nesil Apple Pencil M5'te, Pencil Pro ise M2'de çalışmıyor. Elinizde kalem varsa geçişte onu da yenilemeniz gerekecek."
+  ],
+  "secim": [
+   {
+    "urun": "h21",
+    "metin": "Not, ders, orta düzey çizim ve kurgu yapanlar, 120 Hz iPad'i daha uygun fiyata isteyenler."
+   },
+   {
+    "urun": "s3",
+    "metin": "Renk ve HDR ile profesyonel çalışanlar, yerel yapay zekâ ve ağır kurgu kullananlar."
+   }
+  ],
+  "sonuc": "M2 sahibiyseniz geçmek için acele etmeyin. Sıfırdan alıyorsanız ve ekran işinizin parçasıysa M5."
+ },
+ "t32|t54": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "HONOR Pad 10 yedi bin liradan fazla daha ucuz, ekranı daha büyük ve pili daha yüksek kapasiteli. Google Play da hazır geliyor. MatePad 11.5 S'nin bunlara karşı öne sürdüğü şey mat ekranı: ışık altında yansımıyor ve kalemle yazarken kağıda yakın bir direnç veriyor.",
+   "Not tutmayacaksanız bu ekran için fazla para ödemenin anlamı kalmıyor. Gün boyu PDF işaretleyen ya da ders notu yazan biri içinse fark gerçek. Huawei'nin çözünürlüğü de daha yüksek, 11,5 inçte metinler daha keskin duruyor. Kalem iki modelde de ayrı satılıyor."
+  ],
+  "secim": [
+   {
+    "urun": "t32",
+    "metin": "Dizi, ders ve genel kullanım için büyük ve uygun fiyatlı tablet arayanlar."
+   },
+   {
+    "urun": "t54",
+    "metin": "Çok okuyan ve elle not alan, Google hizmetlerine ihtiyaç duymayanlar."
+   }
+  ],
+  "sonuc": "Genel kullanım için HONOR Pad 10. PaperMatte yalnızca kalemi elinizden düşürmeyecekseniz."
+ },
+ "n49|n52": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Beş yüz lira civarında bir farkla bambaşka iki kulaklık. JBL Tune Buds 2 silikon uçlu ve aktif gürültü engelleme var. FreeBuds SE 3 kulağa oturan uçsuz tasarımda, gürültü engelleme yok.",
+   "Toplu taşımada müzik dinliyorsanız JBL'in farkı ilk gün ortaya çıkar; sesi açmadan duyabilirsiniz. Ofiste ya da evde takıp etrafı da duymak istiyorsanız FreeBuds SE 3 daha rahat, kulaklık başına 3,8 gramla ağırlığı hissedilmiyor. Toplam pil süresi iki modelde de 40 saatin üstünde, bu konuda seçim yapmanız gerekmiyor."
+  ],
+  "secim": [
+   {
+    "urun": "n52",
+    "metin": "Kulak içi tıkaçtan rahatsız olanlar, çevre sesini duymak isteyenler, en ucuzunu arayanlar."
+   },
+   {
+    "urun": "n49",
+    "metin": "Otobüs ve metroda dinleyenler, spor yapanlar, daha dolu bas isteyenler."
+   }
+  ],
+  "sonuc": "Beş yüz lira daha verip JBL almak çoğu kişiyi daha memnun eder."
+ },
+ "redmi-note-15-pro-plus-5g-2026|samsung-galaxy-a37-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi Note 15 Pro+ yaklaşık beş altı bin lira daha pahalı ve bunun karşılığını pil, işlemci ve ön kamerada veriyor. Galaxy A37 daha ince, 11 gram daha hafif ve üç arka kamerasıyla ultra geniş çekimde daha esnek.",
+   "İki telefon da IP68 korumalı ve 256 GB depolamalı, yani temel ihtiyaçlarda birini eksik bırakmıyorsunuz. Samsung'un güncelleme desteği ve servis yaygınlığı uzun vadede işe yarar. Redmi'nin 6.500 mAh pili ise bugünden itibaren her akşam fark edilir. 200 MP ana kamera iyi ışıkta ayrıntı kazandırıyor, gece farkı bu kadar açık olmaz."
+  ],
+  "secim": [
+   {
+    "urun": "samsung-galaxy-a37-5g",
+    "metin": "Telefonunu uzun yıllar kullanan, sade arayüz ve hafif gövde isteyenler."
+   },
+   {
+    "urun": "redmi-note-15-pro-plus-5g-2026",
+    "metin": "Pil ömrü, oyun ve büyük ekran arayanlar."
+   }
+  ],
+  "sonuc": "Yoğun kullanımda Redmi, uzun vadeli ve sakin kullanımda Galaxy A37."
+ },
+ "tv11|tv12": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "C5 ile C6 arasında bir nesil var ve kataloğumuzdaki fiyatlarda tuhaf bir durum göze çarpıyor: yeni olan C6 daha ucuz. Stok azaldıkça eski modelin fiyatı yükselebiliyor. Böyle bir günde C5 almak için sebep kalmaz.",
+   "Fiyatlar eşitlendiğinde ya da C5 belirgin ucuzladığında tablo değişir. İkisi de aynı boyutta OLED panel, webOS ve Dolby Vision taşıyor. C6'nın 165 Hz'e çıkan yenileme seçenekleri bilgisayarını televizyona bağlayan oyuncuya yarar, konsollar 120 Hz'te kaldığı için PlayStation ve Xbox kullanıcısına ek bir şey katmaz."
+  ],
+  "secim": [
+   {
+    "urun": "tv11",
+    "metin": "C6'dan en az birkaç bin lira ucuza bulanlar, film ve konsol için OLED isteyenler."
+   },
+   {
+    "urun": "tv12",
+    "metin": "Bilgisayarda yüksek kare hızıyla oynayanlar, daha uzun yazılım desteği isteyenler."
+   }
+  ],
+  "sonuc": "Satın alacağınız gün fiyata bakın. Eşit fiyatta C6, ciddi indirimde C5."
+ },
+ "poco-f9-pro-2026|poco_f8_pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "F9 Pro on dokuz bin lira kadar daha pahalı. Karşılığında bir nesil yeni işlemci, 200 MP ana kamera, 32 MP ön kamera ve 185 Hz ekran geliyor. Ekran boyutu, RAM, depolama ve pil ise neredeyse aynı.",
+   "F8 Pro'nun Snapdragon 8 Elite işlemcisi hâlâ bugünkü oyunların istediğinden fazlasını veriyor. 185 Hz'i destekleyen oyun sayısı da az. Bu yüzden F9 Pro'nun gerçek kazancı kamera tarafında ve bir yıl daha uzun yazılım desteğinde. Fotoğraf çekmeyi sevmiyorsanız aradaki parayı cebinizde tutmak daha mantıklı."
+  ],
+  "secim": [
+   {
+    "urun": "poco_f8_pro",
+    "metin": "Üst seviye hızı daha az paraya isteyenler, oyuncular."
+   },
+   {
+    "urun": "poco-f9-pro-2026",
+    "metin": "Kamerayı sık kullananlar, telefonunu dört yıl ve üzeri tutmayı planlayanlar."
+   }
+  ],
+  "sonuc": "Fiyatlar bu haldeyken F8 Pro. F9 Pro'yu indirimde yeniden değerlendirin."
+ },
+ "p_new_015|p_new_052": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Watch Fit 5 dikdörtgen, ince ve 27 gram; bileklikle saat arası bir his veriyor. Honor Watch 5 biraz daha kalın ve 35 gram, buna karşılık üretici 15 güne kadar pil açıklıyor. Watch Fit 5'te bu süre 10 gün.",
+   "Ekranları neredeyse aynı boyutta, fiyatları arasında bin lira civarında fark var. Uykuda saat takmaktan rahatsız olanlar için 8 gram ve 2 milimetrelik incelik düşündüğünüzden çok şey değiştirir. Pil süreleri hafif kullanıma göre açıklanıyor, sürekli açık ekran ve GPS ile ikisi de birkaç güne iner."
+  ],
+  "secim": [
+   {
+    "urun": "p_new_052",
+    "metin": "Şarjı seyrek düşünmek isteyen ve daha az harcayanlar."
+   },
+   {
+    "urun": "p_new_015",
+    "metin": "Hafifliği öne koyanlar, uyku takibi yapanlar, ince bilekliler."
+   }
+  ],
+  "sonuc": "Rahatlık için Watch Fit 5, pil ve fiyat için Honor Watch 5."
+ },
+ "poco-x8-pro-2026|samsung-galaxy-s25": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Aynı soruya iki zıt cevap. Galaxy S25 küçük, 162 gram ve üç kameralı bir amiral gemisi. POCO X8 Pro daha büyük ekran, 6.500 mAh pil ve iki kat depolamayı on dört bin lira daha ucuza veriyor.",
+   "S25'in işlemcisi daha hızlı ve telefoto kamerası var, ama 4.000 mAh pil yoğun kullanımda akşamı zor görür. POCO'da böyle bir endişe yok. Elinizi ölçü alın: telefonu tek elle kullanıyorsanız 201 gramlık POCO ile 162 gramlık S25 arasındaki fark özellik tablosundan daha belirleyici olabilir."
+  ],
+  "secim": [
+   {
+    "urun": "poco-x8-pro-2026",
+    "metin": "Pil, depolama ve bütçeye önem verenler."
+   },
+   {
+    "urun": "samsung-galaxy-s25",
+    "metin": "Küçük telefon, iyi kamera ve uzun güncelleme desteği isteyenler."
+   }
+  ],
+  "sonuc": "Küçük telefon istemiyorsanız POCO X8 Pro daha çok şey veriyor."
+ },
+ "hon_pad_x9b_max|t29": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pad X9b Max'in 13 inç ekranı, Xiaomi Pad 8'in 11,2 inçinden gözle görülür büyük. Bunun dışında neredeyse her satırda Pad 8 önde: işlemci, RAM, depolama, 144 Hz ve çok daha keskin çözünürlük. Arada yedi bin lira var.",
+   "Tablet evde standda duracak ve film ekranı olarak kullanılacaksa HONOR ucuz ve büyük bir çözüm. Elde tutacak, not alacak, oyun oynayacaksanız 485 gramlık Pad 8 doğru tercih. Ders için alıyorsanız 128 GB depolamanın indirilen videolarla çabuk dolduğunu unutmayın."
+  ],
+  "secim": [
+   {
+    "urun": "hon_pad_x9b_max",
+    "metin": "Evde film izlemek için ucuz ve büyük ekran arayanlar."
+   },
+   {
+    "urun": "t29",
+    "metin": "Tabletini her işte kullanan, uzun yıllar yavaşlamasın isteyenler."
+   }
+  ],
+  "sonuc": "Bütçe yetiyorsa Xiaomi Pad 8. HONOR'u yalnızca ekran boyutu için seçin."
+ },
+ "h10|n2": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İkisi de artık eski model ve kataloğumuzdaki sıfır fiyatları donanımlarına göre çok yüksek. Bu karşılaştırma daha çok ikinci el alacaklar için anlamlı ve orada cevap net: iPhone 13.",
+   "iPhone 13'ün pili daha büyük, bu günlük kullanımda ilk fark edeceğiniz şey. Başlangıç depolaması 128 GB, iPhone 12'de 64 GB. 64 GB bugün fotoğraf ve WhatsApp ile kısa sürede doluyor. Kamera da düşük ışıkta daha iyi. iPhone 12'nin iOS desteği daha önce bitecek. İkinci elde pil sağlığı yüzde 85'in altındaysa pil değişimini fiyata ekleyin."
+  ],
+  "secim": [
+   {
+    "urun": "h10",
+    "metin": "Çok düşük bütçeyle iPhone'a geçmek isteyen ve 128 GB sürümünü bulanlar."
+   },
+   {
+    "urun": "n2",
+    "metin": "İkinci el iPhone alıp birkaç yıl kullanacaklar."
+   }
+  ],
+  "sonuc": "Arada makul bir fark varsa iPhone 13. Sıfır fiyatına ise ikisini de önermiyoruz."
+ },
+ "n3|n4": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone 15 kataloğumuzda iPhone 14'ten ucuz görünüyor. Bu durumda iPhone 14 almanın mantığı yok, çünkü 15 hemen her konuda daha iyi.",
+   "Günlük hayatta en çok işe yarayan yenilik USB-C girişi: tabletinizin ya da bilgisayarınızın kablosuyla şarj edebiliyorsunuz. 48 MP ana kamera kırparak 2x yakınlaştırmada daha temiz sonuç veriyor. Çentik yerine Dynamic Island geldi, ekran da güneşte daha parlak. İkisinde de 60 Hz ekran var ve ikisi de Apple Intelligence desteklemiyor. Bu özellik önemliyse en az iPhone 15 Pro ya da 16 serisine bakmak gerekir."
+  ],
+  "secim": [
+   {
+    "urun": "n3",
+    "metin": "Yalnızca çok ucuz bir ikinci el bulanlar."
+   },
+   {
+    "urun": "n4",
+    "metin": "USB-C, daha iyi kamera ve daha uzun güncelleme isteyenler."
+   }
+  ],
+  "sonuc": "iPhone 15. Fiyatı iPhone 16'ya yaklaşıyorsa bir üst nesle geçin."
+ },
+ "poco_pad_m1|poco_pad_x1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pad M1 büyük ekran ve 12.000 mAh pille evde kalan bir tablet. Pad X1 daha küçük, 110 gram daha hafif, daha hızlı ve 512 GB depolamalı. Arada üç bin lira var.",
+   "Ekran keskinliğinde X1 açık ara önde: 3200x2136 çözünürlük 11,2 inçte metinleri çok net gösteriyor, yenileme hızı da 144 Hz. M1'in 12,1 inç ekranı film için daha geniş ama daha az keskin. Çocukların video izleyeceği, uzun süre şarjsız kalacak bir tablet için M1; oyun, ders notu ve taşıma için X1 daha doğru."
+  ],
+  "secim": [
+   {
+    "urun": "poco_pad_m1",
+    "metin": "Uzun pil ve büyük ekranı uygun fiyata isteyenler, evde ortak tablet arayanlar."
+   },
+   {
+    "urun": "poco_pad_x1",
+    "metin": "Oyun oynayan, çok okuyan, tabletini çantada taşıyanlar."
+   }
+  ],
+  "sonuc": "Üç bin lira farka değer. Bütçe sıkışık değilse Pad X1."
+ },
+ "n11|t30": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Tab S10 FE+ 13,1 inç ekranı, IP68 koruması ve kutudan çıkan S Pen ile çalışma tableti. Xiaomi Pad 8 Pro ise bu fiyata bulunabilecek en hızlı tabletlerden biri ve 512 GB depolama ile geliyor.",
+   "Samsung'un işlemcisi günlük işler için yeterli, oyun ve ağır kurgu için değil. Xiaomi'de kalem ayrı satılıyor, bunu fiyata ekleyince aradaki fark kapanabilir, hatta tersine dönebilir. 664 gramlık S10 FE+ elde uzun süre tutulacak bir tablet değil, masada klavyeyle rahat eder. Pad 8 Pro 515 gramla çok daha taşınabilir."
+  ],
+  "secim": [
+   {
+    "urun": "n11",
+    "metin": "Kalemle not alan, büyük ekranda belge okuyan, su koruması isteyenler."
+   },
+   {
+    "urun": "t30",
+    "metin": "Oyun, video kurgu ve hızlı çoklu görev arayanlar."
+   }
+  ],
+  "sonuc": "Not ve belge için Samsung, performans için Xiaomi."
+ },
+ "apple-iphone-17-pro|s2": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Boyut farkı bu ikiliyi baştan ayırıyor. iPhone 17 Pro 6,3 inç ve tek elle kullanılabiliyor, Galaxy S26 Ultra 6,9 inç ve iki el istiyor. Fiyat tarafında kataloğumuzda S26 Ultra daha ucuz.",
+   "Yakınlaştırma, kalem ve ekran büyüklüğü arayan için S26 Ultra'nın eşi az. Dört arka kamerası ve S Pen'i var. iPhone 17 Pro ise video tarafında ve uygulamaların kamera ile uyumunda güçlü; Instagram gibi uygulamalarda doğrudan çekilen görüntü genelde daha tutarlı çıkıyor. İşletim sistemi değiştirmek de bir maliyet: satın aldığınız uygulamalar ve saatiniz yeni telefona taşınmayabilir."
+  ],
+  "secim": [
+   {
+    "urun": "apple-iphone-17-pro",
+    "metin": "Mac, iPad ya da Apple Watch kullananlar, küçük amiral gemisi ve video isteyenler."
+   },
+   {
+    "urun": "s2",
+    "metin": "Büyük ekran, uzak zoom ve kalemle not alma arayanlar."
+   }
+  ],
+  "sonuc": "Bugünkü sisteminizden memnunsanız orada kalın. Sıfırdan seçiyorsanız fiyat ve ekran için S26 Ultra, boyut ve video için iPhone 17 Pro."
+ },
+ "s2|s4": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "İki markanın en büyüğü ve ikisi de 6,9 inç. Kataloğumuzda S26 Ultra yirmi üç bin lira kadar daha ucuz ve 17 gram daha hafif. iPhone 17 Pro Max'in daha küçük görünen pil kapasitesine aldanmayın, iOS tarafında aynı mAh ile daha uzun süre alınabiliyor.",
+   "S26 Ultra'da dört arka kamera, S Pen ve ekranda bölünmüş pencereyle çalışma var, büyük ekranı iş için kullanan biri bunların hepsinden yararlanır. iPhone ikinci elde değerini daha iyi koruyor, üç yıl sonra satacaksanız ilk fiyat farkının bir kısmı geri gelir. Video çekimi ve aksesuar çeşitliliği de iPhone'un artıları."
+  ],
+  "secim": [
+   {
+    "urun": "s4",
+    "metin": "Apple cihazları kullananlar, çok video çekenler, telefonunu ileride satacaklar."
+   },
+   {
+    "urun": "s2",
+    "metin": "Kalem, uzak zoom ve daha düşük alış fiyatı isteyenler."
+   }
+  ],
+  "sonuc": "Yalnızca alış fiyatına bakarsanız S26 Ultra. Apple ekosistemindeyseniz fark, geçiş zahmetine değmeyebilir."
+ },
+ "p_new_011|s6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Bu iki saat rakip gibi görünse de aynı kişiye satılmıyor. Apple Watch yalnızca iPhone ile, Galaxy Watch9 yalnızca Android ile çalışıyor. Telefonunuz hangisiyse saatiniz de o.",
+   "Yine de ne beklemeniz gerektiğini bilmek iyi olur. İkisi de günlük şarj isteyen saatler: Series 11 yaklaşık bir gün, Watch9 kağıt üstünde bir buçuk günün biraz üstünde. EKG, SpO2 ve uyku takibi ikisinde de var. Watch9 çift frekanslı GPS ve vücut kompozisyonu ölçümü ekliyor. EKG gibi bazı sağlık özelliklerinin Galaxy tarafında tam çalışması için Samsung telefon gerekiyor, başka marka Android kullananlar bunu bilmeli."
+  ],
+  "secim": [
+   {
+    "urun": "s6",
+    "metin": "iPhone kullanan herkes için doğal seçim."
+   },
+   {
+    "urun": "p_new_011",
+    "metin": "Android, özellikle Samsung telefon kullananlar."
+   }
+  ],
+  "sonuc": "Telefonunuza göre seçin. Haftalarca pil istiyorsanız ikisi de size göre değil, Huawei ya da Amazfit'e bakın."
  }
 }

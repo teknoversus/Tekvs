@@ -875,6 +875,12 @@
     "credit": "Huawei",
     "trim": true
   },
+  "huawei-matepad-air-z": {
+    "url": "https://img01.huaweifile.com/eu/tr/huawei/pms/uomcdn/TRHW/pms/202612/gbom/6942711323792/800_800_37B63DEDF2B0BA731488374994A1C49Fmp.png",
+    "yedek": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-air-z/list-isle-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
   "huawei_matepad_air12_2026": {
     "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-air-new/list-white.png",
     "credit": "Huawei",

@@ -1490,5 +1490,511 @@
   "kimlerAlmali": "Büyük ekran, uzun pil ömrü ve en yüksek performansı tek telefonda isteyenler, telefonla çok fotoğraf çekip zoom kullananlar.",
   "kimlerAlmamali": "Hafif ve kompakt telefon arayanlar, tek elle kullanmayı sevenler, incelemeyle doğrulanmış kamera sonuçlarını görmeden almak istemeyenler.",
   "sonKarar": "Xiaomi 18 Pro Max, büyük ekran ve pil karşılığında ağırlığı göze alan biri için alınır. Kamera iddialarını bağımsız testlerde görmek istiyorsanız bir süre beklemek mantıklı; kompakt bir gövde istiyorsanız 18 Pro daha uygun."
+ },
+ "t21": {
+  "tarih": "2026-12-23",
+  "kisa": "iPad 11 (A16), tablete ilk kez geçecekler için en sorunsuz iPad. Kağıt üstünde aynı paraya daha güçlü Android tabletler var; onu seçtiren şey uygulama kalitesi ve uzun kullanım ömrü.",
+  "metin": [
+   "Bu tabletin puanı performans sıralamasında orta sıralarda çıkıyor ve bunun nedeni açık: 60 Hz ekran, 6 GB RAM ve 128 GB başlangıç depolaması. Aynı bütçede 144 Hz ekranlı ve 256 GB'lık Android tabletler bulabiliyorsunuz. Yalnızca özellik listesine bakıyorsanız iPad 11 zayıf görünür.",
+   "Günlük kullanımda tablo değişiyor. A16 işlemci ders, video, not ve çoğu oyun için rahatlıkla yeterli; iPadOS tarafında tablete göre hazırlanmış uygulama sayısı Android'den belirgin fazla. 477 gram ağırlık elde okumayı kolaylaştırıyor. Kalem tarafına dikkat edin: Apple Pencil Pro bu modelde çalışmıyor. USB-C'li Pencil kullanılıyor ama basınç algılamıyor; basınç isterseniz birinci nesil kalemi adaptörle bağlamanız gerekiyor. Ciddi çizim yapacaksanız iPad Air daha rahat eder."
+  ],
+  "kimlerAlmali": "Çocuğuna ya da kendine uzun yıllar kullanılacak basit bir tablet arayanlar, iPhone kullananlar, ders ve not uygulamaları için iPad isteyenler.",
+  "kimlerAlmamali": "120 Hz akıcılığına alışmış olanlar, Apple Pencil Pro ile çizim yapacaklar ve aynı fiyata en yüksek donanımı isteyenler.",
+  "sonKarar": "Donanım yarışını kaybediyor ama ihtiyacı ders, video ve internet olan biri için hâlâ en az pişman eden tabletlerden. Çizim ve oyun önceliğinizse bütçeyi başka bir modele kaydırın."
+ },
+ "tvpop016": {
+  "tarih": "2026-12-23",
+  "kisa": "iFFALCON 55U85A, standart LED fiyatına yakın bir bütçeyle Mini LED'e geçmek isteyenlerin bakacağı 55 inç televizyon. Aynı bantta çoğu rakip hâlâ düz QLED veriyor.",
+  "metin": [
+   "iFFALCON, TCL'nin kendi markası. 55U85A'yı ayıran şey arka aydınlatması: Mini LED, ışığı daha küçük bölgelere ayırdığı için karanlık sahnede siyahlar düz LED televizyonlara göre daha derin durur. Kataloğumuzda bu fiyata yakın 55 inç modellerin çoğunda bu yok, performans puanındaki fark da buradan geliyor.",
+   "Ses çıkışı 40 W ile sınıfına göre yüksek; küçük ve orta boy bir salonda ayrı hoparlör almadan idare eder. Dahili uydu alıcısı da var. Emin olamadığımız nokta yenileme hızı: üretici verisinde net bir değer bulamadığımız için bu alanı boş bıraktık. Konsolla 120 Hz oynamayı planlıyorsanız almadan önce satıcıdan yazılı teyit isteyin ya da değeri açıkça belirtilen U95A'ya bakın."
+  ],
+  "kimlerAlmali": "Akşamları karartılmış odada film ve dizi izleyenler, 55 inçte bütçesini aşmadan daha iyi siyah isteyenler.",
+  "kimlerAlmamali": "Yeni nesil konsolla 120 Hz oyun oynayacaklar ve Dolby Vision desteğini şart koşanlar.",
+  "sonKarar": "Film ağırlıklı bir ev için bütçesinin hakkını veren bir ekran. Oyun için alıyorsanız önce yenileme hızını netleştirin."
+ },
+ "tv12": {
+  "tarih": "2026-12-23",
+  "kisa": "LG OLED55C64LA, OLED isteyip de amiral gemisi parası vermek istemeyenlerin modeli. Karanlık odada film izleyen için güçlü, aydınlık salonda ise avantajının bir kısmını kaybediyor.",
+  "metin": [
+   "OLED panelde her piksel kendi ışığını verdiği için siyah alan gerçekten kapanıyor. Gece film izlerken bu farkı ilk dakikada görürsünüz. 165 Hz'e kadar çıkan yenileme hızı seçenekleri ve Dolby Vision desteği, C serisini konsol ve bilgisayar oyuncuları için de sınıfının rahat tercihi yapıyor.",
+   "Aynı fiyat bandında TCL 55C6K gibi Mini LED modeller daha yüksek puan alıyor. Bunun sebebi OLED'in kötü olması değil, Mini LED'in daha ucuza daha parlak ekran vermesi. Gündüz güneş alan bir odada parlaklık öne geçer. Bir de kullanım alışkanlığı var: gün boyu aynı haber kanalı açık kalacaksa OLED'de sabit logoların iz bırakma riski, düşük de olsa, hesaba katılmalı."
+  ],
+  "kimlerAlmali": "Akşam film ve dizi izleyenler, konsol oyuncuları, geniş koltukta yandan bakan aileler.",
+  "kimlerAlmamali": "Televizyonu gün boyu parlak ışıkta ve sabit logolu kanallarda açık tutanlar.",
+  "sonKarar": "Karanlık odada izliyorsanız fiyatının karşılığını veriyor. Gündüz ağırlıklı kullanımda aynı paraya parlak bir Mini LED daha mantıklı."
+ },
+ "t29": {
+  "tarih": "2026-12-23",
+  "kisa": "Xiaomi Pad 8, ince gövde, yüksek çözünürlük ve güncel işlemciyi orta fiyat bandında bir araya getiriyor. Kendi ailesindeki eski Pro modeller ise ona ciddi rakip.",
+  "metin": [
+   "5,75 mm kalınlık ve 485 gram, 9.200 mAh pil taşıyan bir tablet için iyi rakamlar. 3200x2136 çözünürlük inç başına 345 piksel ediyor; metin okurken ve ekranı ikiye böldüğünüzde bu keskinlik işe yarıyor. Snapdragon 8s Gen 4 ağır oyunları kaldıracak seviyede, 256 GB depolama da başlangıçta sizi zorlamaz.",
+   "Kararı zorlaştıran şey aynı fiyata bulunan Pad 6S Pro 12.4 ve biraz üstündeki Pad 7 Pro. İkisi de performans puanında Pad 8'in önünde. Pad 8'i seçmek için iyi sebepler hafiflik, güncel yazılım ve Wi-Fi 7. Büyük ekran önceliğinizse 12,4 inçlik eski Pro daha mantıklı. SIM kartlı sürümü yok ve kalemle klavye ayrı satılıyor, bütçeyi buna göre yapın."
+  ],
+  "kimlerAlmali": "Tableti elde uzun süre tutanlar, okuma ve not için keskin ekran isteyenler, yazılım desteği uzun sürsün diyenler.",
+  "kimlerAlmamali": "Dışarıda mobil internete ihtiyaç duyanlar ve en büyük ekranı en uygun fiyata arayanlar.",
+  "sonKarar": "Dengeli ve hafif bir tablet. Yalnızca güç arıyorsanız Xiaomi'nin bir önceki Pro modellerini de fiyat listesine ekleyin."
+ },
+ "tv137": {
+  "tarih": "2026-12-23",
+  "kisa": "Samsung 75M80H, büyük ekranı Samsung arayüzü ve Mini LED ile isteyenler için. Aynı parayla özellik listesi daha dolu 75 inç modeller bulunuyor.",
+  "metin": [
+   "75 inç, üç metre ve üzeri oturma mesafesi olan salonlarda anlam kazanıyor. Mini LED arka aydınlatma bu boyutta önemli, çünkü ekran büyüdükçe karanlık sahnedeki ışık sızması daha çok göze batar. Tizen arayüzünde Netflix, YouTube ve yerli uygulamalar hazır geliyor.",
+   "Rakiplerine karşı iki eksiği var. Dolby Vision yok, Samsung bunun yerine HDR10+ kullanıyor; Dolby Vision içerik yine açılıyor ama standart HDR10 olarak. Ses çıkışı da 20 W ve bu boyutta bir ekranın yanında zayıf kalıyor. Aynı bantta iFFALCON 75U95A hem Dolby Vision hem 40 W ses veriyor. M80H'yi seçecekseniz bütçeye bir soundbar eklemeyi baştan düşünün."
+  ],
+  "kimlerAlmali": "Evinde başka Samsung cihazları olanlar, Tizen'e alışkın olanlar, geniş salonu olup büyük ekran isteyenler.",
+  "kimlerAlmamali": "Dolby Vision ve güçlü dahili ses arayanlar, oturma mesafesi iki buçuk metrenin altında kalanlar.",
+  "sonKarar": "Marka tercihiniz Samsung ise makul bir büyük ekran. Marka sizin için önemli değilse aynı bütçede daha iyi donanım var."
+ },
+ "tv105": {
+  "tarih": "2026-12-23",
+  "kisa": "Samsung 115QN90F bir televizyondan çok ev sineması yatırımı. Fiyat/performans sıralamasında sonlarda, çünkü ödediğiniz paranın büyük bölümü ekran boyutuna gidiyor.",
+  "metin": [
+   "115 inç, köşeden köşeye 292 santim demek. Almadan önce asıl sorulacak soru görüntü kalitesi değil, evinizin buna uygun olup olmadığı. Asansöre ve kapıdan geçer mi, duvar bu yükü taşır mı, oturma mesafeniz dört metreye yakın mı? Bunlardan biri olumsuzsa bir boy küçüğü daha iyi izletir.",
+   "Neo QLED panel parlaklıkta güçlü, bu da projeksiyona karşı en büyük üstünlüğü: perdeleri kapatmadan izleyebiliyorsunuz. 60 W ses çıkışı bir televizyon için yüksek, ama bu ekranın karşısına oturup dahili hoparlörle yetinmek pek mantıklı değil. Çözünürlük 4K olduğu için çok yakından bakarsanız piksel yapısı seçilebilir."
+  ],
+  "kimlerAlmali": "Ayrı bir izleme odası olanlar, projeksiyonun karanlık oda şartından kurtulmak isteyenler, ticari mekan ve büyük salon sahipleri.",
+  "kimlerAlmamali": "Standart bir salonu olan herkes. 85 inç ve altındaki modeller bu paranın küçük bir kısmına aynı keyfi verir.",
+  "sonKarar": "Yeri ve bütçesi olan için etkileyici. Diğer herkes için fiyatın karşılığı yok, bunu puan tablosu da gösteriyor."
+ },
+ "t51": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo Idea Tab, on bin liranın altında 2,5K ekran ve kalem desteği sunan az sayıdaki tabletten biri. Oyun için değil, ders ve video için alınmalı.",
+  "metin": [
+   "Bu fiyata 2560x1600 çözünürlük ve 90 Hz ekran bulmak kolay değil. 8 GB RAM de aynı banttaki 4 ve 6 GB'lık rakiplere göre tarayıcı ile not uygulamasını birlikte açtığınızda rahatlık sağlıyor. Fiyat/performans puanı bu yüzden kategorisinde üst sıralarda.",
+   "Sınırı işlemcisi. Dimensity 6300 günlük işler için yeterli, ağır oyunlarda ise ayarları düşürmeniz gerekir. SIM kart girişi yok, yani okulda ya da yolda telefondan internet paylaşmanız gerekecek. Kalem kutudan çıkmıyor; not almak için alıyorsanız kalemin fiyatını da ekleyip öyle karşılaştırın."
+  ],
+  "kimlerAlmali": "Öğrenciler, PDF okuyup not alanlar, çocuğuna ilk tableti alacak aileler.",
+  "kimlerAlmamali": "Oyun odaklı kullanıcılar ve mobil internet isteyenler.",
+  "sonKarar": "Dar bütçede ekrana öncelik verenler için iyi bir seçim. HONOR Pad X9a ile fiyatlarını yan yana koyup o gün ucuz olanı almak yanlış olmaz."
+ },
+ "trend_2026090505": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo LOQ 15IRX10, RTX 5050 ile giriş seviyesi oyun makinesi. Listelenen fiyatında aynı paraya daha güçlü modeller bulunuyor, bu yüzden indirim beklemek mantıklı.",
+  "metin": [
+   "Core i5-13450HX ve 8 GB'lık RTX 5050, Full HD'de güncel oyunları orta ve yüksek ayarlarda oynatacak bir ikili. Ekran 144 Hz. RAM ve SSD'nin yükseltilebilmesi, ikinci M.2 yuvasıyla birlikte bu laptopun en sağlam tarafı: 512 GB diskiniz dolduğunda laptopu değil diski değiştirirsiniz.",
+   "Fiyat ise sorunlu. Kataloğumuzda aynı bantta duran birkaç model hem performans hem fiyat/performans puanında belirgin önde. 300 nit parlaklık da gündüz pencere kenarında kısıtlayıcı. 2,4 kilo ağırlığa adaptörü eklediğinizde her gün taşınacak bir bilgisayar olmaktan çıkıyor."
+  ],
+  "kimlerAlmali": "Masasında oyun oynayan, zamanla RAM ve disk eklemeyi düşünen, Lenovo servis ağına güvenen kullanıcılar.",
+  "kimlerAlmamali": "Her gün okula ya da işe laptop taşıyanlar ve bütçesinden en yüksek kare hızını almak isteyenler.",
+  "sonKarar": "Donanımı kötü değil, fiyatı rekabetçi değil. Kampanyada belirgin düşerse yeniden değerlendirin."
+ },
+ "poco-x8-pro-max-2026": {
+  "tarih": "2026-12-23",
+  "kisa": "POCO X8 Pro Max, kataloğumuzdaki telefonlar arasında fiyat/performansta en üst sıralarda. 8.500 mAh pil ve üst seviye işlemciyi orta üst fiyata veriyor, bedelini kamera çeşitliliğinde ödetiyor.",
+  "metin": [
+   "Rakamlar etkileyici: Dimensity 9500s, 12 GB RAM, 512 GB depolama ve 8.500 mAh pil. Bu kapasite bugün satılan çoğu amiral gemisinin çok üzerinde. Telefonu gün içinde şarja takmak istemeyen ya da uzun süre oyun oynayan biri için asıl alma sebebi bu. IP68 koruma da bu fiyat bandında her modelde bulunmuyor.",
+   "Kamera tarafında beklentiyi doğru kurmak lazım. Arkada iki kamera var ve optik zoom sunan ayrı bir telefoto yok. Uzak çekim sizin için önemliyse Samsung'un telefoto kameralı FE modelleri daha uygun. 6,83 inç ekran ve 218 gram ağırlık da küçük telefon sevenleri zorlar."
+  ],
+  "kimlerAlmali": "Oyun oynayanlar, pil ömrünü ilk sıraya koyanlar, depolama derdi istemeyenler.",
+  "kimlerAlmamali": "Fotoğraf için telefon alanlar ve tek elle kullanım isteyenler.",
+  "sonKarar": "Güç ve pil önceliğinizse bu bütçede rakibi az. Kamera önceliğinizse listeyi başka bir modelle açın."
+ },
+ "tv13": {
+  "tarih": "2026-12-23",
+  "kisa": "iFFALCON 75U95A, 75 inçte Mini LED, 144 Hz ve Dolby Vision'ı bir arada sunarken Samsung ve Philips'in benzer boyutlarından ucuza gelebiliyor.",
+  "metin": [
+   "Büyük ekranda fiyat hızla yükseldiği için bu boyutta özellik listesi dolu bir televizyon bulmak zor. 75U95A'da QD-Mini LED panel, 144 Hz'e kadar yenileme, Dolby Vision ve HDR10+ birlikte geliyor; hangi platformu kullanırsanız kullanın HDR biçimi sorun olmuyor. 40 W ses de aynı bütçedeki 20 W'lık rakiplerin iki katı.",
+   "Karşılığında marka algısı ve ikinci el değeri zayıf. iFFALCON, TCL'nin markası ama Türkiye'de henüz çok tanınmıyor. Servis sürecini satın almadan önce satıcıdan öğrenmek iyi olur. 75 inçlik bir panelin kargoda hasar görme ihtimali de var, teslimatta ekranı kuryenin yanında açıp kontrol edin."
+  ],
+  "kimlerAlmali": "Geniş salonda film, maç ve konsol oyununu tek ekranda isteyenler, etikete değil özelliğe bakanlar.",
+  "kimlerAlmamali": "Tanınmış marka ve yaygın servis arayanlar.",
+  "sonKarar": "Bu boyut ve bütçede kağıt üstünde en dolu seçeneklerden. Marka konusunda rahatsanız listenin başına yazılır."
+ },
+ "tv33": {
+  "tarih": "2026-12-23",
+  "kisa": "LG OLED65B65LA, LG'nin OLED serisinde giriş basamağı. Siyah seviyesinde pahalı kardeşleriyle aynı mantıkta çalışıyor, parlaklık ve seste geride kalıyor.",
+  "metin": [
+   "B serisinin amacı basit: OLED'in piksel bazında karartmasını daha az paraya vermek. 144 Hz'e kadar yenileme ve Dolby Vision desteğiyle oyun tarafı da boş bırakılmamış. Film izlerken C serisiyle arasındaki farkı ancak parlak HDR sahnelerde ve yan yana koyduğunuzda anlarsınız.",
+   "Zayıf tarafı 20 W ses. 65 inçlik bir ekran için az, film seven biri kısa sürede soundbar arar. Aynı bütçede TCL 65Q6C gibi Mini LED modeller daha parlak ve puan tablosunda önde. Odanız gün boyu ışık alıyorsa o tarafa bakmak daha doğru, akşam izliyorsanız OLED'in farkı ağır basar."
+  ],
+  "kimlerAlmali": "Akşam film izleyen, OLED'e en düşük bütçeyle geçmek isteyenler, konsol sahipleri.",
+  "kimlerAlmamali": "Aydınlık salonda izleyenler ve soundbar almak istemeyenler.",
+  "sonKarar": "65 inç OLED için mantıklı bir giriş. Fiyatı C serisine yaklaştığı gün ise C serisini alın."
+ },
+ "t40": {
+  "tarih": "2026-12-23",
+  "kisa": "Galaxy Tab S9, OLED ekranı, suya dayanıklı gövdesi ve kutudan çıkan S Pen'iyle hâlâ özel bir tablet. Yeni nesil rakipler ise aynı paraya daha hızlı.",
+  "metin": [
+   "Bu tableti farklı kılan şey üç özelliğin bir arada olması: Dynamic AMOLED ekran, IP68 koruma ve kalemin kutudan çıkması. Mutfakta ya da yağmur altında kullanılabilen tablet sayısı hâlâ çok az. S Pen için ayrıca para ödememek de not alacaklar için gerçek bir tasarruf.",
+   "Öte yandan 2023 çıkışlı bir model. Snapdragon 8 Gen 2 bugün de hızlı, fakat aynı fiyata Xiaomi Pad 8 Pro ve HONOR MagicPad 2 performans puanında belirgin önde. 128 GB depolama video indirenlere dar gelir; microSD kartla büyütebiliyorsunuz. Samsung bu nesle dört büyük Android güncellemesi sözü vermişti, sürenin bir kısmı geçti."
+  ],
+  "kimlerAlmali": "Kalemle not alanlar, mutfakta ve dışarıda ıslanma riski olan yerlerde kullananlar, Samsung telefon ve bilgisayarla birlikte çalışanlar.",
+  "kimlerAlmamali": "En yüksek oyun performansını arayanlar ve uzun yıllar güncelleme bekleyenler.",
+  "sonKarar": "S Pen ve su koruması işinize yarıyorsa hâlâ alınır. Bu ikisini kullanmayacaksanız paranız başka bir tablette daha çok iş görür."
+ },
+ "t52": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo Idea Tab Pro, 12,7 inç ekranı ve 10.200 mAh piliyle bilgisayar yerine tablet kullanmak isteyenlere hitap ediyor. Büyüklüğü hem artısı hem eksisi.",
+  "metin": [
+   "2944x1840 çözünürlükte 12,7 inç ekran, iki sayfayı yan yana açıp okumaya gerçekten yer bırakıyor. 144 Hz akıcılık ve Dimensity 8300 de bu boyutta kasmadan çalışmaya yetiyor. Ders kitabı PDF'i, uzaktan ders ve belge düzenleme için rahat bir alan sunuyor.",
+   "620 gram ağırlık yatakta okurken yorar; bu tableti masada, klavye ya da standla düşünmek gerekiyor. Ekran LCD, yani film izlerken OLED'deki siyahı beklemeyin. Aynı fiyat bandında Xiaomi Pad 6S Pro 12.4 işlemcide daha güçlü. Lenovo'yu öne çıkaran nokta biraz daha büyük ekran ve kalem ile klavye seçenekleri."
+  ],
+  "kimlerAlmali": "Üniversite öğrencileri, PDF ve belge üzerinde çalışanlar, tableti masada kullananlar.",
+  "kimlerAlmamali": "Tableti elde tutup uzun süre okuyanlar, mobil hat isteyenler, OLED arayanlar.",
+  "sonKarar": "Çalışma tableti olarak iyi bir alan sunuyor. Eğlence ağırlıklı kullanacaksanız daha küçük ve hafif bir model daha keyifli olur."
+ },
+ "t54": {
+  "tarih": "2026-12-23",
+  "kisa": "MatePad 11.5 S PaperMatte, parlamayan ekranıyla okuma ve not için tasarlanmış. Google uygulamalarına bağlıysanız ise baştan elemeniz gereken bir tablet.",
+  "metin": [
+   "PaperMatte ekran yansımayı azaltan mat bir yüzey kullanıyor. Pencere kenarında ya da lamba altında ekranda kendinizi görmemek, uzun okuma yapan biri için ekran çözünürlüğünden daha değerli olabilir. Kalemle yazarken de cam kadar kaymıyor. 144 Hz yenileme ve 8.800 mAh pil günlük kullanımı rahatlatıyor.",
+   "Asıl karar noktası yazılım. HarmonyOS üzerinde Google Play Hizmetleri hazır gelmiyor. Gmail, Drive ve YouTube'u dolaylı yollarla kullanmanız gerekebilir, bazı banka ve oyun uygulamalarında da uğraşırsınız. Mat yüzeyin küçük bir bedeli de var: renkler parlak panellere göre biraz daha sönük görünür."
+  ],
+  "kimlerAlmali": "Çok okuyan, kalemle not alan, Huawei telefon ya da bilgisayar kullananlar.",
+  "kimlerAlmamali": "Google hizmetlerine bağlı çalışanlar, çocuğu için Play Store oyunları isteyen aileler.",
+  "sonKarar": "Dijital defter olarak sınıfının ilginç modellerinden. Yazılım tarafı size uymuyorsa ekran ne kadar iyi olursa olsun almayın."
+ },
+ "t32": {
+  "tarih": "2026-12-23",
+  "kisa": "HONOR Pad 10, orta bütçede 12,1 inç ekran ve 10.100 mAh pil arayanlar için dolgun bir paket. Kamera ve kutu içeriğinden çok bir şey beklemeyin.",
+  "metin": [
+   "Snapdragon 7 Gen 3 bu fiyata iyi bir işlemci. Video, ders ve orta seviye oyunlarda zorlanmıyor. 8 GB RAM ile 256 GB depolama, aynı paraya hâlâ 128 GB satan rakiplerin yanında rahatlatıcı. 6,29 mm kalınlık da 10.100 mAh pil taşıyan bir tablet için ince.",
+   "Çözünürlük 2560x1600, 12,1 inçe yayıldığında inç başına 249 piksel ediyor. Film için yeterli, küçük puntolu metinde ise 11 inçlik rakipler daha keskin durur. Aynı bütçede Redmi Pad 2 Pro ve POCO Pad M1 puan tablosunda birkaç adım önde, fiyat farkı doğduğunda onlara da bakın. Kalem ayrı satılıyor, SIM kartlı sürümü yok."
+  ],
+  "kimlerAlmali": "Dizi ve ders için büyük ekran isteyenler, depolama sıkıntısı çekmek istemeyenler.",
+  "kimlerAlmamali": "İnce metinle çok uğraşanlar ve dışarıda mobil internet isteyenler.",
+  "sonKarar": "Büyük ekranlı orta sınıf tabletler içinde güvenli bir tercih. Rakipleriyle arasındaki farkı çoğu zaman o günkü fiyat belirler."
+ },
+ "comp_20260924_12": {
+  "tarih": "2026-12-23",
+  "kisa": "ASUS TUF A16 FA607NUQ-RL071, TUF serisinin düşük donanımlı sürümü. Aynı adı taşıyan RL048 kodlu kardeşi hemen hemen aynı fiyata daha iyi.",
+  "metin": [
+   "Bu modelde kod okumak para kazandırıyor. RL071'de RTX 4050 90 W güç sınırıyla çalışıyor, ekran 250 nit ve pil 56 Wh. RL048'de ise aynı ekran kartı 140 W'a kadar çıkıyor, ekran 400 nit, pil 90 Wh. Fiyatlar birbirine bu kadar yakınken RL071'i seçmek için geriye pek sebep kalmıyor.",
+   "İyi tarafları da var. RAM ve SSD yükseltilebiliyor, MUX anahtarı sayesinde oyunda görüntü doğrudan ekran kartından geçiyor. Windows'suz geldiği için lisans maliyetini hesaba katın. 250 nit ekran gündüz aydınlık bir odada gerçekten sönük kalıyor, harici monitör kullanacaksanız bu sorun olmaktan çıkar."
+  ],
+  "kimlerAlmali": "Harici monitöre bağlayıp masada kullanacaklar, belirgin indirimde yakalayanlar.",
+  "kimlerAlmamali": "Gündüz dışarıda çalışanlar, prizden uzakta uzun süre kalanlar ve normal fiyatından alacaklar.",
+  "sonKarar": "Tam fiyatına önermiyoruz. Aynı seride RL048'i bulabiliyorsanız doğrudan ona gidin."
+ },
+ "sam_s7fe": {
+  "tarih": "2026-12-23",
+  "kisa": "Galaxy Tab S7 FE'yi listelenen fiyatından almak mantıklı değil. 4 GB RAM ve 64 GB depolamalı bu eski modelin parasına bugün Samsung'un Ultra tabletleri yaklaşıyor.",
+  "metin": [
+   "Bazı ürünler stokta kaldıkça fiyatı donanımından kopuyor, Tab S7 FE bunun örneği. Kataloğumuzdaki fiyatı onu tabletler içinde fiyat/performans listesinin sonuna yerleştiriyor. Benzer paraya HONOR MagicPad 4 ya da Galaxy Tab S9 Ultra gibi kat kat hızlı tabletler bulunuyor.",
+   "Kullanılmış olarak ve çok daha düşük bir fiyata karşınıza çıkarsa durum değişir. 12,4 inç ekranı ve kutudan çıkan S Pen'i not almak için hâlâ kullanışlı, 10.090 mAh pili de uzun gidiyor. Ekranın 60 Hz ve LCD olduğunu, Snapdragon 750G'nin çoklu görevde yavaş kalacağını ve 64 GB'ın hızla dolacağını bilerek alın."
+  ],
+  "kimlerAlmali": "Çok uygun fiyata ikinci el bulup yalnızca not ve PDF için kullanacaklar.",
+  "kimlerAlmamali": "Sıfır tablet alacak herkes.",
+  "sonKarar": "Bu fiyata almayın. S Pen'li büyük Samsung istiyorsanız daha yeni Tab S serisine bakın."
+ },
+ "apple-ipad-pro-11-2-nesil": {
+  "tarih": "2026-12-23",
+  "kisa": "iPad Pro 11 (2. nesil) artık sıfır satılmıyor, konu ikinci el. Temiz bir örnek hâlâ iyi bir çizim ve not tableti, ama yaşını hesaba katmak gerek.",
+  "metin": [
+   "2020 model bu tableti bugün de çekici kılan şey 120 Hz ekranı. Apple'ın güncel giriş seviyesi iPad'i 60 Hz'te kaldığı için kaydırma ve kalemle yazma eski Pro'da daha akıcı. İkinci nesil Apple Pencil'ı kenarından şarj edebilmesi de çizim yapanlar için değerli.",
+   "A12Z işlemci günlük işlerde rahat, ancak Apple'ın yapay zeka özellikleri M serisi ya da daha yeni çip istediği için bu modelde yok. Güncelleme ömrünün sonuna yaklaştığını varsayın. İkinci el alırken üç şeye bakın: pilin durumu, ekranda baskıyla çıkan beyaz lekeler ve cihazın eski sahibinin Apple hesabından çıkarılmış olması."
+  ],
+  "kimlerAlmali": "Uygun fiyata 120 Hz iPad ve ikinci nesil kalem deneyimi isteyenler.",
+  "kimlerAlmamali": "Uzun yıllar güncelleme bekleyenler, garantisiz cihaz almak istemeyenler.",
+  "sonKarar": "Pili sağlam ve fiyatı makulse alınır. Fiyatı yeni iPad'e yaklaşıyorsa garantili olanı tercih edin."
+ },
+ "retro10": {
+  "tarih": "2026-12-23",
+  "kisa": "Fujifilm FinePix JV310 bugünün ölçüsüyle zayıf bir kamera, ama zaten kimse onu teknik özellikleri için almıyor. Alma sebebi CCD sensörün verdiği eski dijital görünüm.",
+  "metin": [
+   "Son yıllarda 2000'lerin sonundaki küçük kameralara ilgi arttı. JV310 da bu akımın parçası: 1/2,3 inç CCD sensör, 14 MP çözünürlük ve flaşla çekilen gece karelerinde o tanıdık, biraz sert renkler. 169 gram ağırlığıyla cebe giriyor.",
+   "Beklentiyi doğru kurun. Video 720p, düşük ışıkta kumlanma yoğun, ekranı küçük. Netlik ve gece çekimi arıyorsanız cebinizdeki telefon çok daha iyi iş çıkarır. Bu cihazların çoğu ikinci el ya da eski stok olduğu için almadan önce pilin şarj tuttuğunu, lensin takılmadan açıldığını ve hafıza kartını okuduğunu kontrol edin."
+  ],
+  "kimlerAlmali": "Nostaljik fotoğraf görünümünü sevenler, parti ve tatilde telefonsuz çekim yapmak isteyenler.",
+  "kimlerAlmamali": "İlk kamerasını alıp fotoğraf öğrenecekler, video çekenler, düşük ışıkta kaliteli kare isteyenler.",
+  "sonKarar": "Oyuncak gibi düşünürseniz eğlenceli. Ciddi fotoğraf için bu bütçeyi biriktirip ikinci el aynasız bir gövdeye yönelmek daha doğru."
+ },
+ "amazon_20260924_latest_026": {
+  "tarih": "2026-12-23",
+  "kisa": "GameRaider FLUX GR16, bu fiyat bandında güçlü işlemci, 2,5K ekran ve 80 Wh pili birlikte veren az bilinen bir oyun laptopu. Riski donanımda değil, markanın yeniliğinde.",
+  "metin": [
+   "Kağıt üstünde iyi hazırlanmış bir paket var: Core i7-14650HX, 115 W'a kadar çıkan RTX 5060, 2560x1600 çözünürlükte 180 Hz ekran. Çoğu rakip bu parada hâlâ Full HD ekran veriyor. 80 Wh pil de oyun laptoplarının ortalamasının üzerinde.",
+   "Eksik kalan taraf bilinmezlikler. Markanın servis ağı ve yedek parça durumu ASUS ya da Lenovo kadar oturmuş değil, kullanıcı geri bildirimi de az. 512 GB depolama birkaç büyük oyunla dolar. İşletim sistemi FreeDOS olduğu için Windows'u kendiniz kuracaksınız. Alacaksanız garanti belgesinde servisi hangi firmanın verdiğine bakın."
+  ],
+  "kimlerAlmali": "Donanımdan anlayan, Windows kurulumunu kendi yapan, ekran kalitesini önemseyen oyuncular.",
+  "kimlerAlmamali": "Sorun çıktığında yakınında yetkili servis isteyenler, ilk laptopunu alanlar.",
+  "sonKarar": "Donanım olarak parasını hak ediyor. Servis konusundaki soru işareti sizi rahatsız ediyorsa tanınmış bir markanın bir alt modeli daha huzurlu olur."
+ },
+ "samsung-galaxy-s26-plus": {
+  "tarih": "2026-12-23",
+  "kisa": "Galaxy S26+, büyük ekranlı Samsung isteyip Ultra'nın kalemini ve ağırlığını istemeyenler için. Aynı parayla daha büyük pilli Çinli rakipler bulunuyor.",
+  "metin": [
+   "Bu telefonun güzel tarafı oranları. 6,7 inç QHD+ ekranı var ama 7,3 mm kalınlık ve 190 gram ağırlıkla elde yormuyor. Ultra ile arasında yaklaşık 24 gram fark var, gün boyu cepte taşıyan biri bunu hisseder. S26'nın küçük ekranını dar bulan için doğal adım.",
+   "Donanım yarışında ise geride. 4.900 mAh pil, aynı fiyat bandındaki Xiaomi 17T Pro'nun 7.000 mAh'lik pilinin yanında küçük kalıyor. Türkiye'de satılan sürümde Exynos 2600 işlemci var. Samsung'u seçtiren şeyler uzun güncelleme desteği, yaygın servis ve ikinci el değeri. Bunlar özellik tablosunda görünmüyor ama telefonu üç dört yıl kullanacaksanız önem kazanıyor."
+  ],
+  "kimlerAlmali": "Telefonunu uzun yıllar kullananlar, hafif ama büyük ekranlı bir amiral gemisi isteyenler.",
+  "kimlerAlmamali": "Pil ömrünü ilk sıraya koyanlar, uzak zoom çekimi yapanlar.",
+  "sonKarar": "Dengeli ve taşıması kolay. Rakamlara göre değil, uzun kullanım planınıza göre karar verin."
+ },
+ "trend_2026090559": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo LOQ 17IRX10, 17 inç ekran ve RTX 5060'ı makul fiyata isteyenler için. Taşınabilir bilgisayar olarak değil, masaüstünün yerine geçen makine olarak düşünün.",
+  "metin": [
+   "17,3 inç ekran bu fiyat bandında artık seyrek bulunuyor. RTX 5060 ile 1920x1200 çözünürlük birbirine uygun; ekran kartı zorlanmadan güncel oyunları yüksek ayarda çevirir. 1 TB depolama ve Windows 11'in hazır gelmesi de rakiplerin çoğunda ayrıca para ödediğiniz iki kalem.",
+   "Ağırlık 2,9 kilo, adaptörle birlikte dört kiloya yaklaşıyor. 60 Wh pil bu ekranı uzun süre beslemez, priz yakınında kullanacaksınız. Çözünürlüğün Full HD seviyesinde kalması 17 inçte metin kenarlarını biraz yumuşak gösterir. Oyunda sorun olmaz, bütün gün yazı okuyan biri fark eder."
+  ],
+  "kimlerAlmali": "Masada oyun oynayan, büyük ekran seven, Windows kurmakla uğraşmak istemeyenler.",
+  "kimlerAlmamali": "Laptopu çantada taşıyacak öğrenciler, pilde uzun çalışanlar.",
+  "sonKarar": "Yeri sabit bir oyun bilgisayarı için iyi bir fiyat noktası. Taşıyacaksanız aynı kartlı 15 ya da 16 inç bir modele bakın."
+ },
+ "poco_pad_c1": {
+  "tarih": "2026-12-23",
+  "kisa": "POCO Pad C1, 406 gram ağırlığı ve 4G desteğiyle dışarıda kullanılacak küçük bir tablet. Evde video izlemek için aynı fiyata daha büyük ekranlar var.",
+  "metin": [
+   "9,7 inç, son yıllarda büyüyen tabletlerin arasında artık küçük sayılıyor ve bu iyi bir şey. Toplu taşımada tek elle tutulabiliyor, çantada yer kaplamıyor. Bu fiyatta 4G hattı olan ve 120 Hz ekran sunan tablet az. Navigasyon, kitap ve çocukların yolculuk eğlencesi için uygun bir birleşim.",
+   "Snapdragon 6s 4G Gen 2 ve 6 GB RAM temel işler için yeterli, ağır oyunlar için değil. Aynı bütçede Lenovo Idea Tab ve HONOR Pad X9a daha büyük ve daha keskin ekran veriyor, ama onlarda SIM kart yok. Yani karar basit: dışarıda internete ihtiyacınız varsa C1, evden çıkmayacaksa diğerleri. Pil kapasitesini resmi kaynaktan doğrulayamadığımız için tabloda boş bıraktık."
+  ],
+  "kimlerAlmali": "Yolda kullananlar, araçta navigasyon isteyenler, küçük tablet arayanlar.",
+  "kimlerAlmamali": "Tableti evde film ve ders için alacaklar, oyun oynayanlar.",
+  "sonKarar": "SIM kart girişini kullanacaksanız iyi bir fiyat. Kullanmayacaksanız ekranı büyük olan rakibi seçin."
+ },
+ "n9": {
+  "tarih": "2026-12-23",
+  "kisa": "HONOR MagicPad 4, kataloğumuzdaki tabletler içinde performans ve fiyat/performansta en üst sıralarda. OLED ekranı 450 gramlık, 4,8 mm'lik bir gövdeye sığdırıyor.",
+  "metin": [
+   "Büyük tabletlerin derdi ağırlıktır. MagicPad 4, 12,3 inç ekrana rağmen 11 inçlik çoğu rakipten hafif. Üstüne 165 Hz OLED panel ve Snapdragon 8 Gen 5 geliyor. Elde film izlemek, okumak ve oyun oynamak için kağıt üstünde bu bütçenin en güçlü birleşimi.",
+   "İki soru işareti var. Birincisi yazılım: tablet arayüzü ve büyük ekrana uygun uygulamalar konusunda iPad hâlâ önde. İkincisi aksesuar: kalem ve klavye ayrı satılıyor, Türkiye'de stok bulmak her zaman kolay olmayabilir. 4,8 mm gövde kılıfsız kullanıldığında bükülmeye karşı dikkat ister. SIM kartlı sürüm yok."
+  ],
+  "kimlerAlmali": "Hafif ve büyük OLED ekran isteyenler, oyuncular, film tutkunları.",
+  "kimlerAlmamali": "Profesyonel çizim ve kurgu uygulamaları için iPadOS'a ihtiyaç duyanlar, mobil hat isteyenler.",
+  "sonKarar": "Android tablet alacaksanız ve bütçeniz yetiyorsa ilk bakılacak model. Uygulama listeniz iPad'e bağlıysa puana aldanmayın."
+ },
+ "tv34": {
+  "tarih": "2026-12-23",
+  "kisa": "TCL 50P7L, dar salonlar ve yatak odaları için derli toplu bir QLED televizyon. Tüm HDR biçimlerini açıyor ama oyun için hızlı bir ekran değil.",
+  "metin": [
+   "50 inç, iki metre civarında oturulan odalar için hâlâ en doğru boyutlardan biri. P7L bu boyutta Dolby Vision, HDR10+ ve HLG desteğini birlikte veriyor, Google TV ile de uygulama tarafında eksik bırakmıyor. Netflix'te Dolby Vision, Prime Video'da HDR10+ içerik izleyen biri biçim ayrımını hiç düşünmüyor.",
+   "Panel 60 Hz. Film ve dizide fark etmez, hızlı maç sahnelerinde ve konsolda 120 Hz ekranların akıcılığını aramayın. 20 W ses oda için yeterli, salon için ince. Performans sıralamasında orta altında olması da bu iki noktadan geliyor. Onvo ve Sunny gibi markalar aynı bütçede daha ucuz, TCL'yi seçmenin sebebi HDR desteğinin eksiksiz olması."
+  ],
+  "kimlerAlmali": "Yatak odası, öğrenci evi ya da küçük salon için ekran arayanlar, dijital platform izleyenler.",
+  "kimlerAlmamali": "Yeni nesil konsol sahipleri ve geniş salonu olanlar.",
+  "sonKarar": "Küçük oda için dengeli bir televizyon. Oyun planınız varsa 120 Hz panelli bir modele geçin."
+ },
+ "tv65m80h": {
+  "tarih": "2026-12-23",
+  "kisa": "Samsung 65M80H, serinin en mantıklı boyutu gibi duruyor. Mini LED ve 144 Hz sunuyor, karşısında ise daha ucuz ve en az onun kadar dolu TCL grubu modeller var.",
+  "metin": [
+   "65 inç M80H'de 4K 144 Hz taşıyan üç HDMI girişi bulunuyor. Konsol, bilgisayar ve soundbar'ı aynı anda bağlayan biri için bu önemli bir ayrıntı, çünkü birçok televizyonda hızlı giriş sayısı iki ile sınırlı. Mini LED arka aydınlatma karanlık sahnelerde standart LED'den belirgin iyi.",
+   "Aynı bütçede iFFALCON 65U95A ve TCL 65P8L puan tablosunda önde. Üstelik ikisinde Dolby Vision var, Samsung'da yok. Dahili ses 20 W ile zayıf. Samsung lehine sayılabilecekler Tizen arayüzünün akıcılığı, yaygın servis ve diğer Samsung cihazlarla uyum."
+  ],
+  "kimlerAlmali": "Konsol ve bilgisayarı birlikte bağlayanlar, evinde Samsung cihazları olanlar.",
+  "kimlerAlmamali": "Dolby Vision içeriği çok izleyenler, soundbar almak istemeyenler.",
+  "sonKarar": "İyi bir televizyon, ama tek seçeneğiniz değil. Fiyatı rakiplerine yaklaştığı kampanya günlerinde alın."
+ },
+ "redmi-note-12-pro-5g": {
+  "tarih": "2026-12-23",
+  "kisa": "Redmi Note 12 Pro 5G sıfır fiyatıyla artık zor savunulan bir telefon. İkinci el ya da iyi bir indirimde ise ekranı ve şarj hızıyla hâlâ iş görüyor.",
+  "metin": [
+   "120 Hz OLED ekran, 67 W şarj ve kulaklık girişi günlük kullanımda işe yarayan özellikler. Kablolu kulaklık kullananlar için bu son madde giderek daha değerli, çünkü yeni telefonların çoğunda giriş kalmadı. 8 GB RAM ve 256 GB depolama da bugün hâlâ yeterli.",
+   "Sorun yaşında. Android 12 ile gelen bir model, yani güncelleme ömrünün büyük kısmını tüketti. Aynı bütçede Redmi Note 14 Pro hem daha yeni hem puan tablosunda önde. IP53 koruma sıçrayan suya karşı, telefonu suya düşürmeyi kaldırmaz. microSD kart takılamadığı için 256 GB'ı baştan yeterli görmeniz lazım."
+  ],
+  "kimlerAlmali": "Kablolu kulaklığından vazgeçemeyenler, uygun fiyata temiz ikinci el arayanlar.",
+  "kimlerAlmamali": "Sıfır telefon alıp üç yıl güncelleme bekleyenler.",
+  "sonKarar": "Sıfır alacaksanız bir üst nesle bakın. İkinci elde pil durumu iyiyse düşünülebilir."
+ },
+ "redmi-note-15-5g-2026": {
+  "tarih": "2026-12-23",
+  "kisa": "Redmi Note 15 5G, ince gövdesi ve büyük AMOLED ekranıyla güzel duruyor. Fiyatı ise kendi ağabeyi olan Note 15 Pro 5G'nin üzerine çıkabiliyor ve o zaman almanın anlamı kalmıyor.",
+  "metin": [
+   "7,35 mm kalınlık ve 178 gram ağırlık, 6,77 inç ekranlı bir telefon için hafif. 256 GB depolama ve 120 Hz AMOLED ekran bu sınıfta beklenen düzeyde. 108 MP rakamı kulağa büyük geliyor, ama gündüz çekimde asıl fayda kırparak yakınlaşabilmek; gece kalitesini megapiksel tek başına belirlemiyor.",
+   "Kontrol ettiğimizde listelenen fiyatı, daha güçlü işlemci ve IP68 koruma taşıyan Pro 5G'den yüksekti. Bu tür ters fiyatlar satıcı stoklarından kaynaklanıyor ve hızla değişebiliyor. Almadan önce iki modeli yan yana açıp o günkü fiyatlara bakın. İşlemci ve pil için resmi doğrulama tamamlanmadığından tabloda bu alanları boş bıraktık."
+  ],
+  "kimlerAlmali": "Hafif ve büyük ekranlı telefon isteyip Pro modelden belirgin ucuza bulanlar.",
+  "kimlerAlmamali": "Pro 5G ile aynı ya da daha yüksek fiyata alacak olanlar.",
+  "sonKarar": "Ancak Pro 5G'den birkaç bin lira ucuzsa mantıklı. Aksi halde doğrudan Pro'ya gidin."
+ },
+ "apple-ipad-mini-5-nesil": {
+  "tarih": "2026-12-23",
+  "kisa": "iPad mini 5 yalnızca ikinci elde bulunuyor. Cebe yakın boyutu hâlâ çekici, fakat 3 GB RAM ve eski işlemci onu hafif işlerle sınırlıyor.",
+  "metin": [
+   "300 gram ve 7,9 inç ekran. Kitap okumak, yemek tarifi açmak, uçakta dizi izlemek için bu boyutun yerini tutan tablet az. Ekran küçük olduğu için metinler 326 piksel yoğunlukla gayet keskin görünüyor. Birinci nesil Apple Pencil'ı da destekliyor, küçük bir not defteri gibi kullanılabiliyor.",
+   "2019 model olduğunu unutmayın. Yeni iPadOS sürümlerini alma ömrünün sonunda, bazı uygulamalar birkaç yıl içinde desteği bırakacaktır. 64 GB depolama genişletilemiyor. Bu yaştaki bir tablette pil neredeyse her zaman yıpranmıştır, satıcıdan ekranın kaç saat açık kaldığını sorun ve mümkünse elden alın."
+  ],
+  "kimlerAlmali": "E-kitap ve internet için küçük tablet isteyenler, çocuğa ucuz bir iPad arayanlar.",
+  "kimlerAlmamali": "Oyun oynayacaklar, tableti dört beş yıl kullanmayı planlayanlar.",
+  "sonKarar": "Düşük fiyata ve sağlam pille bulursanız iyi bir okuma cihazı. Fiyatı yeni giriş seviyesi iPad'in yarısını geçiyorsa beklemek daha doğru."
+ },
+ "samsung-galaxy-a07-5g": {
+  "tarih": "2026-12-23",
+  "kisa": "Galaxy A07 5G, Samsung'un uygun fiyatlı 5G telefonu. Uzun giden pili güzel, 4 GB RAM ve düşük çözünürlük ise günlük kullanımda kendini hissettiriyor.",
+  "metin": [
+   "6.000 mAh pil ile HD+ ekranın birleşimi bu telefonun asıl gücü: ekran az enerji harcadığı için şarj uzun dayanıyor. Mesajlaşma, arama, banka uygulamaları ve video için alınan bir telefonda çoğu kişinin istediği de bu. Samsung servis ağı da bu fiyat bandında gerçek bir avantaj.",
+   "6,7 inç ekranda 720x1600 çözünürlük metin kenarlarını yumuşatıyor. 4 GB RAM ile uygulamalar arka planda çabuk kapanır, haritaya geri döndüğünüzde yeniden yüklendiğini görürsünüz. Aynı paraya Redmi Note 14 daha güçlü bir ekran ve donanım veriyor. İmkanınız varsa A07'nin daha yüksek RAM'li sürümünü arayın."
+  ],
+  "kimlerAlmali": "Anne baba telefonu, ikinci hat ya da iş telefonu arayanlar, pil ömrünü öne koyanlar.",
+  "kimlerAlmamali": "Oyun oynayanlar ve aynı anda çok uygulama kullananlar.",
+  "sonKarar": "Basit kullanım için sorunsuz. Biraz daha fazlasını bekliyorsanız Redmi Note 14 aynı bütçede daha iyi."
+ },
+ "tv32": {
+  "tarih": "2026-12-23",
+  "kisa": "Onvo 55VQ90F3UA, 55 inçte 120 Hz QLED ekranı en uygun fiyata verenlerden. Servis ve görüntü işleme tarafında büyük markalar kadar iddialı değil.",
+  "metin": [
+   "Bu bütçede 55 inç televizyonların çoğu 60 Hz panelle geliyor. Onvo'nun 120 Hz'e çıkması özellikle maç izleyen ve konsol bağlayan için elle tutulur bir artı. Google TV sayesinde uygulama mağazası da geniş, yerel uygulamalar telefondan ekrana kolay aktarılıyor.",
+   "Tasarrufun nereden geldiğini bilmek iyi olur. Dolby Vision ve HDR10+ yok, sadece HDR10 ve HLG var. Arka aydınlatma Mini LED olmadığı için karanlık film sahnelerinde siyahlar griye çalar. 20 W ses de temel düzeyde. Teslimatta ekranı açıp düz gri ve düz siyah görüntüyle leke ve ışık sızması kontrolü yapın, uygun fiyatlı panellerde en sık şikayet bu konuda."
+  ],
+  "kimlerAlmali": "Bütçesi sınırlı, maç ve genel yayın izleyenler, konsolu için uygun fiyatlı ekran arayanlar.",
+  "kimlerAlmamali": "Karanlık odada film izlemeyi sevenler ve Dolby Vision isteyenler.",
+  "sonKarar": "Fiyatına göre hızlı bir ekran. Film sizin için önceyse biraz daha biriktirip Mini LED'e geçin."
+ },
+ "amazon_20260924_024": {
+  "tarih": "2026-12-23",
+  "kisa": "ASUS TUF F16 FX607VJB-RL279, oyun laptopu görünümünde ama RTX 3050 taşıyan bir giriş modeli. E-spor oyunları ve okul için yeter, yeni büyük oyunlar için yetmez.",
+  "metin": [
+   "6 GB bellekli RTX 3050, Valorant, CS2, LoL gibi oyunları bu ekranda rahat çevirir. 16 inç 1920x1200 ekran çalışma için de iyi, dikeyde fazladan birkaç satır görüyorsunuz. TUF gövdesi sağlamlığıyla bilinir, ASUS servis ağı da yaygın.",
+   "Fiyatı düşünürken RTX 4050'li modellere bakmadan karar vermeyin. Kataloğumuzdaki MSI Cyborg 15 ve HP Victus çok uzak olmayan fiyatlara RTX 4050 veriyor ve bu ekran kartı DLSS kare üretimini de destekliyor. Aradaki fark iki üç yıl sonra daha çok hissedilir. 512 GB depolama ve 56 Wh pil sınıf ortalamasında."
+  ],
+  "kimlerAlmali": "E-spor oynayan öğrenciler, hem ders hem hafif oyun için tek bilgisayar isteyenler.",
+  "kimlerAlmamali": "Yeni çıkan büyük oyunları yüksek ayarda oynamak isteyenler, laptopunu uzun yıllar değiştirmeyecek olanlar.",
+  "sonKarar": "RTX 4050'li bir modelle arasında birkaç bin lira varsa farkı verin. Belirgin ucuzsa ve oyun listeniz hafifse iş görür."
+ },
+ "redmi-15c-5g-2026": {
+  "tarih": "2026-12-23",
+  "kisa": "Redmi 15C 5G, büyük ekran ve büyük pili uygun fiyata isteyenler için. Ekran çözünürlüğü bu boyuta göre düşük ve asıl pazarlık burada.",
+  "metin": [
+   "6,9 inç ekran telefonlar içinde en büyüklerden. Yazıyı büyütüp kullanan biri ya da telefonda dizi izleyen için rahat. 6.000 mAh pil, kulaklık girişi ve 256 GB depolama aynı fiyattaki birçok modelde bir arada bulunmuyor.",
+   "Karşılığında 1600x720 çözünürlük geliyor. Bu kadar büyük bir yüzeyde harf kenarları yumuşak görünür, yakından bakan herkes fark eder. Panel LCD olduğu için siyahlar da AMOLED kadar koyu değil. Biraz üstündeki ikinci nesil Redmi Note modelleri daha iyi ekran veriyor. 211 gram ve bu genişlikle tek elle kullanmak zor."
+  ],
+  "kimlerAlmali": "Büyük yazı isteyenler, kablolu kulaklık kullananlar, uzun pil arayanlar.",
+  "kimlerAlmamali": "Ekran keskinliğine önem verenler, küçük elli kullanıcılar, oyun oynayanlar.",
+  "sonKarar": "Pil ve depolama önceliğinizse uygun. Ekran kalitesi önceliğinizse AMOLED'li bir Redmi Note için biraz daha ekleyin."
+ },
+ "amazon_20260924_008": {
+  "tarih": "2026-12-23",
+  "kisa": "MSI Cyborg 15, iki kilonun altında ağırlığıyla RTX 4050'li laptopların taşınabilir olanlarından. Pili ve web kamerası bu taşınabilirliğe ayak uyduramıyor.",
+  "metin": [
+   "1,98 kilo bir oyun laptopu için iyi. Sabah okula götürüp akşam oyun oynamak isteyen öğrencinin sırtında fark edilir. RTX 4050, Full HD ekranda orta ve yüksek ayarları kaldırıyor, DLSS ile yeni oyunlarda da nefes alıyor.",
+   "Zayıf halka pil. 53,5 Wh ile derste birkaç saati geçince priz arayacaksınız. Cyborg serisinde MSI ekran kartını ince gövdeye uydurmak için düşük güçte çalıştırıyor, bu yüzden aynı RTX 4050 yazan daha kalın bir laptop oyunda daha yüksek kare hızı verebilir. Almadan önce ürün sayfasında TGP değerini sorun. Web kamerası 720p, uzaktan toplantı yapan için sıradan."
+  ],
+  "kimlerAlmali": "Laptopunu sık taşıyan ve Full HD'de oyun oynayan öğrenciler.",
+  "kimlerAlmamali": "Prizden uzak uzun süre çalışanlar, ekran kartından son kareyi almak isteyenler.",
+  "sonKarar": "Ağırlık sizin için önemliyse iyi bir denge. Laptop masadan kalkmayacaksa daha yüksek güçlü bir RTX 4050 modeli seçin."
+ },
+ "xiaomi-17-2026": {
+  "tarih": "2026-12-23",
+  "kisa": "Xiaomi 17, küçük gövdeye amiral gemisi donanımı ve şaşırtıcı büyüklükte pil sığdırıyor. Küçük telefon arayanların önünde çok seçenek yok, bu yüzden dikkat çekiyor.",
+  "metin": [
+   "6,3 inç telefonların ortak derdi pildir. Xiaomi 17'de 6.330 mAh var, bu boyuttaki alışılmış rakamların çok üzerinde. Snapdragon 8 Elite Gen 5, üç adet 50 MP arka kamera ve 191 gram ağırlık birlikte düşünüldüğünde boyuttan dolayı bir şeyden vazgeçmiş gibi hissetmiyorsunuz.",
+   "Performans puanı tek başına bakıldığında, aynı fiyata satılan büyük telefonların gerisinde. Honor Magic8 Pro ve Xiaomi'nin kendi 17T Pro'su daha büyük ekran ve pil sunuyor. Yani küçük boyuta para ödüyorsunuz. Türkiye'de alırken cihazın Türkiye garantili ve global yazılımlı olduğunu kontrol edin, Çin sürümlerinde Google hizmetleri ve bazı banka uygulamaları sorun çıkarabiliyor."
+  ],
+  "kimlerAlmali": "Tek elle kullanım isteyenler, küçük telefonda pil sıkıntısı yaşamış olanlar.",
+  "kimlerAlmamali": "Büyük ekranda oyun ve video tüketenler, aynı paraya en yüksek puanı arayanlar.",
+  "sonKarar": "Küçük amiral gemisi istiyorsanız kısa listeye girer. Boyut umurunuzda değilse 17T Pro daha hesaplı."
+ },
+ "redmi-note-15-pro-5g-2026": {
+  "tarih": "2026-12-23",
+  "kisa": "Redmi Note 15 Pro 5G, orta sınıfta pil, ekran ve su korumasını aynı telefonda toplayan başarılı bir paket. Bu bütçede bakılacak ilk birkaç modelden.",
+  "metin": [
+   "6.580 mAh pil, 6,83 inç AMOLED ekran ve IP68 koruma. Birkaç yıl önce bu üçlü yalnızca pahalı telefonlarda vardı. Dimensity 7400 Ultra günlük kullanımda takılmıyor, oyunlarda da orta ayarları rahat kaldırıyor.",
+   "200 MP ana kamera iyi ışıkta ayrıntı yakalıyor ve kırparak yakınlaşmaya izin veriyor. Ancak arkada iki kamera var ve ayrı bir telefoto yok, uzaktaki konuya gerçek optik zoom beklemeyin. POCO M8 Pro 5G biraz üst fiyata puanda birkaç adım önde. 210 gram ağırlık ve büyük gövde cebi dolduruyor. MIUI döneminden kalan reklam ve öneri bildirimlerini ilk gün ayarlardan kapatmak kullanım keyfini belirgin artırır."
+  ],
+  "kimlerAlmali": "Telefonunu iki üç yıl kullanmak isteyenler, suya ve düşmeye karşı rahat etmek isteyenler, uzun pil arayanlar.",
+  "kimlerAlmamali": "Küçük telefon sevenler, konserde ya da maçta uzak çekim yapanlar.",
+  "sonKarar": "Orta sınıfta dengeli ve kolay tavsiye edilen bir telefon. Aynı günkü POCO fiyatına da bakın."
+ },
+ "x_17t_pro": {
+  "tarih": "2026-12-23",
+  "kisa": "Xiaomi 17T Pro, altmış bin lira civarında amiral gemisi hızı isteyenler için güçlü bir aday. 7.000 mAh pili aynı fiyattaki Samsung ve Apple modellerini geride bırakıyor.",
+  "metin": [
+   "Dimensity 9500, 144 Hz ekran ve 7.000 mAh pil bir araya gelince ortaya gün sonunu düşünmeden kullanılan bir telefon çıkıyor. Arkada üç, önde 32 MP çözünürlükte bir kamera var; donanım listesinde belirgin bir boşluk bırakmıyor.",
+   "219 gram ve 6,83 inç ekran küçük bir telefon değil. microSD yok, 256 GB'ı yetmeyecekse baştan üst sürümü alın. Rakipleri yakın takipte: Honor 600 Pro ve Huawei Pura 90s Pro puan olarak aynı seviyede, kararı kamera karakteri ve yazılım tercihi belirler. İkinci elde Samsung ve iPhone kadar değer korumadığını da hesaba katın."
+  ],
+  "kimlerAlmali": "Yoğun kullananlar, oyuncular, amiral gemisine en yüksek parayı vermek istemeyenler.",
+  "kimlerAlmamali": "Küçük ve hafif telefon isteyenler, iki yılda bir satıp yenileyenler.",
+  "sonKarar": "Bu fiyat bandında donanım olarak en rahat tercihlerden biri."
+ },
+ "samsung-galaxy-s25-edge": {
+  "tarih": "2026-12-23",
+  "kisa": "Galaxy S25 Edge'i almak bir tasarım tercihi. 5,8 mm kalınlık ve 163 gram ağırlık elde gerçekten farklı, 3.900 mAh pil ise bu inceliğin faturası.",
+  "metin": [
+   "6,7 inç ekranlı bir telefonun 163 gram olması alışılmadık bir his veriyor. Cepte varlığını unutuyorsunuz, uzun süre okurken bilek yormuyor. Snapdragon 8 Elite ve QHD+ ekran da onu tam bir amiral gemisi yapıyor, yani incelik uğruna hızdan kısılmamış.",
+   "Kısılan iki yer var. Pil 3.900 mAh, benzer paraya satılan Xiaomi 17T Pro'nun neredeyse yarısı. Yoğun bir günde akşama şarj ihtiyacı doğacağını varsayın. Diğeri kamera: 200 MP ana kamera güçlü, ama telefoto yok. Aynı fiyata üç kameralı ve büyük pilli rakipler varken Edge ancak hafifliği gerçekten istiyorsanız anlam kazanıyor."
+  ],
+  "kimlerAlmali": "Ağır telefonlardan bıkanlar, gün içinde şarja erişimi olanlar, okuma ve gezinme ağırlıklı kullananlar.",
+  "kimlerAlmamali": "Yolda çok vakit geçirenler, zoom çekimi yapanlar, tek şarjla gece yarısını görmek isteyenler.",
+  "sonKarar": "Mağazada elinize alıp karar verin. Hafiflik sizi etkilemezse bu paraya daha donanımlı telefon çok."
+ },
+ "trend_2026090532": {
+  "tarih": "2026-12-23",
+  "kisa": "HP Victus 15-fb3038nt, elli bin lira civarında RTX 4050 isteyenler için dengeli bir oyun laptopu. Windows'un hazır gelmesi rakip fiyatlarını değerlendirirken hesaba katılmalı.",
+  "metin": [
+   "Aynı fiyata duran birçok oyun laptopu işletim sistemi olmadan satılıyor. Victus'ta Windows 11 Home kurulu, yani kutudan çıkarıp kullanabiliyorsunuz. Ryzen 7 7445HS ile RTX 4050 Full HD oyun için uyumlu bir ikili. 70 Wh pil de bu sınıftaki 50 Wh civarı rakiplerin üzerinde.",
+   "Ekran tarafı sıradan. 300 nit parlaklık kapalı mekanda yeterli, pencere önünde zorlar. Renk doğruluğu isteyen tasarım işleri için bu panel uygun değil. 512 GB depolama birkaç oyunla dolacağı için ikinci bir SSD bütçesi ayırın. Parmak izi okuyucu yok, web kamerası 720p."
+  ],
+  "kimlerAlmali": "Kurulumla uğraşmak istemeyen, okul ve oyunu tek laptopta birleştiren kullanıcılar.",
+  "kimlerAlmamali": "Tasarım ve fotoğraf işi yapanlar, laptopu her gün taşıyanlar.",
+  "sonKarar": "Fiyatı rakiplerinin birkaç bin lira üzerinde olsa bile Windows lisansı ve pil farkı kapatıyor. Bu bütçede düşünülür."
+ },
+ "trend_2026090560": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo Yoga Pro 7 82Y7004LTX, ince ve hafif gövdede 3K ekran isteyen çalışanlar için. 2023 kuşağı işlemcisi hâlâ güçlü, oyun ise bu bilgisayarın işi değil.",
+  "metin": [
+   "1,49 kilo ağırlık ve 15,6 mm kalınlıkla her gün taşınabilecek bir laptop. 3072x1920 çözünürlüklü 14,5 inç ekran metinleri baskı gibi net gösteriyor, 120 Hz de kaydırmayı akıcı kılıyor. 1 TB depolama ve Thunderbolt desteği de monitör ve harici diskle çalışan biri için hazır bir düzen.",
+   "Core i7-13700H performansta bugün de sorun çıkarmaz, fakat yeni kuşak işlemcilere göre daha çok enerji harcar. Prizden uzakta bütün gün çalışmayı planlıyorsanız Core Ultra ya da Ryzen AI'lı modellere bakın. Bu sürümde grafik işlemci dahili Iris Xe; aynı isimle ekran kartlı sürümler de satıldığı için sipariş verirken model koduna dikkat edin."
+  ],
+  "kimlerAlmali": "Yazılımcılar, ofis çalışanları, sık seyahat edip keskin ekran isteyenler.",
+  "kimlerAlmamali": "Oyun oynayanlar, 3D ve ağır video kurgu yapanlar.",
+  "sonKarar": "Ekranı ve ağırlığıyla bu bütçede iyi bir iş bilgisayarı. Oyun istiyorsanız yanlış adres."
+ },
+ "tv10": {
+  "tarih": "2026-12-23",
+  "kisa": "TCL 65T8D, 65 inçte QD-Mini LED ve eksiksiz HDR desteği sunuyor. En büyük rakibi başka marka değil, TCL'nin kendi modelleri.",
+  "metin": [
+   "Dolby Vision, HDR10+ ve HLG hepsi mevcut, yenileme 120 Hz, ses 35 W. Kutudan çıkarıp ek bir şey almadan salonda kullanabileceğiniz bir televizyon. Mini LED arka aydınlatmayla film izlerken siyahlar düz QLED'lere göre daha inandırıcı.",
+   "İşin garip tarafı fiyat sıralaması. Aynı markanın 65C6K ve 65P8L modelleri bizim puanlamada T8D'nin önünde ve 65P8L çoğu zaman daha ucuz. TCL'nin harf ve rakamlardan oluşan model adları kafa karıştırıyor, mağazada gördüğünüz etikete değil özellik tablosuna bakın. Konsolda 144 Hz istiyorsanız T8D zaten listeden çıkıyor."
+  ],
+  "kimlerAlmali": "Film, dizi ve maç izleyen aileler, mağazada iyi bir T8D kampanyası bulanlar.",
+  "kimlerAlmamali": "Bilgisayarını televizyona bağlayıp yüksek yenileme hızında oynayanlar.",
+  "sonKarar": "İyi bir televizyon, ama almadan önce o günkü 65P8L ve 65C6K fiyatını mutlaka karşılaştırın."
+ },
+ "p_new_033": {
+  "tarih": "2026-12-23",
+  "kisa": "Apple Watch Ultra 2, dayanıklı gövde ve uzun pil isteyen iPhone kullanıcıları için hâlâ çok güçlü. Ultra 3 çıktığı için fiyat farkı kararın kendisi haline geldi.",
+  "metin": [
+   "Titanyum kasa, 100 metre su direnci, çift frekanslı GPS ve derinlik sensörü bu saati dağda ve denizde kullanılabilir yapıyor. Koşucular için de yüksek binaların arasında konum sapmasını azaltan çift frekanslı GPS işe yarıyor. Normal kullanımda 36 saat, düşük güç modunda 72 saate varan pil, standart Apple Watch'ların iki katı.",
+   "Buna rağmen pil Garmin ve COROS gibi spor saatleriyle yarışamıyor, onlar haftalarla ölçülüyor. 14,4 mm kalınlık ince bileklerde büyük durur, gömlek kolunun altına zor girer. Android telefonla hiç çalışmıyor. Ultra 3 uydu bağlantısı ve biraz daha büyük ekran ekliyor; bunlara ihtiyacınız yoksa Ultra 2'de kalmak mantıklı tasarruf."
+  ],
+  "kimlerAlmali": "Dalış, trekking ve uzun koşu yapan iPhone kullanıcıları.",
+  "kimlerAlmamali": "Android kullananlar, ince bilekliler, haftalarca şarjsız saat arayanlar.",
+  "sonKarar": "Ultra 3 ile arasında belirgin fark varsa Ultra 2'yi alın. Fark azaldıysa yenisi daha uzun güncelleme alır."
+ },
+ "trend_2026090519": {
+  "tarih": "2026-12-23",
+  "kisa": "ASUS TUF A16 FA607NUQ-RL048, RTX 4050'li laptoplar içinde yüksek güçlü ekran kartı ve 90 Wh pili bir araya getiriyor. Aynı ailedeki RL071 kodlu modelle karıştırmayın.",
+  "metin": [
+   "Ekran kartı 140 W'a kadar güç alabiliyor. RTX 4050'nin birçok laptopta 60 ila 100 W arasında çalıştığını düşünürseniz, aynı isimli kartın burada daha iyi kare hızı vermesi beklenir. 400 nit ekran ve 90 Wh pil de bu fiyat bandında kolay bulunmuyor. RAM ve SSD yükseltilebiliyor, iki M.2 yuvası var.",
+   "Eksikleri belli. FreeDOS ile geliyor, Windows lisansını ve kurulumu bütçeye ekleyin. RTX 4050'nin 6 GB belleği yeni oyunlarda en yüksek doku ayarını kaldırmayabilir; 8 GB bellekli RTX 5060'lı bir modele birkaç bin lira farkla ulaşabiliyorsanız uzun vadede o daha doğru. 2,2 kilo ağırlık orta karar."
+  ],
+  "kimlerAlmali": "Full HD oyun oynayan, laptopuna sonradan parça ekleyecek, uzun pil isteyen öğrenciler.",
+  "kimlerAlmamali": "Windows kurmak istemeyenler, her oyunu en yüksek ayarda oynamayı bekleyenler.",
+  "sonKarar": "RTX 4050 alacaksanız doğru sürüm bu. Sipariş vermeden önce model kodunun sonunu kontrol edin."
+ },
+ "lenovo-m11": {
+  "tarih": "2026-12-23",
+  "kisa": "Lenovo Tab M11, listelenen fiyatında önerilmesi zor bir tablet. Lenovo'nun kendi Idea Tab'i daha ucuza daha keskin ekran ve daha yeni işlemci veriyor.",
+  "metin": [
+   "Tab M11'in iyi yanları yok değil. 11 inç 90 Hz ekran ders ve video için yeterli büyüklükte, kalem desteği var, modele göre 4G seçeneği bulunuyor. Çocuğuna sağlam ve sade bir tablet isteyen aileler için zamanında mantıklı bir üründü.",
+   "Bugünkü engel fiyat. 1920x1200 çözünürlük ve Helio G88 işlemciyle, aynı bütçedeki Xiaomi Pad 6 ve Huawei MatePad 11.5 karşısında açık ara geride. Lenovo Idea Tab ise 2560x1600 ekranla daha uygun fiyata satılıyor. Helio G88 aynı anda ders uygulaması ve tarayıcı açıkken yavaşladığını hissettirir."
+  ],
+  "kimlerAlmali": "4G'li sürümünü belirgin indirimde bulanlar, yalnızca video ve ders izleyecek çocuklar.",
+  "kimlerAlmamali": "Oyun oynayanlar, çok sekmeyle çalışanlar, normal fiyatına alacaklar.",
+  "sonKarar": "Kampanyada on bin liranın çok altına inerse düşünün. Bunun dışında Idea Tab'i alın."
+ },
+ "tvbrand016": {
+  "tarih": "2026-12-23",
+  "kisa": "Xiaomi TV A Pro 75 2026, 75 inç ekranı uygun bütçeyle isteyenler için. Boyutu etkileyici, görüntü teknolojisi ise giriş seviyesinde.",
+  "metin": [
+   "75 inç QLED panel ve Google TV'yi bu bütçede bulmak zor. Maç ve genel televizyon yayını için aile salonunda yeterince büyük bir ekran sunuyor. eARC destekli üç HDMI, Ethernet ve optik çıkış gibi bağlantılar da eksiksiz, soundbar ya da uydu kutusu bağlamak dert olmaz.",
+   "Büyük ekran kusurları da büyütür. Panel Mini LED olmadığı için karanlık sahnelerde kontrast sınırlı, düşük çözünürlüklü kanallar 75 inçte yumuşak görünür. Yenileme hızı 60 Hz; 120 Hz yalnızca HDMI oyun modunda ve bu tür modlarda çözünürlük düşebiliyor. Dolby Vision desteği üretici verisinde yer almıyor. On bin lira kadar ekleyince iFFALCON 75U95A gibi Mini LED modellere ulaşılıyor ve fark gözle görülüyor."
+  ],
+  "kimlerAlmali": "Büyük ekranı maç, haber ve gündüz yayını için isteyenler.",
+  "kimlerAlmamali": "Karanlık odada film izleyenler, konsolda 4K 120 Hz bekleyenler.",
+  "sonKarar": "Boyut her şeyden önemliyse mantıklı. Görüntü kalitesi de önemliyse biraz daha biriktirmek çok şey değiştirir."
+ },
+ "tv7": {
+  "tarih": "2026-12-23",
+  "kisa": "TCL 75P8L, kataloğumuzdaki televizyonlar içinde performans puanında en üst sıralarda. 75 inçte Mini LED, 144 Hz ve tam HDR desteğini birlikte veriyor.",
+  "metin": [
+   "Bu televizyonu öne çıkaran tek bir özellik yok, eksik bırakmaması var. Mini LED panel, 144 Hz, Dolby Vision, HDR10+ ve 35 W ses aynı gövdede. Film izleyen de konsol bağlayan da aynı ekranda mutlu olur. Samsung'un benzer boyuttaki modelleri Dolby Vision vermiyor.",
+   "Fiyat 75 inç sınıfında üst banda yakın. iFFALCON 75U95A aynı gruptan çıkıyor ve otuz bin lira kadar daha ucuz olabiliyor; aradaki farkın görüntüde ne kadar karşılık bulduğunu mağazada iki ekranı yan yana görmeden kestirmek zor. Bu boyutta duvar askısı taşıma kapasitesini ve oturma mesafesini önceden ölçün, üç metrenin altında ekran yorucu olabilir."
+  ],
+  "kimlerAlmali": "Büyük salonda film, maç ve oyunu tek ekranda çözmek isteyenler.",
+  "kimlerAlmamali": "Bütçesini kısmak isteyenler ve küçük salonu olanlar.",
+  "sonKarar": "Parası olan için eksiği az bir ekran. Tasarruf etmek istiyorsanız önce 75U95A'yı görün."
  }
 }

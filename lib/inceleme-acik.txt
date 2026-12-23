@@ -1,0 +1,24 @@
+# Elle yazılmış değerlendirmesi OLMAYAN ama son 3 ayda Google'dan en az 2 tıklama alan incelemeler (Search Console, 23 Aralık 2026).
+# Diğer otomatik incelemeler noindex. Bir ürüne lib/editorial/inceleme.json metni yazılınca buradaki satıra gerek kalmaz.
+inceleme/acer-predator-helios-neo-16-ai-phn16-73-94tf-nh-qx4ey-003-laptop_20260924_006-inceleme.html
+inceleme/apple-ipad-air-13-m4-t45-inceleme.html
+inceleme/asus-rog-strix-g16-g614pr-rv052-trend_2026090501-inceleme.html
+inceleme/asus-rog-zephyrus-g16-gu606aw-tb026w-laptop_20260924_008-inceleme.html
+inceleme/asus-vivobook-s14-s5406sa-qd146w-amazon_20260924_013-inceleme.html
+inceleme/honor-watch-5-p_new_052-inceleme.html
+inceleme/hp-hyperx-omen-15-gb0015nt-d62c9ea-comp_20260924_13-inceleme.html
+inceleme/huawei-matepad-11-5-s-2026-t34-inceleme.html
+inceleme/jbl-tune-beam-2-p09-inceleme.html
+inceleme/jbl-wave-buds-2-p08-inceleme.html
+inceleme/lenovo-loq-15arp10e-amazon_20260924_020-inceleme.html
+inceleme/lg-65qned93a6a-tv28-inceleme.html
+inceleme/lg-oled55c54la-tv11-inceleme.html
+inceleme/lg-oled83c64la-tv119-inceleme.html
+inceleme/razer-blackshark-v3-g06-inceleme.html
+inceleme/samsung-65qn70f-tv8-inceleme.html
+inceleme/samsung-75qn70f-tv44-inceleme.html
+inceleme/samsung-83s90h-tv121-inceleme.html
+inceleme/tcl-55t8c-tv14-inceleme.html
+inceleme/tcl-65p8l-tv4-inceleme.html
+inceleme/xiaomi-18-pro-xiaomi-18-pro-inceleme.html
+inceleme/xiaomi-watch-5-p_new_005-inceleme.html

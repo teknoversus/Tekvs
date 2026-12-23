@@ -77,7 +77,12 @@ function loadHelpers(){
     computeScores: vm.runInContext('computeScores', context),
     computePerfScores: vm.runInContext('computePerfScores', context),
     productSlug: vm.runInContext('productSlug', context),
-    prosConsFor: vm.runInContext('prosConsFor', context),
+    // 23 Aralık 2026: megapiksel artı/eksi sayılmaz. Ortalamayı 108-200 MP'lik uygun fiyatlı telefonlar
+    // yükselttiği için 50 MP'lik amiral gemilerine "kamera ortalamanın altında" yazılıyordu.
+    prosConsFor: (() => {
+      const asil = vm.runInContext('prosConsFor', context);
+      return (p, liste) => asil({ ...p, specs: Object.fromEntries(Object.entries(p.specs || {}).filter(([k]) => !/kamera.*\(mp\)/i.test(k))) }, liste);
+    })(),
     cardSpecEntries: vm.runInContext('cardSpecEntries', context),
     // Gösterim öncesi veri hijyeni (yer tutucular, iç notlar, bozuk hücreler,
     // şablon açıklamalar) — tarayıcıdaki ile AYNI fonksiyon (bkz. shared.js).

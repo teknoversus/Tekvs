@@ -9014,6 +9014,7 @@ n36|rz14	wf-1000xm6-vs-razer-hammerhead-v3-899a41c09dc6.html
 n36|ss01	wf-1000xm6-vs-steelseries-arctis-nova-elite-ed05de4fdee9.html
 n36|n39	wf-1000xm6-vs-tour-pro-3-ed9a44b4b8c9.html
 x24|y30	wf-c510-vs-live-pro-2-6c4dca1189fc.html
+h19|s5	wh-1000xm4-vs-airpods-pro-3-93e43b3816a6.html
 h19|y35	wh-1000xm4-vs-indy-82385ba801cd.html
 h19|n34	wh-1000xm4-vs-rog-pelta-a465d94499f2.html
 h19|y32	wh-1000xm4-vs-samsung-galaxy-buds-4-ec493f730197.html

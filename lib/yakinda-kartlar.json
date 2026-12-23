@@ -1,5 +1,5 @@
 {
- "_aciklama": "Yakında Çıkacak sayfasının elle yazılan kartları. grup: resmi (üretici duyurdu) | beklenen (sızıntı, söylenti). urunler: karttaki katalog ürünleri; hepsi satışa çıkınca (upcoming=false) kart kendiliğinden kalkar. urunler boşsa kart elle silinir. resmiTarih yalnızca üreticinin açıkladığı gün için yazılır, geri sayım sadece buradan çıkar. haberler: ilk haber başlığın bağlantısı ve kart görselidir. Kartı olmayan upcoming ürünler sade bir kartla listelenir.",
+ "_aciklama": "Yakında Çıkacak sayfasının elle yazılan kartları. grup: resmi (üretici duyurdu) | beklenen (sızıntı, söylenti). urunler: karttaki katalog ürünleri; hepsi satışa çıkınca (upcoming=false) kart kendiliğinden kalkar. urunler boşsa kart elle silinir. resmiTarih yalnızca üreticinin açıkladığı gün için yazılır, geri sayım sadece buradan çıkar. haberler: ilk haber başlığın bağlantısı ve kart görselidir. Kartı olmayan upcoming ürünler sade bir kartla listelenir. gorselNotu: haber fotoğrafı karttaki ürünün kendisi değilse fotoğrafın üstünde yazılır.",
  "guncelleme": "2026-12-23",
  "kartlar": [
   {
@@ -50,8 +50,8 @@
    "bekle": "Kararı ekrandan önce yazılım belirliyor. Telefonda Google servisleri yok, yani bankacılık, harita ve iş uygulamalarını tek tek kontrol etmen gerekir. Google hesabına bağlıysan bugün satılan Galaxy Z Fold8 daha rahat bir seçim.",
    "alternatif": "samsung-galaxy-z-fold8",
    "haberler": [
-    "huawei-istanbul-lansmani-10-aralik-pura-x-max-watch-air-freebuds-7",
-    "huawei-pura-x-max-istanbul-da-tanitildi"
+    "huawei-pura-x-max-istanbul-da-tanitildi",
+    "huawei-istanbul-lansmani-10-aralik-pura-x-max-watch-air-freebuds-7"
    ]
   },
   {
@@ -69,7 +69,8 @@
    "alternatif": "p_new_066",
    "haberler": [
     "huawei-watch-6-watch-6-pro-watch-d3-tansiyon-olcen-saat"
-   ]
+   ],
+   "gorselNotu": "Görseldeki: Watch 6 Pro"
   },
   {
    "id": "honor-700-serisi",
@@ -172,7 +173,8 @@
    "haberler": [
     "galaxy-s27-ultra-icin-tarih-ve-fiyat-tablosu-sizintilar-ne-diyor",
     "galaxy-s27-pro-islemci-exynos-2700-mi-snapdragon-mi"
-   ]
+   ],
+   "gorselNotu": "Görseldeki: Galaxy S26 Ultra"
   },
   {
    "id": "iphone-18-bahar",
@@ -195,7 +197,8 @@
    "haberler": [
     "iphone-18-ne-zaman-cikacak-standart-model-ve-iphone-18e-2027-ye-kaldi",
     "iphone-air-2-cift-kamera-maket-mart-2027"
-   ]
+   ],
+   "gorselNotu": "Görseldeki: iPhone 18 Pro modelleri"
   }
  ]
 }

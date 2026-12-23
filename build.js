@@ -30,6 +30,7 @@ const { generatePopulerKarsilastirmalar } = require('./lib/generate-populer-kars
 const { generateTurkiyePopuler } = require('./lib/generate-turkiye-populer');
 const { generateLandingPages } = require('./lib/generate-landing-pages');
 const { generateFiyatPerformansIndeksi } = require('./lib/generate-fiyat-performans-indeksi');
+const { applyTitleLimit } = require('./lib/baslik-kisalt');
 const { applyOrphanLinks } = require('./lib/yetim-baglanti');
 const { injectPwaTags } = require('./lib/pwa-inject');
 const { planFromRegistry, writeRegistry } = require('./lib/pair-registry');
@@ -90,6 +91,8 @@ function rowToProduct(row){
     addedAt: row.added_at, link: row.link || '', upcoming: !!row.upcoming,
     updatedAt: row.updated_at || null,
     specs: row.specs || {},
+    // Kaynak ve son kontrol tarihi: prepareProducts bu iç alanları specs'ten ayıklamadan önce alınır.
+    kontrol: { tarih: (row.specs || {})['Doğrulama Tarihi'] || '', kaynak: (row.specs || {})['Doğrulama Kaynağı'] || '' },
     // GSC hızlı-kazanç pilotu: bu iki alan Supabase'den select=* ile
     // geliyordu ama burada hiç çıkarılmadığı için generate-site.js'e
     // hiç ulaşmıyordu — title/description hep otomatik şablona düşüyordu.
@@ -328,6 +331,9 @@ async function main(){
 
   // ---- Link almayan indeksli sayfalar + index.html linkleri (lib/yetim-baglanti.js; tüm noindex kararlarından sonra) ----
   applyOrphanLinks({ rootDir, products, productSlug: helpers.productSlug });
+
+  // ---- 65 karakteri aşan başlıklar (lib/baslik-kisalt.js) ----
+  applyTitleLimit({ rootDir });
 
   // ---- Sitemap lastmod: build tarihi yerine gerçek içerik değişikliği (lib/sitemap-lastmod.js) ----
   await applyContentLastmod({ rootDir });

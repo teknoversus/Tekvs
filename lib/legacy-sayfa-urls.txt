@@ -1101,3 +1101,5 @@ inceleme/msi-cyborg-17-b13wfkg-092xtr-dizustu-bilgisayar-geforce-rtx5060-gddr7-8
 urun/hp-ai-15-fd2026nta70-amazon_20260924_029.html
 rehber/redmi-buds-6-play-n11-alinir-mi.html
 rehber/marshall-minor-iii-y34-alinir-mi.html
+# 23 Aralık 2026: Search Console doğrulama listesinde hâlâ 404 olanlar
+

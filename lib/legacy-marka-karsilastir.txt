@@ -42,3 +42,7 @@ asus-vs-acer-dizustu
 google-vs-redmi-kulaklik
 apple-vs-acer-dizustu
 msi-vs-monster-dizustu
+# 23 Aralık 2026: Search Console doğrulama listesinde hâlâ 404 olanlar
+anker-vs-redmi-kulaklik
+bose-vs-redmi-kulaklik
+galaxy-vs-google-akilli-saat

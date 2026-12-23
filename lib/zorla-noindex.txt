@@ -15,3 +15,5 @@ karsilastir/tcl-75c6k-vs-tcl-55p8l-6025c94007c8.html
 karsilastir/tcl-75c6k-vs-arcelik-a-1065-c-ai-9fc1b147364b.html
 karsilastir/samsung-65m80h-vs-tcl-55c655-4440aa3f908d.html
 karsilastir/tcl-50c6k-vs-iffalcon-65u75a-c79d8f767d51.html
+# 23 Aralık 2026: kaynağı olmayan, iddiaları doğrulanamayan haber
+haberler/openai-kurumsal-kullanim-odakli-yeni-yapay-zeka-model-ailesini-duyurdu.html

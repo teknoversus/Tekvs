@@ -4807,5 +4807,797 @@
    "Bluetooth 5.0 daha yeni sürümlere göre eski bir standart. Ses kalitesinde beklenti fiyatla orantılı tutulmalı. Bu fiyat bandında ayrıntılı ses ayarı gibi özellikleri beklemeyin. Kaybolduğunda üzülmeyeceğiniz bir kulaklık olması asıl avantajı. Pil ve bağlantı değerleri fiyatına göre iyi, ama ses konusunda mucize aramayın."
   ],
   "kimler": "Çok sınırlı bütçeyle kulaklık arayanlara ya da spor salonu ve iş yeri gibi kaybetme riski yüksek ortamlarda yedek kulaklık isteyenlere göre."
+ },
+ "p15": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Kulaklığın kendisi standart AirPods 5 ile aynı, farkı kutuda. Bu sürümün kutusu kablosuz şarj oluyor, içinde Bul uygulamasıyla ses çıkaran bir hoparlör var. Kulaklık sapında parmağınızı kaydırarak ses açıp kısmak da yalnızca bu sürümde.",
+   "Apple'ın verdiği rakamlara göre gürültü engelleme açıkken dinleme süresi de standart modelden bir saat uzun. Evinde kablosuz şarj standı olan ya da kutuyu sürekli kaybeden biri için fark parasını veriyor. Diğer herkes standart AirPods 5 ile aynı sesi daha ucuza alır."
+  ],
+  "kimler": "iPhone kullanan, kutusunu Apple Watch şarjında ya da Qi standında doldurmak isteyenler için."
+ },
+ "apple-ipad-6-nesil": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "2018 model bu iPad artık yalnızca ikinci elde. 2 GB RAM ve A10 işlemciyle bugünün uygulamalarında zorlanır, yeni iPadOS sürümlerini de almıyor. Birçok uygulama App Store'da \"son uyumlu sürüm\" olarak iner.",
+   "Yine de tek işe ayrılmış cihaz olarak yaşıyor: mutfakta tarif ekranı, duvarda dijital çerçeve, çocuğa çizgi film tableti. Birinci nesil Apple Pencil'ı desteklediği için basit çizim de yapılabilir. Alırken 32 GB sürümün bir iki oyunla dolduğunu bilin."
+  ],
+  "kimler": "Çok düşük fiyata tek iş için ekran arayanlar. Ders, oyun ya da iş için almayın."
+ },
+ "apple-ipad-7-nesil": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "6. nesille aynı işlemciyi taşıyor, farkı 10,2 inç ekranı ve 3 GB RAM'i. Akıllı Klavye bağlantısı da bu modelle giriş seviyesine geldi, bu yüzden not almak için bir önceki nesilden daha kullanışlı.",
+   "A10 işlemci bugün tarayıcıda çok sekme açınca kendini belli ediyor. Güncelleme desteği sona erdi, bankacılık gibi uygulamalar ileride çalışmayı bırakabilir. İkinci elde alırken pilin durumunu ve ana ekran düğmesinin parmak izini okuduğunu deneyin."
+  ],
+  "kimler": "Klavyeyle basit not alacaklar ve video izleyecekler. Fiyatı 8. ya da 9. nesle yaklaşıyorsa yeni olanı alın."
+ },
+ "apple-ipad-mini-5-nesil": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Küçük iPad arayanların ikinci elde en çok karşılaştığı model. 7,9 inç ekranı laminasyonlu, yani görüntü camın hemen altında duruyor ve kalemle yazarken boşluk hissi vermiyor.",
+   "Alırken dikkat edilecek iki şey var. Birincisi depolama, 64 GB büyütülemiyor. İkincisi bağlantı: bu nesil USB-C değil Lightning kullanıyor, telefonunuz USB-C ise ayrı kablo taşırsınız. Uygun kablo ve kalemiyle birlikte satılan örnekler daha hesaplı oluyor."
+  ],
+  "kimler": "Kitap okumak ve yolculukta dizi izlemek için hafif tablet isteyenler. Oyun ve uzun vadeli kullanım için uygun değil."
+ },
+ "apple-ipad-pro-11-2-nesil": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "120 Hz ekranlı bir iPad'i en ucuza almanın yollarından biri. A12Z işlemci not, çizim ve fotoğraf düzenlemede hâlâ akıcı, dört hoparlörü de film izlerken fark yaratıyor.",
+   "Bu nesilde Face ID ile açılıyor ve USB-C bağlantısı var, yani harici disk ve monitör bağlamak kolay. Satıcıdan ekranın beyaz arka planda fotoğrafını isteyin; bu yaştaki iPad Pro'larda kenarlarda parlak leke çıkabiliyor. Apple hesabı kilidini de elden teslimde kontrol edin."
+  ],
+  "kimler": "Bütçesi sınırlı çizim ve not kullanıcıları için. Apple'ın yeni yapay zekâ özelliklerini istiyorsanız M1 ya da sonrasına bakın."
+ },
+ "apple-ipad-pro-12-9-3-nesil": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "12,9 inç ekranıyla bugün bile dizüstü yerine kullanılabilecek boyutta bir iPad. USB-C'ye geçen ve çerçevesi incelen ilk büyük Pro bu.",
+   "4 GB RAM zayıf noktası, büyük çizim dosyalarında katman sayısı sınırlanıyor. 64 GB sürümü de çabuk doluyor, mümkünse 256 GB olanı arayın. 631 gram ağırlığı klavyeli kılıfla bir kiloyu aşıyor, elde değil masada kullanılacak bir tablet. İkinci elde kasanın hafif bükülmüş olup olmadığına düz zeminde bakın."
+  ],
+  "kimler": "Büyük ekranda nota, PDF ve çizimle çalışanlar için. Taşınabilirlik arayanlar 11 inçlik modeli seçsin."
+ },
+ "s3": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Önceki nesle göre en belirgin yenilik işlemcide değil, başlangıç sürümünde. 256 GB depolama ve 12 GB RAM artık en ucuz modelde geliyor. Tandem OLED ekran güneşte de okunuyor.",
+   "69 bin liralık fiyata klavye ve kalem dahil değil, ikisini eklediğinizde MacBook Air fiyatına yaklaşıyorsunuz. Yaptığınız iş kalem gerektirmiyorsa o karşılaştırmayı mutlaka yapın. Çizim, müzik ya da sahada sunum yapan biri için ise 444 gramlık bu kasanın karşılığı yok."
+  ],
+  "kimler": "Kalemle para kazananlar, renk doğruluğu arayan fotoğraf ve video çalışanları. Dizi ve internet için iPad Air fazlasıyla yeter."
+ },
+ "p_apple_2016_apple_watch_series_1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "2016 model Series 1 bugün akıllı saat olarak değil, koleksiyon ya da basit bildirim ekranı olarak düşünülmeli. Güncel iPhone'larla eşleşme konusunda ciddi kısıtları var, almadan önce kendi iPhone modelinizle çalışıp çalışmadığını kontrol edin.",
+   "GPS'i yok, koşarken rotayı telefon tutuyor. IPX7 koruması yağmura ve ele su değmesine yeter, yüzmeye yetmez. Bu yaştaki saatlerin pili çoğunlukla gün ortasında biter, pil değişimi ise saatin değerini aşabilir."
+  ],
+  "kimler": "Eski Apple ürünlerini seven koleksiyoncular. Kullanmak için saat arıyorsanız Apple Watch SE çok daha doğru."
+ },
+ "s6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Series 11'in 42 mm sürümü ince bilekler için yapılmış, 34 gram ağırlığı uyurken rahatsız etmiyor. Apple bu nesilde pil süresini 24 saate çıkardı, akşam duşta şarj edip gece uykuyu takip ettirmek artık mümkün.",
+   "Elinizde Series 9 ya da 10 varsa geçmek için güçlü bir neden yok. SE'den ya da Series 6 ve öncesinden geliyorsanız ekran parlaklığı ve şarj hızı fark edilir. Hücresel sürüm için operatörünüzün saat paketi sunduğunu baştan öğrenin."
+  ],
+  "kimler": "iPhone kullanan, sağlık takibini ve bildirimleri bileğinde isteyenler için. Birkaç gün şarjsız kalmak isteyenlere uymaz."
+ },
+ "p_apple_2019_apple_watch_series_5": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Her zaman açık ekran Apple Watch'a bu modelle geldi. Bileğinizi çevirmeden saati görebiliyorsunuz ve bu özellik bugünkü SE modellerinin bir kısmında yoktu, ikinci el fiyatını ayakta tutan sebep de bu.",
+   "EKG ve düşme algılama var, kandaki oksijen ölçümü yok. En büyük risk pil: sürekli açık ekran eski pili çabuk bitiriyor. Satıcıdan saatin Ayarlar bölümündeki pil sağlığı değerini isteyin, yüzde 80'in altındaysa değişim masrafını fiyattan düşün."
+  ],
+  "kimler": "Uygun fiyata EKG'li Apple Watch arayan iPhone kullanıcıları. Güncelleme süresi önemliyse yeni SE'yi seçin."
+ },
+ "p_new_033": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Ultra 2'yi diğer Apple Watch'lardan ayıran ilk şey düğmesi: turuncu Eylem düğmesine antrenman, fener ya da pusula atayıp eldivenle bile kullanabiliyorsunuz. Düz safir ekran da kenardan darbe almaya daha dayanıklı.",
+   "Dalış bilgisayarı olarak kullanmak için Oceanic+ uygulamasında ücretli abonelik gerekebiliyor, bütçenize bunu ekleyin. Saat kordonları 49 mm kasa için ayrı üretiliyor ama 44, 45 ve 46 mm kordonlar da oturuyor, eski kordonlarınızı atmayın."
+  ],
+  "kimler": "Dağda, denizde ve uzun koşularda saatine güvenmek isteyen iPhone kullanıcıları için."
+ },
+ "p_google_pixel_watch_005": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pixel Watch 5, Fitbit'in sağlık takibini Wear OS uygulamalarıyla birleştiriyor. 31 gram ağırlığı ve kubbeli camı onu teknik bir cihazdan çok sade bir saat gibi gösteriyor.",
+   "Pil 30 saat civarında, yani her gün şarj edeceksiniz. Google bu saati Türkiye'de resmî olarak satmıyor, dolayısıyla garanti ithalatçıya bağlı ve cam kırılırsa parça bulmak zor. Fitbit Premium'un bazı özelliklerinin Türkiye'de sunulmayabileceğini de hesaba katın. iPhone ile çalışmıyor."
+  ],
+  "kimler": "Pixel ya da başka Android telefon kullanan, zarif saat sevenler. Servis güvencesi isteyenler Galaxy Watch'a baksın."
+ },
+ "huawei-pura-80-ultra": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pura 80 Ultra'nın kamerası sıradan bir yükseltme değil: iki farklı yakınlaştırma mesafesi tek büyük sensörü paylaşıyor, ana kamera sensörü de bir inç boyutunda. Gece ve uzak çekimde telefonlar arasında özel bir yerde duruyor.",
+   "Zor kısım yazılım. Google hizmetleri hazır gelmiyor, kablosuz kulaklıktan haritaya kadar her şeyi gözden geçirmeniz gerekiyor. Yeni Pura 90s serisi de satışta, o yüzden bu modeli ancak belirgin indirimle almak mantıklı. 233 gram ağırlığını da mağazada elinizle tartın."
+  ],
+  "kimler": "Telefonu önce fotoğraf makinesi olarak görenler için. Google uygulamalarına bağlı yaşayanlar uzak durmalı."
+ },
+ "tvpop019": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "43 inçte 4K QLED ve Google TV isteyenler için ekonomik bir model. Bu boyut yatak odası, mutfak ya da çalışma masasının karşısı için uygun, iki metreden yakın oturuluyorsa salonda da iş görür.",
+   "Küçük boyutlarda üreticiler genelde panel hızından ve sesten kısıyor. Yenileme hızı üretici verisinde net olmadığı için tabloda boş bıraktık, konsol için alacaksanız satıcıdan öğrenin. 20 W ses oda için yeterli. Bilgisayar monitörü olarak düşünüyorsanız yazıların netliğini mağazada kontrol edin."
+  ],
+  "kimler": "İkinci televizyon arayanlar, öğrenci evleri, yatak odası için."
+ },
+ "tvpop017": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "65U85A, 50 bin liranın altında kalan 65 inç Mini LED televizyonlardan. Bu bütçede çoğunlukla düz LED ya da QLED bulursunuz, karanlık sahnede fark hemen görünüyor.",
+   "Almadan önce kardeşi 65U95A'nın fiyatına da bakın. Aradaki fark çok kapandığında 144 Hz ve Dolby Vision'ı açıkça sunan U95A daha doğru alım olur. U85A'nın yenileme hızı resmî verilerde net yazmadığı için burada belirtmiyoruz. 40 W ses soundbar ihtiyacını erteletecek düzeyde."
+  ],
+  "kimler": "Film ve dizi için büyük ekran isteyen, bütçesini aşmak istemeyen aileler."
+ },
+ "lenovo-yoga-smart-tab": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Bu tabletin alameti farikası arkasındaki silindir ve ayak. Masaya kendi başına duruyor, duvara asılabiliyor, silindir pil taşıdığı için elde kitap gibi tutuluyor. Bugün satılan tabletlerde bu tasarımı bulmak zor.",
+   "İçindeki donanım ise yaşlandı. Snapdragon 439 tarayıcıda bile beklettirir, Android sürümü de eski kaldığı için yeni uygulamalar yüklenmeyebilir. Tarif açmak, radyo dinlemek, görüntülü konuşmak için yeter."
+  ],
+  "kimler": "Mutfak ya da başucu ekranı arayanlar, büyüklerine görüntülü arama cihazı kuracaklar. Genel amaçlı tablet olarak önermiyoruz."
+ },
+ "retro14": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Lumix LX3, 2008'de ciddi fotoğrafçıların cebinde taşıdığı kameraydı. f/2.0 ile başlayan parlak Leica lensi ve elle ayar düğmeleri onu bugün de küçük CCD kameralar arasında ayrı tutuyor.",
+   "Kısa odak aralığına alışmak gerekiyor: 24-60 mm geniş manzara ve sokak için güzel, uzaktaki konu için yetersiz. Yüksek ISO'da kumlanma belirgin, 400'ün üzerine çıkmamaya çalışın. RAW çekebiliyor. İkinci el alırken lens kapağını, elle odak düğmesini ve pilin şişmediğini kontrol edin."
+  ],
+  "kimler": "Sokak fotoğrafı ve CCD renklerini sevenler. Spor, kuş ya da video çekecekler başka kameraya bakmalı."
+ },
+ "tvpop027": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Philips'i diğer 75 inçlerden ayıran şey arkadan duvara yansıyan Ambilight ışığı. Film izlerken ekranı olduğundan geniş hissettiriyor ve karanlık odada gözü daha az yoruyor.",
+   "Titan OS sade ve hızlı, fakat uygulama mağazası Google TV kadar geniş değil. Kullandığınız yerli yayın uygulamasının bulunduğundan emin olun, yoksa ayrı bir medya oynatıcı almanız gerekir. Tüm HDR biçimlerini desteklemesi artı. Aynı bütçede TCL 75P8L panel tarafında daha güçlü."
+  ],
+  "kimler": "Ambilight'ı seven ve karanlık odada film izleyen büyük salon sahipleri."
+ },
+ "poco-x4-pro-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "2022'nin bu orta sınıf telefonu 67 W şarj ve 120 Hz AMOLED ekranla ikinci elde hâlâ aranan modellerden. Kulaklık girişi ve microSD desteği de bugün aynı fiyata yeni telefonda bulunmayan ayrıntılar.",
+   "Zayıf yanı işlemcisi. Snapdragon 695, önceki nesil X3 Pro'dan bile yavaş kalıyor ve ağır oyunlarda ısınmadan değil güçten yoruluyor. MIUI 13 ile çıktı, büyük güncellemelerinin sonuna geldi. Alırken ekranın yeşile dönüp dönmediğine karanlıkta bakın."
+  ],
+  "kimler": "Uygun fiyata AMOLED ekran isteyen, oyunla arası olmayanlar."
+ },
+ "p_xiaomi_020": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi Watch 3 Active, telefonunu cebinden çıkarmadan arama cevaplamak ve bildirim görmek isteyenlere göre bir saat. 1,83 inç ekranı bu fiyatta büyük, 12 günlük pil de haftada bir şarjı unutturuyor.",
+   "Yapamadıklarını bilin: dahili GPS yok, koşu mesafesini telefonla birlikte ölçüyor. Ekranı AMOLED değil LCD, güneşte ve gece daha sönük durur. Uyku ve nabız verisini genel fikir edinmek için kullanın, tıbbi ölçüm yerine koymayın."
+  ],
+  "kimler": "İlk akıllı saatini alacaklar, bildirim ve arama için saat isteyenler. Koşucular GPS'li bir modele çıkmalı."
+ },
+ "p_1787680633621_88": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "6.480 liralık fiyatıyla kataloğumuzdaki en ucuz telefonlardan. 8 GB RAM ve 128 GB depolama bu paraya iyi görünüyor, ama telefonun hızını RAM miktarı değil Unisoc T606 işlemci belirliyor.",
+   "60 Hz ekran, 720p çözünürlük ve 4.000 mAh pil sınırlı kullanım için. Dört kamera sayısına aldanmayın, işe yarayan ana kamera. 5G yok. Bazı ölçülerini resmî kaynaktan doğrulayamadık. Bu bütçede pili sağlam bir ikinci el Samsung ya da Redmi de iyi bir alternatif."
+  ],
+  "kimler": "Yedek telefon, kurye ya da iş hattı için cihaz arayanlar. Ana telefon olarak uzun süre kullanmak zor."
+ },
+ "tv105": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "115 inçlik bir ekranı yalnızca televizyon olarak düşünmeyin, neredeyse bir duvar kaplıyor. Samsung'un kurulum ekibinden keşif istemek bu modelde şart: kapı genişliği, asansör ve duvarın taşıma kapasitesi sorun çıkarabiliyor.",
+   "Neo QLED panel gündüz ışığında bile parlak kalıyor, projeksiyonun yapamadığı şey bu. Dolby Vision desteklemiyor, HDR10+ kullanıyor. Garantinin ekran kırılmasını kapsayıp kapsamadığını ve taşınmada ne olacağını yazılı alın, bu boyutta panel değişimi televizyon fiyatına yaklaşabilir."
+  ],
+  "kimler": "Geniş yaşam alanı ya da ticari mekân için. Normal bir salonda 85 inç hem yeter hem çok daha ucuz."
+ },
+ "tv127": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "S95F'yi özel yapan mat ekran kaplaması. OLED televizyonların en büyük derdi pencere yansımasıdır, bu modelde yansıma neredeyse kayboluyor. Gündüz de OLED izlemek isteyen için piyasadaki az seçenekten biri.",
+   "Mat yüzey, ışıklı odada siyahı biraz griye çekebiliyor; tamamen karanlık izleyenler parlak yüzeyli rakiplerini de görmeli. Dolby Vision yok. Bağlantılar ayrı bir kutuda toplandığı için duvara montajda tek kablo iniyor. 70 W ses bu incelikte bir ekran için güçlü."
+  ],
+  "kimler": "Aydınlık salonda en iyi görüntüyü isteyen ve bütçesi rahat olanlar."
+ },
+ "samsung-galaxy-a37-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "A serisinin orta basamağı olan A37, IP68 koruma ve ince gövdeyi A56 ya da A57 parası vermeden sunuyor. 7,4 mm kalınlığı ve 196 gram ağırlığı günlük kullanımda rahat.",
+   "Exynos 1480 yeni bir işlemci değil, iki yıl önceki A55'te de vardı. Mesajlaşma, video ve sosyal medyada fark etmezsiniz, ağır oyunda edersiniz. Aynı paraya Redmi ve POCO daha büyük pil veriyor. A37'nin karşılığı güncelleme süresi ve servis."
+  ],
+  "kimler": "Telefonunu dört yıl ve üzeri kullanacak, oyun oynamayan Samsung kullanıcıları."
+ },
+ "samsung-galaxy-a71": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "2020 çıkışlı A71, ikinci elde büyük Super AMOLED ekranı ve 179 gram ağırlığıyla hâlâ elde güzel duruyor. microSD ve kulaklık girişi de var.",
+   "Güncelleme desteği bitti, bu yüzden bankacılık ve iş uygulamaları için ana telefon yapmanızı önermiyoruz. 60 Hz ekran ve Snapdragon 730 günlük işlerde idare ediyor. Satın alırken ekran altı parmak izi okuyucuyu ve ekranda kalıcı iz olup olmadığını kontrol edin."
+  ],
+  "kimler": "İkinci hat ya da çocuk telefonu olarak ucuza bulanlar için. Aynı paraya yeni bir giriş modeli daha uzun ömürlü olur."
+ },
+ "samsung-galaxy-s10": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Küçük amiral gemisi sevenlerin unutamadığı modellerden. 157 gram, kulaklık girişi, microSD, kablosuz şarj ve IP68 bir arada; bugün bu beşini aynı telefonda bulamıyorsunuz.",
+   "3.400 mAh pil ve yıllar içinde yıpranması en büyük sorun, alacaksanız pil değişimini bütçeye koyun. Resmî güncellemeler sona erdi. Türkiye'de satılan Exynos sürümü sıcakta daha çok ısınıyor. Su korumasının yaşlı bir cihazda garanti olmadığını da unutmayın."
+  ],
+  "kimler": "Küçük telefon meraklıları ve müzik için yedek cihaz arayanlar."
+ },
+ "samsung-galaxy-s4": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Bu sayfaya gelenlerin çoğu çekmecesindeki eski S4'ün özelliklerini arıyor. 2013'te 5 inç Full HD Super AMOLED ekran, çıkarılabilir pil ve microSD ile döneminin en çok satan telefonlarındandı.",
+   "Bugün kullanmak zor. Android 4.2 ile çıktı ve resmî olarak 5.0'da kaldı; WhatsApp dahil birçok uygulama artık desteklemiyor. İşe yarayacağı yerler çevrimdışı müzik çalar, çalar saat ya da kızılötesi vericisi sayesinde televizyon kumandası. Pilini yenisiyle değiştirmek kolay ama güvenilir marka seçin, şişmiş pili kesinlikle kullanmayın."
+  ],
+  "kimler": "Eski telefonunu değerlendirmek isteyenler ve koleksiyoncular. Günlük telefon olarak almayın."
+ },
+ "samsung-galaxy-s8": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Çerçevesiz ekran modasını başlatan telefonlardan. 155 gram ağırlığı ve kavisli camıyla hâlâ şık, kulaklık girişi ve microSD yuvası da yerinde.",
+   "Güvenlik güncellemeleri uzun süre önce bitti, içinde bankacılık uygulaması kullanmak riskli. Kavisli ekranın değişimi pahalı, çoğu zaman telefonun değerinden fazla tutuyor. O yüzden çizik ve ekran yanığı olmayan örnek arayın. 3.000 mAh pil bugün yarım günü zor görür."
+  ],
+  "kimler": "Müzik çalar, araç içi navigasyon ya da koleksiyon için. Ana telefon arayanlara uygun değil."
+ },
+ "sam_active5pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Tab Active5 Pro'yu evde kullanmak için değil, sahada düşürmek için alırsınız. Eldivenle çalışan ekran, IP68 koruma, askeri dayanıklılık testleri ve değiştirilebilir pil bu tabletin asıl özellikleri.",
+   "Pili çıkarıp prize takılı halde pilsiz çalıştırabilmek araç içi terminal ve depo kullanımı için önemli. Aynı paraya çok daha hızlı tabletler var, fakat hiçbiri şantiyede bir yıl dayanmaz. S Pen kutudan çıkıyor. Toplu alacaksanız Samsung'un kurumsal kanalından teklif isteyin, perakende fiyatından farklı olabiliyor."
+  ],
+  "kimler": "Depo, saha servisi, inşaat ve araç içi kullanım. Ev ve okul için gereksiz."
+ },
+ "t39": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "S11 Ultra çıktıktan sonra S10 Ultra daha mantıklı hale geldi. Ekran boyutu aynı, yansıma önleyici kaplama var, S Pen kutuda ve fiyat belirgin düşük.",
+   "14,6 inç ekranı iki pencereyi yan yana açıp çalışmak için ideal, ama 718 gram gövde klavyeyle dizüstü ağırlığına çıkıyor. Ekranın üstündeki çentik video izlerken göze batmıyor. Bilgisayar yerine kullanacaksanız DeX modunu mağazada on dakika deneyin, alışkanlığınıza uymayabilir."
+  ],
+  "kimler": "Büyük ekranda çizim, nota ve belgeyle çalışanlar. Yatakta kitap okuyacaklar için fazla büyük."
+ },
+ "n12": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Samsung'un en büyük tableti bu nesilde hem inceldi hem hafifledi, 5,1 mm kalınlık ve 692 gram bu boyut için az. S Pen kutudan çıkıyor, fakat kalemin yapısı değiştiği için kablosuz hareketler gibi eski özellikleri kullananlar almadan önce ayrıntıya baksın.",
+   "S10 Ultra ile arasında ciddi fiyat farkı var ve günlük işte bu farkı görmek kolay değil. İşlemci ve ince kasa sizin için önemli değilse önceki model aynı ekran alanını veriyor. microSD yuvası duruyor, 256 GB sürüm bu yüzden çoğu kişiye yeter."
+  ],
+  "kimler": "Tableti asıl çalışma cihazı yapanlar ve uzun güncelleme isteyenler."
+ },
+ "samsung-galaxy-tab-s6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "2019'un bu ince tableti ikinci elde ilgi çekiyor çünkü Super AMOLED ekranı ve S Pen'i var, üstelik 420 gram. Film izlemek için bugünkü ucuz LCD tabletlerden daha keyifli.",
+   "Snapdragon 855 hâlâ rahat, ancak Android güncellemeleri sona erdi. S Pen arkaya mıknatısla tutunuyor ve kolay kayboluyor, kalemi eksik satılan örneklerde yenisinin fiyatını sorun. AMOLED ekranda uzun süre sabit görüntüden kalan iz olup olmadığına gri arka planda bakın."
+  ],
+  "kimler": "Not alan ve film izleyen, ikinci el riskini kabul edenler. Sıfır istiyorsanız Tab S10 FE ailesine bakın."
+ },
+ "sam_s7fe": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Stokta kalan son örneklerin fiyatı donanımıyla ilgisini kaybetmiş durumda. Bu yüzden bu sayfayı satın almaktan çok, elindeki S7 FE'yi tanımak isteyenler için hazırladık.",
+   "Elinizdeyse büyük LCD ekranı ve S Pen'iyle not ve PDF için kullanmaya devam edebilirsiniz. 4 GB RAM'i rahatlatmak için arka plandaki uygulamaları sınırlayın, 64 GB'lık alanı da microSD kartla büyütün. Pili 10.090 mAh olduğu için uzun ömürlü."
+  ],
+  "kimler": "Elinde olanlar ve çok ucuza ikinci el bulanlar. Sıfır fiyatına alınmaz."
+ },
+ "sam_s8plus": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Tab S8+'ın AMOLED ekranı ve kutudan çıkan S Pen'i onu yıllar sonra da çekici tutuyor. 12,4 inç, Ultra modeller kadar iri olmadan iki sayfayı yan yana göstermeye yetiyor.",
+   "Listelenen sıfır fiyatı yeni nesil Ultra tabletlere yaklaşıyor, bu rakama almak anlamsız. İkinci elde ya da yenilenmişte ise güçlü bir aday. Snapdragon 8 Gen 1 ağır yükte ısınıyor, günlük kullanımda sorun çıkarmıyor. Su koruması yok, mutfakta dikkat edin."
+  ],
+  "kimler": "Yenilenmiş üründe AMOLED ve kalem arayanlar."
+ },
+ "x28": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "S Pen'in kutudan çıktığı ve suya dayanan en hesaplı Samsung tabletlerden biri. Öğrenci için pratik bir birleşim: çantada ıslanmaz, not almak için ek para istemez.",
+   "Ekran LCD ve 90 Hz, Tab S9'un AMOLED paneliyle karışmasın, adları çok benziyor. Exynos 1380 ders ve belge işini görür, oyunda zorlanır. Aynı bütçede Xiaomi ve HONOR daha hızlı, ama onlarda su koruması yok ve kalem ayrı satılıyor. Tab S10 FE'nin fiyatına da bakın, fark azaldıysa yenisi daha uzun güncelleme alır."
+  ],
+  "kimler": "Ders notu tutan öğrenciler, tableti dışarıda kullananlar."
+ },
+ "t42": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Kataloğumuzda S10 Ultra ile aynı fiyata duruyor. Bu durumda seçim için tek soru var: Snapdragon mı istiyorsunuz, yoksa yansıma önleyici ekran ve bir yıl daha uzun güncelleme mi? Çoğu kişi için ikincisi daha değerli.",
+   "S9 Ultra yine de çok güçlü. Snapdragon 8 Gen 2 oyunlarda ve öykünücülerde uyumluluk açısından avantajlı. 732 gram ağırlığıyla kucakta uzun süre tutmak yoruyor, klavyeli kılıfla kullanmak daha rahat."
+  ],
+  "kimler": "Oyun ve çizim için büyük AMOLED tablet arayanlar. S10 Ultra ile fiyatı aynıysa yenisini alın."
+ },
+ "samsung-galaxy-z-fold8": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Fold8, Ultra'dan ayrılarak daha hafif ve daha geniş ekran oranlı bir katlanabilir olmuş. 201 gram ağırlığı düz bir amiral gemisinden bile az, cepte taşırken fark ediliyor.",
+   "5,5 inçlik kısa dış ekran tek elle mesaj yazmak için rahat, video için küçük. IP48 toza karşı tam koruma sağlamıyor, kumsal ve şantiye bu telefonun yeri değil. İç ekran koruyucusunu kendiniz sökmeyin, kabarırsa servise gidin. Telefoto kamera isteyenler için Fold8 Ultra var."
+  ],
+  "kimler": "Okuma ve çoklu pencere için cebe sığan büyük ekran isteyenler."
+ },
+ "apple-iphone-air": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone Air bir gösteri telefonu gibi duruyor, ama 165 gram ve incecik kasa günlük hayatta gerçekten rahat. İçinde Pro modellerin A19 Pro işlemcisi ve 12 GB RAM var, yani incelik hızdan alınmamış.",
+   "Feda edilen iki şey kamera ve pil. Tek arka kamerası ultra geniş ve makro çekemiyor, 3.149 mAh pil de yoğun günde yanınızda şarj istiyor. Fiyatı iPhone 17'ye çok yakın olduğu için karar şu: çok yönlü telefon mu, elde yok gibi duran telefon mu?"
+  ],
+  "kimler": "Hafifliği her şeyin önüne koyanlar ve az fotoğraf çekenler."
+ },
+ "honor-400": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "HONOR 400, 200 MP ana kamerası ve 50 MP ön kamerasıyla orta sınıfta fotoğrafa oynuyor. 6,55 inç ekran bugünün devleşen telefonları yanında elde rahat.",
+   "HONOR 600 satışta olduğu için kararı fiyat veriyor. İki model aynı paradaysa 600'ün pili ve su koruması daha iyi, bu durumda 400'ü almak için sebep kalmıyor. Belirgin indirim yakalarsanız kamera tarafında hâlâ iyi bir alım. IP65 koruma sıçramaya karşı, suya düşürmeye karşı değil."
+  ],
+  "kimler": "Özçekim ve portre seven, orta boy telefon isteyenler, indirimde bulursa."
+ },
+ "honor-600": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Aynı boyutta 7.000 mAh pil taşıyan telefon sayısı az. HONOR 600 bunu 6,57 inçlik gövdede yapıyor, IP69K ile basınçlı suya bile dayanıklı. 80 W şarj büyük pili bekletmeden dolduruyor.",
+   "Telefoto kamerası yok, 200 MP sensörden kırparak yakınlaştırıyor. Gündüz iyi sonuç verir, konserde vermez. Snapdragon 7 Gen 4 günlük kullanımda ve çoğu oyunda rahat. HONOR'un arayüzünde hazır gelen uygulamaları ilk gün temizlemek iyi olur."
+  ],
+  "kimler": "Pil derdinden kurtulmak isteyen, büyük telefon sevmeyenler için bu bütçenin güçlü adaylarından."
+ },
+ "honor-600-lite": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Ailenin küçüğü olsa da pili ve AMOLED ekranıyla kendi başına yeterli bir telefon. 180 gram ağırlık 6.520 mAh pil için şaşırtıcı derecede az.",
+   "Beş bin lira kadar yukarıda HONOR 600 duruyor ve orada daha iyi işlemci, kamera ve tam su koruması var. Bütçe esniyorsa o farkı vermeye değer. Lite'ı seçiyorsanız 45 W şarj cihazının kutuda olup olmadığını satıcıdan öğrenin."
+  ],
+  "kimler": "Hafif ve pili uzun giden bir telefon arayan, oyun ve gece fotoğrafı beklemeyenler."
+ },
+ "honor-magic-v6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Katlanabilir telefonların iki derdi vardı, pil ve ağırlık. Magic V6'da 6.660 mAh pil ve 224 gram var, yani düz bir amiral gemisi gibi davranıyor. IP68 ve IP69 koruma da katlanabilirlerde nadir.",
+   "116 bin liralık fiyatı Fold8 Ultra ile kafa kafaya getiriyor. HONOR donanımda, Samsung yazılım alışkanlığı, servis ağı ve ikinci el değerinde önde. Katlanabilir alırken ekran kırılması için ek garanti paketini ve Türkiye'deki değişim ücretini mutlaka sorun."
+  ],
+  "kimler": "En dolu donanımlı katlanabilir isteyenler. Uzun vadeli servis rahatlığı arayanlar Samsung'u da görsün."
+ },
+ "z1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Magic8 Pro kataloğumuzdaki telefonlar arasında performans puanında en üst sıralarda. 7.100 mAh pil, 100 W kablolu ve 80 W kablosuz şarj, 200 MP telefoto: zayıf nokta bulmak için uğraşmak gerekiyor.",
+   "Zayıf nokta donanımda değil, sonrasında. HONOR telefonlar ikinci elde Samsung ve iPhone kadar tutunamıyor, kılıf ve aksesuar çeşidi de sınırlı. MagicOS yetenekli ama kalabalık, bildirim ayarlarına bir saat ayırmanız gerekebilir. Üç yıl kullanıp satmayı düşünüyorsanız bu kaybı hesaba katın."
+  ],
+  "kimler": "Paranın karşılığını donanımda arayan, telefonunu uzun süre elinde tutanlar."
+ },
+ "huawei-mate-x7": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Mate X7'nin kamerası çoğu katlanabilirden bir adım ileride, düz amiral gemilerine yakın kare veriyor. Kasa işçiliği de Huawei'nin güçlü olduğu alan.",
+   "5.300 mAh pil rakiplerinin gerisinde ve Google hizmetleri hazır gelmiyor. 114 bin lira verdiğiniz bir telefonda banka ya da iş uygulamanızın sorun çıkarması can sıkar, bu yüzden kullandığınız uygulamaları tek tek AppGallery'de kontrol edin. 236 gram ağırlık da Fold8 Ultra'dan 21 gram fazla."
+  ],
+  "kimler": "Huawei ekosisteminde yaşayan ve katlanabilirde kamera arayanlar. Google olmadan yapamayanlar için değil."
+ },
+ "huawei-pura-90s-pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pura 90s Pro, Huawei'nin kamera birikimini 6,6 inçlik daha makul bir gövdeye taşıyor. 6.000 mAh pil ve IP69 koruma da önceki kuşağa göre rahatlatıcı.",
+   "Pro Max ile arasındaki otuz bin lira büyük ekran, daha hızlı şarj ve iki kat depolama için. Fotoğrafın temel karakteri iki modelde benzer, çoğu kişiye Pro yeter. Google hizmetlerinin yokluğu burada da geçerli, telefonunuzu değiştirmeden önce kullandığınız uygulamaların listesini çıkarın."
+  ],
+  "kimler": "Fotoğraf seven, çok büyük telefon istemeyen ve Google'a bağlı olmayanlar."
+ },
+ "huawei-pura-90s-pro-max": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "6,9 inç ekranı, 512 GB depolaması ve 100 W şarjıyla Pura 90s ailesinin eksiksiz modeli. Performans puanı da kataloğun üst sıralarında.",
+   "90 bin liraya yaklaşan fiyatta rakipleri Galaxy S26 Ultra ve HONOR Magic8 Pro. İkisi de Google hizmetleriyle geliyor ve daha ucuz. Huawei'yi seçtiren yalnızca renk karakteri ve gece fotoğrafı olabilir; mağazada kendi çektiğiniz karelerle karar verin, örnek galerilere güvenmeyin."
+  ],
+  "kimler": "Kamera için telefon alan ve Huawei saat, kulaklık ya da bilgisayar kullananlar."
+ },
+ "n2": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone 13 bugün en çok ikinci el ve yenilenmiş pazarında konuşuluyor. A15 işlemcisi günlük kullanımda hiç zorlanmıyor, bu yüzden dört beş yaşındaki telefona göre genç hissettiriyor.",
+   "Sıfır fiyatı yeni modellere fazla yakın, o parayı vermeyin. Yenilenmiş alırken Ticaret Bakanlığı belgeli satıcı ve en az bir yıl garanti arayın. Lightning girişi var, USB-C kablolarınız uymaz. 60 Hz ekranı Android'den gelenler ilk gün fark eder."
+  ],
+  "kimler": "Uygun fiyata güvenilir iPhone isteyenler, yenilenmiş üründe."
+ },
+ "n3": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone 14 zor bir yerde duruyor: iPhone 13'e çok benziyor, iPhone 15 ise belirgin daha iyi. Farkı RAM'in 6 GB olması ve kaza algılama.",
+   "İkinci elde 13 ile arasında birkaç bin liradan fazla fark varsa 13'ü alın. 15 ile arasında az fark varsa 15'i. iPhone 14'ü mantıklı yapan tek durum, ikisinin arasında iyi bir fiyat yakalamak. Alırken arka camın değişip değişmediğini sorun, bu modelde arka cam tamiri 13'e göre kolay olduğu için çok yapılıyor."
+  ],
+  "kimler": "Temiz ve gerçekten uygun fiyatlı bir örnek bulanlar."
+ },
+ "n4": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "USB-C'ye geçen ilk iPhone olması bu modeli ikinci elde dönüm noktası yapıyor. Dizüstünüzün kablosuyla şarj edebilir, kulaklığınızı ve hafıza kartı okuyucunuzu doğrudan takabilirsiniz.",
+   "Standart iPhone 15'te veri aktarımı eski hızda, büyük video dosyaları taşıyanlar bunu hisseder. Apple Intelligence yok. 48 MP kamera ve Dynamic Island ile bugün hâlâ yeni gibi duruyor. iPhone 16e ile fiyatları yaklaştığında 16e'nin pili ve işlemcisi, 15'in ultra geniş kamerası karşı karşıya geliyor."
+  ],
+  "kimler": "Yapay zekâ özelliklerini umursamayan, makul bütçeli iPhone alıcıları."
+ },
+ "n5": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone 16'nın yan tarafındaki Kamera Denetimi düğmesi ve Eylem düğmesi, onu önceki standart modellerden ayırıyor. Apple Intelligence destekliyor, işlemcisi de uzun yıllar yeter.",
+   "Kendi kardeşleri işini zorlaştırıyor. iPhone 17 bir miktar yukarıda 120 Hz ekran ve iki kat depolama veriyor, 16e ise çok daha ucuz. iPhone 16'yı yalnızca 17 ile arasında on bin liradan fazla fark olduğunda düşünün. 60 Hz ekran bu fiyatta artık savunulamıyor."
+  ],
+  "kimler": "İyi bir kampanyada, ultra geniş kamera isteyen ama 17 bütçesine çıkmayanlar."
+ },
+ "h1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "iPhone 16 Pro, bir üst nesil çıkınca avantajını kaybeden modellerden. Kataloğumuzdaki fiyatı iPhone 17 Pro ile neredeyse aynı, bu durumda yeni olanı almak gerekiyor.",
+   "İkinci elde ise güçlü bir seçenek. Titanyum kasası 17 Pro'nun alüminyumundan farklı bir his veriyor, 199 gram ile de ondan hafif. 4K 120 kare video çekebilmesi içerik üretenler için hâlâ önemli. Uzun oyun ve video çekiminde ısındığını bilerek alın."
+  ],
+  "kimler": "Titanyum kasayı seven, garantisi süren temiz ikinci el bulanlar."
+ },
+ "apple-iphone-16e": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "16e, iPhone 16'nın işlemcisini daha ucuza veriyor ve 4.005 mAh piliyle ondan uzun dayanıyor. Apple Intelligence desteklemesi de iPhone 15'in önüne geçiriyor.",
+   "Eksikleri kullanımınıza göre küçük ya da büyük olabilir. MagSafe yok, mıknatıslı şarj ve aksesuarlar tutunmaz. Ultra geniş kamera yok, dar odada kalabalık fotoğraf çekmek zorlaşır. Ekran 60 Hz ve çentikli. iPhone 17e'de MagSafe ve 256 GB geldiği için fiyat farkı kapanıyorsa ona bakın."
+  ],
+  "kimler": "iPhone'a en uygun bütçeyle geçip uzun yıllar kullanmak isteyenler."
+ },
+ "n6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Yıllar sonra standart iPhone'a 120 Hz ekran geldi ve bu, iPhone 17'yi serinin en kolay tavsiye edilen modeli yapıyor. 256 GB başlangıç depolaması da eskiden Pro'ya geçmek için sayılan sebeplerden birini kaldırdı.",
+   "Pro'ya karşı eksiği telefoto kamera ve biraz daha güçlü işlemci. 2x yakınlaştırmayı ana kameradan kırparak iyi yapıyor, daha uzağını çekiyorsanız Pro gerekir. 18 MP ön kamera telefonu dik tutarken yatay özçekim yapabiliyor, gruplarda çok işe yarıyor."
+  ],
+  "kimler": "iPhone almak isteyen çoğu kişi için ilk bakılacak model."
+ },
+ "apple-iphone-17-pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "17 Pro'da Apple titanyumdan alüminyuma döndü ve içine buhar odası koydu. Sonuç daha az ısınan, uzun oyun ve video çekiminde hızını koruyan bir telefon. Alüminyumun kenarlarda çizilmeye daha açık olduğunu da ekleyelim.",
+   "Üç arka kameranın hepsi 48 MP. Telefoto 4x ile başlıyor ve kırparak 8x'e uzanıyor, portre ve konser için güzel bir mesafe. iPhone 17 ile aranızdaki farkı bu telefoto belirliyor; uzak çekim yapmıyorsanız standart model aynı ekran akıcılığını veriyor."
+  ],
+  "kimler": "Telefonuyla video ve fotoğraf işi yapan, büyük telefon istemeyenler."
+ },
+ "iphone-17e-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "17e'nin 16e'ye göre asıl kazancı MagSafe ve iki kat depolama. Araç tutucusu, cüzdan ve mıknatıslı powerbank kullanan biri için MagSafe tek başına geçiş sebebi olabilir.",
+   "A19 işlemciyle uzun yıllar yavaşlamaz, ama ekran hâlâ 60 Hz. Yirmi bin lira kadar yukarıdaki iPhone 17'de 120 Hz ve ultra geniş kamera var. Telefonu dört beş yıl kullanacaksanız bu farkı yıla bölün, küçülüyor. Yalnızca mesaj, arama ve banka işi yapıyorsanız 17e fazlasıyla yeterli."
+  ],
+  "kimler": "Sade kullanım için güncel iPhone isteyenler, MagSafe aksesuarı olanlar."
+ },
+ "apple-iphone-18-pro-max": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "249 gramla Apple'ın en ağır telefonlarından. Bu ağırlığın karşılığında serinin en uzun pil ömrünü ve en büyük ekranını alıyorsunuz, ama kılıfla 280 gramı bulan bir telefonu her gün taşımak herkese göre değil.",
+   "17 Pro Max'ten geçmek için acele etmeyin, günlük kullanımda benzer hissettiriyor. Üç yıl ve daha eski bir Pro Max'ten geliyorsanız kamera ve pil farkı belirgin. Pil kapasitesi ve RAM'i Apple açıklamadığı için tabloda boş bıraktık."
+  ],
+  "kimler": "Büyük ekran ve uzun pil isteyen, telefonuyla çok video çeken Apple kullanıcıları."
+ },
+ "u1": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Pro Max ile aynı işlemci ve kamera yaklaşımını 6,3 inçte sunuyor. 211 gram, bu boyut için hafif sayılmaz, elde dolu bir telefon hissi veriyor.",
+   "iPhone 17 Pro ile arasında yirmi bin liranın üzerinde fark var. Yeni nesil olması dışında somut bir ihtiyacınız yoksa 17 Pro daha hesaplı. Operatör kampanyalarını ve takas tekliflerini karşılaştırın, Pro modellerde eski telefonunuzun takas değeri fiyatı ciddi değiştiriyor. Pil kapasitesi ve RAM Apple tarafından açıklanmıyor."
+  ],
+  "kimler": "En yeni iPhone'u makul boyutta isteyen ve bütçesi rahat olanlar."
+ },
+ "apple-iphone-duo": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Apple'ın ilk katlanabilir telefonu. Açıldığında 7,6 inçlik iPad mini'ye yakın bir alan veriyor, uygulamaları yan yana kullanabiliyorsunuz.",
+   "İlk nesil ürün almanın riskini bilin: menteşe ve katlanan ekranın yıllar içinde nasıl yaşlanacağını kimse henüz bilmiyor. AppleCare+ bu telefonda lüks değil ihtiyaç. İki arka kamera var, telefoto yok; bu fiyata Pro modellerin kamerasını beklemeyin. 254 gram ağırlığı da cepte hissediliyor."
+  ],
+  "kimler": "Apple ekosisteminde kalıp katlanabilir deneyimi yaşamak isteyenler. Beklemeyi göze alanlar için ikinci nesil daha güvenli olur."
+ },
+ "oppo-find-n6": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Find N6, katlanabilirde kamera ve pilden ödün vermek istemeyenlerin telefonu. 200 MP ana kamera, 6.000 mAh pil ve 8,1 inç iç ekran 225 gramlık gövdede.",
+   "180 bin lira, Samsung Fold8 Ultra'dan altmış bin lira yukarıda. Bu farkı açıklayacak tek şey pil ve kamera, yazılımda ve servis yaygınlığında Samsung daha rahat. Katlanır ekranda kırılma masrafı yüksek olduğu için OPPO'nun Türkiye'deki ekran değişim koşullarını yazılı isteyin."
+  ],
+  "kimler": "Donanımda en iyisini isteyen ve bütçe sınırı olmayan katlanabilir meraklıları."
+ },
+ "oppo-find-x10": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "6,59 inç gövdede 8.000 mAh pil, kamera öncelikli bir amiral gemisi için sıra dışı. Kataloğumuzdaki performans puanında da en üstte yer alıyor.",
+   "115 bin lira ise iPhone 18 Pro bandına çok yakın. Bu parayı Android'de vermeden önce HONOR Magic8 Pro'yu inceleyin, 35 bin lira aşağıda çok benzer bir donanım sunuyor. Find X10'un farkı Hasselblad renk ayarları ve dört kameralı düzen. OPPO telefonlar ikinci elde hızlı değer kaybediyor, uzun kullanmayacaksanız dikkat edin."
+  ],
+  "kimler": "Pil ve kamerayı aynı telefonda isteyen, fiyatı ikinci planda tutanlar."
+ },
+ "oppo-reno16-pro-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Küçük telefon isteyenler için ilginç bir seçenek: 6,32 inç, 188 gram ve buna rağmen 6.700 mAh pil. 512 GB depolama da başlangıçta geliyor.",
+   "Fiyatı ise sınıfını aşmış. 73 bin liraya Galaxy S26 ve Xiaomi 17 gibi gerçek amiral gemileri alınabiliyor, işlemcileri de daha hızlı. Reno'nun elinde pil ve şarj hızı kalıyor. İndirimle 50 bin liraya yaklaşırsa çok daha anlamlı olur."
+  ],
+  "kimler": "Küçük gövdede uzun pil arayan ve kampanya bekleyebilenler."
+ },
+ "poco-c81-pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "10 bin liranın altında 6,9 inç ekran ve 6.000 mAh pil. C81 Pro'nun bütün hikayesi bu ve bazı kullanıcılar için yeterli: video izleyen, telefonla konuşan, haritaya bakan.",
+   "4 GB RAM ve UNISOC T7250 aynı anda birkaç uygulamayı kaldırmaz, uygulama değiştirdiğinizde bekletir. 5G yok. Redmi A7 Pro neredeyse aynı telefon, hangisi ucuzsa onu alın. İlk kurulumda uygulamaların Lite sürümlerini tercih etmek hızını belirgin artırır."
+  ],
+  "kimler": "Büyük ekranlı yedek telefon, çocuk ya da büyük ebeveyn telefonu arayanlar."
+ },
+ "poco_f8_pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "POCO F8 Pro, bir önceki yılın en hızlı işlemcisini bugün orta üst fiyata veriyor. Snapdragon 8 Elite, 12 GB RAM ve 512 GB depolama birlikte düşünüldüğünde oyun için çok güçlü bir paket.",
+   "F9 Pro çıktığı için gölgede kaldı ama bu alıcının lehine. Yeni modelin on dokuz bin lira farkla getirdiği şey çoğunlukla kamera. F8 Pro'nun telefoto kamerası olduğunu da unutmayın, POCO'da her modelde bulunmuyor. 199 gram ağırlık ve 6,59 inç ekran elde dengeli."
+  ],
+  "kimler": "Oyun oynayan ve amiral gemisi hızını 50 bin liraya isteyenler."
+ },
+ "poco-m8-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "POCO M8 5G, 178 gram ve ince yapısıyla orta sınıfın hafiflerinden. 512 GB depolama 21 bin liraya kolay bulunmuyor, çok fotoğraf ve video saklayanlar için asıl sebep bu.",
+   "Pro sürümü altı bin lira yukarıda ve pil, şarj hızı ve su korumasında net fark atıyor. Depolama ihtiyacınız yoksa o farkı vermek mantıklı. Snapdragon 6 Gen 3 günlük işlerde akıcı, oyunlarda orta ayar bekleyin."
+  ],
+  "kimler": "Telefonuna çok dosya sığdırmak isteyen, hafif gövde sevenler."
+ },
+ "poco-m8-pro-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "100 W şarj ve IP69K korumayı 30 bin liranın altında sunan az sayıdaki telefondan. 6.500 mAh pil yarım saat civarında önemli ölçüde doluyor, sabah hazırlanırken takıp çıkabilirsiniz.",
+   "Kendi rakibi Redmi Note 15 Pro 5G ve birkaç bin lira daha ucuz. Aradaki fark şarj hızı ve ön kamera. İki markanın yazılımı aynı temele dayanıyor, dolayısıyla karar o günün fiyatına kalıyor. 200 MP rakamı Redmi'de, POCO'da 50 MP var; günlük karelerde bu fark göründüğü kadar büyük değil."
+  ],
+  "kimler": "Hızlı şarj ve dayanıklılık isteyen orta sınıf kullanıcıları."
+ },
+ "poco_x8": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "POCO X8'in 8.340 mAh pili normal kullanımda iki güne uzanıyor. Kurye, saha çalışanı ya da gün boyu navigasyon açık gezenler için bu tek özellik yeterli olabilir.",
+   "223 gram ağırlığını ve ultra geniş kamerasının olmadığını bilerek alın. Snapdragon 6s Gen 4 günlük işler için tamam, oyuncular X8 Pro'ya geçmeli. Xiaomi Türkiye'nin kendi sayfasındaki fiyatla pazar yerlerindeki fiyat farklı olabiliyor, satın almadan ikisini de kontrol edin."
+  ],
+  "kimler": "Şarj aramaktan bıkanlar. Hafif telefon ve kamera çeşitliliği arayanlara uygun değil."
+ },
+ "redmi-15": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "7.000 mAh pil ve 6,9 inç 144 Hz ekranı 16 bin liranın altında bulabiliyorsunuz. Ters şarj özelliği sayesinde kulaklığınızı ya da başka bir telefonu da besleyebiliyor.",
+   "Eksiği 5G olmaması. Telefonu üç dört yıl kullanacaksanız aynı ailedeki Redmi 15 5G ya da 15C 5G'ye bakın. Snapdragon 685 eski bir tasarım, 6 GB RAM ile sosyal medyada akıcı, oyunda sınırlı. 214 gram ve geniş gövde tek elle kullanıma izin vermiyor."
+  ],
+  "kimler": "Büyük ekranda video izleyen, pil ömrünü öne koyanlar."
+ },
+ "redmi-17-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi 17'nin 5G'li sürümü, kataloğumuzda 4G'li kardeşinden daha ucuz görünüyor ve iki kat depolamayla geliyor. Bu fiyatlar geçerli oldukça 4G'li modele bakmaya gerek yok.",
+   "7.500 mAh pil iki gün gider, bedeli 232 gram ağırlık. 4 GB RAM en zayıf halka: uygulamalar arka planda kapanır, bildirimler gecikebilir. Bütçeniz üç dört bin lira esnerse 8 GB RAM'li bir Redmi Note uzun vadede çok daha rahat eder."
+  ],
+  "kimler": "Pil için telefon alan, az uygulama kullananlar."
+ },
+ "redmi-17": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Büyük pil ve büyük ekran, basit donanım. Redmi 17'nin 4G sürümü telefonunu arama, mesaj ve video için kullananlara hitap ediyor.",
+   "Sorun fiyat: 5G'li Redmi 17 kataloğumuzda daha ucuz ve depolaması iki kat. Bu durum değişmediği sürece 4G'li sürümü önermek zor. 128 GB alan dolarsa microSD kartla büyütebiliyorsunuz. 4 GB RAM ise büyütülemez, ayarlardaki sanal RAM seçeneği gerçek RAM'in yerini tutmaz."
+  ],
+  "kimler": "Yalnızca 5G'li sürümden belirgin ucuza bulanlar."
+ },
+ "redmi-a7-pro": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Xiaomi'nin en sade telefonlarından. 6,9 inç ekranında yazılar büyük, 6.000 mAh pili de iki güne yakın gidiyor. Menüler hafif tutulduğu için yaşlı bir yakınınıza kurup vermek kolay.",
+   "Aynı donanımı taşıyan POCO C81 Pro kataloğumuzda bin lira kadar ucuz, renk tercihiniz yoksa ona bakın. 5G ve su koruması bulunmuyor. 13 MP kamera belge ve gündüz fotoğrafı için yeter, akşam iç mekânda bulanıklaşır."
+  ],
+  "kimler": "Aileden birine temel telefon alacaklar, yedek hat kullananlar."
+ },
+ "p_1787680633621_81": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi Note 13 Pro iki yıl önce orta sınıfın gözdesiydi ve AMOLED ekranı ile 200 MP kamerası bugün de işini görüyor. Kulaklık girişinin olması artık nadir bir artı.",
+   "Yirmi bin liralık fiyatı ise Redmi Note 14 Pro ile aynı. O modelde daha yeni işlemci, IP68 koruma ve bir nesil daha güncelleme var, bu yüzden aynı paraya 13 Pro almayın. İndirimde 15 bin liraya yaklaşırsa durum değişir."
+  ],
+  "kimler": "Kulaklık girişi arayan ve iyi indirim yakalayanlar."
+ },
+ "redmi-note-14": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "13 bin liranın altında 120 Hz AMOLED ekran ve 256 GB depolama. Kataloğumuzda bu fiyata yakın telefonların çoğunda ikisinden biri eksik, Redmi Note 14'ü öne çıkaran da bu.",
+   "Bu sürüm 4G, sipariş verirken 5G'li olanla karıştırmayın. Helio G99 Ultra sosyal medya ve video için akıcı, oyunda orta ayarların üstüne çıkmaz. 33 W şarj 5.500 mAh pili yavaş dolduruyor, gece şarj edenler sorun yaşamaz."
+  ],
+  "kimler": "13 bin lira civarında ana telefon arayanlar için ilk bakılacaklardan."
+ },
+ "redmi-note-17-4g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "7 inçe dayanan ekranıyla neredeyse küçük bir tablet. 7.700 mAh pille birlikte dizi izlemek ve büyük yazıyla okumak için rahat bir telefon.",
+   "18 bin lira veren biri 5G bekler, burada yok. Aynı adın 5G'li sürümü iki bin lira yukarıda. Tek arka kamera var, ultra geniş çekim yapamıyor. 224 gram ağırlığı ve genişliği yüzünden cebinize sığıp sığmadığını mağazada deneyin."
+  ],
+  "kimler": "En büyük ekranı isteyip 5G'yi önemsemeyenler."
+ },
+ "redmi-note-17-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Note 17'nin 5G'li sürümü, 4G'li olana göre iki bin liralık farkı hak ediyor. Ekran ve pil aynı, telefonun kullanılabilir ömrü daha uzun.",
+   "Rakibi yine Redmi'nin içinde: Note 14 Pro aynı paraya daha küçük pil ama daha iyi kamera, 8 GB RAM ve 256 GB depolama veriyor. 6 GB RAM ve 128 GB alan 20 bin liralık bir telefonda bugün zayıf kalıyor. Önceliğiniz ekran ve pil değilse o modele bakın."
+  ],
+  "kimler": "Büyük ekran, iki günlük pil ve 5G'yi birlikte isteyenler."
+ },
+ "redmi-note-17-pro-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Donanımı POCO X8 ile neredeyse birebir aynı: işlemci, pil ve ekran boyutu ortak. POCO X8 ise kataloğumuzda ve Xiaomi Türkiye sayfasında belirgin daha ucuz.",
+   "Redmi'nin farkı IP69K koruma ve tasarım. Basınçlı suyla yıkanan bir telefona ihtiyacınız yoksa o farkı POCO'da bırakmak mantıklı. 36 bin liraya Note 17 Pro Max'in 10.000 mAh pili ya da HONOR 600 da alınabiliyor."
+  ],
+  "kimler": "Tasarımını beğenen ve iyi indirimde bulanlar. Normal fiyatında POCO X8 daha akıllıca."
+ },
+ "redmi-note-17-pro-max": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "10.000 mAh pil taşıyan bir telefonun 229 gramda kalması başlı başına ilginç. 100 W şarj sayesinde bu pili doldurmak da gece boyu sürmüyor, 27 W ters şarjla powerbank görevi bile görüyor.",
+   "İşlemcisi orta sınıf, 37 bin liraya POCO X8 Pro ve X8 Pro Max'in çok daha hızlı yongaları var. Yani bu telefonu performans için değil, prizden uzak kalmak için alırsınız. Uçak yolculuğunda sorun çıkmaz, ama şarj cihazının kutuda olup olmadığını sorun."
+  ],
+  "kimler": "Kamp, saha işi ve uzun yolculuk yapanlar. Oyuncular POCO'ya baksın."
+ },
+ "tr_samsung_65s90h": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "S90 serisi, Samsung'un OLED'i daha ulaşılabilir kılan basamağı. 165 Hz ekran bilgisayar oyuncularına, derin siyahlar film izleyenlere hitap ediyor.",
+   "2026'daki en önemli yenilik yansıma önleyici mat yüzeyin bu seriye de gelmesi, önceden yalnızca S95'te vardı. Pencere karşısında izleyenler için büyük rahatlık; parlak ekranın canlılığını sevenler ise mağazada mutlaka görsün. Samsung ekranlarında Dolby Vision bulunmadığını tekrar edelim, Netflix içeriğini HDR10 olarak izlersiniz. LG C serisiyle fiyatlarını aynı gün karşılaştırın, ikisi sık sık yer değiştiriyor."
+  ],
+  "kimler": "Gündüz ışık alan salonda OLED isteyen, film izleyen ve oyun oynayanlar."
+ },
+ "samsung-galaxy-a27-5g": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "A27, uzun güncelleme desteği ve One UI'ı daha ucuza vermeyi amaçlıyor. Snapdragon 6 Gen 3 bu seriye göre iyi bir işlemci, A26'dan daha akıcı.",
+   "22.499 lira ise 6 GB RAM, 128 GB depolama ve 25 W şarj için yüksek. Üç bin lira ekleyince A37'de 8 GB RAM, 256 GB ve IP68 koruma var. Samsung almakta kararlıysanız bu farkı kapatın. Marka fark etmiyorsa Redmi Note 15 Pro 5G aynı paraya her satırda önde."
+  ],
+  "kimler": "A37'den en az beş bin lira ucuza bulan Samsung kullanıcıları."
+ },
+ "samsung-a57-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "179 gram ağırlığı ve ince kasasıyla A57, elde A serisinden çok S serisi hissi veriyor. IP68 koruma ve 256 GB depolama da tamam.",
+   "İşi zorlaştıran S25 FE. Altı bin lira kadar yukarıda telefoto kamera, daha hızlı işlemci ve kablosuz şarjla geliyor. A57'yi ancak bu fark açıldığında ya da hafifliğe özellikle önem verdiğinizde seçin. İşlemci bilgisini resmî kaynaktan doğrulayana kadar tabloda boş bırakıyoruz."
+  ],
+  "kimler": "Hafif ve ince telefon seven, uzun güncelleme isteyenler."
+ },
+ "s7": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Galaxy S24, 167 gramlık küçük bir amiral gemisi ve Samsung yedi yıl güncelleme sözünü bu nesille başlattı. 2031'e kadar destek alacak olması ikinci elde de değerini koruyor.",
+   "Türkiye'de Exynos 2400'lü sürümü satıldı, günlük kullanımda sorunsuz, uzun oyunda ısınıyor. 4.000 mAh pil orta düzeyde. Kataloğumuzdaki sıfır fiyatı S25'in yalnızca dört bin lira altında, o farkı verip S25 almak daha doğru. İkinci elde ise S24 çok mantıklı."
+  ],
+  "kimler": "Küçük telefon isteyen ve temiz ikinci el bulanlar."
+ },
+ "h2": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "S25 Ultra, S26 Ultra çıktıktan sonra ulaşılabilir hale geldi. Titanyum kasa, dört arka kamera, S Pen ve 45 W şarjıyla bir önceki yılın en dolu Samsung'u hâlâ çoğu kişiye fazla gelir.",
+   "S26 Ultra ile arasında on dört bin lira kadar fark var. Yeni modelin getirdikleri arasında gizlilik ekranı ve daha hızlı şarj bulunuyor; bunlar size bir şey ifade etmiyorsa farkı cebinizde tutun. S25 Ultra'daki kalemin Bluetooth özelliği olmadığını, uzaktan deklanşör olarak çalışmadığını bilin."
+  ],
+  "kimler": "Büyük ekran, zoom ve kalem isteyen, en yeni model peşinde olmayanlar."
+ },
+ "samsung-galaxy-s26-plus": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Plus modeli serinin en az konuşulan üyesi, ama büyük ekranı kalemsiz ve daha hafif isteyen biri için tek adres. QHD+ çözünürlük S26'da yok, yalnızca Plus ve Ultra'da var.",
+   "Kamerası S26 ile aynı, yani fazladan ödediğiniz para fotoğrafa gitmiyor. Ekran, pil ve şarj hızına gidiyor. Ultra kampanyaya girdiğinde aradaki fark on bin liraya kadar inebiliyor, siparişten önce ikisini birlikte kontrol edin."
+  ],
+  "kimler": "Büyük ve hafif Samsung isteyen, kalem ve uzak zoom kullanmayanlar."
+ },
+ "samsung-galaxy-s26": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Küçük Android telefon arayanların listesi kısaldı ve S26 hâlâ başında. 167 gram, 6,3 inç, üç kamera ve yedi yıl güncelleme bir arada.",
+   "Pil 4.300 mAh'e çıktı, S25'ten iyi ama aynı fiyattaki Xiaomi 17'nin 6.330 mAh'i yanında mütevazı. Türkiye'deki sürümde Exynos 2600 bulunuyor. S25 ile arasında on bin liradan fazla fark var ve günlük kullanımda ikisini ayırt etmek zor, indirimdeki S25 daha iyi alım olabilir."
+  ],
+  "kimler": "Tek elle kullanım, uzun güncelleme ve yaygın servis isteyenler."
+ },
+ "y9": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Flip6 kapaklı telefona geçmenin en ucuz yolu oldu. Dış ekranı bildirimlere bakmak ve arka kamerayla özçekim yapmak için yeterli, Snapdragon 8 Gen 3 de hâlâ hızlı.",
+   "İkinci el ya da teşhir ürünü alırken katlama izini, menteşenin sıkılığını ve iç ekran koruyucusunun kabarıp kabarmadığını kontrol edin. Fabrika koruyucusu sökülmüş telefonu almayın. 4.000 mAh pil yoğun günde akşama zor yetişir. IP48 suya karşı iyi, ince toza karşı değil."
+  ],
+  "kimler": "Küçülüp cebe giren telefon isteyen ve kamerada zoom aramayanlar."
+ },
+ "samsung-galaxy-z-flip8": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Flip8 180 grama indi ve ailenin en hafifi oldu. Dış ekran artık kapağın neredeyse tamamını kaplıyor, mesaj yazmak ve harita bakmak için telefonu açmanız gerekmiyor.",
+   "Şarj hızı hâlâ 25 W, bu fiyattaki bir telefon için yavaş. Telefoto kamera da yok. Flip6 ile arasında on yedi bin lira fark var; büyük dış ekran ve yeni pil bu farkın karşılığı. Katlanan ekran için Samsung Care+ almayı ciddi düşünün."
+  ],
+  "kimler": "Şık ve kompakt telefon isteyen, dış ekranı bol kullanacak olanlar."
+ },
+ "samsung-galaxy-z-fold8-ultra": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Fold8 Ultra, katlanabilirde ödün vermek istemeyenlere yapılmış: 200 MP ana kamera, telefoto, 5.000 mAh pil ve 8 inç iç ekran. 215 gramla S26 Ultra'dan yalnızca bir gram ağır.",
+   "Standart Fold8 ile arasındaki yirmi bin lira kameraya ve daha büyük ekrana gidiyor. İki model oran olarak da farklı, Fold8 kısa ve geniş, Ultra uzun. Hangisinin elinize oturduğunu mağazada açıp kapatarak anlarsınız."
+  ],
+  "kimler": "Telefon ve küçük tableti tek cihazda birleştirmek isteyen, kameradan vazgeçmeyenler."
+ },
+ "tr_tcl_50c6k": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "50 inçte Mini LED ve 144 Hz bulmak zor, üreticiler iyi panelleri genelde 55 inçten başlatıyor. Bu yüzden 50C6K küçük oda ve masaüstü oyun için ilgi çekici.",
+   "Bilgisayar monitörü niyetine kullanacaksanız 50 inç yakından büyük gelir, en az bir metre mesafe bırakın. 55 inçlik P8K fiyat olarak yakın, daha büyük ama düz QLED. Karanlıkta film izliyorsanız küçük olan Mini LED'i, gündüz kullanıyorsanız büyük olanı seçin."
+  ],
+  "kimler": "Yatak odasında kaliteli görüntü isteyenler ve konsol oyuncuları."
+ },
+ "tr_tcl_75c6k": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "75C6K'nın görüntüsü güçlü, sorunu kendi markasından geliyor. 75P8L daha ucuz ve bizim puanlamamızda önde, ikisi de Mini LED ve 144 Hz.",
+   "Bu yüzden C6K'yı ancak P8L ile aynı ya da daha düşük fiyata gördüğünüzde alın. 75 inç televizyonun kutusu iki kişiyle bile zor taşınıyor, kurulum hizmetinin fiyata dahil olup olmadığını sorun. Duvara asacaksanız askı aparatı ayrı satılıyor."
+  ],
+  "kimler": "Büyük salonda film ve oyun için ekran arayıp iyi kampanya yakalayanlar."
+ },
+ "tr_tcl_85p8l": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "85 inç Mini LED'i 110 bin liranın altında görmek birkaç yıl önce mümkün değildi. 75 inçlik sürümüyle arasındaki fark yirmi bin lira kadar, ekran alanı ise yaklaşık yüzde 28 daha büyük.",
+   "Bu boyut için en az üç buçuk metre oturma mesafesi iyi olur. Televizyon ünitenizin genişliğini ölçün, ayak aralığı dar ünitelere sığmayabiliyor. Eski çözünürlükte yayın yapan kanallar bu ekranda yumuşak görünür, asıl keyfi 4K içerikte çıkarır."
+  ],
+  "kimler": "Geniş salonda sinema ve maç izleyenler, projeksiyon düşünüp vazgeçenler."
+ },
+ "vivo-x300-ultra-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "X300 Ultra bir telefondan çok fotoğraf makinesi gibi tasarlanmış. İki 200 MP kamera, Zeiss ile ortak ayar ve takılabilir telekonvertör seçeneği konser ve kuş fotoğrafı çekenleri heyecanlandırıyor.",
+   "115 bin lira ve üstüne telekonvertör gibi aksesuarların parası ekleniyor. Fotoğraf merakınız günlük karelerle sınırlıysa bu paranın karşılığını almazsınız. Vivo'nun Türkiye'deki servis ve parça durumunu bu fiyata çıkmadan önce sorgulayın."
+  ],
+  "kimler": "Fotoğrafı hobi ya da iş olarak yapan ve ayrı kamera taşımak istemeyenler."
+ },
+ "xiaomi-15t-pro-2025": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "15T Pro, 5x telefoto kamerası ve 144 Hz ekranıyla T serisinin en dengeli modellerinden. Leica renk ayarları gündüz fotoğraflarında belirgin bir karakter veriyor.",
+   "17T Pro birkaç bin lira yukarıda 7.000 mAh pil ve yeni işlemciyle duruyor. Fark beş bin liranın altındaysa yenisini alın. 15T Pro'nun kozu 512 GB depolama, aynı alanı 17T Pro'da istediğinizde fiyat açılıyor. Kablosuz şarj desteği de bu sınıfta her telefonda yok."
+  ],
+  "kimler": "Depolama ve telefoto kamera isteyen, indirim kovalayanlar."
+ },
+ "xiaomi-17-ultra-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "17 Ultra'nın arkasındaki büyük kamera adası rastgele değil, içinde bir inçlik ana sensör ve optik yakınlaştırması değişken 200 MP telefoto var. Kadrajı kırpmadan yaklaştırabilmek portrede gerçek bir rahatlık.",
+   "82 bin lirayla S26 Ultra'nın hemen yanında. Samsung kalem, servis ve ikinci el değeri sunuyor, Xiaomi fotoğraf kalitesi ve pil. Kamera adası yüzünden telefon masada sallanıyor ve parmağınız merceğe değebiliyor, mağazada tutup deneyin."
+  ],
+  "kimler": "Fotoğrafı ön planda tutan ve telefonu uzun süre kullanacaklar."
+ },
+ "redmi-15-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi 15'in 5G'li sürümü 7.000 mAh pilini, 6,9 inç 144 Hz ekranını ve 8 GB RAM'ini birlikte veriyor. Donanım temel, dayanıklılık yüksek.",
+   "21 bin lira ise kendi ailesindeki Note modellerinin alanı. Note 14 Pro daha ucuza AMOLED ekran, 200 MP kamera ve IP68 sunuyor. Bu telefonun lehine kalan tek şey pil. 15C 5G ile farkına da bakın, beş bin lira daha az vererek çok benzer bir deneyim alabilirsiniz."
+  ],
+  "kimler": "Pil ömrü her şeyden önemli olan ve LCD ekranla sorunu olmayanlar."
+ },
+ "redmi-15c-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "15C 5G, 5G'yi ucuza getiren büyük ekranlı bir telefon. Kulaklık girişi duruyor, yandaki parmak izi okuyucusu da telefonu cepten çıkarırken açmayı kolaylaştırıyor.",
+   "Daha ucuza satılan Redmi Note 14'ün AMOLED ekranı çok daha keskin. Yani seçim şu: 5G ve daha büyük pil mi, yoksa göze daha iyi gelen ekran mı? Telefonuna bakarak uzun süre okuyanlar ikincisini seçmeli. 33 W şarj cihazının kutudan çıkıp çıkmadığını kontrol edin."
+  ],
+  "kimler": "5G isteyen, büyük yazıyla kullanan ve bütçesi 17 bin lirayı geçmeyenler."
+ },
+ "p_1787680633621_71": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Redmi Note 14 Pro 5G, 20 bin lira bandında IP68 koruma ve Gorilla Glass Victus 2 ekran camıyla dayanıklılık tarafında öne çıkıyor. 200 MP kamerasında optik sabitleme var, akşam çekimlerinde işe yarıyor.",
+   "Aynı bütçede Redmi Note 17 5G daha büyük pil veriyor ama RAM ve depolamada geride. 5.110 mAh pil bugün orta sayılır, yoğun kullanan akşam şarj eder. Adı 14 Pro 4G ile karışıyor, kutudaki 5G ibaresine ve işlemci adına bakın."
+  ],
+  "kimler": "20 bin liraya kamera, ekran ve su korumasını dengeli isteyenler."
+ },
+ "p_mid_03": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "14 Pro+'ı sıradan 14 Pro'dan ayıran 120 W şarjı ve daha güçlü işlemcisi. 512 GB depolama ve 12 GB RAM ile geldiğinde orta sınıfın dolu telefonlarından.",
+   "32 bin liralık fiyatı onu HONOR 600 ve POCO X8 Pro'nun karşısına koyuyor. İkisi de daha yeni, pilleri daha büyük. Pro+'ı seçtirecek şey şarj hızı. Telefoto kamera beklemeyin: Çin ve Hindistan sürümünde var, bizdeki global sürümde yerine 8 MP ultra geniş ve 2 MP makro kamera geliyor. Kavisli ekran camı koruyucu seçimini zorlaştırıyor, uygun koruyucuyu telefonla birlikte alın."
+  ],
+  "kimler": "Şarj hızına önem veren ve iyi indirimde bulanlar."
+ },
+ "redmi-note-15-5g-2026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Note 15 5G ince ve hafif, 7,35 mm kalınlığı ve 178 gramıyla cebe rahat giriyor. AMOLED ekranı da güneşte okunaklı.",
+   "Bu sayfayı açtığınızda önce fiyata bakın. Kontrolümüzde Pro 5G sürümünden pahalıydı, bu kalıcı olmayacak ama o gün alan zarar eder. Makul fiyatı Pro'nun en az dört beş bin lira altı. İşlemci ve pil kapasitesini resmî kaynaktan doğrulayana kadar tabloya yazmıyoruz."
+  ],
+  "kimler": "Pro'dan belirgin ucuza bulan ve hafif telefon isteyenler."
+ },
+ "amazon_20260924_latest_026": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "GameRaider FLUX GR16 daha çok fiyatıyla dikkat çekiyor: i7-14650HX, 115 W RTX 5060 ve 2,5K 180 Hz ekranı 75 bin lira civarında topluyor. Tanınmış markalarda bu donanım genelde daha pahalı.",
+   "Kutudan Windows çıkmıyor. İlk açılışta sürücüleri üreticinin sayfasından indirmeniz gerekecek, o sayfanın güncel olup olmadığına satın almadan önce bakın. 512 GB disk dar, boş M.2 yuvası olup olmadığını satıcıya sorun. İade süresi içinde sıcaklık ve fan sesini uzun bir oyunla test edin."
+  ],
+  "kimler": "Kurulumdan anlayan, marka yerine donanıma bakan oyuncular."
+ },
+ "z14": {
+  "tarih": "2026-12-23",
+  "metin": [
+   "Red Magic 11 Air bir oyun telefonu ve bunu saklamıyor: omuz tetikleri, içeride dönen fan ve kesintisiz ekran. Ön kamera ekranın altında olduğu için oyunda çentik görmüyorsunuz.",
+   "Karşılığında özçekim kalitesi düşük, su koruması yok ve kamera ikinci planda. Fan zamanla toz topluyor, tozlu ortamda kullanmayın. 44 bin liraya POCO X8 Pro Max daha büyük pil ve IP68 ile çok yönlü bir alternatif, ama onda tetik ve fan yok."
+  ],
+  "kimler": "Telefonunda saatlerce rekabetçi oyun oynayanlar. Tek telefonla her işi görmek isteyenlere uymaz."
  }
 }

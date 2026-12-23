@@ -1,0 +1,201 @@
+{
+ "_aciklama": "Yakında Çıkacak sayfasının elle yazılan kartları. grup: resmi (üretici duyurdu) | beklenen (sızıntı, söylenti). urunler: karttaki katalog ürünleri; hepsi satışa çıkınca (upcoming=false) kart kendiliğinden kalkar. urunler boşsa kart elle silinir. resmiTarih yalnızca üreticinin açıkladığı gün için yazılır, geri sayım sadece buradan çıkar. haberler: ilk haber başlığın bağlantısı ve kart görselidir. Kartı olmayan upcoming ürünler sade bir kartla listelenir.",
+ "guncelleme": "2026-12-23",
+ "kartlar": [
+  {
+   "id": "samsung-hw-q1000j",
+   "baslik": "Samsung HW-Q1000J soundbar",
+   "kategori": "Ses sistemi",
+   "grup": "resmi",
+   "durum": "Resmen duyuruldu",
+   "ton": "ok",
+   "zaman": "2027'nin ilk yarısı",
+   "turkiye": "Türkiye fiyatı ve tarihi açıklanmadı",
+   "resmiTarih": "2027-01-04",
+   "resmiTarihNotu": "Samsung'un Las Vegas'taki The First Look etkinliğinde sergilenecek",
+   "ozet": "Samsung'un 2027 için hazırladığı en üst soundbar. 13.2.4 kanallı sistemin kutusunda iki subwoofer var ve ses zemine yakın bir noktadan da çıkıyor. Wi-Fi hoparlör ve subwoofer sonradan eklenebiliyor.",
+   "karar": "Acelesi yoksa bekle",
+   "bekle": "Bugün iyi bir ses sistemine ihtiyacın varsa 2026 modeli HW-Q990H mantıklı seçenek, çünkü modüler hoparlör desteği ona da gelecek. Zeminden ses özelliğini merak ediyorsan ilk bağımsız testleri görmeden sipariş verme.",
+   "haberler": [
+    "samsung-2027-soundbar-serisi-hw-q1000j-13-2-4-kanal-cift-subwoofer"
+   ]
+  },
+  {
+   "id": "lg-45gx950c",
+   "baslik": "LG UltraGear evo GX9 (45GX950C)",
+   "kategori": "Monitör",
+   "grup": "resmi",
+   "durum": "Resmen duyuruldu",
+   "ton": "ok",
+   "zaman": "CES 2027'de sergilenecek, satış tarihi yok",
+   "turkiye": "Türkiye fiyatı ve tarihi açıklanmadı",
+   "ozet": "45 inç, 5120 x 2160 çözünürlüklü kavisli OLED oyun monitörünün üçüncü nesli. LG en yüksek parlaklığı 1.700 nit olarak veriyor; önceki nesilde bu değer 1.300 nitti. Yenileme hızı 165 Hz.",
+   "karar": "Önceki nesle de bak",
+   "bekle": "Çözünürlük, boyut ve kavis önceki nesille aynı. Fark parlaklıkta, yansıma önleyici kaplamada ve ekrandaki yapay zekâ yardımcısında. Bunlar senin için belirleyici değilse eski neslin indirime girmesini kollamak daha hesaplı olabilir.",
+   "haberler": [
+    "lg-ultragear-evo-gx9-45gx950c-5k2k-oled-monitor-1700-nit-ces-2027"
+   ]
+  },
+  {
+   "id": "huawei-pura-x-max",
+   "baslik": "HUAWEI Pura X Max",
+   "kategori": "Telefon",
+   "grup": "resmi",
+   "durum": "İstanbul'da tanıtıldı",
+   "ton": "ok",
+   "zaman": "Türkiye satış tarihi belli değil",
+   "turkiye": "Huawei Türkiye'nin sitesinde ürün sayfası henüz yok",
+   "ozet": "Enine açılan katlanabilir telefon. İç ekranı 7,7 inç, dış ekranı 5,4 inç. Küresel sürüm 12 GB RAM, 5.300 mAh pil ve EMUI 16 ile geliyor, ağırlığı 229 gram.",
+   "karar": "Google kullanıyorsan bekleme",
+   "bekle": "Kararı ekrandan önce yazılım belirliyor. Telefonda Google servisleri yok, yani bankacılık, harita ve iş uygulamalarını tek tek kontrol etmen gerekir. Google hesabına bağlıysan bugün satılan Galaxy Z Fold8 daha rahat bir seçim.",
+   "alternatif": "samsung-galaxy-z-fold8",
+   "haberler": [
+    "huawei-istanbul-lansmani-10-aralik-pura-x-max-watch-air-freebuds-7",
+    "huawei-pura-x-max-istanbul-da-tanitildi"
+   ]
+  },
+  {
+   "id": "huawei-watch-d3",
+   "baslik": "HUAWEI Watch D3",
+   "kategori": "Akıllı saat",
+   "grup": "resmi",
+   "durum": "Avrupa'da satışta",
+   "ton": "info",
+   "zaman": "Türkiye satış tarihi belli değil",
+   "turkiye": "Huawei Türkiye'nin sitesinde ürün sayfası henüz yok",
+   "ozet": "Bilekten, kayıştaki küçük hava yastığıyla tansiyon ölçen saatin üçüncü nesli. Ekranı 1,92 inç, kasası 11,3 mm kalınlığında. Avrupa fiyatı 449 avro.",
+   "karar": "Watch D2 ile karşılaştır",
+   "bekle": "Aynı ölçüm yöntemini kullanan Watch D2 Türkiye'de satılıyor. D3'ün kazandırdığı daha ince kasa ve daha büyük ekran. İki saat de doktor kontrolünün ya da kolluk tipi tansiyon aletinin yerine geçmez.",
+   "alternatif": "p_new_066",
+   "haberler": [
+    "huawei-watch-6-watch-6-pro-watch-d3-tansiyon-olcen-saat"
+   ]
+  },
+  {
+   "id": "honor-700-serisi",
+   "baslik": "HONOR 700 ve 700 Pro",
+   "kategori": "Telefon",
+   "grup": "resmi",
+   "urunler": [
+    "honor-700",
+    "honor-700-pro"
+   ],
+   "durum": "Çin'de satışta",
+   "ton": "info",
+   "zaman": "Küresel çıkış için resmî tarih yok",
+   "turkiye": "HONOR, Türkiye'ye gelip gelmeyeceğini açıklamadı",
+   "ozet": "İki modelde de 200 MP ana kamera, 50 MP periskop kamera ve 9.000 mAh pil var. Arka yüzde 1,59 inçlik ikinci bir ekran bulunuyor. HONOR 700 Snapdragon 8s Gen 4, 700 Pro ise Snapdragon 8 Gen 5 kullanıyor.",
+   "karar": "Pil için beklenir, tarih için değil",
+   "bekle": "Pil kapasitesi çok çekici ama küresel sürümde küçülebileceği konuşuluyor. Telefonuna birkaç ay daha dayanabiliyorsan bekle. Hemen lazımsa HONOR 600 bugün satışta.",
+   "alternatif": "honor-600",
+   "haberler": [
+    "honor-700-serisi-tanitildi-arka-ekran-9000-mah"
+   ]
+  },
+  {
+   "id": "huawei-mate-x8",
+   "baslik": "HUAWEI Mate X8",
+   "kategori": "Telefon",
+   "grup": "resmi",
+   "urunler": [
+    "p_huawei_2026_mate_x8"
+   ],
+   "durum": "Çin'de satışta",
+   "ton": "info",
+   "zaman": "Küresel tarih yok",
+   "turkiye": "Türkiye satışı açıklanmadı",
+   "ozet": "Kitap gibi açılan katlanabilir telefon. İç ekranı 8,2 inç, pili 6.200 mAh, açıkken kalınlığı yaklaşık 4,2 mm. Gövdesi IP58 ve IP59 dayanıklılık sınıfında.",
+   "karar": "Bekleme, Mate X7'ye bak",
+   "bekle": "Çin sürümü HarmonyOS 7 kullanıyor ve buraya getirmek pratik değil. Huawei ekosisteminde kalmak istiyorsan bir önceki nesil Mate X7 Türkiye'de bulunuyor ve ekranı yalnızca 0,2 inç daha küçük.",
+   "alternatif": "huawei-mate-x7",
+   "haberler": [
+    "huawei-mate-x8-tanitildi-fiyat-ozellikler"
+   ]
+  },
+  {
+   "id": "motorola-signature-27",
+   "baslik": "Motorola Signature 27",
+   "kategori": "Telefon",
+   "grup": "resmi",
+   "urunler": [
+    "motorola-signature-27"
+   ],
+   "durum": "Avrupa'da satışta",
+   "ton": "info",
+   "zaman": "Türkiye tarihi yok",
+   "turkiye": "Türkiye satışı açıklanmadı",
+   "ozet": "Snapdragon 8 Elite Extreme Gen 6 işlemci, 200 MP periskop kamera ve 7.000 mAh pil sunan amiral gemisi. Motorola yedi yıl güncelleme sözü veriyor. Avrupa'da liste fiyatı ülkeye göre 1.399 ile 1.899 avro arasında değişiyor.",
+   "karar": "Bekleme",
+   "bekle": "Türkiye'ye geleceğine dair hiçbir işaret yok, bu yüzden plan yapmak için erken. Aynı sınıfta kamera ve uzun güncelleme arıyorsan Galaxy S26 Ultra Türkiye garantisiyle satılıyor.",
+   "alternatif": "s2",
+   "haberler": [
+    "motorola-signature-27-tanitildi-snapdragon-8-elite-extreme-gen-6"
+   ]
+  },
+  {
+   "id": "ricoh-gr-iv-30",
+   "baslik": "RICOH GR IV 30th Anniversary Edition Kit",
+   "kategori": "Kamera",
+   "grup": "resmi",
+   "urunler": [
+    "add29"
+   ],
+   "durum": "Yurt dışında satışta",
+   "ton": "info",
+   "zaman": "6.000 adetle sınırlı",
+   "turkiye": "Türkiye satışı açıklanmadı",
+   "ozet": "GR serisinin 30. yılı için hazırlanan koleksiyon sürümü. Fotoğraf makinesi standart GR IV ile aynı; kutuda özel renk, metal flaş yuvası kapağı, parmak askısı ve 16 rozet var.",
+   "karar": "Koleksiyoncu değilsen bekleme",
+   "bekle": "Fotoğraf kalitesi standart GR IV ile aynı. Ek ücret görüntüye değil, özel tasarıma ve aksesuarlara gidiyor. Amacın çekim yapmaksa normal GR IV yeterli.",
+   "alternatif": "r15",
+   "haberler": []
+  },
+  {
+   "id": "galaxy-s27-serisi",
+   "baslik": "Samsung Galaxy S27 serisi",
+   "kategori": "Telefon",
+   "grup": "beklenen",
+   "urunler": [
+    "p_s27",
+    "p_s27_plus",
+    "p_s27_pro",
+    "u2"
+   ],
+   "durum": "Sızıntı",
+   "ton": "wait",
+   "zaman": "Ocak sonu veya Şubat 2027 (iddia)",
+   "turkiye": "Samsung tarih ve fiyat açıklamadı",
+   "ozet": "Bu yıl dört model konuşuluyor: S27, S27+, yeni S27 Pro ve S27 Ultra. Sızan Avrupa listesinde S27 için 1.149, Ultra için 1.650 avro yazıyor. Samsung bunların hiçbirini doğrulamadı.",
+   "karar": "Bir iki ay dayanabiliyorsan bekle",
+   "bekle": "S27'yi almayacak olsan bile beklemenin faydası olabilir, çünkü yeni seri çıktığında S26 modellerinde kampanya görmek olası. Telefonun bozulduysa S26 bugün de güçlü bir seçim ve uzun süre güncelleme alacak.",
+   "alternatif": "samsung-galaxy-s26",
+   "haberler": [
+    "galaxy-s27-ultra-icin-tarih-ve-fiyat-tablosu-sizintilar-ne-diyor",
+    "galaxy-s27-pro-islemci-exynos-2700-mi-snapdragon-mi"
+   ]
+  },
+  {
+   "id": "iphone-18-bahar",
+   "baslik": "iPhone 18, iPhone 18e ve iPhone Air 2",
+   "kategori": "Telefon",
+   "grup": "beklenen",
+   "urunler": [
+    "apple-iphone-18",
+    "apple-iphone-18e",
+    "apple-iphone-air-2"
+   ],
+   "durum": "Söylenti",
+   "ton": "wait",
+   "zaman": "2027 ilkbaharı (iddia)",
+   "turkiye": "Apple tarih ve fiyat açıklamadı",
+   "ozet": "Apple Eylül 2026'da yalnızca iPhone 18 Pro, Pro Max ve iPhone Duo'yu tanıttı. Standart iPhone 18, 18e ve Air 2'nin ilkbahara kaldığı aktarılıyor. Air 2 maketlerinde ikinci bir arka kamera görünüyor.",
+   "karar": "iPhone 17 hâlâ mantıklı",
+   "bekle": "Tarih resmî değil, aylarca beklemek gerekebilir. Elindeki telefon iş görüyorsa ilkbaharı bekle. Hemen iPhone alacaksan iPhone 17 ya da daha uygun fiyatlı 17e bugün satışta.",
+   "alternatif": "n6",
+   "haberler": [
+    "iphone-18-ne-zaman-cikacak-standart-model-ve-iphone-18e-2027-ye-kaldi",
+    "iphone-air-2-cift-kamera-maket-mart-2027"
+   ]
+  }
+ ]
+}

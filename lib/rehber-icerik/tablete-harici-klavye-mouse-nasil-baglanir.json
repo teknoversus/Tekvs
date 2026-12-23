@@ -1,8 +1,8 @@
 {
  "slug": "tablete-harici-klavye-mouse-nasil-baglanir",
- "title": "Tablete Harici Klavye ve Mouse Nasıl Bağlanır? Bluetooth ve USB",
- "description": "Bluetooth ya da USB-C ile tablete klavye ve fare bağlama adımları, Türkçe Q/F düzen ayarı, imleç sorunları ve bağlantı kopmalarına çözümler.",
- "tldr": "Bluetooth klavye ve fareyi eşleştirme moduna alıp tabletin Bluetooth menüsünden seçmeniz yeterlidir. USB-C girişli tabletlerde kablolu klavye ve fare doğrudan ya da bir USB-C/USB-A dönüştürücüyle takıldığında tanınır. Bağladıktan sonra fiziksel klavye ayarlarından Türkçe Q veya F düzenini seçmeyi unutmayın.",
+ "title": "Tablete Mouse ve Klavye Nasıl Bağlanır? Bluetooth ve USB",
+ "description": "Tablete mouse bağlamak için fareyi eşleştirme moduna alıp Bluetooth menüsünden seçin. Kablolu bağlantı, Türkçe klavye ayarı ve kopma sorunları.",
+ "tldr": "Tablete mouse bağlamak için fareyi eşleştirme moduna alın, tabletin Bluetooth ayarlarını açın ve listede çıkan adına dokunun. Klavye de aynı yolla bağlanır. USB-C girişli tabletlerde kablolu klavye ve fare doğrudan ya da bir USB-C/USB-A dönüştürücüyle takıldığında tanınır. Bağladıktan sonra fiziksel klavye ayarlarından Türkçe Q veya F düzenini seçin.",
  "intro": [
   "Tabletle uzun bir e-posta, ödev ya da rapor yazmaya çalışan herkes ekran klavyesinin ekranın yarısını kapattığını ve hızlı yazmaya izin vermediğini fark eder. Harici bir klavye ve fare bu sorunu çözer; tablet, hafif bir dizüstü bilgisayara yaklaşır.",
   "Bağlantının kendisi genellikle birkaç dakika sürer. Asıl zaman kaybı, bağlantıdan sonra çıkan küçük sorunlarda yaşanır: tuşların yanlış harf yazması, imlecin görünmemesi ya da klavyenin birkaç dakikada bir kopması. Aşağıda hem bağlantı adımlarını hem de bu sorunların çözümlerini bulacaksınız. Menü adları markaya ve sürüme göre farklı olabilir."
@@ -139,5 +139,6 @@
    "t": "Apple Destek: iPad'e Bluetooth fare veya izleme dörtgeni bağlama",
    "u": "https://support.apple.com/en-ae/108938"
   }
- ]
+ ],
+ "updated": "2026-12-23"
 }

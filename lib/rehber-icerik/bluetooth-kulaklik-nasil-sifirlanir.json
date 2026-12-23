@@ -1,8 +1,8 @@
 {
  "slug": "bluetooth-kulaklik-nasil-sifirlanir",
- "title": "Bluetooth Kulaklık Nasıl Sıfırlanır? Fabrika Ayarına Dönüş Adımları",
- "description": "Bluetooth kulaklığa ne zaman reset atılır, yeniden başlatmadan farkı ne? Kutu düğmesi, uygulama ve AirPods adımları, işe yaramazsa yapılacaklar.",
- "tldr": "Sıfırlamadan önce kulaklığı eşleştiği cihazlarda “unutun”, sonra üreticinin yöntemini uygulayın: çoğu kulak içi modelde kulaklıklar kutudayken kapak açıkken kutu düğmesine 10-15 saniye basılı tutulur ve ışık renk değiştirir. Fabrika sıfırlaması tüm eşleştirme kayıtlarını ve kişisel ayarları siler; bu yüzden basit bağlantı sorunlarında önce yeniden başlatmayı deneyin.",
+ "title": "Bluetooth Kulaklık Nasıl Sıfırlanır? Resetleme Adımları",
+ "description": "Çoğu modelde kulaklıklar kutudayken düğmeye 10-15 saniye basılır. AirPods, kutusunda düğme olmayan ve kafa üstü modeller için adımlar.",
+ "tldr": "Bluetooth kulaklığı resetlemek için kulaklıkları kutuya koyun, kapağı açık tutun ve kutudaki düğmeye ışık renk değiştirene kadar, çoğu modelde 10-15 saniye basın. Öncesinde kulaklığı telefonun Bluetooth listesinden “unutun”. Sıfırlama tüm eşleştirme kayıtlarını ve kişisel ayarları siler; basit bağlantı sorunlarında önce yeniden başlatmayı deneyin.",
  "intro": [
   "Kulaklık telefonda “bağlı” görünüyor ama ses gelmiyor, iki kulaklık birbirini bulamıyor ya da ikinci el aldığınız bir kulaklık önceki sahibinin telefonunu arıyor. Bu durumların ortak çözümü çoğu zaman fabrika sıfırlamasıdır. Sıfırlama, kulaklığın hafızasındaki eşleştirme kayıtlarını ve ayarları silip onu kutudan ilk çıktığı hale döndürür.",
   "Ancak sıfırlama ilk başvurulacak adım değil, son adımlardan biridir. Aşağıda hangi sorunun gerçekten sıfırlama gerektirdiğini, yaygın kulaklık tiplerinde bunun nasıl yapıldığını ve işlem sonuç vermezse hangi sırayla ilerlemeniz gerektiğini bulacaksınız."
@@ -151,5 +151,6 @@
    "t": "Google Android Yardım: Android'de Bluetooth sorunlarını düzeltme",
    "u": "https://support.google.com/android/answer/9769184?hl=en"
   }
- ]
+ ],
+ "updated": "2026-12-23"
 }

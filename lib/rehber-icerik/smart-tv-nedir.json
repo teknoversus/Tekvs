@@ -1,7 +1,7 @@
 {
  "slug": "smart-tv-nedir",
- "title": "Smart TV (Akıllı TV) Nedir? Neler Yapar, Nelere Bakılır?",
- "description": "Akıllı TV'nin nasıl çalıştığı, Tizen, webOS ve Google TV farkları, alırken bakılacak noktalar ve sık karıştırılan konular sade bir dille.",
+ "title": "Smart TV Nedir? Özellikleri ve Normal TV'den Farkı",
+ "description": "Smart TV, internete bağlanıp Netflix ve YouTube gibi uygulamaları kendi başına açan televizyondur. LED TV ve AI TV'den farkı, alırken bakılacaklar.",
  "tldr": "Smart TV, kendi işletim sistemi olan ve internete bağlanıp YouTube, Netflix gibi uygulamaları ek bir cihaz olmadan çalıştırabilen televizyondur. Samsung'da Tizen, LG'de webOS, Sony ve TCL gibi markalarda Google TV yaygındır. Alırken ekran kalitesi kadar işletim sisteminin akıcılığına, uygulama desteğine ve güncelleme alıp almadığına da bakmak gerekir.",
  "intro": [
   "Mağazada artık 'akıllı olmayan' TV bulmak neredeyse imkânsız. Bu yüzden asıl soru 'Smart TV almalı mıyım?' değil, 'akıllı özellikler pratikte ne işime yarar ve modeller arasında bu açıdan ne fark var?' sorusu.",
@@ -14,6 +14,41 @@
     "Klasik bir televizyon yalnızca anten, uydu veya HDMI'dan gelen görüntüyü gösterir. Akıllı TV'de buna ek olarak bir işlemci (SoC), bellek, depolama alanı, Wi-Fi ve Ethernet bağlantısı ile bunları yöneten bir işletim sistemi bulunur. Telefonunuzdaki gibi bir uygulama mağazası vardır; uygulamalar buradan indirilir ve güncellenir.",
     "Netflix'te bir diziyi açtığınızda video internet üzerinden TV'ye gelir, TV'nin işlemcisi bu sıkıştırılmış veriyi çözer ve ekrana verir. Bu yüzden akıllı TV'de iki ayrı kalite katmanı vardır: Panelin görüntü kalitesi ve bu küçük bilgisayarın akıcılığı. Panelinin çok iyi olduğu ama menülerinde gezinirken takılan bir TV, günlük kullanımda yorucu olabilir."
    ]
+  },
+  {
+   "h": "Smart TV, normal TV, LED TV ve AI TV farkı",
+   "p": [
+    "Mağaza etiketlerinde bu adlar yan yana durduğu için birbirinin alternatifi sanılıyor. Oysa farklı şeyleri anlatıyorlar ve bir televizyon aynı anda birkaçı birden olabilir."
+   ],
+   "table": {
+    "head": [
+     "Etiket",
+     "Neyi anlatır",
+     "Pratikte anlamı"
+    ],
+    "rows": [
+     [
+      "Normal TV",
+      "Uygulama çalıştıramayan televizyon",
+      "Yalnızca anten, uydu ve HDMI görüntüsünü gösterir; Netflix için ek cihaz gerekir"
+     ],
+     [
+      "Smart TV",
+      "İşletim sistemi ve internet bağlantısı",
+      "Uygulamalar televizyonun kendi içinde açılır"
+     ],
+     [
+      "LED TV",
+      "Ekranın aydınlatma türü",
+      "LCD panelin LED ışıkla aydınlatıldığını söyler, akıllı olup olmadığını göstermez"
+     ],
+     [
+      "AI TV",
+      "İşlemcideki yapay zekâ destekli işlemler",
+      "Düşük çözünürlüklü görüntüyü iyileştirme ve sesi ortama göre ayarlama gibi ekler; bunlar da birer smart TV'dir"
+     ]
+    ]
+   }
   },
   {
    "h": "İşletim sistemleri: Tizen, webOS, Google TV ve diğerleri",
@@ -125,6 +160,10 @@
  ],
  "faq": [
   {
+   "q": "Smart LED TV ne demek?",
+   "a": "Hem internete bağlanıp uygulama çalıştırabilen hem de LED arka aydınlatmalı LCD ekran kullanan televizyon demektir. Smart kısmı yazılımı, LED kısmı ekranı anlatır."
+  },
+  {
    "q": "Smart TV internet olmadan çalışır mı?",
    "a": "Evet. Anten, uydu veya kablo yayınlarını ve HDMI ile bağlı cihazları internet olmadan kullanabilirsiniz. Yayın uygulamaları, yazılım güncellemeleri ve ekran yansıtma için internet gerekir."
   },
@@ -155,5 +194,5 @@
    "u": "https://www.militaryconsumer.gov/node/75147"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-23"
 }

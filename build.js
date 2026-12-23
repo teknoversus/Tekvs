@@ -272,6 +272,7 @@ async function main(){
     console.log(`→ ${news.length} haber bulundu.`);
     await generateNews({ news, products, productSlug: helpers.productSlug, rootDir });
   }
+  generateSite.writeUpcoming(); // haber görselleri hazır olduktan sonra
   const homeNews = news || [];
 
   console.log('→ Alt kategori sayfaları üretiliyor...');

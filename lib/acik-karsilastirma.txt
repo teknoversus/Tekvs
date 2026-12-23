@@ -1,0 +1,4 @@
+# Trafik ve skor kurallarından bağımsız olarak Google'a AÇIK tutulan karşılaştırmalar.
+# Satır başına bir dosya adı (karsilastir/ altındaki). Kullanıcı onayıyla eklenir.
+# 23 Aralık 2026: iPhone 17 Pro Max vs Galaxy S26 Ultra
+samsung-galaxy-s26-ultra-vs-apple-iphone-17-pro-max-387e1ab87cc2.html

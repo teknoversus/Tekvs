@@ -6,6 +6,7 @@ n24|y30	accentum-anc-vs-live-pro-2-dfdb78aec592.html
 n24|y34	accentum-anc-vs-minor-iii-fa07ceb019d2.html
 n24|n69	accentum-anc-vs-shokz-opendots-one-0bacca79a022.html
 n24|y29	accentum-anc-vs-studio-buds-fc2278406fe2.html
+x14|y24	acer-aspire-5-a515-56g-nx-at1ey-00-vs-casper-nirvana-x500-1cc7c68d447f.html
 tr_acer_aspire_go_16|trend_2026090504	acer-aspire-go-ag16-71p-592y-vs-acer-nitro-16-an16-51-596g-303a7cb05101.html
 tr_acer_aspire_go_16|trend_2026090561	acer-aspire-go-ag16-71p-592y-vs-acer-nitro-v-16-anv16-71-751z-nh-q-c3afda9a040b.html
 tr_acer_aspire_go_16|trend_2026090522	acer-aspire-go-ag16-71p-592y-vs-asus-rog-strix-g16-g614ph-rv036-c03a15b73654.html
@@ -3290,6 +3291,7 @@ huawei-matepad-pro-11-2022|huawei-matepad-pro-12-6-2021	huawei-matepad-pro-11-20
 huawei-matepad-pro-11-2022|lenovo-tab-m8-4th-gen	huawei-matepad-pro-11-2022-vs-lenovo-tab-m8-4th-gen-a1c6fa553cd2.html
 huawei-matepad-pro-11-2022|lenovo-yoga-smart-tab	huawei-matepad-pro-11-2022-vs-lenovo-yoga-smart-tab-eb630b9d6e95.html
 huawei-matepad-pro-11-2022|xiaomi-pad-6-pro	huawei-matepad-pro-11-2022-vs-xiaomi-pad-6-pro-eea7b9ef9f68.html
+huawei-pro122-2025|t21	huawei-matepad-pro-12-2-2025-vs-apple-ipad-11-a16-efa1a51c89d3.html
 huawei-pro122-2025|n11	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s10-fe-10166dbe83f1.html
 huawei-pro122-2025|t40	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s9-0a890d6590f4.html
 huawei-pro122-2025|t41	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s9-4f4568dd419f.html
@@ -4918,6 +4920,7 @@ h14|trend_2026090512	macbook-air-m2-vs-asus-rog-strix-g16-g615jh-rv052-d99efe773
 h14|trend_2026090518	macbook-air-m2-vs-hp-hyperx-omen-15-15-ga0005nt-d2qd-5236b61e6f50.html
 h14|trend_2026090562	macbook-air-m2-vs-hp-omen-slim-gaming-16-an0004nt-bq-715c170ce447.html
 h14|p_2026090511	macbook-air-m2-vs-huawei-matebook-d-16-2024-2c132b9b360d.html
+h14|x37	macbook-air-m2-vs-lenovo-ideapad-slim-3-57a562635f09.html
 h14|trend_2026090520	macbook-air-m2-vs-lenovo-loq-essential-15irx11-83sc0-4a9ab7287b22.html
 macbook-air-m3-13-vs-casper-excalibur-g870-1362-bfb0x-b-db59e6cddede.html
 h12|x4	macbook-air-m3-vs-casper-excalibur-g870-1362-bfb0x-b-db59e6cddede.html

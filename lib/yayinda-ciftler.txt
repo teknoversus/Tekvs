@@ -39,6 +39,7 @@ trend_2026090531|y22	acer-nitro-v-15-anv15-52a7-vs-samsung-galaxy-book4-15-6-np7
 amazon_20260924_014|trend_2026090524	acer-nitro-v15-nh-qz7ey-005-vs-asus-tuf-gaming-f16-fx608jmr-rv078-4457ce43e7e1.html
 acer-nitro-v15-nh-qz7ey-005-vs-dell-vostro-3520-n2062pvnb3520u-56889dc1cc18.html
 amazon_20260924_014|amazon_20260924_latest_021	acer-nitro-v15-nh-qz7ey-005-vs-dell-vostro-3530-n1601pvnb3530u09-3667277d0ab1.html
+amazon_20260924_014|comp_20260924_13	acer-nitro-v15-nh-qz7ey-005-vs-hp-hyperx-omen-15-gb0015nt-d62c9ea-4461d73f6159.html
 amazon_20260924_014|amazon_20260924_025	acer-nitro-v15-nh-qz7ey-005-vs-hp-hyperx-omen-96a38f9654d5.html
 amazon_20260924_014|trend_2026090517	acer-nitro-v15-nh-qz7ey-005-vs-hp-victus-gaming-15-fa2021nt-bv7v8-90c92729e4b7.html
 amazon_20260924_014|tr_huawei_matebook_d16	acer-nitro-v15-nh-qz7ey-005-vs-huawei-matebook-d16-i5-13420h-b09fa8413bc3.html
@@ -710,6 +711,7 @@ amazon_20260924_005|x17	apple-macbook-air-m5-15-3-vs-casper-excalibur-g915-1362-
 amazon_20260924_005|x17	apple-macbook-air-m5-15-3-vs-casper-excalibur-g915-1362-cq70a-c-6f7a5233a132.html
 amazon_20260924_005|amazon_20260924_latest_011	apple-macbook-air-m5-15-3-vs-dell-alienware-16x-aurora-ac16251-edf0a19c65fc.html
 amazon_20260924_005|trend_2026090564	apple-macbook-air-m5-15-3-vs-game-garaj-slayer-r9m3d-xl-5070-c3-43389a259be6.html
+amazon_20260924_005|trend_2026090565	apple-macbook-air-m5-15-3-vs-game-garaj-slayer-r9t-5070-v2-c2-7667caf82797.html
 amazon_20260924_005|amazon_20260924_036	apple-macbook-air-m5-15-3-vs-lenovo-loq-15ahp10-6104fe8cc298.html
 amazon_20260924_005|amazon_20260924_latest_016	apple-macbook-air-m5-15-3-vs-lenovo-yoga-slim-7-83hm005mtrp302-bb6b8e7367aa.html
 amazon_20260924_005|x16	apple-macbook-air-m5-15-3-vs-monster-abra-a5-v21-6-2fefd47a2f3f.html
@@ -1026,6 +1028,7 @@ g16|rz03	asus-rog-delta-ii-vs-razer-blackshark-v2-pro-2023-39cc165f0aa9.html
 g16|rz13	asus-rog-delta-ii-vs-razer-kaira-hyperspeed-f7c9a78bc5de.html
 g16|x5	asus-rog-delta-ii-vs-redmi-buds-5-db0d7bd635bf.html
 g16|g21	asus-rog-delta-ii-vs-turtle-beach-atlas-air-5a2310a8f313.html
+comp_20260924_18|trend_2026090501	asus-rog-flow-z13-gz302ea-ru004w-vs-asus-rog-strix-g16-g614pr-rv052-5fbb97f26dd9.html
 comp_20260924_18|trend_2026090543	asus-rog-flow-z13-gz302ea-ru004w-vs-casper-excalibur-g915-356h-ex70a-c-68cd8aa5cd53.html
 comp_20260924_18|trend_2026090568	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-legion-5-15iax10-83f0008btr-e679ed1736c5.html
 comp_20260924_18|laptop_20260924_004	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-legion-5-15iph11-83rw0004tr-69859c68e22f.html
@@ -1045,6 +1048,7 @@ amazon_20260924_latest_024|trend_2026090510	asus-rog-strix-g16-g614pr-rv052-vs-l
 trend_2026090501|trend_2026090567	asus-rog-strix-g16-g614pr-rv052-vs-lenovo-legion-pro-5-83f3008btr-4d2f1a072c45.html
 trend_2026090501|trend_2026090570	asus-rog-strix-g16-g614pr-rv052-vs-msi-cyborg-17-b13wfkg-091xtr-k34-40faadf6a3a5.html
 amazon_20260924_latest_024|trend_2026090539	asus-rog-strix-g16-g614pr-rv052-vs-msi-raider-16-max-hx-b2wi-092tr-a92533e5a38d.html
+trend_2026090501|trend_2026090537	asus-rog-strix-g16-g614pr-rv052-vs-msi-stealth-18-hx-ai-a2wi-081tr-023fa29b5962.html
 amazon_20260924_latest_024|trend_2026090544	asus-rog-strix-g16-g614pr-rv052-vs-msi-stealth-a16-ai-b3wi-003tr-584bd929fa57.html
 trend_2026090512|trend_2026090520	asus-rog-strix-g16-g615jh-rv052-vs-lenovo-loq-essential-15irx11-83sc0-8caf6c8c0702.html
 x13|y26	asus-rog-strix-g16-vs-hp-elitebook-840-g10-7827d06e0998.html
@@ -1080,14 +1084,17 @@ laptop_20260924_005|monster_20260911	asus-rog-zephyrus-g16-gu606ar-tb04-vs-monst
 laptop_20260924_005|trend_2026090539	asus-rog-zephyrus-g16-gu606ar-tb04-vs-msi-raider-16-max-hx-b2wi-092tr-cd5fe4be4211.html
 laptop_20260924_005|trend_2026090534	asus-rog-zephyrus-g16-gu606ar-tb04-vs-msi-raider-18-max-hx-a2wj-1059tr-a75550620876.html
 laptop_20260924_005|trend_2026090535	asus-rog-zephyrus-g16-gu606ar-tb04-vs-msi-raider-a18-hx-a9wig-092tr-23ed3e13a638.html
+laptop_20260924_008|trend_2026090547	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq3-29b76f7be576.html
 laptop_20260924_008|trend_2026090546	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq5-acb35285009f.html
 laptop_20260924_008|trend_2026090541	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq5-b2788404bdbf.html
 laptop_20260924_008|trend_2026090545	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-strix-scar-18-g835lxg-tq5-b58c447ec3aa.html
+laptop_20260924_008|trend_2026090540	asus-rog-zephyrus-g16-gu606aw-tb02-vs-asus-rog-zephyrus-g16-gu606ax-tb04-2a073c4bfc9d.html
 laptop_20260924_008|trend_2026090553	asus-rog-zephyrus-g16-gu606aw-tb02-vs-dell-pro-max-18-plus-64gb-4tb-71a4d996f7eb.html
 laptop_20260924_008|laptop_20260924_015	asus-rog-zephyrus-g16-gu606aw-tb02-vs-erazer-beast-16-x10-md600093-2a957659094a.html
 laptop_20260924_008|laptop_20260924_016	asus-rog-zephyrus-g16-gu606aw-tb02-vs-erazer-beast-16-x10-md600094-044a5dc3cc80.html
 laptop_20260924_008|trend_2026090549	asus-rog-zephyrus-g16-gu606aw-tb02-vs-lenovo-thinkbook-16p-g6-iax-21r000-c5fbb0d6952f.html
 laptop_20260924_008|monster_20260912	asus-rog-zephyrus-g16-gu606aw-tb02-vs-monster-semruk-s8-v1-2-3-cc0880820f41.html
+laptop_20260924_008|monster_20260913	asus-rog-zephyrus-g16-gu606aw-tb02-vs-monster-semruk-s8-v1-2-4-1249387275b5.html
 laptop_20260924_008|monster_20260914	asus-rog-zephyrus-g16-gu606aw-tb02-vs-monster-semruk-s8-v1-2-5-256dbe420575.html
 laptop_20260924_008|trend_2026090533	asus-rog-zephyrus-g16-gu606aw-tb02-vs-msi-titan-18-hx-dragon-edition-dra-866f64a2d7a2.html
 trend_2026090540|trend_2026090547	asus-rog-zephyrus-g16-gu606ax-tb04-vs-asus-rog-strix-scar-18-g835lxg-tq3-51ecc96ce642.html
@@ -1173,7 +1180,10 @@ amazon_20260924_latest_020|y15	asus-vivobook-go-15-e1504ta-bq265w-vs-dell-inspir
 amazon_20260924_latest_020|amazon_20260924_latest_025	asus-vivobook-go-15-e1504ta-bq265w-vs-lenovo-ideapad-slim-3-82xq00jktx-2916926aac9f.html
 amazon_20260924_latest_020|comp_20260924_10	asus-vivobook-go-15-e1504ta-bq265w-vs-lenovo-ideapad-slim-3-82xq00rwtx-80019f264051.html
 amazon_20260924_013|amazon_20260924_latest_007	asus-vivobook-s14-s5406sa-qd146w-vs-apple-macbook-air-m2-13-6-5fef9b840905.html
+amazon_20260924_013|s1	asus-vivobook-s14-s5406sa-qd146w-vs-apple-macbook-air-m5-ac82c857d698.html
+amazon_20260924_013|amazon_20260924_015	asus-vivobook-s14-s5406sa-qd146w-vs-asus-expertbook-p5-p5405csa-i7321t-b1f1b3180c1f.html
 amazon_20260924_013|trend_2026090524	asus-vivobook-s14-s5406sa-qd146w-vs-asus-tuf-gaming-f16-fx608jmr-rv078-a986e6b50ef7.html
+amazon_20260924_013|x12	asus-vivobook-s14-s5406sa-qd146w-vs-asus-vivobook-15-x1504va-nj009w-05e1dd4ba3c3.html
 amazon_20260924_013|amazon_20260924_latest_010	asus-vivobook-s14-s5406sa-qd146w-vs-asus-zenbook-a14-ux3407na-qd165w-a6da2fd2f96d.html
 amazon_20260924_013|trend_2026090565	asus-vivobook-s14-s5406sa-qd146w-vs-game-garaj-slayer-r9t-5070-v2-c2-82b170829a81.html
 asus-vivobook-s14-s5406sa-qd146w-vs-hp-ai-15-fd2026nta70-62a76728431e.html
@@ -1182,6 +1192,7 @@ amazon_20260924_013|amazon_20260924_latest_030	asus-vivobook-s14-s5406sa-qd146w-
 amazon_20260924_013|trend_2026090514	asus-vivobook-s14-s5406sa-qd146w-vs-lenovo-loq-15irx10-83je01betr-71e388beedcb.html
 amazon_20260924_013|amazon_20260924_032	asus-vivobook-s14-s5406sa-qd146w-vs-lenovo-thinkbook-16p-g6-iax-b2c686f639a2.html
 amazon_20260924_013|y25	asus-vivobook-s14-s5406sa-qd146w-vs-monster-tulpar-t5-v22-1-3b421d6d7520.html
+amazon_20260924_013|amazon_20260924_latest_002	asus-vivobook-s14-s5406sa-qd146w-vs-msi-crosshair-a16-hx-e8wgxk-058xtr-ce84d4c550f7.html
 amazon_20260924_013|amazon_20260924_latest_005	asus-vivobook-s14-s5406sa-qd146w-vs-msi-cyborg-15-a13ve-1479xtr-7344c1c85ffb.html
 amazon_20260924_013|comp_20260924_07	asus-vivobook-s14-s5406sa-qd146w-vs-msi-cyborg-15-a13ve-2055tr-e975851cda87.html
 amazon_20260924_013|amazon_20260924_latest_003	asus-vivobook-s14-s5406sa-qd146w-vs-msi-cyborg-17-b13wfkg-092xtr-f09950297f48.html
@@ -2087,6 +2098,7 @@ amazon_20260924_latest_026|comp_20260924_02	gameraider-flux-gr16-vs-asus-tuf-gam
 amazon_20260924_latest_026|comp_20260924_01	gameraider-flux-gr16-vs-asus-tuf-gaming-a16-fa608um-rv131-9c3935f8c22a.html
 amazon_20260924_latest_026|laptop_20260924_009	gameraider-flux-gr16-vs-casper-excalibur-g915-356h-ef60a-c-d4013f4bbf1c.html
 amazon_20260924_latest_026|comp_20260924_13	gameraider-flux-gr16-vs-hp-hyperx-omen-15-gb0015nt-d62c9ea-e64cadaa424c.html
+amazon_20260924_latest_026|monster_20260909	gameraider-flux-gr16-vs-monster-tulpar-t7-v26-3-3-337397a93a5b.html
 amazon_20260924_latest_026|amazon_20260924_latest_035	gameraider-flux-gr16-vs-msi-katana-17-hx-b14wfk-216xtr-a9e47fc3fbb9.html
 p_garmin_048|p_garmin_049	garmin-approach-s42-vs-garmin-approach-s62-b565bb5a45fe.html
 p_garmin_048|p_garmin_051	garmin-approach-s42-vs-garmin-bounce-e0df8d89d72f.html
@@ -2367,6 +2379,7 @@ amazon_20260924_latest_017|trend_2026090573	gigabyte-gaming-a18-pro-slim-gamin-v
 amazon_20260924_latest_017|trend_2026090568	gigabyte-gaming-a18-pro-slim-gamin-vs-lenovo-legion-5-15iax10-83f0008btr-15291c0bf000.html
 amazon_20260924_latest_017|laptop_20260924_004	gigabyte-gaming-a18-pro-slim-gamin-vs-lenovo-legion-5-15iph11-83rw0004tr-65be8e3d5580.html
 amazon_20260924_latest_017|monster_20260905	gigabyte-gaming-a18-pro-slim-gamin-vs-monster-tulpar-t7-v26-5-2-a686d2a74518.html
+amazon_20260924_latest_017|trend_2026090570	gigabyte-gaming-a18-pro-slim-gamin-vs-msi-cyborg-17-b13wfkg-091xtr-k34-d06db171b40d.html
 amazon_20260924_latest_017|trend_2026090537	gigabyte-gaming-a18-pro-slim-gamin-vs-msi-stealth-18-hx-ai-a2wi-081tr-1d8096f1dad1.html
 gigabyte-gaming-a18-pro-vs-acer-predator-helios-neo-16-ai-phn-3754e32f6707.html
 gigabyte-gaming-a18-pro-vs-lenovo-loq-15ahp10-c00e12418442.html
@@ -3107,6 +3120,7 @@ amazon_20260924_029|x10	hp-ai-15-fd2026nta70-d51e0eaa70-vs-hp-pavilion-15-eg2002
 amazon_20260924_029|trend_2026090527	hp-ai-15-fd2026nta70-d51e0eaa70-vs-huawei-matebook-14-2024-53014nbf-f84ef5e44d68.html
 amazon_20260924_029|amazon_20260924_latest_025	hp-ai-15-fd2026nta70-d51e0eaa70-vs-lenovo-ideapad-slim-3-82xq00jktx-b03be86a50d0.html
 amazon_20260924_029|trend_2026090525	hp-ai-15-fd2026nta70-d51e0eaa70-vs-lenovo-loq-15irx10-83je00entr-k7-864b04293994.html
+amazon_20260924_029|trend_2026090559	hp-ai-15-fd2026nta70-d51e0eaa70-vs-lenovo-loq-17irx10-83je012mtr-f78497b455c9.html
 amazon_20260924_029|y25	hp-ai-15-fd2026nta70-d51e0eaa70-vs-monster-tulpar-t5-v22-1-93f1f6cb78f2.html
 trend_2026090518|y21	hp-hyperx-omen-15-15-ga0005nt-d2qd-vs-apple-macbook-pro-16-m3-pro-5caddca4f3fd.html
 trend_2026090518|trend_2026090562	hp-hyperx-omen-15-15-ga0005nt-d2qd-vs-hp-omen-slim-gaming-16-an0004nt-bq-a03b7d3a4e56.html
@@ -3126,6 +3140,7 @@ comp_20260924_13|trend_2026090529	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-apple-ma
 comp_20260924_13|y21	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-apple-macbook-pro-16-m3-pro-33d9a1ba7f69.html
 comp_20260924_13|trend_2026090522	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-asus-rog-strix-g16-g614ph-rv036-d633d718f7c8.html
 comp_20260924_13|trend_2026090524	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-asus-tuf-gaming-f16-fx608jmr-rv078-1226aee76754.html
+comp_20260924_13|y20	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-huawei-matebook-d-14-2024-3a92c4da215f.html
 comp_20260924_13|trend_2026090559	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-lenovo-loq-17irx10-83je012mtr-757576eb43bd.html
 comp_20260924_13|y25	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-monster-tulpar-t5-v22-1-e9e6440f8fb8.html
 comp_20260924_13|monster_20260909	hp-hyperx-omen-15-gb0015nt-d62c9ea-vs-monster-tulpar-t7-v26-3-3-39766d565e5b.html
@@ -3852,6 +3867,7 @@ g11|g47	hyperx-cloud-iii-s-wireless-vs-steelseries-tusq-0b7492a098f8.html
 g11|x21	hyperx-cloud-iii-s-wireless-vs-tune-510bt-20dfc84e69de.html
 g11|g21	hyperx-cloud-iii-s-wireless-vs-turtle-beach-atlas-air-3c7dd94b7670.html
 g11|g20	hyperx-cloud-iii-s-wireless-vs-turtle-beach-stealth-700-gen-3-d0aa45bbdb20.html
+g10|g16	hyperx-cloud-iii-wireless-vs-asus-rog-delta-ii-4f24ad753fd9.html
 g10|g17	hyperx-cloud-iii-wireless-vs-asus-rog-pelta-d119f7d6f72a.html
 g10|n37	hyperx-cloud-iii-wireless-vs-ear-3-4375681d484d.html
 g10|n14	hyperx-cloud-iii-wireless-vs-freebuds-pro-5-a1974f60ab8a.html
@@ -3863,6 +3879,7 @@ g10|p12	hyperx-cloud-iii-wireless-vs-jbl-soundgear-clips-4d5051dd6d1d.html
 g10|p09	hyperx-cloud-iii-wireless-vs-jbl-tune-beam-2-858853a648c1.html
 g10|g40	hyperx-cloud-iii-wireless-vs-mchose-x9-mc-x9-0f3c3ab05159.html
 g10|rz07	hyperx-cloud-iii-wireless-vs-razer-barracuda-a49155a16d9f.html
+g10|rz05	hyperx-cloud-iii-wireless-vs-razer-barracuda-x-chroma-a630632a77a8.html
 g10|rz04	hyperx-cloud-iii-wireless-vs-razer-blackshark-v2-hyperspeed-e749bc2200ec.html
 g10|rz03	hyperx-cloud-iii-wireless-vs-razer-blackshark-v2-pro-2023-22369e45e40f.html
 g10|y32	hyperx-cloud-iii-wireless-vs-samsung-galaxy-buds-4-a1582f9962b4.html
@@ -4315,6 +4332,7 @@ p04|p06	jbl-tune-530bt-vs-jbl-tune-730bt-25a770b42521.html
 p04|p08	jbl-tune-530bt-vs-jbl-wave-buds-2-25acf0f9aa10.html
 p04|p23	jbl-tune-530bt-vs-qcy-t20-ailypods-8b527a4064c3.html
 p04|y36	jbl-tune-530bt-vs-x3-e6029015759a.html
+p25|rz01	jbl-tune-660nc-vs-razer-blackshark-v3-x-hyperspeed-854cab9f46d5.html
 p25|rz08	jbl-tune-660nc-vs-razer-kraken-v4-7b87ac36cd73.html
 p07|p21	jbl-tune-680bt-nc-vs-baseus-bowie-ma10-ceb191f85df0.html
 p07|p25	jbl-tune-680bt-nc-vs-jbl-tune-660nc-5f5988fc05f3.html
@@ -4329,6 +4347,7 @@ n58|rz04	jbl-tune-770nc-vs-razer-blackshark-v2-hyperspeed-2513c36ae4af.html
 n58|x5	jbl-tune-770nc-vs-redmi-buds-5-4fcc11711ae2.html
 n58|ss10	jbl-tune-770nc-vs-steelseries-arctis-7x-wireless-c10e5ff1c778.html
 n58|ss07	jbl-tune-770nc-vs-steelseries-arctis-nova-5-wireless-be3225957e00.html
+p09|p11	jbl-tune-beam-2-vs-jbl-endurance-peak-4-74c385befa01.html
 p09|rz07	jbl-tune-beam-2-vs-razer-barracuda-96f38430a541.html
 p09|rz03	jbl-tune-beam-2-vs-razer-blackshark-v2-pro-2023-f6b61a0f815b.html
 p09|rz02	jbl-tune-beam-2-vs-razer-blackshark-v3-x-hyperspeed-f-47eddb7ace3c.html
@@ -4593,11 +4612,15 @@ amazon_20260924_020|amazon_20260924_035	lenovo-loq-15arp10e-vs-dell-pro-15-essen
 amazon_20260924_020|comp_20260924_11	lenovo-loq-15arp10e-vs-dell-pro-15-essential-pv15250-rplu-c2d34c84ec9e.html
 amazon_20260924_020|amazon_20260924_029	lenovo-loq-15arp10e-vs-hp-ai-15-fd2026nta70-d51e0eaa70-7124f5597372.html
 amazon_20260924_020|trend_2026090518	lenovo-loq-15arp10e-vs-hp-hyperx-omen-15-15-ga0005nt-d2qd-959910db1d19.html
+amazon_20260924_020|amazon_20260924_latest_004	lenovo-loq-15arp10e-vs-hp-omen-16-ap0006nt-c52r1ea-9f0e9d3e7c60.html
 amazon_20260924_020|trend_2026090562	lenovo-loq-15arp10e-vs-hp-omen-slim-gaming-16-an0004nt-bq-52cc3e9e6a44.html
+amazon_20260924_020|trend_2026090505	lenovo-loq-15arp10e-vs-lenovo-loq-15irx10-83je00k1tr-47cced57fdd7.html
 amazon_20260924_020|trend_2026090559	lenovo-loq-15arp10e-vs-lenovo-loq-17irx10-83je012mtr-3c0ab38da60a.html
 amazon_20260924_020|trend_2026090520	lenovo-loq-15arp10e-vs-lenovo-loq-essential-15irx11-83sc0-d8be33dec340.html
+amazon_20260924_020|amazon_20260924_032	lenovo-loq-15arp10e-vs-lenovo-thinkbook-16p-g6-iax-134b624923f8.html
 amazon_20260924_020|laptop_20260924_010	lenovo-loq-15arp10e-vs-lenovo-thinkbook-16p-g6-iax-21r000-799b07c6393d.html
 amazon_20260924_020|h14	lenovo-loq-15arp10e-vs-macbook-air-m2-d066815efd50.html
+amazon_20260924_020|monster_20260910	lenovo-loq-15arp10e-vs-monster-tulpar-t7-v26-2-2-7f71f25e017d.html
 trend_2026090525|x11	lenovo-loq-15irx10-83je00entr-k7-vs-hp-omen-16-284a6035c78f.html
 trend_2026090525|trend_2026090527	lenovo-loq-15irx10-83je00entr-k7-vs-huawei-matebook-14-2024-53014nbf-9a95f9d9eee3.html
 trend_2026090505|trend_2026090514	lenovo-loq-15irx10-83je00k1tr-vs-lenovo-loq-15irx10-83je01betr-94e3153656b8.html
@@ -5081,6 +5104,7 @@ h11|monster_20260902	macbook-pro-14-m4-vs-monster-abra-a7-v16-2-918b809b0315.htm
 h11|y22	macbook-pro-14-m4-vs-samsung-galaxy-book4-15-6-np750xgj-158987114852.html
 n63|p02	marshall-major-v-vs-anker-soundcore-p31i-r60i-c64a2cf71d54.html
 n63|p25	marshall-major-v-vs-jbl-tune-660nc-69323bc36a8a.html
+n63|rz01	marshall-major-v-vs-razer-blackshark-v3-x-hyperspeed-8a12d35781a7.html
 n63|rz02	marshall-major-v-vs-razer-blackshark-v3-x-hyperspeed-f-b01ef82eb483.html
 n63|rz11	marshall-major-v-vs-razer-kraken-kitty-v3-x-1cb2e4b34fde.html
 n63|rz08	marshall-major-v-vs-razer-kraken-v4-67b447a0c6e0.html
@@ -5269,6 +5293,7 @@ monster_20260907|monster_20260908	monster-tulpar-t7-v26-5-vs-monster-tulpar-t7-v
 y4|z10	motorola-edge-50-pro-vs-casper-via-x40-fcfa6243a7cc.html
 y4|z6	motorola-edge-50-pro-vs-general-mobile-gm-era-50-e9f7bac8b563.html
 amazon_20260924_latest_008|comp_20260924_18	msi-crosshair-16-max-hx-e2wgxk-043-vs-asus-rog-flow-z13-gz302ea-ru004w-5a069fc50801.html
+amazon_20260924_latest_008|trend_2026090501	msi-crosshair-16-max-hx-e2wgxk-043-vs-asus-rog-strix-g16-g614pr-rv052-fedbe58e0373.html
 amazon_20260924_latest_008|laptop_20260924_005	msi-crosshair-16-max-hx-e2wgxk-043-vs-asus-rog-zephyrus-g16-gu606ar-tb04-0268ea5aa960.html
 amazon_20260924_latest_008|trend_2026090543	msi-crosshair-16-max-hx-e2wgxk-043-vs-casper-excalibur-g915-356h-ex70a-c-cf151358a0be.html
 amazon_20260924_latest_008|comp_20260924_19	msi-crosshair-16-max-hx-e2wgxk-043-vs-dell-alienware-18-area-51-aa18250-c91e8cff2218.html
@@ -5342,6 +5367,7 @@ amazon_20260924_033|trend_2026090529	msi-cyborg-15-a13ve-2270xtrnn-vs-apple-macb
 amazon_20260924_033|amazon_20260924_latest_007	msi-cyborg-15-a13ve-2270xtrnn-vs-apple-macbook-air-m2-13-6-89da80b4cfab.html
 amazon_20260924_033|p_1787255489051	msi-cyborg-15-a13ve-2270xtrnn-vs-apple-macbook-neo-13-c12dec82d32d.html
 amazon_20260924_033|amazon_20260924_latest_012	msi-cyborg-15-a13ve-2270xtrnn-vs-asus-expertbook-p5-p5405csa-i51651-e3d4ce7564b6.html
+amazon_20260924_033|trend_2026090524	msi-cyborg-15-a13ve-2270xtrnn-vs-asus-tuf-gaming-f16-fx608jmr-rv078-d7618d679023.html
 amazon_20260924_033|comp_20260924_05	msi-cyborg-15-a13ve-2270xtrnn-vs-casper-nirvana-s500-1021-8d50r-g-96aa9e2261bf.html
 amazon_20260924_033|amazon_20260924_035	msi-cyborg-15-a13ve-2270xtrnn-vs-dell-pro-15-essential-pv15250-004-429e9d8d48fb.html
 amazon_20260924_033|comp_20260924_11	msi-cyborg-15-a13ve-2270xtrnn-vs-dell-pro-15-essential-pv15250-rplu-781bf3e63c79.html
@@ -5401,6 +5427,7 @@ amazon_20260924_latest_003|trend_2026090503	msi-cyborg-17-b13wfkg-092xtr-vs-asus
 amazon_20260924_latest_003|comp_20260924_02	msi-cyborg-17-b13wfkg-092xtr-vs-asus-tuf-gaming-a16-fa608um-rv130-fa67453c53e1.html
 amazon_20260924_latest_003|trend_2026090509	msi-cyborg-17-b13wfkg-092xtr-vs-dell-inspiron-3530-i35301018tu-7c5f7609ea35.html
 amazon_20260924_latest_003|trend_2026090565	msi-cyborg-17-b13wfkg-092xtr-vs-game-garaj-slayer-r9t-5070-v2-c2-6ddbe075614b.html
+amazon_20260924_latest_003|trend_2026090508	msi-cyborg-17-b13wfkg-092xtr-vs-hp-omen-16-am0044nt-cd8m2ea-8e8888de3669.html
 amazon_20260924_latest_003|x16	msi-cyborg-17-b13wfkg-092xtr-vs-monster-abra-a5-v21-6-421f285eaf8a.html
 amazon_20260924_latest_003|amazon_20260924_latest_015	msi-cyborg-17-b13wfkg-092xtr-vs-msi-crosshair-a16-hx-e8wgk-011xtr-8bf53ab78e3b.html
 amazon_20260924_latest_003|amazon_20260924_latest_005	msi-cyborg-17-b13wfkg-092xtr-vs-msi-cyborg-15-a13ve-1479xtr-e1de3b8a8b48.html
@@ -6336,12 +6363,15 @@ g26|y36	razer-blackshark-v2-x-vs-x3-777d2ba85604.html
 g05|g13	razer-blackshark-v3-pro-vs-audeze-maxwell-2-aee008d07acc.html
 g05|n44	razer-blackshark-v3-pro-vs-buds-pro-2-8585d45924df.html
 g05|p11	razer-blackshark-v3-pro-vs-jbl-endurance-peak-4-708ae52c7178.html
+g05|g24	razer-blackshark-v3-pro-vs-jbl-quantum-810-wireless-ee5d89290027.html
 g05|rz04	razer-blackshark-v3-pro-vs-razer-blackshark-v2-hyperspeed-7bbfe91a3b37.html
+g05|rz13	razer-blackshark-v3-pro-vs-razer-kaira-hyperspeed-8f656dec1c87.html
 g05|rz12	razer-blackshark-v3-pro-vs-razer-kaira-pro-hyperspeed-7ac8e0b41e2d.html
 g05|g07	razer-blackshark-v3-pro-vs-razer-kraken-v4-pro-43ab66893708.html
 g05|g35	razer-blackshark-v3-pro-vs-sony-pulse-3d-d8514e93575f.html
 g05|n08	razer-blackshark-v3-pro-vs-soundcore-liberty-4-nc-e119b9f93f4e.html
 g05|n70	razer-blackshark-v3-pro-vs-soundpeats-capsule3-pro-a167f4685ef8.html
+g05|ss10	razer-blackshark-v3-pro-vs-steelseries-arctis-7x-wireless-2406d523c3b5.html
 g05|ss05	razer-blackshark-v3-pro-vs-steelseries-arctis-nova-7x-wireles-ede1da6556a3.html
 g05|h19	razer-blackshark-v3-pro-vs-wh-1000xm4-58d753715df3.html
 g05|p01	razer-blackshark-v3-pro-vs-xiaomi-redmi-buds-8-pro-0cd77d7d3093.html
@@ -6363,6 +6393,7 @@ g06|rz05	razer-blackshark-v3-vs-razer-barracuda-x-chroma-5ebde9210786.html
 g06|g14	razer-blackshark-v3-vs-sony-inzone-h9-ii-0742c8a2415f.html
 g06|g35	razer-blackshark-v3-vs-sony-pulse-3d-f11166283a12.html
 g06|n57	razer-blackshark-v3-vs-sony-wh-ch720n-fd95dfe598bc.html
+g06|n62	razer-blackshark-v3-vs-soundcore-life-q30-e93ee99799a4.html
 g06|n60	razer-blackshark-v3-vs-soundcore-space-one-eb3d9f94e06c.html
 g06|n61	razer-blackshark-v3-vs-soundcore-space-q45-c0cc66e2c6a4.html
 g06|ss03	razer-blackshark-v3-vs-steelseries-arctis-nova-pro-73e6e3801901.html
@@ -6409,6 +6440,7 @@ rz10|ss08	razer-kraken-kitty-v3-pro-vs-steelseries-arctis-gamebuds-0f370d9500aa.
 rz10|ss03	razer-kraken-kitty-v3-pro-vs-steelseries-arctis-nova-pro-55c02fcfe106.html
 rz10|ss02	razer-kraken-kitty-v3-pro-vs-steelseries-arctis-nova-pro-omni-0730fb3a17d3.html
 rz11|x22	razer-kraken-kitty-v3-x-vs-soundcore-r50i-nc-778ac59adf3f.html
+rz11|ss04	razer-kraken-kitty-v3-x-vs-steelseries-arctis-nova-3-wireless-e610d6510693.html
 g07|p14	razer-kraken-v4-pro-vs-apple-airpods-5-1aac1dd89c7b.html
 g07|g16	razer-kraken-v4-pro-vs-asus-rog-delta-ii-7041b739d496.html
 g07|g13	razer-kraken-v4-pro-vs-audeze-maxwell-2-823238ce16f8.html
@@ -8182,6 +8214,7 @@ tvsearch153|tvsearch155	sony-ke-65a8-vs-sony-xr-55a95k-cb7401810327.html
 g35|g38	sony-pulse-3d-vs-gamepower-aero-ultra-7-1-cd69ecea1134.html
 g35|p11	sony-pulse-3d-vs-jbl-endurance-peak-4-6b4061e25ebe.html
 g35|p12	sony-pulse-3d-vs-jbl-soundgear-clips-ba4730880a27.html
+g35|p09	sony-pulse-3d-vs-jbl-tune-beam-2-9c686e697f98.html
 g35|n41	sony-pulse-3d-vs-liberty-4-pro-075dc36c8eb1.html
 g35|n45	sony-pulse-3d-vs-openrun-pro-2-72fa308cb607.html
 g35|rz06	sony-pulse-3d-vs-razer-barracuda-pro-2b6ee92b7bd2.html
@@ -8241,6 +8274,7 @@ n08|x5	soundcore-liberty-4-nc-vs-redmi-buds-5-d2c7308fdef1.html
 n08|n34	soundcore-liberty-4-nc-vs-rog-pelta-f5afb6bdc0bf.html
 n08|y32	soundcore-liberty-4-nc-vs-samsung-galaxy-buds-4-c89fbdc1efe6.html
 n08|n68	soundcore-liberty-4-nc-vs-shokz-openfit-air-46950865fe90.html
+n08|ss05	soundcore-liberty-4-nc-vs-steelseries-arctis-nova-7x-wireles-2db4b15df089.html
 n08|x24	soundcore-liberty-4-nc-vs-wf-c510-e00736825fb9.html
 n09|y33	soundcore-liberty-5-pro-vs-freebuds-pro-3-8ba4f441abda.html
 n09|n14	soundcore-liberty-5-pro-vs-freebuds-pro-5-97cab94d1e7f.html
@@ -8300,6 +8334,7 @@ n70|p24	soundpeats-capsule3-pro-vs-anker-soundcore-p40i-60d0598c8d73.html
 n70|p18	soundpeats-capsule3-pro-vs-honor-choice-earbuds-clip-2-pro-564c4096a725.html
 n70|rz04	soundpeats-capsule3-pro-vs-razer-blackshark-v2-hyperspeed-2709e8bd19e1.html
 n70|rz01	soundpeats-capsule3-pro-vs-razer-blackshark-v3-x-hyperspeed-0eb7b5a5005a.html
+n70|rz09	soundpeats-capsule3-pro-vs-razer-kraken-v4-x-bb0d7b2675c2.html
 n70|x22	soundpeats-capsule3-pro-vs-soundcore-r50i-nc-2bfea826f120.html
 n70|ss04	soundpeats-capsule3-pro-vs-steelseries-arctis-nova-3-wireless-aba0fa1a8d29.html
 n70|p01	soundpeats-capsule3-pro-vs-xiaomi-redmi-buds-8-pro-a32f6ca6119d.html
@@ -9088,10 +9123,12 @@ g21|g24	turtle-beach-atlas-air-vs-jbl-quantum-810-wireless-1086f76af4e4.html
 g21|g23	turtle-beach-atlas-air-vs-jbl-quantum-910-wireless-c945f7e1023a.html
 g21|p09	turtle-beach-atlas-air-vs-jbl-tune-beam-2-6026c645722f.html
 g21|rz08	turtle-beach-atlas-air-vs-razer-kraken-v4-b988b90502de.html
+g21|n60	turtle-beach-atlas-air-vs-soundcore-space-one-f2c4fbec9495.html
 g21|g28	turtle-beach-atlas-air-vs-steelseries-arctis-nova-3p-wireles-5edd001d8069.html
 g21|x21	turtle-beach-atlas-air-vs-tune-510bt-f1042cf97a2d.html
 g25|p21	turtle-beach-stealth-600-gen-3-vs-baseus-bowie-ma10-6a89bb5ea09f.html
 g25|p11	turtle-beach-stealth-600-gen-3-vs-jbl-endurance-peak-4-1e89f26988ba.html
+g25|p09	turtle-beach-stealth-600-gen-3-vs-jbl-tune-beam-2-1d6314e01855.html
 g25|n49	turtle-beach-stealth-600-gen-3-vs-jbl-tune-buds-2-123d6efffee8.html
 g25|g31	turtle-beach-stealth-600-gen-3-vs-logitech-g321-lightspeed-dfe1f32734d3.html
 g25|x21	turtle-beach-stealth-600-gen-3-vs-tune-510bt-b1f6695c1171.html
@@ -9194,6 +9231,7 @@ n36|n39	wf-1000xm6-vs-tour-pro-3-ed9a44b4b8c9.html
 x24|y30	wf-c510-vs-live-pro-2-6c4dca1189fc.html
 h19|s5	wh-1000xm4-vs-airpods-pro-3-93e43b3816a6.html
 h19|y35	wh-1000xm4-vs-indy-82385ba801cd.html
+h19|rz12	wh-1000xm4-vs-razer-kaira-pro-hyperspeed-bb56521f0420.html
 h19|n34	wh-1000xm4-vs-rog-pelta-a465d94499f2.html
 h19|y32	wh-1000xm4-vs-samsung-galaxy-buds-4-ec493f730197.html
 h19|n68	wh-1000xm4-vs-shokz-openfit-air-1dcbf2928b3d.html

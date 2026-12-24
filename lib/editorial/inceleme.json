@@ -4646,5 +4646,883 @@
     "url": "https://www.honor.com/global/wearables/honor-watch-5/"
    }
   ]
+ },
+ "p09": {
+  "tarih": "2026-12-24",
+  "kisa": "JBL Tune Beam 2, saplı tasarım ve güçlü bas arayanlar için 4 bin TL civarında bir ANC'li kulaklık. Pili iyi, kablosuz şarjı yok. Daha ucuz Wave Beam 2 ile farkı çoğu kişi için küçük.",
+  "bolumler": [
+   {
+    "h": "Wave Beam 2 dururken neden Tune Beam 2?",
+    "p": [
+     "JBL'in iki saplı modeli birbirine çok benziyor. Tune Beam 2'de 10 milimetrelik, Wave Beam 2'de 8 milimetrelik sürücü var. ANC açıkken pil de 8 saat yerine 10 saat. Uzamsal ses yalnızca Tune tarafında.",
+     "24 Aralık 2026'da Tune Beam 2 Akakçe'de 3.989 TL'den, Wave Beam 2 kataloğumuzda 2.699 TL'den başlıyor. Yalnızca podcast ve arama için alıyorsanız ucuz olan yeter."
+    ]
+   },
+   {
+    "h": "Ses karakteri",
+    "p": [
+     "JBL Pure Bass dediği ayarla geliyor: bas önde, vokal bir adım geride. Elektronik ve pop dinleyenler sever. Akustik ya da türkü dinliyorsanız JBL Headphones uygulamasından bası biraz kısın.",
+     "Uygulamadaki Personi-Fi kısa bir işitme testi yapıp dengeyi size göre ayarlıyor. İki dakikanızı ayırın, fark ediliyor."
+    ]
+   },
+   {
+    "h": "Gürültü engelleme ve aramalar",
+    "p": [
+     "Uyarlamalı ANC otobüs ve klima uğultusunu bastırır, yanınızda konuşan kişiyi tamamen susturmaz. Kasada ödeme yaparken TalkThru modu müziği kısıp karşınızdakini duyuruyor.",
+     "Sap mikrofonu ağza yaklaştırıyor. Rüzgârlı havada arama yapanlar için sapsız modellere göre avantaj."
+    ]
+   },
+   {
+    "h": "Pil ve günlük kullanım",
+    "p": [
+     "ANC açıkken 10 saat, kutuyla 40 saat. ANC kapalıyken 12 ve 48 saat. On dakikalık şarj üç saat dinletiyor. Kutu kabloyla doluyor, kablosuz şarj desteği yok.",
+     "IP54 yağmura ve tere dayanır, koruma yalnız kulaklıkta. Aynı anda iki cihaza bağlanabildiği için bilgisayardaki toplantıdan telefona geçerken ayar gerekmiyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Basını seven, sık telefon görüşmesi yapan ve uzun pil isteyenler.",
+  "kimlerAlmamali": "Kablosuz şarj isteyenler, düz ses arayanlar ve bütçesi 3 bin TL'nin altında olanlar.",
+  "sonKarar": "4 bin TL'nin altında bulursanız alınır. Üstüne çıkarsa aynı paraya Soundcore Liberty 5 daha zengin özellik veriyor.",
+  "artilar": [
+   "10 mm sürücü, güçlü bas",
+   "ANC açıkken 10 saat",
+   "Aynı anda iki cihaza bağlanma",
+   "IP54 koruma"
+  ],
+  "eksiler": [
+   "Kablosuz şarj yok",
+   "Vokaller varsayılan ayarda geride",
+   "Wave Beam 2'ye göre fiyat farkı"
+  ],
+  "rakipler": [
+   "p10",
+   "n07",
+   "p01"
+  ],
+  "tabloAlanlari": [
+   "Pil Ömrü (Kulaklık)",
+   "Pil Ömrü (Kutu ile Toplam)",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Su Geçirmezlik",
+   "Bluetooth Versiyonu"
+  ],
+  "sss": [
+   {
+    "q": "JBL Tune Beam 2 kulak dışı mı?",
+    "a": "Hayır. Silikon uçlu, kulak kanalına giren saplı bir model."
+   },
+   {
+    "q": "Tune Beam 2 mi, Tune Buds 2 mi?",
+    "a": "Ses yapıları yakın. Sapı seven ve çok arama yapan Beam'i, kısa gövde isteyen Buds'ı seçsin."
+   },
+   {
+    "q": "iPhone ile çalışır mı?",
+    "a": "Evet. JBL Headphones uygulaması iOS'ta da var, hızlı eşleşme penceresi yalnızca Android'de çıkıyor."
+   },
+   {
+    "q": "Denizde ya da havuzda kullanılır mı?",
+    "a": "Hayır. IP54 sıçrayan suya dayanır, suya girmeye uygun değildir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "JBL: Tune Beam 2",
+    "url": "https://global.jbl.com/wireless-earbuds/TUNE-BEAM-2.html"
+   },
+   {
+    "ad": "JBL destek: teknik özellikler",
+    "url": "https://support.jbl.com/in/en/all-headphones/TUNE-BEAM-2.html"
+   }
+  ]
+ },
+ "p08": {
+  "tarih": "2026-12-24",
+  "kisa": "JBL Wave Buds 2, 2 bin TL'nin altında ANC, uygulama desteği ve iki cihaza bağlanma isteyenlere uygun. Küçük ve hafif. ANC'si uğultuyu azaltır, pahalı modeller gibi sessizlik vermez.",
+  "bolumler": [
+   {
+    "h": "Bu fiyata ANC'den ne beklenir?",
+    "p": [
+     "24 Aralık 2026'da 1.799 TL. Bu bantta ANC, otobüs motoru ve vantilatör gibi sabit sesleri hafifletir. Kafede yan masanın konuşmasını kapatmaz. Beklentiyi böyle kurarsanız memnun kalırsınız.",
+     "Silikon uç doğru boyda değilse ANC'nin yarısı boşa gider. Kutudan çıkan üç boyu da deneyin, kulağınızı hafif tıkayan doğru olandır."
+    ]
+   },
+   {
+    "h": "Pil rakamlarını doğru okuyun",
+    "p": [
+     "Kutuda büyük yazan 40 saat, ANC kapalı ölçülmüş. ANC açıkken kulaklık 8 saat gidiyor. Günlük işe gidiş dönüşte haftada bir iki kez kutuyu şarj etmek yetiyor.",
+     "On dakikalık USB-C şarjı yaklaşık üç saat veriyor. Sabah boş bulduğunuzda hazırlanırken toparlıyor."
+    ]
+   },
+   {
+    "h": "Kulakta ve cepte",
+    "p": [
+     "Tanesi 4,5, kutusu 35 gram. Sapsız gövdesi kasket ya da kask altında rahatsız etmez, yan yatınca saplı modellerden daha az batar.",
+     "Kulaklık IP54, kutu IPX2. Yağmurda koşabilirsiniz ama kutuyu ıslak cebe koymayın."
+    ]
+   },
+   {
+    "h": "Uygulama farkı",
+    "p": [
+     "Bu fiyattaki adsız kulaklıklardan asıl farkı burada. JBL Headphones uygulamasında ekolayzır, dokunma ayarı ve kulaklık yazılım güncellemesi var. Google ve Microsoft hızlı eşleşmesi telefonda ve bilgisayarda kurulumu tek dokunuşa indiriyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Bütçesi 2 bin TL olan öğrenciler, toplu taşıma kullananlar ve yedek kulaklık arayanlar.",
+  "kimlerAlmamali": "Uçakta tam sessizlik isteyenler, telefonda uzun iş görüşmesi yapanlar ve kablosuz şarj bekleyenler.",
+  "sonKarar": "2 bin TL'nin altında güvenilir marka ve uygulama desteği isteyenler için rahat öneri. Sık arama yapıyorsanız saplı Wave Beam 2'ye 900 TL ekleyin.",
+  "artilar": [
+   "2 bin TL altında ANC",
+   "ANC açıkken 8 saat",
+   "İki cihaza aynı anda bağlanma",
+   "4,5 gram, küçük gövde"
+  ],
+  "eksiler": [
+   "ANC orta seviyede",
+   "Kablosuz şarj yok",
+   "40 saat yalnız ANC kapalıyken"
+  ],
+  "rakipler": [
+   "p10",
+   "p02",
+   "n51"
+  ],
+  "tabloAlanlari": [
+   "Pil Ömrü (Kulaklık)",
+   "Pil Ömrü (Kutu ile Toplam)",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Su Geçirmezlik",
+   "Bluetooth Versiyonu"
+  ],
+  "sss": [
+   {
+    "q": "JBL Wave Buds 2'de ANC var mı?",
+    "a": "Evet. Eski Wave Buds'ta yoktu, ikinci nesille geldi."
+   },
+   {
+    "q": "Wave Buds 2 mi, Wave Beam 2 mi?",
+    "a": "Fark gövdede. Çok telefon görüşmesi yapan saplı Wave Beam 2'yi, küçük gövde isteyen Wave Buds 2'yi alsın."
+   },
+   {
+    "q": "Oyun oynarken gecikme olur mu?",
+    "a": "Bluetooth kulaklıkların hepsinde olduğu gibi az miktarda olur. Video izlerken fark edilmez, rekabetçi oyunda edilir."
+   },
+   {
+    "q": "Tek kulaklık kullanılabiliyor mu?",
+    "a": "Evet, sağ ve sol ayrı ayrı çalışıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "JBL: Wave Buds 2",
+    "url": "https://global.jbl.com/wireless-earbuds/WAVE-BUDS-2.html"
+   },
+   {
+    "ad": "JBL destek: teknik özellikler",
+    "url": "https://support.jbl.com/in/en/headphones/headphones-in-ear-grp/headphones-in-ear/WAVE-BUDS-2.html"
+   }
+  ]
+ },
+ "g06": {
+  "tarih": "2026-12-24",
+  "kisa": "Razer BlackShark V3, 270 gramla uzun oyun seansında yormayan kablosuz bir oyuncu kulaklığı. Pro modelin ses kalitesinin çoğunu yarı fiyatına veriyor. ANC ve 3,5 mm girişi yok.",
+  "bolumler": [
+   {
+    "h": "Pro'ya para vermeye değer mi?",
+    "p": [
+     "PC Gamer testinde V3 ile V3 Pro'nun sesini ayırt etmekte zorlandığını yazdı. Pro'da ANC, daha büyük mikrofon ve 3,5 mm kablo var. Karşılığında 97 gram daha ağır ve Akakçe'de yaklaşık iki katı fiyata satılıyor.",
+     "24 Aralık 2026'da BlackShark V3 5.819 TL'den, V3 Pro 10.583 TL'den başlıyor. Evde sessiz odada oynuyorsanız ANC'yi kullanmazsınız."
+    ]
+   },
+   {
+    "h": "Üç V3 var, karıştırmayın",
+    "p": [
+     "Mağazalarda BlackShark V3, V3 Pro ve V3 X HyperSpeed yan yana duruyor. X en ucuzu. X'te titanyum kaplı sürücü yok ve oyunla Bluetooth sesini aynı anda dinleyemiyorsunuz.",
+     "Standart V3'te bu birlikte çalışma var. Oyun sesi bilgisayardan gelirken telefondaki Discord sohbetini duyabiliyorsunuz."
+    ]
+   },
+   {
+    "h": "Kablosuz bağlantı ve pil",
+    "p": [
+     "2,4 GHz vericisi Razer'ın ikinci nesil sistemi, şirket gecikmeyi 10 milisaniyeye kadar indirdiğini söylüyor. Pil 70 saat. En düşük gecikme modunu açarsanız bu süre belirgin kısalır.",
+     "On beş dakika şarj altı saat oynatıyor. Bluetooth, 2,4 GHz ve USB kablo seçenekleri var. 3,5 mm giriş olmadığı için eski kumandaya takılamıyor."
+    ]
+   },
+   {
+    "h": "Hangi cihazda çalışır?",
+    "p": [
+     "PC, PlayStation 5 ve Nintendo Switch'te sorunsuz. Xbox için Razer ayrı sürümler satıyor, bu yüzden kutunun üstündeki platform işaretini kontrol edin.",
+     "THX uzamsal ses yalnızca bilgisayarda açılıyor. PS5 kendi 3D sesini kullanıyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Akşamları üç dört saat oynayanlar, FPS'te ayak sesi arayanlar ve hafif kulaklık isteyenler.",
+  "kimlerAlmamali": "Gürültülü odada oynayanlar, Xbox kullanıcıları ve kablolu 3,5 mm bağlantı isteyenler.",
+  "sonKarar": "Rekabetçi oyun için fiyatıyla en dengeli BlackShark. 6 bin TL civarında rahat alınır.",
+  "artilar": [
+   "270 gram, uzun seansta rahat",
+   "V3 Pro'ya çok yakın ses",
+   "70 saate kadar pil",
+   "Oyun ve Bluetooth sesi birlikte"
+  ],
+  "eksiler": [
+   "ANC yok",
+   "3,5 mm giriş yok",
+   "Xbox'ta doğru sürüme dikkat etmek gerekiyor"
+  ],
+  "rakipler": [
+   "g05",
+   "rz01",
+   "g03"
+  ],
+  "tabloAlanlari": [
+   "Pil Ömrü (Kulaklık)",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Bağlantı Teknolojisi",
+   "Ağırlık (g)"
+  ],
+  "sss": [
+   {
+    "q": "BlackShark V3 Xbox'ta çalışır mı?",
+    "a": "Xbox için satılan sürümü çalışır. PC ya da PlayStation sürümünü almadan önce kutudaki uyumluluk bilgisine bakın."
+   },
+   {
+    "q": "BlackShark V3 mü, V3 X mi?",
+    "a": "Aradaki fark 1.000 TL civarındaysa V3. Sürücüsü daha iyi ve iki kaynağı birlikte dinletiyor."
+   },
+   {
+    "q": "Mikrofonu çıkıyor mu?",
+    "a": "Evet, 9,9 milimetrelik mikrofon sökülebiliyor."
+   },
+   {
+    "q": "Müzik dinlemek için uygun mu?",
+    "a": "Evde evet. ANC olmadığı ve oyuncu tasarımı taşıdığı için sokakta tercih edilmez."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Razer: BlackShark V3",
+    "url": "https://www.razer.com/mena-en/gaming-headsets/razer-blackshark-v3"
+   },
+   {
+    "ad": "PC Gamer: BlackShark V3 incelemesi",
+    "url": "https://www.pcgamer.com/hardware/gaming-headsets/razer-blackshark-v3-review"
+   }
+  ]
+ },
+ "amazon_20260924_020": {
+  "tarih": "2026-12-24",
+  "kisa": "Lenovo LOQ 15ARP10E, hafif ve yükseltilebilir bir giriş oyun bilgisayarı. Ekran kartı 65 W ile sınırlı, bu yüzden başka markaların RTX 4050'sinden yavaş kalabilir. Bugünkü fiyatıyla RTX 5050'li rakiplere bakmadan almayın.",
+  "bolumler": [
+   {
+    "h": "65 W ne demek, neden önemli?",
+    "p": [
+     "RTX 4050 yazan her dizüstü aynı hızda değil. Üretici karta ne kadar elektrik verirse o kadar hızlı çalışır. NVIDIA bu kartı 115 W'a kadar izin vererek satıyor, Lenovo'nun belgesinde bu modelin sınırı 65 W.",
+     "Sonuç: Valorant, CS2 ve LoL sorunsuz akar. Yeni ve ağır oyunlarda orta ayar ve DLSS gerekir. 6 GB ekran belleği de en yüksek doku ayarına izin vermez."
+    ]
+   },
+   {
+    "h": "Fiyatı değişti, listeye dikkat",
+    "p": [
+     "Eylül sonunda bu model 46 bin TL'ye satılıyordu. 24 Aralık 2026'da Akakçe'de Ryzen 7 7735HS, RTX 4050 ve 1 TB SSD'li sürümü 70.209 TL'den başlıyor. Aynı isimle RTX 3050'li sürümler de satıldığı için parça numarasını karşılaştırın.",
+     "70 bin TL bandında RTX 5050 ve RTX 5060'lı LOQ modelleri var. Aynı parayı veriyorsanız yeni kuşak kart daha doğru."
+    ]
+   },
+   {
+    "h": "Yükseltme kolaylığı",
+    "p": [
+     "İki RAM yuvası var, tek 16 GB modülle geliyor. İkinci modülü takınca hem kapasite hem hız artar, Ryzen işlemcilerde çift kanal oyunlarda hissedilir. Lenovo en çok 16 GB seçenek sunduğunu yazıyor, büyük modül almadan önce uyumunu sorun.",
+     "İki M.2 yuvası bulunuyor ama ikisi de kısa, 2242 boyutunda. Yaygın 2280 SSD sığmaz."
+    ]
+   },
+   {
+    "h": "Ders ve taşıma",
+    "p": [
+     "1,8 kilogram ağırlık bir oyun bilgisayarı için hafif. Ekran 300 nit ve yüzde 100 sRGB, bu fiyatta sık görülen soluk panellerden iyi. Lenovo'nun ofis ölçümünde pil 3,5 saat gidiyor, okulda priz yakınında oturun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Hafif oyunlar oynayan, dersini aynı bilgisayarda yapan ve sonradan RAM ekleyecek öğrenciler.",
+  "kimlerAlmamali": "Yeni oyunları yüksek ayarda oynamak isteyenler ve gün boyu prizsiz çalışanlar.",
+  "sonKarar": "50 bin TL civarına inerse iyi alışveriş. 70 bin TL'de yerini RTX 5050'li LOQ 15AHP10'a bırakıyor.",
+  "artilar": [
+   "1,8 kg, hafif gövde",
+   "İki RAM ve iki SSD yuvası",
+   "300 nit, yüzde 100 sRGB ekran"
+  ],
+  "eksiler": [
+   "RTX 4050 65 W ile sınırlı",
+   "Ofiste 3,5 saat pil",
+   "Fiyatı hızla arttı"
+  ],
+  "rakipler": [
+   "amazon_20260924_latest_018",
+   "amazon_20260924_036",
+   "comp_20260924_08"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "LOQ 15ARP10E RAM artırılır mı?",
+    "a": "Evet, iki yuvası var. 32 GB kullanan sürümler piyasada satılıyor, yine de modül almadan servise ya da satıcıya uyumu sorun."
+   },
+   {
+    "q": "GTA 6 oynatır mı?",
+    "a": "Oyunun bilgisayar sürümü ve sistem gereksinimi açıklanmadan kesin konuşulamaz."
+   },
+   {
+    "q": "LOQ ile LOQ Essential aynı mı?",
+    "a": "15ARP10E kodu Lenovo belgelerinde iki adla da geçiyor. Farkı adından değil ekran kartı ve işlemciden okuyun."
+   },
+   {
+    "q": "Windows yüklü mü?",
+    "a": "Sürüme göre değişiyor. FreeDOS yazıyorsa lisansı ayrıca almanız gerekir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Lenovo PSREF: LOQ 15ARP10E",
+    "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_15ARP10E/LOQ_15ARP10E_Spec.html"
+   },
+   {
+    "ad": "Lenovo: LOQ 15ARP10E ürün belgesi",
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/LOQ_15ARP10E_Datasheet_EN.pdf"
+   }
+  ]
+ },
+ "comp_20260924_13": {
+  "tarih": "2026-12-24",
+  "kisa": "HP HyperX OMEN 15-gb0015nt, 70 bin TL bandında RTX 5060 sunan bir oyun bilgisayarı. İşlemcisi 6 çekirdekli, depolaması 512 GB ve Windows'suz geliyor. Bu iki masrafı fiyata ekleyip karşılaştırın.",
+  "bolumler": [
+   {
+    "h": "Etiketin dışında ne ödeyeceksiniz?",
+    "p": [
+     "24 Aralık 2026'da en düşük fiyatı 69.999 TL. FreeDOS ile geliyor, yani açtığınızda Windows yok. Lisans almanız ve kurulumu yapmanız gerekiyor.",
+     "512 GB disk iki büyük oyunla dolar. Aynı kodla 32 GB bellekli ya da 2 TB diskli paketler de satılıyor. Bunları HP değil, satıcı yükseltiyor. Garanti durumunu faturadan önce yazılı sorun."
+    ]
+   },
+   {
+    "h": "RTX 5060 ile oyun",
+    "p": [
+     "8 GB GDDR7 belleği ve DLSS 4 desteğiyle 1920x1200 ekranda güncel oyunları yüksek ayarda açacak bir kart. Ekran 165 Hz, FreeSync destekli.",
+     "HP Türkiye sayfası kartın kaç watt aldığını yazmıyor. RTX 5060'ta bu değer hızı ciddi etkiliyor, mağazada OMEN yazılımından bakmak en kesin yol."
+    ]
+   },
+   {
+    "h": "İşlemci zayıf halka mı?",
+    "p": [
+     "Ryzen 5 240, altı çekirdek ve 12 iş parçacığı taşıyor. Oyun ve ders için yeterli. Aynı anda yayın açan, video işleyen ya da büyük proje derleyen biri sekiz çekirdekli Ryzen 7'li kardeşini hedeflemeli.",
+     "Bellek tek 16 GB, DDR5-5600. SODIMM yapıda olduğu için sonradan artırılabiliyor. İlk yükseltmeniz bu olsun."
+    ]
+   },
+   {
+    "h": "Taşıma ve pil",
+    "p": [
+     "2,42 kilogram ve 23,6 milimetre. Sırt çantasında ağırlığını hissettirir. 70 Wh pil, ders notu alırken birkaç saat idare eder, oyunda prize bağlı kalırsınız. Ekran 300 nit, pencere kenarında loş görünür."
+    ]
+   }
+  ],
+  "kimlerAlmali": "70 bin TL'ye RTX 5060 arayan, Windows kurmayı bilen ve RAM ile diski sonradan yükseltecek kişiler.",
+  "kimlerAlmamali": "Kutudan çıkarıp hemen kullanmak isteyenler, yayıncılar ve bilgisayarı her gün taşıyanlar.",
+  "sonKarar": "Kart fiyatına bakınca iyi. Windows ve disk eklenince 75 bin TL'yi geçiyorsa Windows yüklü RTX 5060'lı modellerle yan yana koyun.",
+  "artilar": [
+   "RTX 5060 8 GB",
+   "165 Hz FreeSync ekran",
+   "RAM ve SSD yükseltilebilir"
+  ],
+  "eksiler": [
+   "Windows yok",
+   "512 GB disk çabuk dolar",
+   "İşlemci altı çekirdekli",
+   "Ekran 300 nit"
+  ],
+  "rakipler": [
+   "amazon_20260924_036",
+   "amazon_20260924_021",
+   "trend_2026090531"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "OMEN 15-gb0015nt Windows ile mi geliyor?",
+    "a": "Hayır, FreeDOS ile geliyor. Bazı satıcılar Windows kurup ayrı fiyatla satıyor."
+   },
+   {
+    "q": "Ekranı 2K mı?",
+    "a": "HP sayfasında 2K yazıyor. Çözünürlüğü 1920x1200, yani çoğu kişinin 2K dediği 2560x1440 değil."
+   },
+   {
+    "q": "gb0015nt ile gb0008nt farkı ne?",
+    "a": "gb0008nt'de RTX 5050 var. Fiyat farkı 10 bin TL'nin altındaysa RTX 5060'lı gb0015nt'yi alın."
+   },
+   {
+    "q": "RAM kaç GB'a çıkar?",
+    "a": "SODIMM yuvalı. Üst sınır için HP'nin servis kılavuzuna bakın, piyasada 64 GB takılı paketler satılıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "HP Türkiye: 15-gb0015nt",
+    "url": "https://www.hp.com/tr-tr/products/laptops/product-details/2103755201"
+   }
+  ]
+ },
+ "amazon_20260924_013": {
+  "tarih": "2026-12-24",
+  "kisa": "ASUS Vivobook S14 S5406SA, 1,3 kilogramda OLED ekran, 32 GB bellek ve uzun pil birleştiren bir ofis ve okul bilgisayarı. Oyun için alınmaz. Belleği sonradan artırılamaz ama 32 GB yıllarca yeter.",
+  "bolumler": [
+   {
+    "h": "Neden ince bilgisayarlar arasında öne çıkıyor?",
+    "p": [
+     "Core Ultra 7 258V, Intel'in pil ömrü için yeniden tasarladığı kuşaktan. Bellek işlemcinin üstünde, bu yüzden hem hızlı hem az elektrik harcıyor. 75 Wh pille birleşince iş günü boyunca şarj aleti taşımadan çalışmak mümkün.",
+     "Windows'un Copilot+ özellikleri için gereken yapay zekâ birimi 47 TOPS ile sınırı aşıyor. Bugün bu özelliklerin çoğuna Türkçe erişim sınırlı, satın alma sebebi yapmayın."
+    ]
+   },
+   {
+    "h": "Ekran",
+    "p": [
+     "14 inç OLED, bu sürümde 1920x1200 çözünürlük ve 60 Hz. Siyahlar derin, renkler zengin. Parlak yüzeyli olduğu için arkanızda pencere varken yansıma yapar.",
+     "Serinin 3K ve 120 Hz ekranlı sürümü de var. İlan başlığında OLED yazması yetmez, çözünürlüğe bakın. Metinle çalışan biri 1920x1200'de fark hissetmez, fotoğraf düzenleyen hisseder."
+    ]
+   },
+   {
+    "h": "Bağlantı tarafı beklenenden iyi",
+    "p": [
+     "Bu incelikte iki Thunderbolt 4, iki normal USB, HDMI 2.1, microSD ve kulaklık girişi bir arada. Projeksiyona ya da flash belleğe bağlanırken dönüştürücü aramazsınız.",
+     "65 W USB-C adaptörle geliyor, telefonunuzun şarj aletiyle de yavaşça dolar."
+    ]
+   },
+   {
+    "h": "Sınırları",
+    "p": [
+     "Bellek değişmiyor, SSD değişiyor. ASUS yalnızca tek yüzlü SSD takılabildiğini belirtiyor. Sekiz çekirdek video kurgusunun ağır işlerinde H serisi işlemcilerin gerisinde kalır.",
+     "24 Aralık 2026'da en düşük fiyatı 89.300 TL. Aynı bütçede MacBook Air da alınıyor, Windows programına bağlı değilseniz ikisini karşılaştırın."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Gün boyu prizsiz çalışan, sık seyahat eden ve Windows'a ihtiyaç duyan ofis çalışanları ve öğrenciler.",
+  "kimlerAlmamali": "Oyuncular, uzun video işleyenler ve parlak ekrandan rahatsız olanlar.",
+  "sonKarar": "Hafiflik, pil ve bağlantıyı birlikte isteyenler için güçlü aday. 85 bin TL'nin altına indiğinde bekletmeyin.",
+  "artilar": [
+   "1,3 kg ve 75 Wh pil",
+   "32 GB bellek",
+   "OLED ekran",
+   "İki Thunderbolt 4 ve HDMI 2.1"
+  ],
+  "eksiler": [
+   "Bellek yükseltilemez",
+   "Bu sürümde ekran 60 Hz",
+   "Parlak yüzey yansıtıyor"
+  ],
+  "rakipler": [
+   "amazon_20260924_latest_001",
+   "s1",
+   "amazon_20260924_latest_016"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Çözünürlük",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Vivobook S14 RAM yükseltilir mi?",
+    "a": "Hayır, bellek işlemciyle aynı pakette. 32 GB'lık sürümü almak bu yüzden önemli."
+   },
+   {
+    "q": "Vivobook S14 mü, Zenbook 14 mü?",
+    "a": "İkisi de OLED ve hafif. Fiyatı düşük olanı alın, bağlantı girişi sayısını ilandan karşılaştırın."
+   },
+   {
+    "q": "Oyun oynanır mı?",
+    "a": "Dahili Arc grafik hafif oyunları ve eski yapımları açar. Yeni oyunlar için ekran kartlı model gerekir."
+   },
+   {
+    "q": "Parmak izi okuyucu var mı?",
+    "a": "Yüz tanıma için kızılötesi kamera var. Parmak izi okuyucuyu ASUS'un özellik listesinde görmedik."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "ASUS: Vivobook S 14 teknik özellikler",
+    "url": "https://www.asus.com/laptops/for-home/vivobook/asus-vivobook-s-14-oled-s5406/techspec/"
+   }
+  ]
+ },
+ "trend_2026090501": {
+  "tarih": "2026-12-24",
+  "kisa": "ASUS ROG Strix G16 G614PR-RV052, tam güçte çalışan RTX 5070 Ti ve 32 GB bellekle ciddi bir oyun bilgisayarı. Ekranı 1920x1200, bu kart için mütevazı. Harici monitör kullananlara çok yakışıyor.",
+  "bolumler": [
+   {
+    "h": "Güçlü kart, sıradan ekran",
+    "p": [
+     "RTX 5070 Ti burada 140 W alıyor, kartın dizüstünde ulaşabildiği üst sınıra yakın. 12 GB ekran belleği var, 8 GB'lık RTX 5070'lere göre yüksek doku ayarında belirgin rahatlık.",
+     "ASUS bu gücün karşısına 1920x1200, 165 Hz bir panel koymuş. Rekabetçi oyunda kare hızı tavana vurur. Hikâyeli oyunda ise kartın 2560x1600'ü rahat kaldıracağını bilerek oynarsınız."
+    ]
+   },
+   {
+    "h": "Kimin için mantıklı?",
+    "p": [
+     "Evde 1440p monitörü olan biri için ekran sorun değil. MUX anahtarı sayesinde görüntü doğrudan karttan çıkıyor. Dışarıda dizüstü, evde masaüstü gibi kullanılıyor.",
+     "Tek ekranı bu olacaksa 2560x1600 panelli Acer Predator Helios Neo 16 AI ya da Strix'in Nebula ekranlı sürümünü arayın."
+    ]
+   },
+   {
+    "h": "İşlemci ve yükseltme",
+    "p": [
+     "Ryzen 9 8940HX 16 çekirdekli. Yayın yaparken oyun oynamak, video işlemek ve kod derlemek için bol bol yeter. Adı yeni ama mimarisi bir önceki kuşaktan geliyor, pil kullanımında iddialı değil.",
+     "İki RAM ve iki SSD yuvası var. ASUS bellek sınırını 64 GB olarak veriyor. Alt kapak bu seride kolay açılıyor."
+    ]
+   },
+   {
+    "h": "Fiyat ve kurulum",
+    "p": [
+     "24 Aralık 2026'da Akakçe'de 167.999 TL'den başlıyor. FreeDOS'la geldiği için Windows lisansını hesaba katın. Bazı ilanlarda işlemci farklı yazılmış, Ryzen 9 8940HX ibaresini fatura öncesi teyit edin.",
+     "2,6 kilogram gövdeye 280 W adaptör ekleniyor. Her gün taşınacak bir bilgisayar değil."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Evde yüksek çözünürlüklü monitöre bağlayan oyuncular, oyunla birlikte yayın yapanlar.",
+  "kimlerAlmamali": "Yalnız kendi ekranını kullanacaklar, sık taşıyanlar ve Windows kurmak istemeyenler.",
+  "sonKarar": "Harici monitörünüz varsa bu gücü bu fiyata bulmak kolay değil. Yoksa parayı ekranı daha iyi bir modele verin.",
+  "artilar": [
+   "140 W RTX 5070 Ti, 12 GB bellek",
+   "32 GB RAM ve iki SSD yuvası",
+   "16 çekirdekli işlemci",
+   "MUX anahtarı"
+  ],
+  "eksiler": [
+   "Ekran yalnız 1920x1200",
+   "Windows yok",
+   "2,6 kg ve büyük adaptör"
+  ],
+  "rakipler": [
+   "laptop_20260924_006",
+   "trend_2026090528",
+   "amazon_20260924_latest_002"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "G614PR ile G614PP farkı ne?",
+    "a": "PR'de RTX 5070 Ti ve 140 W, PP'de RTX 5070 ve 115 W var. İkisinin adında da Strix G16 geçiyor."
+   },
+   {
+    "q": "RAM kaç GB'a çıkar?",
+    "a": "ASUS 64 GB sınırı veriyor, iki yuvası var."
+   },
+   {
+    "q": "2K oyun oynatır mı?",
+    "a": "Harici 2560x1440 monitörde evet. Kendi ekranı 1920x1200."
+   },
+   {
+    "q": "Kaç watt adaptörle geliyor?",
+    "a": "280 W. Oyun oynarken USB-C şarj aleti yetmez."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "ASUS ROG: Strix G16 (2025) G614 teknik özellikler",
+    "url": "https://rog.asus.com/kh/laptops/rog-strix/rog-strix-g16-2025-g614/spec"
+   },
+   {
+    "ad": "ASUS mağaza: G614 yuvalar",
+    "url": "https://eshop.asus.com/ca-en/90nr0nj7-m005w0-rog-strix-g16-2025-g614.html"
+   }
+  ]
+ },
+ "laptop_20260924_008": {
+  "tarih": "2026-12-24",
+  "kisa": "ASUS ROG Zephyrus G16 GU606AW, 1,95 kilogramlık ince gövdede RTX 5080 taşıyor. OLED ekranı çok iyi. Belleği lehimli ve fiyatı aynı kartı kullanan kalın modellerin çok üstünde.",
+  "bolumler": [
+   {
+    "h": "İnceliğin bedeli",
+    "p": [
+     "Gövde en ince yerinde 1,49 santimetre. İçindeki RTX 5080, Turbo modda 135 W, elle ayarlanan modda 160 W alıyor. Aynı kart kalın Strix gövdesinde 175 W'a çıkıyor. Yani adı aynı, hızı bir miktar düşük.",
+     "Bunu kabul ederseniz karşılığında iş toplantısına götürebildiğiniz bir oyun bilgisayarı alıyorsunuz. Bu kombinasyonu veren çok az model var."
+    ]
+   },
+   {
+    "h": "Kodları doğru okuyun",
+    "p": [
+     "2026 Zephyrus G16'nın adı tek, içi beş farklı. Son iki harf kartı söylüyor: AM RTX 5060, AP RTX 5070, AR RTX 5070 Ti, AW RTX 5080, AX RTX 5090.",
+     "İlanlarda AW koduyla RTX 5070 Ti yazıldığını gördük, kendi kataloğumuzda da bu hata vardı ve düzelttik. Satın almadan kodu ASUS'un sitesinde kontrol edin."
+    ]
+   },
+   {
+    "h": "Ekran ve üretim işi",
+    "p": [
+     "2560x1600 OLED panel 240 Hz ve 0,2 milisaniye tepki süresine sahip. ASUS tepe parlaklığı 1.100 nit, renk kapsamını yüzde 100 DCI-P3 olarak veriyor. Fotoğraf ve video işleyen biri ayrı monitör aramadan çalışabilir.",
+     "SD kart okuyucu, Thunderbolt 4 ve HDMI 2.1 var. Fotoğrafçı için küçük görünen kart yuvası sahada büyük kolaylık."
+    ]
+   },
+   {
+    "h": "Alırken bilinmesi gerekenler",
+    "p": [
+     "Bellek anakarta lehimli ve 32 GB'la sabit. Dört yıl sonra artıramazsınız. İkinci SSD yuvası ise boş.",
+     "24 Aralık 2026'da Akakçe'de tek satıcı 400.899 TL istiyordu. Kataloğumuzda RTX 5080'li daha kalın modeller 250 bin TL'nin altında da bulunuyor. Aradaki farkı incelik, ekran ve pil için ödüyorsunuz. Tek satıcı olduğu için garantinin ASUS Türkiye'den olup olmadığını sorun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Oyun bilgisayarını işe ve seyahate götürenler, video ve fotoğraf üreticileri, OLED ekran isteyenler.",
+  "kimlerAlmamali": "En çok kare hızını en az paraya isteyenler, belleği sonradan artıracaklar ve bilgisayarı masadan kaldırmayanlar.",
+  "sonKarar": "Taşınabilirlik gerçekten işinize yarıyorsa sınıfının en iyilerinden. Masada duracaksa RTX 5080'li MSI Vector ya da Stealth aynı işi çok daha ucuza yapıyor.",
+  "artilar": [
+   "1,95 kg gövdede RTX 5080",
+   "240 Hz OLED, 1.100 nit tepe",
+   "SD kart ve Thunderbolt 4",
+   "İkinci SSD yuvası"
+  ],
+  "eksiler": [
+   "32 GB bellek lehimli",
+   "Kart 160 W ile sınırlı",
+   "Aynı karttaki rakiplerden çok pahalı"
+  ],
+  "rakipler": [
+   "trend_2026090537",
+   "amazon_20260924_latest_032",
+   "laptop_20260924_005"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "GU606AW hangi ekran kartını kullanıyor?",
+    "a": "NVIDIA GeForce RTX 5080, 16 GB GDDR7."
+   },
+   {
+    "q": "RAM yükseltilebilir mi?",
+    "a": "Hayır. 32 GB LPDDR5X bellek anakarta lehimli."
+   },
+   {
+    "q": "Zephyrus G16 çok ısınır mı?",
+    "a": "İnce gövde ağır oyunda sıcak ve sesli olur. Test etmedik, fan modlarını ASUS yazılımından ayarlayabilirsiniz."
+   },
+   {
+    "q": "USB-C ile şarj olur mu?",
+    "a": "Evet, 100 W USB-C adaptörle günlük işte kullanılır. Tam performans için büyük adaptör gerekir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "ASUS ROG: Zephyrus G16 (2026) GU606AW teknik özellikler",
+    "url": "https://rog.asus.com/bt/laptops/rog-zephyrus/rog-zephyrus-g16-2026/spec"
+   },
+   {
+    "ad": "ASUS ROG: Zephyrus G16 (2026)",
+    "url": "https://rog.asus.com/au/laptops/rog-zephyrus/rog-zephyrus-g16-2026/"
+   }
+  ]
+ },
+ "laptop_20260924_006": {
+  "tarih": "2026-12-24",
+  "kisa": "Acer Predator Helios Neo 16 AI PHN16-73-94TF, RTX 5070 Ti'yi iyi bir ekranla birleştiriyor: 2560x1600, 240 Hz, yüzde 100 DCI-P3. 32 GB bellek ve 2 TB disk hazır. Ağır, sesli ve Windows'suz.",
+  "bolumler": [
+   {
+    "h": "Neden dengeli bir paket?",
+    "p": [
+     "Bu fiyatlarda genelde bir yer kırpılır. Ya ekran basittir ya disk küçüktür. Burada kartın hakkını veren bir panel, 32 GB bellek ve 2 TB disk birlikte geliyor. İlk yıl içinde ek masraf çıkarmayan bir donanım.",
+     "DCI-P3'ü tam kapsayan IPS ekran, oyundan sonra fotoğraf ve video düzenleyenlerin de işine yarar. Mat yüzeyi lamba yansımasını azaltıyor."
+    ]
+   },
+   {
+    "h": "Kart ve işlemci",
+    "p": [
+     "RTX 5070 Ti'nin 12 GB belleği 2560x1600'de yüksek ayar için rahat. Acer'ın sayfasında azami grafik gücü 170 W yazıyor. NVIDIA bu kart için 140 W çevresinde değerler veriyor, 170 W'lık rakam kısa süreli artışları da içeriyor olabilir. Testlerdeki sürekli değere güvenin.",
+     "Core Ultra 9 275HX 24 çekirdekli. Oyun için fazla bile, video işleme ve yazılım derleme için güçlü."
+    ]
+   },
+   {
+    "h": "Günlük hayatta",
+    "p": [
+     "2,7 kilogram ve 330 W adaptör. Yurtla ev arasında haftada bir taşımaya uygun, her gün derse götürmeye değil. Acer pil süresini en çok 5 saat veriyor, gerçek kullanımda altında kalır.",
+     "Thunderbolt, 5 Gbps ağ girişi ve microSD yuvası var. Kablolu internetle oynayanlar için iyi düşünülmüş."
+    ]
+   },
+   {
+    "h": "Stok ve fiyat",
+    "p": [
+     "Kataloğumuzdaki 125.999 TL, 6 Ekim 2026'da doğrulandı. 24 Aralık'ta Akakçe'de bu parça numarası için satıcı göremedik. Benzer PHN16-73 kodlu modellerde kart RTX 5060'a kadar iniyor. NH.QX4EY.003 numarası yazmayan ilanı bu model sanmayın."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Kendi ekranında 2560x1600 oynayacaklar, oyunun yanında video ve tasarım yapanlar.",
+  "kimlerAlmamali": "Her gün taşıyanlar, sessiz ortamda çalışanlar ve Windows kurmak istemeyenler.",
+  "sonKarar": "125-140 bin TL aralığında bulunursa RTX 5070 Ti'li modeller arasında en eksiksiz paketlerden. 160 bin TL'yi geçerse Strix G16 ile tekrar tartın.",
+  "artilar": [
+   "2560x1600, 240 Hz, DCI-P3 ekran",
+   "RTX 5070 Ti 12 GB",
+   "32 GB RAM ve 2 TB SSD",
+   "5 Gbps ağ girişi"
+  ],
+  "eksiler": [
+   "2,7 kg ve 330 W adaptör",
+   "Windows yok",
+   "Stok bulmak zor"
+  ],
+  "rakipler": [
+   "trend_2026090501",
+   "trend_2026090528",
+   "laptop_20260924_007"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Helios Neo 16 AI ile Helios Neo 16 farkı ne?",
+    "a": "AI adlı modelde Core Ultra işlemci var. Adında AI geçmeyen modeller 14. nesil Core kullanıyor."
+   },
+   {
+    "q": "Ekranı OLED mi?",
+    "a": "Bu parça numarasında IPS. Aynı serinin bazı yurt dışı sürümlerinde OLED bulunuyor."
+   },
+   {
+    "q": "Pil ömrü nasıl?",
+    "a": "Acer en çok 5 saat diyor. Oyunda prizsiz kullanmayı planlamayın."
+   },
+   {
+    "q": "Üniversite için uygun mu?",
+    "a": "Mühendislik ve tasarım programları için güçlü. Ağırlığı yüzünden kampüse her gün taşımak yorar."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Acer: Helios Neo 16 AI, aynı kart ve ekranlı sürüm",
+    "url": "https://www.acer.com/ro-ro/predator/laptops/helios/helios-neo-16-ai/pdp/NH.QX4EX.006"
+   }
+  ]
+ },
+ "xiaomi-18-pro": {
+  "tarih": "2026-12-24",
+  "kisa": "Xiaomi 18 Pro, 6,4 inçte iki 200 MP kamera ve arka ekran taşıyan kompakt bir amiral gemisi. Küresel sürümde pil 6.000 mAh, Çin'dekinden 1.000 mAh az. Fiyatı S26 Ultra'nın üzerinde.",
+  "bolumler": [
+   {
+    "h": "Arka ekran işe yarıyor mu?",
+    "p": [
+     "Kameraların yanındaki 2,7 inçlik ekran 120 Hz. En sağlam kullanımı fotoğraf: selfie'yi 200 MP'lik ana kamerayla, kendinizi arkada görerek çekiyorsunuz. Uçuş kartı ya da karekodu da oraya sabitleyebiliyorsunuz.",
+     "İlk hafta çok kullanılıp sonra unutulan türden bir özellik olabilir. Selfie ya da video çekmiyorsanız fiyatın içindeki bu payı düşünün."
+    ]
+   },
+   {
+    "h": "Kamera",
+    "p": [
+     "Leica ile hazırlanan sistemde 1/1,28 inç 200 MP ana sensör ve 1/1,56 inç 200 MP periskop var. Periskop 3,2 kat optik yakınlaştırma yapıyor ve 12 santimetreye kadar yaklaşabiliyor. Çiçek, yemek ve takı çekimi için bu mesafe çok kullanışlı.",
+     "Ultra geniş kamera 50 MP ve 102 derece görüyor. Grup fotoğrafı ve dar sokak için yeterli açı."
+    ]
+   },
+   {
+    "h": "Boyut ve pil",
+    "p": [
+     "198 gram ve 72 milimetre genişlik, 6,9 inçlik telefonlardan bıkanlara iyi gelecek. Buna rağmen 6.000 mAh pil sığmış. Kablolu 90 W, kablosuz 50 W şarj destekliyor.",
+     "Kutudan şarj adaptörü çıkmıyor. 90 W'a ulaşmak için Xiaomi'nin kendi adaptörünü almanız gerekiyor, yanındaki eski adaptör telefonu daha yavaş doldurur."
+    ]
+   },
+   {
+    "h": "Fiyatı ve kampanya",
+    "p": [
+     "Xiaomi Türkiye'nin 256 GB için açıkladığı fiyat 119.999 TL. 24 Aralık 2026'da Akakçe'de 104.999 TL'ye kadar inmiş. Aynı gün 18 Pro Max 118.999 TL'den listeleniyordu.",
+     "Galaxy S26 Ultra kataloğumuzda 82.999 TL. Bu farkı haklı çıkaracak şey küçük gövde, periskop makro ve arka ekran. Üçü de sizin için önemli değilse Samsung mantıklı."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Küçük telefonda üst seviye kamera isteyenler, selfie ve yakın çekim yapanlar, hızlı şarj arayanlar.",
+  "kimlerAlmamali": "Fiyat performans arayanlar, büyük ekranda oyun oynayanlar ve ikinci el değerini önemseyenler.",
+  "sonKarar": "Kompakt amiral gemisi istiyorsanız güçlü bir seçenek. 100 bin TL'nin altına inmesini beklemek için neden var, fiyatı ilk ayda bile düştü.",
+  "artilar": [
+   "İki 200 MP Leica kamera",
+   "6,4 inç, 198 gram",
+   "50 W kablosuz şarj",
+   "Arka ekranla ana kameradan selfie"
+  ],
+  "eksiler": [
+   "Küresel pil Çin sürümünden küçük",
+   "Kutuda adaptör yok",
+   "S26 Ultra'dan pahalı"
+  ],
+  "rakipler": [
+   "s2",
+   "xiaomi-18-pro-max",
+   "u1"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Kamera (MP)",
+   "Pil (mAh)",
+   "Ekran (inç)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Xiaomi 18 Pro ile 18 Pro Max farkı ne?",
+    "a": "Max'te 6,9 inç ekran, 7.050 mAh pil ve işlemcinin üst sürümü var. Kamera donanımı aynı yapıda."
+   },
+   {
+    "q": "Neden küresel sürümde pil daha küçük?",
+    "a": "Xiaomi ayrıntı vermedi. Çin'de 7.000 mAh olan pil Türkiye'nin de aldığı küresel sürümde 6.000 mAh."
+   },
+   {
+    "q": "Kutudan ne çıkıyor?",
+    "a": "Kablo ve kılıf var, şarj adaptörü yok."
+   },
+   {
+    "q": "Xiaomi 18 Pro suya dayanıklı mı?",
+    "a": "IP68. Kazara suya düşmeye dayanır, garanti sıvı hasarını genelde kapsamaz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Xiaomi Türkiye: 18 Pro serisi",
+    "url": "https://www.mi.com/tr/launch/xiaomi-launch-november-2026/"
+   },
+   {
+    "ad": "Nokiamob: küresel sürüm özellikleri",
+    "url": "https://nokiamob.net/2026/11/17/xiaomi-18-pro-series-goes-global-check-out-specs-price-and-dual-screen-features/"
+   },
+   {
+    "ad": "Camera Jabber: kamera özellikleri",
+    "url": "https://camerajabber.com/photography-news/xiaomi-18-pro-and-18-pro-max-with-triple-leica-cameras-confirmed-for-global-launch/"
+   }
+  ]
  }
 }

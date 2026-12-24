@@ -3597,5 +3597,1054 @@
     "url": "https://www.panasonic.com/uk/consumer/cameras-camcorders/lumix-digital-cameras/superzoom-cameras/dc-tz300.specs.html"
    }
   ]
+ },
+ "tv119": {
+  "tarih": "2026-12-24",
+  "kisa": "LG OLED83C64LA, C6 serisinin 83 inçlik boyu. Karanlık odada film ve oyun için çok güçlü, dört HDMI 2.1 girişi var. Ama bu para, bir küçük boyda LG'nin daha parlak G serisine de yetiyor.",
+  "bolumler": [
+   {
+    "h": "83 inç salonunuza uyar mı?",
+    "p": [
+     "Ekranın genişliği yaklaşık 185 santimetre. 4K film için rahat izleme mesafesi 2,5 ile 3,5 metre arasında. Koltuk duvara 2 metreden yakınsa 65 ya da 77 inç gözü daha az yorar.",
+     "Sipariş vermeden önce iki şeyi ölçün: asansörün iç yüksekliğini ve merdiven dönüşünü. Bu boyda kurulumdaki sorunların çoğu televizyondan değil, kutunun kapıdan geçmemesinden çıkar."
+    ]
+   },
+   {
+    "h": "Görüntü: OLED'in güçlü ve zayıf yanı",
+    "p": [
+     "OLED'de her piksel kendi ışığını yaktığı için siyah sahne gerçekten siyah kalır. Gece çekimlerinde, uzay filmlerinde ve altyazı çevresinde ışık halkası görmezsiniz. LG bu yıl C serisine üçüncü nesil alpha 11 işlemciyi koydu, geçen yılki C5'te bir alt sınıf olan alpha 9 vardı.",
+     "Zayıf yanı gündüz ışığı. Pencereye bakan, perdesiz bir salonda aynı paraya alınacak iyi bir Mini LED televizyon daha parlak görünür."
+    ]
+   },
+   {
+    "h": "Oyun tarafı",
+    "p": [
+     "PlayStation 5 ve Xbox Series X için dört girişin dördü de uygun, soundbar takınca oyun girişi kaybetmiyorsunuz. 165 Hz yalnızca bilgisayarda işe yarıyor, konsollar 120 Hz'de kalıyor.",
+     "G-Sync ve FreeSync desteği bulunuyor. Dolby Vision ile oyun da açılıyor, bu özellik Samsung OLED'lerde yok."
+    ]
+   },
+   {
+    "h": "Bu parayla başka ne alınır?",
+    "p": [
+     "24 Aralık 2026'da Akakçe'de en düşük fiyatı 204.819 TL. Kataloğumuzdaki son fiyatına göre 77 inç LG G6 da bu civarda. Boyuttan 6 inç kaybedip daha parlak bir panel kazanıyorsunuz.",
+     "Geçen yılın 83 inçlik C5 modeli de hâlâ satışta. Aradaki fark azaldıysa C6'yı alın, belirgin açıldıysa C5'te kaybınız çoğunlukla parlaklık ve işlemci."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Karanlıkta film izleyen, konsolunu ve soundbarını aynı televizyona bağlayacak, koltuğu ekrandan en az 2,5 metre uzakta olanlar.",
+  "kimlerAlmamali": "Gün boyu haber kanalı açık bırakanlar, güneş alan salonu olanlar ve boyut yerine parlaklık arayanlar.",
+  "sonKarar": "Sinema için ayrılmış loş bir odada alınır. Aydınlık salonda aynı parayı 77 inç G6'ya ya da büyük bir Mini LED'e vermek daha doğru.",
+  "artilar": [
+   "Kusursuz siyah ve geniş görüş açısı",
+   "Dört HDMI 2.1 girişi",
+   "Dolby Vision destekli oyun",
+   "Alpha 11 işlemci C serisine indi"
+  ],
+  "eksiler": [
+   "Aydınlık odada Mini LED kadar parlak değil",
+   "Aynı fiyata 77 inç G6 var",
+   "Sabit logolu yayınlarda ekran izi riski"
+  ],
+  "rakipler": [
+   "tv121",
+   "tv116",
+   "tv126"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "83 inç C6 kaç metreden izlenir?",
+    "a": "2,5 ile 3,5 metre arası rahat. 2 metreden yakında başınızı çevirmeniz gerekir."
+   },
+   {
+    "q": "LG C6 mı, Samsung S90H mi?",
+    "a": "Dolby Vision kullanan yayınları izliyorsanız LG. Pencereye karşı duran ekran için yansımayı azaltan kaplamasıyla Samsung."
+   },
+   {
+    "q": "Ekran yanması olur mu?",
+    "a": "Günde saatlerce aynı kanal logosu ya da oyun göstergesi açık kalırsa risk artar. Karışık kullanımda koruma yazılımları riski düşürür ama sıfırlamaz."
+   },
+   {
+    "q": "165 Hz PS5'te çalışır mı?",
+    "a": "Hayır, PS5 en çok 120 Hz veriyor. 165 Hz için güçlü bir oyun bilgisayarı gerekir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LG Türkiye: OLED83C64LA",
+    "url": "https://www.lg.com/tr/tv-soundbar/oled-evo/oled83c64la/"
+   }
+  ]
+ },
+ "tv11": {
+  "tarih": "2026-12-24",
+  "kisa": "LG OLED55C54LA, 2025'in en dengeli OLED'lerinden biri ve hâlâ çok iyi. Sorunu fiyatı: 24 Aralık 2026'da yeni nesil C6'nın 55 inçi ondan ucuza satılıyor. C5'i yalnızca C6'nın altına düşerse alın.",
+  "bolumler": [
+   {
+    "h": "Önce fiyat etiketine bakın",
+    "p": [
+     "Normalde eski model ucuzlar. Burada tersi olmuş. Akakçe'de C5'in en düşük fiyatı 84.548 TL, 2026 model C6'nın en düşük fiyatı 77.519 TL. Stok azaldıkça eski modelin fiyatı yukarıda kalabiliyor.",
+     "Bu tablo değişebilir. Kampanyada C5'in C6'dan en az 8-10 bin TL ucuza indiğini görürseniz mantıklı alışveriş olur, çünkü günlük kullanımda aradaki fark küçük."
+    ]
+   },
+   {
+    "h": "C6 ile arasında ne değişti?",
+    "p": [
+     "C5'te sekizinci nesil alpha 9 işlemci var, C6 üçüncü nesil alpha 11 kullanıyor. Bilgisayardan alınan en yüksek yenileme hızı da 144 Hz'den 165 Hz'e çıktı. İki farkı da konsol kullanıcısı hissetmez.",
+     "Panel boyutu, dört HDMI 2.1 girişi, 40 W ses ve Dolby Vision ikisinde ortak. Yani karar teknik özellikten çok kasadaki rakama bağlı."
+    ]
+   },
+   {
+    "h": "Film, dizi ve maç",
+    "p": [
+     "55 inç, 2 metre civarında oturulan salonlar için doğru boy. Karanlık sahnelerde ayrıntı kaybolmaz, yandan bakan kişi renkleri soluk görmez. Kalabalık izlenen maçlarda bu geniş açı QLED'lere karşı en net üstünlüğü.",
+     "HDTV yayınını 4K'ya yükseltirken yüzleri iyi toparlıyor. Düşük bit hızlı yerel kanallarda ise hiçbir televizyon mucize yaratmıyor."
+    ]
+   },
+   {
+    "h": "Ses ve bağlantı",
+    "p": [
+     "2.2 kanallı 40 W hoparlör konuşmaları temiz verir, film gecesi için bas zayıf kalır. Soundbar takacaksanız eARC girişini kullanın, bu modelde ikinci HDMI portunda. Dahili uydu alıcısı olduğu için ayrı kutu gerekmiyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "C6'dan ucuza bulan, loş odada film izleyen ve konsol bağlayacak kişiler.",
+  "kimlerAlmamali": "Bugünkü fiyatla alacaklar, güneşli salonu olanlar ve gün boyu haber kanalı açık tutanlar.",
+  "sonKarar": "Televizyon iyi, bugünkü fiyatı kötü. Aynı gün 55 inç C6 daha ucuzsa C5 almanın nedeni yok.",
+  "artilar": [
+   "Kusursuz siyah, geniş görüş açısı",
+   "Dört HDMI 2.1 girişi",
+   "4K 144 Hz'e kadar oyun",
+   "Dahili uydu alıcısı"
+  ],
+  "eksiler": [
+   "Bugün yeni model C6'dan pahalı",
+   "İşlemcisi bir nesil ve bir sınıf geride",
+   "Aydınlık odada parlaklığı sınırlı"
+  ],
+  "rakipler": [
+   "tv12",
+   "tv2",
+   "tv14"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "LG C5 mi, C6 mı alınır?",
+    "a": "24 Aralık 2026 fiyatlarıyla C6. Hem yeni hem ucuz. C5 en az 8-10 bin TL altına inerse tercih değişebilir."
+   },
+   {
+    "q": "LG C5 kaç Hz?",
+    "a": "Paneli 120 Hz. Uyumlu bilgisayar oyunlarında değişken yenileme hızıyla 144 Hz'e çıkıyor."
+   },
+   {
+    "q": "PS5 için uygun mu?",
+    "a": "Evet. Dört girişi de 4K 120 Hz, VRR ve düşük gecikme modunu destekliyor."
+   },
+   {
+    "q": "Soundbar hangi HDMI girişine takılır?",
+    "a": "eARC yazan ikinci HDMI girişine."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LG: OLED55C54LA teknik özellikler",
+    "url": "https://www.lg.com/nl/televisies-soundbars/oled-evo/oled55c54la/"
+   },
+   {
+    "ad": "LG: OLED C5 serisi",
+    "url": "https://www.lg.com/uk/tvs-soundbars/oled-evo/oled55c54la/"
+   }
+  ]
+ },
+ "tv121": {
+  "tarih": "2026-12-24",
+  "kisa": "Samsung 83S90H, yansımayı azaltan ekran kaplaması sayesinde gündüz de izlenebilen dev bir OLED. Dolby Vision desteklemiyor. Geçen yılın 83S90F modeli belirgin ucuzsa önce onu değerlendirin.",
+  "bolumler": [
+   {
+    "h": "En büyük farkı: mat kaplama",
+    "p": [
+     "Büyük OLED'lerin ortak derdi ayna gibi parlamasıdır. 83 inçte lamba, pencere ve koltuğunuz ekranda görünür. S90H'de Samsung'un yansıma önleyici kaplaması bulunuyor, önceki yıllarda bu kaplama üst seriye ayrılmıştı.",
+     "Mat kaplamanın bir bedeli var. Gündüz ışığı doğrudan vurduğunda siyah hafif griye dönebilir. Tamamen karanlık bir sinema odası kuracaksanız kaplamasız bir OLED daha derin siyah verir."
+    ]
+   },
+   {
+    "h": "Panel konusunda bilmeniz gereken",
+    "p": [
+     "S90H adı bütün boylarda aynı paneli anlatmıyor. SamMobile'ın aktardığına göre 55, 65 ve 77 inçte QD-OLED, 83 inçte ise LG Display üretimi WRGB OLED kullanılıyor olabilir. İncelediğimiz Samsung sayfalarında panel türüne dair bir açıklama görmedik.",
+     "Pratikte anlamı şu: 65 inç S90H için okuduğunuz renk parlaklığı övgüleri 83 inçe birebir uymayabilir. Kararı mağazada 83 inçin kendisine bakarak verin."
+    ]
+   },
+   {
+    "h": "Oyun ve bağlantı",
+    "p": [
+     "Yenileme hızı uyumlu bilgisayarla 165 Hz'e çıkıyor, konsolda 120 Hz çalışıyor. Dört HDMI 2.1 girişi, FreeSync Premium Pro ve G-Sync uyumu var. Kumandadaki Gaming Hub, bulut oyun hizmetlerini konsolsuz açabiliyor.",
+     "HDR tarafında HDR10+ var, Dolby Vision yok. Netflix ve Disney+ içeriklerinin çoğunda Dolby Vision sürümü bulunduğu için televizyon bunları standart HDR10 ya da HDR10+ olarak gösterir."
+    ]
+   },
+   {
+    "h": "Taşıma, elektrik ve fiyat",
+    "p": [
+     "Standıyla 39,4 kilogram. Duvara asacaksanız alçıpan duvarda taşıyıcı profil gerekir. Normal kullanımda yaklaşık 128 W, parlak HDR içerikte 370 W civarı çekiyor.",
+     "24 Aralık 2026'da en düşük fiyatı 219.607 TL. Kataloğumuzdaki 83 inç S90F ve LG C6 bunun altında."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Salonu aydınlık olan, büyük ekranı duvara asacak ve bilgisayarda oyun oynayan kullanıcılar.",
+  "kimlerAlmamali": "Dolby Vision isteyenler, karanlık sinema odası kuranlar ve en uygun fiyatlı 83 inç OLED'i arayanlar.",
+  "sonKarar": "Penceresi bol bir salonda 83 inç OLED istiyorsanız kaplaması farkını hak ediyor. Oda zaten karanlıksa 83S90F ya da LG C6 daha akıllıca.",
+  "artilar": [
+   "Yansımayı azaltan mat kaplama",
+   "165 Hz'e kadar oyun desteği",
+   "Dört HDMI 2.1 girişi"
+  ],
+  "eksiler": [
+   "Dolby Vision yok",
+   "83 inçteki panelin türü tanıtımda yazmıyor",
+   "83S90F ve LG C6'dan pahalı"
+  ],
+  "rakipler": [
+   "tv131",
+   "tv119",
+   "tv106"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "Samsung 83S90H mi, 83S90F mi?",
+    "a": "Oda aydınlıksa S90H'nin mat kaplaması fark yaratır. Karanlık odada 83S90F daha ucuza benzer keyif verir."
+   },
+   {
+    "q": "Samsung S90H Dolby Vision destekliyor mu?",
+    "a": "Hayır. Samsung televizyonlar HDR10+ kullanıyor."
+   },
+   {
+    "q": "83S90H kaç kilo?",
+    "a": "Standıyla 39,4, standsız 37,6 kilogram."
+   },
+   {
+    "q": "83 inç ne kadar mesafeden izlenir?",
+    "a": "2,5 metre ve üzeri. Daha yakında 65 ya da 77 inç daha rahat."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Samsung: S90H 83 inç",
+    "url": "https://www.samsung.com/au/business/tvs/oled-tv/s90h-83-inch-4k-smart-tv-qa83s90haexxy/"
+   },
+   {
+    "ad": "Samsung S90H teknik belgesi",
+    "url": "https://images.samsung.com/is/content/samsung/assets/au/offer/tnc/S90H_2026_Retailer_Spec_Sheet_10032026.pdf"
+   },
+   {
+    "ad": "SamMobile: S90H panel bilgisi",
+    "url": "https://www.sammobile.com/news/samsung-s90h-oled-tv-everything-we-know/"
+   }
+  ]
+ },
+ "tv8": {
+  "tarih": "2026-12-24",
+  "kisa": "Samsung 65QN70F, Neo QLED ailesinin en alt basamağı. Oyun için dört HDMI 2.1 girişi iyi, ama Mini LED'ler ekranın arkasında değil kenarında. Aynı paraya daha iyi kontrast veren rakipler var.",
+  "bolumler": [
+   {
+    "h": "Neo QLED yazıyor ama hangisi?",
+    "p": [
+     "Mini LED denince akla ekranın arkasını kaplayan yüzlerce ışık bölgesi gelir. QN70F'te durum farklı. Samsung'un Slim dediği sistemde LED'ler panelin alt kenarında duruyor, ışık ekrana yandan yayılıyor.",
+     "Sonuç, karanlık bir sahnede tek parlak nokta varken belli olur: siyah bant tam siyah kalmaz, hafif gri görünür. Aydınlık salonda dizi ve maç izlerken bunu fark etmezsiniz."
+    ]
+   },
+   {
+    "h": "Güçlü olduğu yer: konsol",
+    "p": [
+     "Dört HDMI girişinin dördü de 2.1. Panel 4K'da 120 Hz çalışıyor, uyumlu bilgisayarda 144 Hz'e çıkıyor. PS5, Xbox ve soundbar aynı anda bağlı kalabiliyor. Bu fiyat bandındaki pek çok televizyon yalnızca iki hızlı giriş veriyor.",
+     "Kablolu yayında 50 Hz geldiği için katalogda 100 Hz görürsünüz, Avrupa'da temel hız böyle yazılıyor."
+    ]
+   },
+   {
+    "h": "Yazılım ve ses",
+    "p": [
+     "Tizen arayüzü hızlı ve Samsung yedi yıl sürüm güncellemesi sözü veriyor. Uygulamaların eskimemesi açısından bu süre televizyonda önemli.",
+     "20 W hoparlör haber ve dizi için yeterli. Film izliyorsanız bütçeye bir soundbar ekleyin."
+    ]
+   },
+   {
+    "h": "Fiyatı doğru mu?",
+    "p": [
+     "24 Aralık 2026'da 74.520 TL'den başlıyor. TCL 65P8L yaklaşık 10 bin TL daha ucuz ve ışık bölgeleri ekranın arkasında. Samsung'u seçmek için geçerli nedenler arayüz, yazılım ömrü ve servis ağı."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Aydınlık salonda dizi ve maç izleyen, birden çok oyun konsolu bağlayacak ve Samsung ekosistemini kullananlar.",
+  "kimlerAlmamali": "Karanlıkta film izleyenler, Dolby Vision isteyenler ve görüntüyü markanın önüne koyanlar.",
+  "sonKarar": "70 bin TL'nin altına indiğinde makul. Bugünkü fiyatta görüntü öncelikliyse TCL 65P8L daha iyi alışveriş.",
+  "artilar": [
+   "Dört HDMI 2.1 girişi",
+   "144 Hz'e kadar oyun",
+   "Yedi yıl sürüm güncellemesi",
+   "İnce gövde"
+  ],
+  "eksiler": [
+   "LED'ler kenarda, siyahlar gri kalabiliyor",
+   "Dolby Vision yok",
+   "20 W ses film için zayıf"
+  ],
+  "rakipler": [
+   "tv4",
+   "tv28",
+   "tvpop004"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "Samsung QN70F Mini LED mi?",
+    "a": "Evet ama kenardan aydınlatmalı. Işıklar ekranın arkasını kaplamadığı için kontrastı üst Neo QLED'lerden düşük."
+   },
+   {
+    "q": "QN70F mi, QN80F mi?",
+    "a": "Film izliyorsanız QN80F. Işıkları arkadan geldiği için karanlık sahneleri daha iyi gösterir. Oyun ve gündüz izleme için QN70F yeter."
+   },
+   {
+    "q": "65QN70F PS5'te 120 Hz verir mi?",
+    "a": "Evet, dört girişinin dördünde de."
+   },
+   {
+    "q": "Dolby Vision var mı?",
+    "a": "Yok, HDR10+ destekliyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Samsung Türkiye: QN70F",
+    "url": "https://www.samsung.com/tr/business/tvs/qled-tv/qn70f-75-inch-neo-qled-4k-mini-led-smart-tv-qe75qn70fauxtk"
+   },
+   {
+    "ad": "Tom's Guide: QN70F incelemesi",
+    "url": "https://www.tomsguide.com/uk/tvs/qled-tvs/samsung-qn70f-neo-qled-tv-review"
+   }
+  ]
+ },
+ "tv44": {
+  "tarih": "2026-12-24",
+  "kisa": "Samsung 75QN70F, büyük ekranı oyun ve spor için isteyenlere uygun. 75 inçte kenar aydınlatmanın sınırları daha görünür hâle geliyor. Akşamları karanlıkta film izleyecekseniz TCL 75P8L'ye de bakın.",
+  "bolumler": [
+   {
+    "h": "Boyut büyüyünce ne değişiyor?",
+    "p": [
+     "Aynı panel yapısı 55 inçte affedilir, 75 inçte göze batar. Alt kenardaki LED'lerden çıkan ışığın bir metreye yakın yükseklikteki ekranı eşit doldurması gerekiyor. Tek renk sahnelerde, örneğin hokey pistinde ya da gri gökyüzünde, köşeler farklı tonda kalabilir.",
+     "Teslimattan sonra ilk gün gri bir ekran görüntüsü açıp kontrol edin. Belirgin leke varsa iade süresi dolmadan değişim isteyin."
+    ]
+   },
+   {
+    "h": "Maç ve oyun ekranı olarak",
+    "p": [
+     "Futbolda kamera sahayı tararken görüntü takılmıyor, panel hareketli sahneler için yeterince hızlı. Konsolda 4K 120 Hz, bilgisayarda 144 Hz alınabiliyor.",
+     "75 inçte ekran genişliği 167 santimetre. 2,5 metreden bakınca saha çizgilerini ve skor tablosunu yaslanarak görürsünüz."
+    ]
+   },
+   {
+    "h": "Yerleşim",
+    "p": [
+     "Gövdesi 2,7 santimetre kalınlığında, duvarda tablo gibi duruyor. Kenar aydınlatmanın iyi tarafı bu incelik. Standla kullanacaksanız mobilyanın en az 120 santimetre genişlikte olmasını öneririz.",
+     "20 W ses bu boyda küçük kalıyor. Görüntü büyüdükçe kulağınız da sahnenin büyümesini bekliyor, soundbar almadan önce son fiyatı buna göre hesaplayın."
+    ]
+   },
+   {
+    "h": "Fiyat karşılaştırması",
+    "p": [
+     "24 Aralık 2026'da en düşük fiyat 97.754 TL. Temmuz 2026'da MediaMarkt'ta 4 taksitle yaklaşık 76 bin TL'ye satılıyordu, yani indirim beklemek mantıklı. Aynı boyda TCL 75P8L kataloğumuzda daha ucuz ve Dolby Vision destekliyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Büyük ekranda maç izleyen, konsol oynayan ve televizyonu duvara asmak isteyenler.",
+  "kimlerAlmamali": "Karanlık odada film izleyenler, köşe parlaklığına takılanlar ve soundbar bütçesi ayıramayanlar.",
+  "sonKarar": "80 bin TL civarına inerse spor ve oyun ekranı olarak alınır. Bugünkü fiyatta acele etmeyin.",
+  "artilar": [
+   "167 cm genişliğinde akıcı spor ekranı",
+   "Dört HDMI 2.1 girişi",
+   "2,7 cm ince gövde"
+  ],
+  "eksiler": [
+   "75 inçte kenar aydınlatma eşitsizliği görülebilir",
+   "Ses bu boy için zayıf",
+   "Yaz fiyatlarının üzerinde"
+  ],
+  "rakipler": [
+   "tv7",
+   "tr_tcl_75c6k",
+   "tvpop005"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "75 inç televizyon için kaç metre gerekir?",
+    "a": "2,3 ile 3 metre arası uygun."
+   },
+   {
+    "q": "75QN70F duvara asılır mı?",
+    "a": "Evet, ince gövdesi buna uygun. Askı aparatını televizyonun ağırlığına göre seçin."
+   },
+   {
+    "q": "75QN70F mi, TCL 75P8L mi?",
+    "a": "Film ağırlıklıysanız TCL, birden fazla konsol ve Samsung arayüzü istiyorsanız QN70F."
+   },
+   {
+    "q": "Uydu alıcısı var mı?",
+    "a": "Türkiye modelinde dahili uydu alıcısı var."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "MediaMarkt: 75QN70F",
+    "url": "https://www.mediamarkt.com.tr/tr/product/_samsung-75qn70f-75-inc-189-ekran-uydu-alicili-4k-ultra-hd-smart-neo-qled-tv-1247385.html"
+   },
+   {
+    "ad": "Samsung Türkiye: 75QN70F",
+    "url": "https://www.samsung.com/tr/business/tvs/qled-tv/qn70f-75-inch-neo-qled-4k-mini-led-smart-tv-qe75qn70fauxtk"
+   }
+  ]
+ },
+ "tv4": {
+  "tarih": "2026-12-24",
+  "kisa": "TCL 65P8L, 2026'da Mini LED'e en ucuz giriş yollarından biri. 144 Hz panel ve Dolby Vision birlikte geliyor. Işık bölgesi sayısı az, bu yüzden üst seri C7L kadar derin siyah beklemeyin.",
+  "bolumler": [
+   {
+    "h": "Mini LED'in ucuz hâli nasıl?",
+    "p": [
+     "TCL, P8L'de ışıkları ekranın arkasına yerleştiriyor ve bölge bölge kısabiliyor. Şirketin 112 bölge açıklaması yalnızca 85 inç için, 65 inçte sayı daha düşük. Karşılaştırma için: üst seri C8L'nin 98 inçlik boyunda 4.000 bölge var.",
+     "Günlük kullanımda bu, karanlık filmde beyaz altyazının çevresinde hafif bir ışıma demek. Yine de kenardan aydınlatmalı bir televizyondan daha düzgün siyah veriyor."
+    ]
+   },
+   {
+    "h": "Oyunda beklenti",
+    "p": [
+     "Panel gerçek 144 Hz. TCL'nin reklamında geçen 288 Hz ise çözünürlük düşürülerek ve yalnızca birinci ve ikinci HDMI girişinde çalışıyor. Konsol kullanıyorsanız bu rakamı görmezden gelin.",
+     "FreeSync desteği var. PS5'i hızlı girişe takın, ayarlardan oyun modunu açın."
+    ]
+   },
+   {
+    "h": "Ses ve Google TV",
+    "p": [
+     "65 inçte Onkyo imzalı 2.1 kanallı, 35 W hoparlör bulunuyor. 55 inçlik P8L'de bu sistem yok, iki kanala düşüyor. Soundbar almadan idare etmek isteyenler için küçük ama gerçek bir artı.",
+     "Google TV'de Türkiye'deki bütün büyük yayın uygulamaları var. Ana ekrandaki öneriler kalabalık geliyorsa ayarlardan yalnız uygulama modunu açabilirsiniz."
+    ]
+   },
+   {
+    "h": "Kime karşı yarışıyor?",
+    "p": [
+     "24 Aralık 2026'da en düşük fiyatı 64.598 TL. Samsung 65QN70F yaklaşık 10 bin TL daha pahalı ve ışıkları kenarda. iFFALCON 65U85A ise daha ucuz. Üç model arasında P8L ortada, dengeli olanı."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Hem film hem oyun için 65 inç arayan, Dolby Vision isteyen ve soundbar almayı erteleyecek kişiler.",
+  "kimlerAlmamali": "Karanlık odada sinema kuranlar, geniş koltukta yandan izleyenler ve uzun yazılım güncellemesi bekleyenler.",
+  "sonKarar": "65 bin TL civarında 65 inç televizyon alacaksanız ilk bakılacak modellerden. Bütçe 85 bin TL'ye uzuyorsa TCL C7L görüntüde belirgin sıçrama.",
+  "artilar": [
+   "Arkadan aydınlatmalı Mini LED",
+   "144 Hz panel ve FreeSync",
+   "Dolby Vision ile HDR10+ birlikte",
+   "2.1 kanallı 35 W ses"
+  ],
+  "eksiler": [
+   "65 inçte ışık bölgesi sayısı az",
+   "Yandan bakınca renkler soluyor",
+   "288 Hz yalnız iki girişte ve düşük çözünürlükte"
+  ],
+  "rakipler": [
+   "tv8",
+   "tr_tcl_65c7l",
+   "tvpop017"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "TCL P8L mi, C7L mi?",
+    "a": "Film önceliğinizse C7L, ışık bölgesi çok daha fazla. Günlük izleme ve konsol için P8L yeter."
+   },
+   {
+    "q": "65P8L gerçekten 144 Hz mi?",
+    "a": "Evet, paneli 4K çözünürlükte 144 Hz. 288 Hz ise düşük çözünürlüklü özel bir mod."
+   },
+   {
+    "q": "Dahili uydu alıcısı var mı?",
+    "a": "Türkiye modelinde var, ayrı alıcı gerekmiyor."
+   },
+   {
+    "q": "55 inçi de aynı mı?",
+    "a": "Hayır. 55P8L'de hoparlör 2.0 kanallı, 65 inçteki bas hoparlörü yok."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "TCL: 65P8L",
+    "url": "https://www.tcl.com/uk/en/tvs/65p8l"
+   },
+   {
+    "ad": "TCL Türkiye: P8L serisi",
+    "url": "https://www.tcl.com/tr/en/tvs/p8l"
+   }
+  ]
+ },
+ "tv14": {
+  "tarih": "2026-12-24",
+  "kisa": "TCL 55T8C, oyun oynayan ama 50 bin TL'yi geçmek istemeyenler için hızlı bir QLED. Mini LED değil, siyahları sınırlı. Yeni model 55P8L daha ucuza Mini LED veriyor, önce ona bakın.",
+  "bolumler": [
+   {
+    "h": "Önce ağabeyini değil, kardeşini görün",
+    "p": [
+     "T8C 2025 modeli. TCL bir yıl sonra P8L serisini çıkardı ve Mini LED'i bu fiyatın altına indirdi. 24 Aralık 2026'da 55T8C'nin en düşük fiyatı 45.999 TL, 55P8L ise kataloğumuzda 38.699 TL.",
+     "T8C'yi seçtirecek tek durum, 55P8L'yi mağazada bulamamak ya da T8C'yi kampanyada belirgin ucuza yakalamak."
+    ]
+   },
+   {
+    "h": "Görüntüsü",
+    "p": [
+     "Kuantum nokta katmanı renkleri canlı gösteriyor, çizgi film ve spor yayınlarında bu hemen belli oluyor. Dolby'nin ürün listesinde seri için 350 nit parlaklık yazıyor. Perdeli bir salonda yeterli, güneş vuran ekranda değil.",
+     "Dolby Vision IQ odadaki ışığı ölçüp karanlık sahneleri açıyor. Akşam ve gündüz için ayrı ayar yapmak istemeyenlerin işini görüyor."
+    ]
+   },
+   {
+    "h": "Oyun için neden iyi?",
+    "p": [
+     "Bu fiyatta 4K 144 Hz az bulunur. HDMI 2.1, değişken yenileme hızı ve FreeSync Premium var. Bilgisayarını salona bağlayan biri için T8C, aynı paradaki 60 Hz televizyonlardan çok daha akıcı.",
+     "Rekabetçi oyunlarda düşük gecikme modu kendiliğinden açılıyor. Açılmazsa oyun çubuğundan elle seçin."
+    ]
+   },
+   {
+    "h": "Günlük kullanım",
+    "p": [
+     "35 W ses 55 inç bir televizyon için ortalamanın üstünde. Google TV arayüzü telefondan yayın aktarmayı destekliyor. Uydu alıcısı dahili, çanak kablosunu doğrudan takabiliyorsunuz."
+    ]
+   }
+  ],
+  "kimlerAlmali": "55 inçte 144 Hz isteyen konsol ve bilgisayar oyuncuları, T8C'yi indirimde bulanlar.",
+  "kimlerAlmamali": "Karanlıkta film izleyenler ve aynı paraya Mini LED isteyenler.",
+  "sonKarar": "İyi bir oyun televizyonu ama yerine gelen model daha ucuz ve daha iyi aydınlatmalı. 38 bin TL'nin altına inmedikçe 55P8L'yi alın.",
+  "artilar": [
+   "4K 144 Hz'e kadar oyun",
+   "Dolby Vision IQ ve HDR10+",
+   "35 W ses",
+   "Dahili uydu alıcısı"
+  ],
+  "eksiler": [
+   "Mini LED değil, siyahlar sınırlı",
+   "Tipik parlaklık 350 nit",
+   "Yeni 55P8L daha ucuz"
+  ],
+  "rakipler": [
+   "tv36",
+   "tv15",
+   "tv2"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "TCL 55T8C kaç Hz?",
+    "a": "4K'da 120 Hz çalışıyor, uyumlu oyunlarda 144 Hz'e çıkıyor."
+   },
+   {
+    "q": "T8C Mini LED mi?",
+    "a": "Hayır, klasik LED aydınlatmalı QLED. Mini LED için TCL'nin P8L ya da C serisine bakın."
+   },
+   {
+    "q": "55T8C mi, 55P8L mi?",
+    "a": "Bugünkü fiyatlarla 55P8L."
+   },
+   {
+    "q": "PS5 ile VRR çalışır mı?",
+    "a": "Evet, HDMI 2.1 girişine bağladığınızda."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "TCL Türkiye: T8C serisi",
+    "url": "https://www.tcl.com/tr/en/tvs/t8c"
+   },
+   {
+    "ad": "Dolby: TCL T8C",
+    "url": "https://dolby.com/en-gb/dolby/tv/tcl/TCL-65T8C-UK-TV-1651-cm-65-4K-Ultra-HD-Smart-TV-Wi-Fi-Metallic-350-cdm-65T8C-UKIC124904977-"
+   }
+  ]
+ },
+ "tv28": {
+  "tarih": "2026-12-24",
+  "kisa": "LG 65QNED93A6A, aydınlık salon için düşünülmüş 2025 model bir Mini LED. Dört HDMI girişinin hepsi 4K 120 Hz destekliyor ve Dolby Vision var. Koyu sahnede OLED'in yerini tutmaz.",
+  "bolumler": [
+   {
+    "h": "OLED mi alsam, QNED mi?",
+    "p": [
+     "Kısa ayrım şöyle: televizyon gündüz de açık ve odada perde yoksa QNED93, akşam ışığı kapatıp film izliyorsanız OLED.",
+     "QNED'de sabit logo yüzünden ekran izi derdi de yok. Gün boyu haber ya da çocuk kanalı açık kalan evlerde bu tek başına yeterli sebep."
+    ]
+   },
+   {
+    "h": "Aydınlatma sistemi",
+    "p": [
+     "65 inçte Mini LED ışıklar Precision Dimming Pro adlı bölgesel karartmayla çalışıyor. 55 inçlik kardeşinde bunun bir alt sürümü var, yani büyük boy görüntüde de önde.",
+     "LG'nin özellik sayfasında kaç ışık bölgesi olduğu yazmıyor. TCL gibi rakipler bu sayıyı öne çıkarıyor. Farkı gözünüzle görmek için mağazada karanlık bir sahne açtırıp altyazı çevresine bakın."
+    ]
+   },
+   {
+    "h": "Oyun ve ses",
+    "p": [
+     "Paneli 120 Hz, bilgisayarda 144 Hz'e kadar çıkıyor. Dört giriş de VRR ve otomatik oyun modunu destekliyor. eARC üçüncü portta.",
+     "2.2 kanallı 40 W ses, bu sınıfta iyi sayılır. LG soundbar ile televizyon hoparlörünü birlikte çalıştırabiliyor."
+    ]
+   },
+   {
+    "h": "Kurulum ve fiyat takibi",
+    "p": [
+     "Standıyla 19,8, standsız 18,6 kilogram. 65 inç için hafif, iki kişi rahat asar.",
+     "2025 modeli olduğu için stok azalıyor. 24 Aralık 2026'da Akakçe'de satıcı göremedik, tablodaki fiyat kataloğumuzdaki son fiyat. Teşhir ürünü teklif edilirse ekran saatini ve garanti başlangıcını sorun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Gündüz izleyen, uzun süre aynı kanalı açık bırakan ve dört hızlı HDMI girişine ihtiyacı olanlar.",
+  "kimlerAlmamali": "Karanlık odada film izleyenler ve bölge sayısını bilmeden Mini LED almak istemeyenler.",
+  "sonKarar": "Aydınlık salon için sağlam bir seçim. Stok fiyatı 65 bin TL'nin üstündeyse 65 inç OLED kampanyalarını da kontrol edin, fark bazen küçülüyor.",
+  "artilar": [
+   "Aydınlık odada güçlü görüntü",
+   "Dört girişte 4K 120 Hz",
+   "Dolby Vision ve 40 W ses",
+   "Ekran izi riski yok"
+  ],
+  "eksiler": [
+   "Işık bölgesi sayısı özelliklerde yazmıyor",
+   "Siyahlar OLED seviyesinde değil",
+   "2025 modeli, stok azalıyor"
+  ],
+  "rakipler": [
+   "tv24",
+   "tv4",
+   "tv23"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "QNED93 ile OLED C6 arasındaki fark ne?",
+    "a": "QNED93 daha parlak ve ekran izi riski taşımıyor. C6'nın siyahları ve görüş açısı çok daha iyi."
+   },
+   {
+    "q": "QNED93 mü, QNED87 mi?",
+    "a": "QNED93'ün karartma sistemi daha gelişmiş. Fiyat farkı küçükse 93'ü alın."
+   },
+   {
+    "q": "LG 65QNED93A6A kaç kilo?",
+    "a": "Standıyla 19,8 kilogram."
+   },
+   {
+    "q": "144 Hz konsolda çalışır mı?",
+    "a": "Hayır, konsollar 120 Hz verir. 144 Hz bilgisayar içindir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LG: 65QNED93A6A teknik özellikler",
+    "url": "https://www.lg.com/uk/tvs-soundbars/qned/65qned93a6a/"
+   }
+  ]
+ },
+ "t45": {
+  "tarih": "2026-12-24",
+  "kisa": "Apple iPad Air 13 (M4), büyük ekranda not alan ve çizim yapanlar için en mantıklı iPad. 12 GB bellek geleceğe dönük iyi. Ekranı hâlâ 60 Hz ve depolama 128 GB'tan başlıyor.",
+  "bolumler": [
+   {
+    "h": "Kim için 13 inç?",
+    "p": [
+     "İki uygulamayı yan yana açıp solda PDF, sağda not tutuyorsanız 13 inç hayat kurtarır. A4 bir sayfayı neredeyse gerçek boyutunda gösterir, yakınlaştırmadan okursunuz.",
+     "Yatakta dizi izleyecekseniz 616 gram bir süre sonra yorar. O kullanımda 464 gramlık 11 inç hem hafif hem belirgin ucuz."
+    ]
+   },
+   {
+    "h": "M4 ve 12 GB belleğin anlamı",
+    "p": [
+     "Buradaki M4, iPad Pro'dakinin aynısı değil. 8 çekirdekli işlemci ve 9 çekirdekli grafik taşıyor. Fotoğraf düzenleme, 4K video kurgu ve Procreate'te çok katmanlı çizim için fazlasıyla yeterli.",
+     "Bir önceki Air'de 8 GB bellek vardı. 12 GB, arka plandaki uygulamaların kapanmadan beklemesini sağlıyor. Beş altı yıl kullanacak biri için asıl yenilik bu."
+    ]
+   },
+   {
+    "h": "Ekran nerede geride kalıyor?",
+    "p": [
+     "600 nit parlaklık ve P3 renk iyi. Yansıma önleyici kaplama da var. Ama ekran 60 Hz, yani kalemle hızlı çizerken çizgi ucun biraz gerisinden geliyor. Xiaomi Pad 8 Pro gibi daha ucuz tabletler bile 144 Hz veriyor.",
+     "iPad Pro'ya 120 Hz için geçmek, belirgin bir fiyat farkı ödemek demek. Mağazada Air ile Pro'yu yan yana kaydırın, farkı görmüyorsanız Air'i alın."
+    ]
+   },
+   {
+    "h": "Gerçek maliyeti",
+    "p": [
+     "24 Aralık 2026'da en düşük fiyat 55.860 TL. Apple Pencil Pro ve Magic Keyboard ayrı satılıyor. İkisini de alacaksanız toplam, bir MacBook Air'e yaklaşır. Klavyeyi her gün kullanacaksanız önce dizüstüyü düşünün.",
+     "128 GB, derste PDF ve not için yeter. Video çekip kurgulayanlar 256 GB almalı, iPad'de sonradan depolama eklenmiyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Üniversite öğrencileri, çizim yapanlar, nota ve PDF ile çalışanlar.",
+  "kimlerAlmamali": "Yalnızca video izleyecekler, 60 Hz'e alışamayanlar ve klavyeyle bilgisayar yerine kullanmayı planlayanlar.",
+  "sonKarar": "Büyük ekran size gerçekten lazımsa alınır, uzun yıllar yetecek donanımı var. Emin değilseniz 11 inç Air parayı daha iyi kullanır.",
+  "artilar": [
+   "12 GB bellek ve M4",
+   "600 nit, yansıma önleyici ekran",
+   "Wi-Fi 7 ve Bluetooth 6",
+   "Uzun yazılım desteği"
+  ],
+  "eksiler": [
+   "Ekran 60 Hz",
+   "Kalem ve klavye ayrı, pahalı",
+   "128 GB kurgu için az"
+  ],
+  "rakipler": [
+   "t44",
+   "t24",
+   "t30"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Kalem Desteği",
+   "Ağırlık (g)"
+  ],
+  "sss": [
+   {
+    "q": "iPad Air M4 mü, M3 mü?",
+    "a": "Fiyatları birbirine yakınsa M4. Bellek 8 GB'tan 12 GB'a çıktı."
+   },
+   {
+    "q": "iPad Air 13 M4 kaç Hz?",
+    "a": "60 Hz. 120 Hz için iPad Pro gerekiyor."
+   },
+   {
+    "q": "Hangi Apple Pencil uyumlu?",
+    "a": "Apple Pencil Pro ve USB-C'li Apple Pencil. Birinci ve ikinci nesil kalemler çalışmıyor."
+   },
+   {
+    "q": "Bilgisayar yerine geçer mi?",
+    "a": "Not, ofis ve hafif kurgu için evet. Masaüstü programlarına bağlıysanız dizüstü alın."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple: iPad Air 13 inç (M4) teknik özellikler",
+    "url": "https://support.apple.com/en-us/126472"
+   }
+  ]
+ },
+ "t34": {
+  "tarih": "2026-12-24",
+  "kisa": "Huawei MatePad 11.5 S 2026, kâğıt hissi veren mat ekranıyla not alma ve okuma tableti. 12 GB bellek ve 515 gram ağırlık güzel. Google uygulamalarının hazır gelmediğini bilerek alın.",
+  "bolumler": [
+   {
+    "h": "PaperMatte sürümünü aldığınıza emin olun",
+    "p": [
+     "Huawei bu modeli iki ekranla satıyor. Mat yüzey yalnızca PaperMatte Edition'da var, diğer sürüm bildiğiniz parlak LCD. Satış sayfalarında ikisi yan yana duruyor ve isimleri neredeyse aynı.",
+     "Huawei'ye göre PaperMatte yüzeyi yansımayı yarı yarıya azaltıyor. Balkonda ya da lamba altında okurken fark net. Kalem de camda kaymıyor, hafif bir sürtünme hissi veriyor."
+    ]
+   },
+   {
+    "h": "Google meselesi",
+    "p": [
+     "Tablette Google Play Store ve Google servisleri hazır gelmiyor. YouTube, Gmail ve Drive'ı tarayıcıdan ya da üçüncü parti yollarla kullanıyorsunuz. Google Classroom kullanan bir öğrenci için bu, her gün karşılaşılacak bir pürüz.",
+     "WPS Office, Huawei Notes ve yaygın yerli uygulamalar AppGallery'de bulunuyor. Almadan önce vazgeçemediğiniz beş uygulamayı AppGallery'nin web sitesinde aratın."
+    ]
+   },
+   {
+    "h": "Ders ve çizim",
+    "p": [
+     "11,5 inç ekran 3:2 oranında, belge okumaya televizyon oranındaki tabletlerden daha uygun. 144 Hz sayesinde yazı kalemin ucunu yakından izliyor. GoPaint çizim uygulaması ücretsiz geliyor.",
+     "M-Pencil Pro ayrı satılıyor. Üç farklı uç ve sıkınca açılan hızlı menüsü var, tabletin kenarına takılınca şarj oluyor. Fiyat karşılaştırırken kalemli paketi hesaba katın."
+    ]
+   },
+   {
+    "h": "Pil ve hız",
+    "p": [
+     "8.800 mAh pil 40 W'a kadar hızlı şarj destekliyor. Bunun için Huawei'nin kendi şarj aleti gerekli. 6,1 milimetre kalınlıkla çantada defter kadar yer kaplıyor.",
+     "Kirin T92C günlük işlere yetiyor. Ağır 3D oyun için Snapdragon'lu Xiaomi Pad 8 daha doğru. 24 Aralık 2026'da en düşük fiyatı 19.698 TL."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Uzun metin okuyan, elle not alan ve Google servislerine bağlı olmayan öğrenciler ve çalışanlar.",
+  "kimlerAlmamali": "Google Classroom ve Drive kullananlar, ağır oyun oynayanlar ve hücresel internet isteyenler.",
+  "sonKarar": "20 bin TL civarında okuma ve not için en rahat ekranlardan biri. Google servisleri günlük işinizin parçasıysa Xiaomi Pad 8 ya da Samsung Galaxy Tab S10 Lite alın.",
+  "artilar": [
+   "Yansımayı azaltan mat ekran",
+   "12 GB bellek, 256 GB depolama",
+   "515 gram ve 6,1 mm",
+   "144 Hz akıcılık"
+  ],
+  "eksiler": [
+   "Google servisleri hazır gelmiyor",
+   "Kalem ayrı satılıyor",
+   "Yalnız Wi-Fi"
+  ],
+  "rakipler": [
+   "hua1152025pm",
+   "t29",
+   "t37"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "Kalem Desteği",
+   "Ağırlık (g)"
+  ],
+  "sss": [
+   {
+    "q": "MatePad 11.5 S 2026'da YouTube çalışır mı?",
+    "a": "Tarayıcıdan sorunsuz izlenir. Resmî Google uygulaması hazır gelmiyor."
+   },
+   {
+    "q": "PaperMatte ile normal ekran farkı ne?",
+    "a": "PaperMatte mat ve yansımayı azaltıyor, kalem kâğıtta gibi hissettiriyor. Normal sürüm daha parlak ve renkleri biraz daha canlı."
+   },
+   {
+    "q": "Kalem kutudan çıkıyor mu?",
+    "a": "Hayır, M-Pencil Pro ayrı satılıyor. Bazı kampanyalarda paket hâlinde bulunabiliyor."
+   },
+   {
+    "q": "SIM kart takılıyor mu?",
+    "a": "Hayır, bu model yalnızca Wi-Fi."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Huawei: MatePad 11.5 S 2026",
+    "url": "https://consumer.huawei.com/en/tablets/matepad-11-5-s-2026/"
+   },
+   {
+    "ad": "Huawei: teknik özellikler",
+    "url": "https://consumer.huawei.com/en/tablets/matepad-11-5-s-2026/specs/"
+   }
+  ]
+ },
+ "p_new_005": {
+  "tarih": "2026-12-24",
+  "kisa": "Xiaomi Watch 5, Google uygulamalarını altı güne varan pille birleştiren nadir saatlerden. iPhone ile çalışmıyor, yalnızca Android telefonla eşleşiyor. 47 mm kasası ince bileğe büyük gelir.",
+  "bolumler": [
+   {
+    "h": "Wear OS'ta altı gün nasıl oluyor?",
+    "p": [
+     "Google'lı saatlerin çoğu bir iki günde şarj ister. Xiaomi burada iki işlemci kullanıyor. Harita ya da Gemini açıkken Snapdragon W5 çalışıyor, bilekte boş dururken düşük güçlü ikinci çip devralıyor.",
+     "Resmî süre akıllı modda 6 gün, ekran hep açıkken 4 gün, tasarruf modunda 18 gün. Bu ölçümde haftada üç saat GPS'li spor var. Her gün koşan biri dört gün civarını beklemeli. 930 mAh pil yaklaşık 90 dakikada doluyor."
+    ]
+   },
+   {
+    "h": "Google tarafında neler var?",
+    "p": [
+     "Haritalar, Gemini ve Play Store saatte doğrudan çalışıyor. Bu, kendi kapalı sistemini kullanan Huawei ve Redmi saatlerinde bulunmayan bir rahatlık.",
+     "NFC donanımı var. Google Cüzdan ile ödeme ise bankanızın saatte desteklemesine bağlı, satın almadan bankanızın uygulamasından kontrol edin."
+    ]
+   },
+   {
+    "h": "Spor ve sağlık",
+    "p": [
+     "Çift bantlı GPS binaların arasında rotayı daha doğru çiziyor, çevrimdışı harita da yüklenebiliyor. 150'den fazla spor modu var ve 5 ATM dayanımla havuzda kullanılıyor.",
+     "Nabız, kandaki oksijen ve uyku takibi günlük fikir verir. Bunlar tıbbi ölçüm değil. EKG özelliği ülkeye göre değişiyor, Türkiye sayfasında göremiyorsanız var saymayın."
+    ]
+   },
+   {
+    "h": "Bilekte duruşu",
+    "p": [
+     "Kasa 47 milimetre, kordonsuz 56 gram. Çelik gövde ve iki yüzünde safir cam sağlam bir his veriyor ama gece uyurken varlığını hissedersiniz. Kordon 135 ile 205 milimetre bileklere uyuyor.",
+     "Kas sinyali algılayan sensörle parmak hareketlerinden komut veriliyor. Hoş bir ek, alma sebebi değil."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Android telefon kullanan, Google Haritalar'ı bileğinde isteyen ve her gece saat şarj etmekten bıkanlar.",
+  "kimlerAlmamali": "iPhone kullanıcıları, ince bilekliler ve yalnızca adım ile bildirim takibi isteyenler.",
+  "sonKarar": "Android'de Google'lı ve uzun pilli bir saat arıyorsanız kısa listenin başına yazın. Akıllı uygulamalara ihtiyacınız yoksa Xiaomi Watch S4 yarı fiyatına aynı işlerin çoğunu yapar.",
+  "artilar": [
+   "Wear OS'ta 6 güne varan pil",
+   "İki yüzü safir, çelik kasa",
+   "Çift bantlı GPS ve çevrimdışı harita",
+   "Gemini ve Play Store"
+  ],
+  "eksiler": [
+   "47 mm, ince bileğe büyük",
+   "Google Cüzdan bankaya bağlı",
+   "iPhone ile çalışmıyor"
+  ],
+  "rakipler": [
+   "p_new_011",
+   "p_new_004",
+   "p_new_025"
+  ],
+  "tabloAlanlari": [
+   "İşletim Sistemi",
+   "Pil Süresi (Gün)",
+   "Ekran Boyutu (inç)",
+   "NFC/Temassız Ödeme",
+   "Kasa Malzemesi",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Xiaomi Watch 5 iPhone ile çalışır mı?",
+    "a": "Hayır, yalnızca Android telefonlarla kullanılıyor. iPhone için Apple Watch ya da iOS destekli Xiaomi Watch S5'e bakın."
+   },
+   {
+    "q": "Pili gerçekten 6 gün gider mi?",
+    "a": "Xiaomi'nin ölçümü bu yönde. Ekran sürekli açık ya da her gün GPS'li spor yapılıyorsa 4 gün civarına düşer."
+   },
+   {
+    "q": "Xiaomi Watch 5 ile Redmi Watch 5 aynı mı?",
+    "a": "Hayır. Redmi Watch 5 daha ucuz ve Wear OS kullanmıyor, uygulama yüklenemiyor."
+   },
+   {
+    "q": "Suya girer mi?",
+    "a": "5 ATM. Havuzda yüzebilirsiniz, dalış ve sıcak duş için uygun değil."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Xiaomi: Watch 5 teknik özellikler",
+    "url": "https://www.mi.com/my/product/xiaomi-watch-5/specs/"
+   },
+   {
+    "ad": "Xiaomi: Watch 5",
+    "url": "https://www.mi.com/global/product/xiaomi-watch-5/"
+   },
+   {
+    "ad": "the5krunner: telefon uyumluluğu",
+    "url": "https://the5krunner.com/specs/xiaomi/watch-5/"
+   }
+  ]
+ },
+ "p_new_052": {
+  "tarih": "2026-12-24",
+  "kisa": "Honor Watch 5, 5 bin TL'nin altında GPS'li, aramalı ve uzun pilli bir saat. Köşeli büyük ekranı var ve 35 gram. Üçüncü parti uygulama ve temassız ödeme beklemeyin.",
+  "bolumler": [
+   {
+    "h": "Bu fiyata ne alıyorsunuz?",
+    "p": [
+     "24 Aralık 2026'da en düşük fiyatı 4.337 TL. Bu bantta GPS çoğu zaman telefona bağlıdır, Honor Watch 5'te saatin içinde. Koşuya telefonsuz çıkıp rotanızı kaydedebilirsiniz.",
+     "1,85 inç AMOLED ekran bildirimleri kaydırmadan okutacak kadar büyük. Alüminyum kasanın sağındaki döner düğmeyle listelerde gezilebiliyor."
+    ]
+   },
+   {
+    "h": "15 gün pil gerçekçi mi?",
+    "p": [
+     "Honor bu süreyi kendi telefonuyla, haftada yarım saat arama ve müzik ve 90 dakika GPS'li spor varsayarak veriyor. Ekranı hep açık tutarsanız ya da her gün GPS kullanırsanız bir haftayı hesaplayın.",
+     "O hâlde bile her gece şarj isteyen saatlerden çok ileride. Tatile şarj aletsiz çıkılabilir."
+    ]
+   },
+   {
+    "h": "Telefonla uyum",
+    "p": [
+     "Android ve iPhone ile eşleşiyor. Bluetooth araması bilekten yapılıyor, hoparlör ve mikrofon var. Araba kullanırken ya da mutfakta kısa görüşme için yeterli.",
+     "iPhone'da mesajlara saatten yanıt veremezsiniz, bu Apple'ın diğer markalara koyduğu sınır. Honor telefonla kamera kontrolü gibi ek özellikler açılıyor."
+    ]
+   },
+   {
+    "h": "Nerede sınırlı?",
+    "p": [
+     "Uygulama mağazası telefon gibi değil, WhatsApp yanıtı ya da Spotify indirme arıyorsanız Wear OS'lu bir saate bakın. Uluslararası sürümde temassız ödeme de bulunmuyor.",
+     "5 ATM ve IP68 dayanımla havuza girebilir. Nabız ve oksijen değerleri bilgi amaçlıdır, hastalık teşhisi için kullanılmaz."
+    ]
+   }
+  ],
+  "kimlerAlmali": "İlk akıllı saatini alacaklar, telefonsuz koşanlar ve şarjla uğraşmak istemeyenler.",
+  "kimlerAlmamali": "Saatten ödeme yapmak, uygulama yüklemek ya da mesajlara yanıt yazmak isteyenler.",
+  "sonKarar": "5 bin TL altında GPS, arama ve uzun pili birlikte isteyenler için iyi alışveriş. Fiyatı 5 bin TL'yi geçerse Huawei Watch Fit 4 ile karşılaştırın.",
+  "artilar": [
+   "Dahili GPS",
+   "Bilekten arama",
+   "35 gram, büyük AMOLED ekran",
+   "Bir haftayı rahat geçen pil"
+  ],
+  "eksiler": [
+   "Üçüncü parti uygulama çok az",
+   "Temassız ödeme yok",
+   "iPhone'da işlevler kısıtlı"
+  ],
+  "rakipler": [
+   "p_huawei_2025_huawei_watch_fit_4",
+   "p_new_023",
+   "p_new_008"
+  ],
+  "tabloAlanlari": [
+   "İşletim Sistemi",
+   "Pil Süresi (Gün)",
+   "Ekran Boyutu (inç)",
+   "NFC/Temassız Ödeme",
+   "Kasa Malzemesi",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Honor Watch 5 iPhone ile çalışır mı?",
+    "a": "Evet, bildirim, arama ve sağlık takibi çalışıyor. Mesaja saatten yanıt verilemiyor."
+   },
+   {
+    "q": "GPS telefonsuz çalışıyor mu?",
+    "a": "Evet, GPS saatin içinde."
+   },
+   {
+    "q": "WhatsApp mesajı gelir mi?",
+    "a": "Bildirim olarak gelir ve okunur. Uygulamanın kendisi yüklenmez."
+   },
+   {
+    "q": "Honor Watch 5 ile Watch 5 Ultra farkı ne?",
+    "a": "Ultra yuvarlak, titanyum kasalı ve EKG destekli üst model. Watch 5 köşeli, alüminyum ve çok daha hafif."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Honor Türkiye: Watch 5",
+    "url": "https://www.honor.com/tr/wearables/honor-watch-5/"
+   },
+   {
+    "ad": "Honor: Watch 5 pil test koşulları",
+    "url": "https://www.honor.com/global/wearables/honor-watch-5/"
+   }
+  ]
  }
 }

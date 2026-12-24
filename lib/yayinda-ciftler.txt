@@ -74,6 +74,7 @@ ac09|p21	acer-predator-galea-330-vs-baseus-bowie-ma10-f1b0177de6a7.html
 ac09|n02	acer-predator-galea-330-vs-galaxy-buds-4-84c90c26c2e3.html
 ac09|n51	acer-predator-galea-330-vs-huawei-freebuds-se-4-anc-e4c6a7cb3c3f.html
 ac09|g33	acer-predator-galea-330-vs-jbl-quantum-360-wireless-1cda820892fb.html
+ac09|n71	acer-predator-galea-330-vs-jbl-tune-520bt-6835bc7a7593.html
 ac09|n49	acer-predator-galea-330-vs-jbl-tune-buds-2-7c9669ce3632.html
 ac09|p10	acer-predator-galea-330-vs-jbl-wave-beam-2-53dc7a2f234d.html
 ac09|n72	acer-predator-galea-330-vs-jbl-wave-flex-4d970ab9599a.html
@@ -173,6 +174,7 @@ n43|p16	air-pro-4-vs-earfun-air-pro-4i-19f8cc1273d7.html
 n43|n52	air-pro-4-vs-huawei-freebuds-se-3-d438103d1ca0.html
 n43|n51	air-pro-4-vs-huawei-freebuds-se-4-anc-d9276889fd7d.html
 n43|p05	air-pro-4-vs-jbl-tune-525bt-f64d10bd4c26.html
+n43|p04	air-pro-4-vs-jbl-tune-530bt-f0dafbe07f92.html
 n43|p06	air-pro-4-vs-jbl-tune-730bt-2547cfa5ce5c.html
 n43|p08	air-pro-4-vs-jbl-wave-buds-2-cdb2f2d841cf.html
 n43|n72	air-pro-4-vs-jbl-wave-flex-1cc56f3daf04.html
@@ -2565,6 +2567,7 @@ g44|g46	havit-gamenote-h2040d-vs-jbl-quantum-50-type-c-9a1314ba2eb3.html
 g44|n73	havit-gamenote-h2040d-vs-qcy-buds-anc-ht15-456bc84cbe1e.html
 havit-gamenote-h2040d-vs-redmi-buds-8-lite-3b2191316885.html
 p20|p22	havit-h652bt-vs-qcy-t13-anc-2-8bcd3fe7a0d6.html
+p20|p23	havit-h652bt-vs-qcy-t20-ailypods-34ddecb47f6d.html
 p20|y36	havit-h652bt-vs-x3-581ba9227e7c.html
 p_child_018|p_new_058	havit-kw11-vs-cmf-watch-pro-2-ee65d80458cf.html
 p_child_018|p_child_020	havit-kw11-vs-havit-kw15-4e4ebf90da17.html
@@ -2931,9 +2934,13 @@ t32|xia_redmise87	honor-pad-10-vs-xiaomi-redmi-pad-se-8-7-0a1c796e9570.html
 hon_pad20_paper|hon_pad20_pro_paper	honor-pad-20-paperlike-edition-vs-honor-pad-20-pro-paperlike-edition-31aba734fd67.html
 hon_pad20_paper|t33	honor-pad-20-paperlike-edition-vs-honor-pad-v9-da988c275f5c.html
 hon_pad20_paper|huawei-pro122-2025	honor-pad-20-paperlike-edition-vs-huawei-matepad-pro-12-2-2025-da6827ea4961.html
+hon_pad20_paper|x30	honor-pad-20-paperlike-edition-vs-lenovo-tab-m10-plus-fe4dfd1c149b.html
 hon_pad20_paper|lenovo-m11	honor-pad-20-paperlike-edition-vs-lenovo-tab-m11-3339392d1dc3.html
 hon_pad20_paper|poco_pad_m1	honor-pad-20-paperlike-edition-vs-poco-pad-m1-6f787de18d59.html
 hon_pad20_paper|ree_a11s	honor-pad-20-paperlike-edition-vs-reeder-a11s-1f4e6085ca99.html
+hon_pad20_paper|ree_m10blue	honor-pad-20-paperlike-edition-vs-reeder-m10-blue-max-lte-bbbdbe81ec67.html
+hon_pad20_paper|sam_a7lite	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-a7-lite-ff537c6cc078.html
+hon_pad20_paper|y46	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-a9-49034e2451d7.html
 hon_pad20_paper|x28	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-s9-fe-ba3e461ae5b9.html
 hon_pad20_paper|tcl_10gen2	honor-pad-20-paperlike-edition-vs-tcl-tab-10-gen-2-3a79402d156a.html
 hon_pad20_paper|t28	honor-pad-20-paperlike-edition-vs-xiaomi-pad-7-pro-6b45f25d02a5.html
@@ -2949,9 +2956,13 @@ hon_pad20|hon_pad20_paper	honor-pad-20-vs-honor-pad-20-paperlike-edition-ffb82a5
 hon_pad20|hon_pad20_pro_paper	honor-pad-20-vs-honor-pad-20-pro-paperlike-edition-5b12fa9f37a3.html
 hon_pad20|t33	honor-pad-20-vs-honor-pad-v9-db3e18b79b50.html
 hon_pad20|hua12x8	honor-pad-20-vs-huawei-matepad-12-x-baab14de4294.html
+hon_pad20|huase11lte	honor-pad-20-vs-huawei-matepad-se-11-lte-b73075bae2ac.html
 hon_pad20|t52	honor-pad-20-vs-lenovo-idea-tab-pro-20a4e76e2b00.html
 hon_pad20|lenovo-m11	honor-pad-20-vs-lenovo-tab-m11-435b946287e7.html
+hon_pad20|sam_a8	honor-pad-20-vs-samsung-galaxy-tab-a8-3ea97112115c.html
 hon_pad20|n10	honor-pad-20-vs-samsung-galaxy-tab-s10-fe-79301ae0d293.html
+hon_pad20|n13	honor-pad-20-vs-xiaomi-redmi-pad-2-pro-ac603fc4f3ba.html
+hon_pad20|xia_redmise87	honor-pad-20-vs-xiaomi-redmi-pad-se-8-7-4ab2962b5e88.html
 t50|y46	honor-pad-9-vs-samsung-galaxy-tab-a9-d8023c8680ee.html
 t50|x28	honor-pad-9-vs-samsung-galaxy-tab-s9-fe-1d15b0982949.html
 t33|t52	honor-pad-v9-vs-lenovo-idea-tab-pro-5ee7b94c5fba.html
@@ -2975,11 +2986,13 @@ t49|tcl_11gen2	honor-pad-x9a-vs-tcl-tab-11-gen2-a8a28f86fa20.html
 hon_pad20|hon_pad_x9b_max	honor-pad-x9b-max-vs-honor-pad-20-25c419bd99ba.html
 hon_pad_x9b_max|t50	honor-pad-x9b-max-vs-honor-pad-9-90c1bcbf6fa6.html
 hon_pad_x9b_max|huase11lte	honor-pad-x9b-max-vs-huawei-matepad-se-11-lte-13d30760561a.html
+hon_pad_x9b_max|t53	honor-pad-x9b-max-vs-lenovo-tab-k11-gen-2-12d0fe3177ee.html
 hon_pad_x9b_max|poco_pad_c1	honor-pad-x9b-max-vs-poco-pad-c1-173f5dab3c1b.html
 hon_pad_x9b_max|poco_pad_m1	honor-pad-x9b-max-vs-poco-pad-m1-8ed01c5241e8.html
 hon_pad_x9b_max|ree_m10blue	honor-pad-x9b-max-vs-reeder-m10-blue-max-lte-bdb3ab5eb389.html
 hon_pad_x9b_max|sam_a8	honor-pad-x9b-max-vs-samsung-galaxy-tab-a8-9de7a56efc15.html
 hon_pad_x9b_max|y46	honor-pad-x9b-max-vs-samsung-galaxy-tab-a9-f0005114861e.html
+hon_pad_x9b_max|tcl_10l2	honor-pad-x9b-max-vs-tcl-tab-10l-gen-2-8fc3a58fde13.html
 hon_pad_x9b_max|t29	honor-pad-x9b-max-vs-xiaomi-pad-8-dd136b1c7cf6.html
 hon_pad_x9b_max|n13	honor-pad-x9b-max-vs-xiaomi-redmi-pad-2-pro-03af3fd9d174.html
 hon_pad_x9b_max|xia_redmise87	honor-pad-x9b-max-vs-xiaomi-redmi-pad-se-8-7-4a071bafd36d.html
@@ -3196,6 +3209,7 @@ n74|x21	huawei-freebuds-se-2-vs-tune-510bt-132c34908dad.html
 n74|y36	huawei-freebuds-se-2-vs-x3-2528c0e57a06.html
 n52|p16	huawei-freebuds-se-3-vs-earfun-air-pro-4i-6668684cb94c.html
 n52|n74	huawei-freebuds-se-3-vs-huawei-freebuds-se-2-3ca009abab19.html
+n52|p04	huawei-freebuds-se-3-vs-jbl-tune-530bt-a53199d30fe5.html
 n52|p06	huawei-freebuds-se-3-vs-jbl-tune-730bt-bd25bf4987b7.html
 n52|p08	huawei-freebuds-se-3-vs-jbl-wave-buds-2-d23db3ae7cb4.html
 n52|p23	huawei-freebuds-se-3-vs-qcy-t20-ailypods-28e0fad6b163.html
@@ -3203,6 +3217,7 @@ n52|y36	huawei-freebuds-se-3-vs-x3-77ce0a756dcf.html
 n51|p21	huawei-freebuds-se-4-anc-vs-baseus-bowie-ma10-a0c2271b9cb3.html
 n51|p16	huawei-freebuds-se-4-anc-vs-earfun-air-pro-4i-d56761bb3069.html
 n51|n74	huawei-freebuds-se-4-anc-vs-huawei-freebuds-se-2-8b37b4f2e797.html
+n51|n71	huawei-freebuds-se-4-anc-vs-jbl-tune-520bt-cce8fd306059.html
 n51|p10	huawei-freebuds-se-4-anc-vs-jbl-wave-beam-2-be720cd94796.html
 n51|n72	huawei-freebuds-se-4-anc-vs-jbl-wave-flex-e2d2ab5ec9a9.html
 n51|n73	huawei-freebuds-se-4-anc-vs-qcy-buds-anc-ht15-995d0ecdf354.html
@@ -3302,6 +3317,7 @@ huawei_matepad_air12_2026|t31	huawei-matepad-air-12-2026-vs-xiaomi-pad-mini-ec07
 huawei-matepad-air-z|t32	huawei-matepad-air-z-vs-honor-pad-10-fdb4e962b9b8.html
 huawei-matepad-air-z|t34	huawei-matepad-air-z-vs-huawei-matepad-11-5-s-2026-91d54945d1a9.html
 huawei-matepad-air-z|poco_pad_x1	huawei-matepad-air-z-vs-poco-pad-x1-749cf1f8541a.html
+huawei-matepad-air-z|n13	huawei-matepad-air-z-vs-xiaomi-redmi-pad-2-pro-41db59bc90f9.html
 huawei-matepad-pro-10-8-2021|t24	huawei-matepad-pro-10-8-2021-vs-apple-ipad-pro-13-m5-9a4393f4aa9b.html
 huawei-matepad-pro-10-8-2021|huawei-matepad-pro-11-2022	huawei-matepad-pro-10-8-2021-vs-huawei-matepad-pro-11-2022-af2508f9deab.html
 huawei-matepad-pro-10-8-2021|huawei-matepad-pro-12-6-2021	huawei-matepad-pro-10-8-2021-vs-huawei-matepad-pro-12-6-2021-e57f4bd39750.html
@@ -3914,11 +3930,14 @@ n7|tvpop019	iffalcon-65u95a-vs-iffalcon-43u65-b0e701f3fefe.html
 n7|tv23	iffalcon-65u95a-vs-lg-oled65c64la-8ada4e6360d0.html
 n7|tvbrand031	iffalcon-65u95a-vs-onvo-55ovf5000aq-fff597677586.html
 n7|tv31	iffalcon-65u95a-vs-onvo-65vq90f3ua-553edeed41e0.html
+n7|x35	iffalcon-65u95a-vs-philips-55pus8118-61bb625f9106.html
 n7|tvbrand009	iffalcon-65u95a-vs-regal-55v01900-a0e205ad00ea.html
 n7|tv41	iffalcon-65u95a-vs-samsung-50u8000f-fc8c06ff59e2.html
+n7|tvbrand035	iffalcon-65u95a-vs-seg-65sbu740-2b264b247fb3.html
 n7|tvbrand026	iffalcon-65u95a-vs-skytech-55st1405-d5fddc285a70.html
 n7|tvbrand019	iffalcon-65u95a-vs-sunny-sn50qmn252-b128d4221279.html
 n7|tvsearch079	iffalcon-65u95a-vs-sunny-sn65fmn503-72766470090f.html
+n7|tvsearch075	iffalcon-65u95a-vs-sunny-sn75ledb252-320f9860e1d6.html
 n7|tv34	iffalcon-65u95a-vs-tcl-50p7l-afe83b89d3c3.html
 n7|tv50	iffalcon-65u95a-vs-tcl-55c6k-41443856cf5b.html
 n7|tv46	iffalcon-65u95a-vs-tcl-55p8k-ca6f55707992.html
@@ -3927,6 +3946,7 @@ n7|y59	iffalcon-65u95a-vs-tcl-65c655-0c1a87d1c045.html
 n7|n8	iffalcon-65u95a-vs-tcl-65c6k-390637a03c75.html
 n7|tvbrand017	iffalcon-65u95a-vs-telefunken-55tu9080ua-20a2f88e5e38.html
 n7|y62	iffalcon-65u95a-vs-toshiba-50ua2263dg-23b329296f50.html
+n7|tvsearch061	iffalcon-65u95a-vs-xiaomi-tv-a-pro-55-2026-597e1a14eedc.html
 n7|tvsearch062	iffalcon-65u95a-vs-xiaomi-tv-a-pro-65-2026-4762e2577e58.html
 tvpop018|tvpop021	iffalcon-75u85a-vs-iffalcon-85u95a-53b837b63a60.html
 tvpop018|tvpop028	iffalcon-75u85a-vs-philips-65pus9000-f2d829f02c80.html
@@ -4244,8 +4264,10 @@ p12|ss10	jbl-soundgear-clips-vs-steelseries-arctis-7x-wireless-9cd80e845041.html
 p12|ss08	jbl-soundgear-clips-vs-steelseries-arctis-gamebuds-167a71aa31ff.html
 p12|ss07	jbl-soundgear-clips-vs-steelseries-arctis-nova-5-wireless-26dd0fd68a0e.html
 n71|n75	jbl-tune-520bt-vs-anker-soundcore-k20i-9593c593619d.html
+n71|p21	jbl-tune-520bt-vs-baseus-bowie-ma10-2b06fe34c7db.html
 n71|p20	jbl-tune-520bt-vs-havit-h652bt-2798280fddbd.html
 n71|p04	jbl-tune-520bt-vs-jbl-tune-530bt-a30307c6df0a.html
+n71|n72	jbl-tune-520bt-vs-jbl-wave-flex-249a3c3bbf46.html
 n71|p23	jbl-tune-520bt-vs-qcy-t20-ailypods-12d12bb14e25.html
 n71|y36	jbl-tune-520bt-vs-x3-b39be9a1dfd8.html
 p05|p16	jbl-tune-525bt-vs-earfun-air-pro-4i-b492000882dd.html
@@ -4258,6 +4280,7 @@ p04|p20	jbl-tune-530bt-vs-havit-h652bt-aedcf709b997.html
 p04|p17	jbl-tune-530bt-vs-honor-choice-earbuds-x7-0bf3e2ca94b6.html
 p04|p05	jbl-tune-530bt-vs-jbl-tune-525bt-0573f28baf7c.html
 p04|p06	jbl-tune-530bt-vs-jbl-tune-730bt-25a770b42521.html
+p04|p08	jbl-tune-530bt-vs-jbl-wave-buds-2-25acf0f9aa10.html
 p04|p23	jbl-tune-530bt-vs-qcy-t20-ailypods-8b527a4064c3.html
 p04|y36	jbl-tune-530bt-vs-x3-e6029015759a.html
 p25|rz08	jbl-tune-660nc-vs-razer-kraken-v4-7b87ac36cd73.html
@@ -4590,6 +4613,7 @@ lenovo-m11|poco_pad_m1	lenovo-tab-m11-vs-poco-pad-m1-fbda5d91c8e9.html
 lenovo-m11|ree_a11s	lenovo-tab-m11-vs-reeder-a11s-3d62ce06bc28.html
 lenovo-m11|t25	lenovo-tab-m11-vs-samsung-galaxy-tab-s11-7f7b59ce05a6.html
 lenovo-m11|tcl_10gen2	lenovo-tab-m11-vs-tcl-tab-10-gen-2-15ddfbe2ec2b.html
+lenovo-m11|t28	lenovo-tab-m11-vs-xiaomi-pad-7-pro-078f10cd3097.html
 lenovo-tab-m8-4th-gen|lenovo-yoga-smart-tab	lenovo-tab-m8-4th-gen-vs-lenovo-yoga-smart-tab-230d1b0f0c6d.html
 lenovo-tab-m8-4th-gen|xiaomi-pad-6-pro	lenovo-tab-m8-4th-gen-vs-xiaomi-pad-6-pro-2b40922df5c5.html
 lenovo-tab-p11-plus|sam_a7lite	lenovo-tab-p11-plus-vs-samsung-galaxy-tab-a7-lite-622fc124a94a.html
@@ -6006,10 +6030,13 @@ poco_pad_c1|t26	poco-pad-c1-vs-samsung-galaxy-tab-a11-20efdd0be2ec.html
 poco_pad_c1|tr_samsung_tab_a11_plus	poco-pad-c1-vs-samsung-galaxy-tab-a11-plus-db2a2df2a3f8.html
 poco_pad_c1|x6	poco-pad-c1-vs-xiaomi-pad-6-9c9f226a2a21.html
 poco_pad_c1|t47	poco-pad-c1-vs-xiaomi-redmi-pad-2-8b8c306d1fb1.html
+poco_pad_m1|t32	poco-pad-m1-vs-honor-pad-10-5bd01ddfb083.html
 poco_pad_m1|t54	poco-pad-m1-vs-huawei-matepad-11-5-s-papermatte-ebc552e4cfd4.html
 poco_pad_m1|poco_pad_x1	poco-pad-m1-vs-poco-pad-x1-e97b01f28f86.html
+poco_pad_m1|tcl_10gen2	poco-pad-m1-vs-tcl-tab-10-gen-2-a1e5d7605e57.html
 poco_pad_m1|tcl_10l2	poco-pad-m1-vs-tcl-tab-10l-gen-2-a52a07340056.html
 poco_pad_m1|t28	poco-pad-m1-vs-xiaomi-pad-7-pro-2443817f7c2e.html
+poco_pad_x1|t32	poco-pad-x1-vs-honor-pad-10-e1065ebddc28.html
 poco_pad_x1|t34	poco-pad-x1-vs-huawei-matepad-11-5-s-2026-6b6264a1d5e9.html
 poco_pad_x1|ree_t71	poco-pad-x1-vs-reeder-t71-898e8b70af19.html
 poco_pad_x1|t28	poco-pad-x1-vs-xiaomi-pad-7-pro-f19c3251313a.html
@@ -6238,6 +6265,7 @@ g26|p06	razer-blackshark-v2-x-vs-jbl-tune-730bt-99ee4685dd49.html
 g26|n72	razer-blackshark-v2-x-vs-jbl-wave-flex-7ddf3037cb91.html
 g26|p23	razer-blackshark-v2-x-vs-qcy-t20-ailypods-7e6cd29cea57.html
 g26|g47	razer-blackshark-v2-x-vs-steelseries-tusq-4049192dd034.html
+g26|y36	razer-blackshark-v2-x-vs-x3-777d2ba85604.html
 g05|g13	razer-blackshark-v3-pro-vs-audeze-maxwell-2-aee008d07acc.html
 g05|n44	razer-blackshark-v3-pro-vs-buds-pro-2-8585d45924df.html
 g05|p11	razer-blackshark-v3-pro-vs-jbl-endurance-peak-4-708ae52c7178.html
@@ -6847,6 +6875,7 @@ tvsearch043|tvsearch077	regal-55rt01900-vs-sunny-sn65qmn252-4b2e3b508db8.html
 tvbrand009|tvpop019	regal-55v01900-vs-iffalcon-43u65-8819dbc193d4.html
 tvbrand009|tvbrand031	regal-55v01900-vs-onvo-55ovf5000aq-6cbe4a5c10a9.html
 tvbrand009|tvbrand026	regal-55v01900-vs-skytech-55st1405-f79523a2ed3b.html
+tvbrand009|tvbrand019	regal-55v01900-vs-sunny-sn50qmn252-84d47fb893f9.html
 tvbrand009|tvsearch079	regal-55v01900-vs-sunny-sn65fmn503-5ba909a7de75.html
 tvbrand009|tvsearch075	regal-55v01900-vs-sunny-sn75ledb252-9985c7b2cfc9.html
 tvbrand009|tvsearch073	regal-55v01900-vs-sunny-sn75qledm-w02m-e45d0746209a.html
@@ -6948,6 +6977,7 @@ tv2|tvbrand008	samsung-55qn80f-vs-grundig-55-gjq-9100-7008ea12bfa9.html
 tv2|tvpop016	samsung-55qn80f-vs-iffalcon-55u85a-6f507d72cd88.html
 tv2|tv5	samsung-55qn80f-vs-iffalcon-55u95a-0091f1a1a23c.html
 tv2|tv3	samsung-55qn80f-vs-lg-oled55b4-oled55b46la-3f14ac1600a5.html
+tv2|tv25	samsung-55qn80f-vs-next-ye-65idwg11-ed2a49fdee6f.html
 tv2|x35	samsung-55qn80f-vs-philips-55pus8118-06abca00b8cc.html
 tv2|tvbrand035	samsung-55qn80f-vs-seg-65sbu740-a52a32ef905d.html
 tv2|tv50	samsung-55qn80f-vs-tcl-55c6k-d9c2cbff57f6.html
@@ -7698,6 +7728,7 @@ n11|t44	samsung-galaxy-tab-s10-fe-vs-apple-ipad-air-11-m4-db4a42262ad2.html
 n11|t50	samsung-galaxy-tab-s10-fe-vs-honor-pad-9-9e02a67fe502.html
 n10|t33	samsung-galaxy-tab-s10-fe-vs-honor-pad-v9-7825f705ee31.html
 n10|t34	samsung-galaxy-tab-s10-fe-vs-huawei-matepad-11-5-s-2026-949f4262e1de.html
+n10|t52	samsung-galaxy-tab-s10-fe-vs-lenovo-idea-tab-pro-9066abe4b9ad.html
 n11|x30	samsung-galaxy-tab-s10-fe-vs-lenovo-tab-m10-plus-8c6183953d63.html
 n10|sam_a9plus	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-a9-3321afe2ff51.html
 n10|t37	samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s10-lite-dfca57971b7c.html
@@ -7946,6 +7977,7 @@ tvbrand026|tvsearch050	skytech-55st1405-vs-altus-al75-uhd-9825-8481fc05cfe3.html
 tvbrand026|tvsearch084	skytech-55st1405-vs-dijitsu-55dg22000-a69e0d8003e8.html
 tvbrand026|tvsearch082	skytech-55st1405-vs-dijitsu-65dg22000-a4b641b11583.html
 tvbrand026|tvsearch113	skytech-55st1405-vs-hi-level-hl50quprl-w02s-ca945857c42f.html
+tvbrand026|tvsearch079	skytech-55st1405-vs-sunny-sn65fmn503-5dd6c63b1330.html
 tvbrand026|tvsearch073	skytech-55st1405-vs-sunny-sn75qledm-w02m-1ea9b990593c.html
 tvbrand026|tvsearch067	skytech-55st1405-vs-telefunken-50tu9090ua-b148d7223916.html
 tvsearch102|tvsearch109	skytech-55st2104-vs-axen-ax50qumln-w02m-96856c14bcac.html
@@ -8504,6 +8536,7 @@ tv46|tvsearch103	tcl-55p8k-vs-skytech-43st1405-f9f835d28081.html
 tv46|tvsearch075	tcl-55p8k-vs-sunny-sn75ledb252-87b946224bb0.html
 tv46|tv50	tcl-55p8k-vs-tcl-55c6k-42ef58683232.html
 tv46|tvsearch026	tcl-55p8k-vs-toshiba-70ua5d63dt-6e36530d1a7a.html
+tv46|tvsearch003	tcl-55p8k-vs-vestel-50qt9850-4251a779e973.html
 tv46|tvsearch002	tcl-55p8k-vs-vestel-55qt9850-7c7f837b475e.html
 tv46|tvsearch062	tcl-55p8k-vs-xiaomi-tv-a-pro-65-2026-ebeda98c99e9.html
 tv36|tvbrand002	tcl-55p8l-vs-arcelik-a-1065-c-ai-50088abfd29f.html
@@ -8554,10 +8587,12 @@ n8|tv39	tcl-65c6k-vs-grundig-55-gq-850a-2dc5f811fdb8.html
 n8|tv40	tcl-65c6k-vs-grundig-75-gq-850a-7f9dd6a242db.html
 n8|y60	tcl-65c6k-vs-hisense-55u7-fe966d01b235.html
 n8|tvpop019	tcl-65c6k-vs-iffalcon-43u65-c13ccf2ff683.html
+n8|tvpop016	tcl-65c6k-vs-iffalcon-55u85a-19b76cc9761e.html
 n8|y58	tcl-65c6k-vs-lg-43ur78-e49da1162cd5.html
 n8|tvbrand031	tcl-65c6k-vs-onvo-55ovf5000aq-fa4331bc9287.html
 n8|tvbrand032	tcl-65c6k-vs-onvo-65ovf9000uq-7835b73a0a71.html
 n8|tvbrand006	tcl-65c6k-vs-profilo-55pa535esg-a3e4cc5f36eb.html
+n8|tvbrand010	tcl-65c6k-vs-regal-55a11750-306e6ccfbd1e.html
 n8|tvbrand009	tcl-65c6k-vs-regal-55v01900-e20a126d90ab.html
 n8|tvsearch104	tcl-65c6k-vs-skytech-43st3203-d502a8b31323.html
 n8|tv46	tcl-65c6k-vs-tcl-55p8k-2717dd9deb5b.html
@@ -8567,6 +8602,7 @@ n8|tv4	tcl-65c6k-vs-tcl-65p8l-f92b8bd69a9b.html
 n8|tvsearch003	tcl-65c6k-vs-vestel-50qt9850-2a6f90bcfc08.html
 n8|tvsearch002	tcl-65c6k-vs-vestel-55qt9850-00e36c913c24.html
 n8|tv1	tcl-65c6k-vs-vestel-55ua9540-956c646cf532.html
+n8|tvsearch001	tcl-65c6k-vs-vestel-65qt9850-a68211c5004b.html
 n8|x9	tcl-65c6k-vs-xiaomi-tv-a-pro-55-172dda70c5da.html
 n8|tvsearch061	tcl-65c6k-vs-xiaomi-tv-a-pro-55-2026-79af5087b2ab.html
 tvpop009|tvpop020	tcl-65c7k-vs-iffalcon-98u95a-e54508f7e8fb.html
@@ -8607,12 +8643,16 @@ tv4|y61	tcl-65p8l-vs-grundig-55-gua-9200-e51a1fcd9f68.html
 tv4|tv40	tcl-65p8l-vs-grundig-75-gq-850a-e6b1643bef20.html
 tv4|tvbrand030	tcl-65p8l-vs-hi-level-hl65qumln-w02s-930f1c449661.html
 tv4|tvpop019	tcl-65p8l-vs-iffalcon-43u65-8706cecf2f73.html
+tv4|tvpop017	tcl-65p8l-vs-iffalcon-65u85a-6567e4260569.html
 tv4|tvbrand031	tcl-65p8l-vs-onvo-55ovf5000aq-4b687c1e7f48.html
+tv4|tvpop035	tcl-65p8l-vs-philips-55mled810-43bda442a4e1.html
+tv4|tvsearch047	tcl-65p8l-vs-regal-43a11750-9bd187f1a12c.html
 tv4|tvbrand010	tcl-65p8l-vs-regal-55a11750-8aca696e86a6.html
 tv4|y62	tcl-65p8l-vs-toshiba-50ua2263dg-d16fb826f1fe.html
 tv4|x36	tcl-65p8l-vs-vestel-65ua9500-1b2067b4fba3.html
 tv4|tvsearch004	tcl-65p8l-vs-vestel-75ug9750-0888af615e51.html
 tv4|x9	tcl-65p8l-vs-xiaomi-tv-a-pro-55-a8c9eab49d47.html
+tv4|tvbrand016	tcl-65p8l-vs-xiaomi-tv-a-pro-75-2026-37b02a7c3055.html
 tv42|tvbrand008	tcl-65q6c-vs-grundig-55-gjq-9100-50e37430c29b.html
 tv42|y61	tcl-65q6c-vs-grundig-55-gua-9200-3fbb4b0f75bc.html
 tv42|tv43	tcl-65q6c-vs-grundig-65-gq-950a-6141aa55a90c.html
@@ -8974,6 +9014,7 @@ tv1|tvsearch075	vestel-55ua9540-vs-sunny-sn75ledb252-873e6883985d.html
 tv1|tv46	vestel-55ua9540-vs-tcl-55p8k-088b45666ec7.html
 tv1|tv35	vestel-55ua9540-vs-tcl-55q6c-54263bed95dc.html
 tv1|tvsearch003	vestel-55ua9540-vs-vestel-50qt9850-e231e974d75e.html
+tv1|tvsearch002	vestel-55ua9540-vs-vestel-55qt9850-0450848e728d.html
 tv1|x36	vestel-55ua9540-vs-vestel-65ua9500-60e95d78f1b3.html
 tv1|tvsearch061	vestel-55ua9540-vs-xiaomi-tv-a-pro-55-2026-9d9653a9a86d.html
 tvsearch005|tvsearch012	vestel-55ug9760-vs-arcelik-a-55k-790g-35bb70fb22c8.html
@@ -9187,6 +9228,7 @@ xiaomi-pad-5-pro-12-4|xiaomi-pad-6-pro	xiaomi-pad-5-pro-12-4-vs-xiaomi-pad-6-pro
 x6|y44	xiaomi-pad-6-vs-apple-ipad-10-nesil-c7c148cd3b84.html
 x6|xia_6spro	xiaomi-pad-6-vs-xiaomi-pad-6s-pro-12-4-ca8309182d4c.html
 xia_6spro|y47	xiaomi-pad-6s-pro-12-4-vs-lenovo-yoga-tab-11-d4391878b88a.html
+t28|t32	xiaomi-pad-7-pro-vs-honor-pad-10-30f31f2220e9.html
 t28|t52	xiaomi-pad-7-pro-vs-lenovo-idea-tab-pro-a4a534b8a07e.html
 t28|t53	xiaomi-pad-7-pro-vs-lenovo-tab-k11-gen-2-0e3e763649aa.html
 t28|t37	xiaomi-pad-7-pro-vs-samsung-galaxy-tab-s10-lite-b11f97fc6efc.html

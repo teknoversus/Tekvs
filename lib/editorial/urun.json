@@ -2192,10 +2192,10 @@
   "kimler": "Mobil oyun oynayan ve en yüksek performansı amiral gemisi fiyatı ödemeden almak isteyenler için."
  },
  "z4": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-24",
   "metin": [
    "General Mobile GM 26 Pro 5G, yerli markanın orta segmentteki 5G modeli. 6,7 inç 120 Hz AMOLED ekran, bu fiyat bandında aranan akıcılığı ve canlı renkleri sunuyor. MediaTek Dimensity 7060, 8 GB RAM ve 256 GB depolama günlük kullanım, sosyal medya ve hafif oyunlar için yeterli.",
-   "64 MP ana kamera ile üçlü kamera sistemi, gün ışığında başarılı fotoğraflar çekiyor. 5000 mAh pil ve 182 gramlık hafif gövde dengeli. IP54 sertifikası sıçramalara karşı koruma sağlıyor ama suya dayanıklı değil. Hafıza kartıyla 1 TB'a kadar ek depolama eklenebiliyor.",
+   "50 MP ana kamera gün ışığında başarılı fotoğraflar çekiyor, ultra geniş açılı lens yok. Arkadaki 1,6 inç ikinci ekran saat, bildirim ve özçekim için kullanılıyor. 5000 mAh pil ve 182 gramlık hafif gövde dengeli. IP54 sertifikası sıçramalara karşı koruma sağlıyor ama suya dayanıklı değil. Hafıza kartıyla 1 TB'a kadar ek depolama eklenebiliyor.",
    "Türkiye'deki servis ağı ve yedek parça erişimi markanın en büyük avantajı. Öte yandan aynı fiyata Samsung ve Xiaomi modelleri daha güçlü işlemci ve daha uzun yazılım desteği sunabiliyor."
   ],
   "kimler": "Yerli marka tercih eden, servis kolaylığı isteyen ve günlük kullanım için 5G'li bir orta segment telefon arayanlar için."
@@ -4481,12 +4481,12 @@
   "kimler": "Öğrenciler ve uzun pil isteyenler için; gürültü engelleme ya da spor kullanımı arayanlar için değil."
  },
  "p10": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-24",
   "metin": [
    "JBL Wave Beam 2, Wave serisinin saplı TWS modeli. Sap tasarımı kulakta dengeli oturuyor ve telefon görüşmelerinde mikrofonu ağza yaklaştırıyor. Tanesi 4,3 gram, IP54 korumalı ve Bluetooth 5.3 kullanıyor. Kulaklıkta 10, kutuyla 40 saat kullanım var. JBL Headphones uygulamasından ekolayzır ayarlanabiliyor.",
-   "Aktif gürültü engelleme ve kablosuz şarj yok. Hızlı şarj destekleniyor. Dış sesi kesmek isteyen biri için bu model yetersiz kalır. Sap tasarımı kulakta herkese aynı rahatlığı vermeyebilir, önce denemek iyi olur."
+   "Etkin gürültü engelleme ve ortam sesi modu var, konuşma için dört mikrofon kullanıyor. Gürültü engelleme giriş sınıfında, uğultuyu azaltıyor ama üst modeller kadar etkili değil. Aynı anda iki cihaza bağlanabiliyor. Kablosuz şarj yok, 10 dakikalık hızlı şarj 3 saat kazandırıyor. Sap tasarımı kulakta herkese aynı rahatlığı vermeyebilir."
   ],
-  "kimler": "Uzun pil ve güvenilir marka isteyen, bütçesi sınırlı kullanıcılar için; ANC arayanlar için değil."
+  "kimler": "Bas ağırlıklı ses, uzun pil ve temel gürültü engellemeyi makul fiyata isteyenler için."
  },
  "p17": {
   "tarih": "2026-12-13",

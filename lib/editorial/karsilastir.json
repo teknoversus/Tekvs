@@ -768,12 +768,13 @@
   "sonuc": "Görüntü kalitesinde büyük fark yok. Bağlantı ve otomatik ışık ayarı önemliyse TCL 55C6K, bütçe öncelikliyse iFFALCON 55U95A."
  },
  "n7|tv31": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: iFFALCON 65U95A mı, Onvo 65VQ90F3UA mı?",
   "metin": [
    "Bu iki televizyon aynı boyda ama farklı sınıflarda. iFFALCON 65U95A, QD-Mini LED arka aydınlatma kullanıyor; Onvo 65VQ90F3UA ise standart QLED. Mini LED, ekranın arkasındaki çok sayıda küçük LED'i bölge bölge karartarak siyahları daha derin, parlak sahneleri daha canlı gösteriyor. HDR içerikte ve karanlık odada fark açıkça görülüyor.",
    "Özellik listesi de bu farkı yansıtıyor. iFFALCON'da Dolby Vision, HDR10+, 144 Hz panel, HDMI 2.1 ve 30 W ses var. Onvo ise HDR10 ve HLG ile sınırlı; Dolby Vision desteği yok, yenileme hızı 120 Hz'e kadar çıkıyor ve ses çıkışı 24 W. İkisinde de Google TV ve dahili uydu alıcısı mevcut.",
-   "Onvo'nun avantajı fiyat. 65 inç, 4K, Google TV ve 120 Hz'i bir arada çok daha düşük bir bütçeyle sunuyor. Ağırlıklı olarak televizyon kanalı, dizi ve YouTube izleyecekseniz bu fark günlük kullanımda o kadar hissedilmeyebilir."
+   "Onvo'nun avantajı fiyat. 65 inç, 4K, Google TV ve 120 Hz'i bir arada çok daha düşük bir bütçeyle sunuyor. Ağırlıklı olarak televizyon kanalı, dizi ve YouTube izleyecekseniz bu fark günlük kullanımda o kadar hissedilmeyebilir.",
+   "Bugün için stok da belirleyici. 24 Aralık 2026'da 65U95A'yı satan mağaza bulamadık, son görülen fiyatı 59.999 TL idi. Mini LED istiyorsanız aynı aileden TCL 65C6K 64.566 TL'den satıştaydı. Onvo ise 28.275 TL'den listeleniyordu."
   ],
   "secim": [
    {
@@ -785,7 +786,10 @@
     "metin": "Bütçesi sınırlı olup büyük ekran isteyen, ağırlıklı olarak yayın ve dizi izleyenler için."
    }
   ],
-  "sonuc": "Görüntü kalitesinde iFFALCON 65U95A bir sınıf önde. Aradaki fiyat farkı bütçenizi zorluyorsa Onvo 65VQ90F3UA, büyük ekranı uygun fiyata veren dürüst bir seçenek."
+  "sonuc": "Görüntü kalitesinde iFFALCON 65U95A bir sınıf önde. Aradaki fiyat farkı bütçenizi zorluyorsa Onvo 65VQ90F3UA, büyük ekranı uygun fiyata veren dürüst bir seçenek.",
+  "seoTitle": "iFFALCON mu Onvo mu? 65 İnç U95A ve VQ90 Karşılaştırması",
+  "seoDescription": "iFFALCON 65U95A Mini LED ve Dolby Vision'lı, Onvo 65VQ90F3UA ise yarı fiyatına QLED. Aradaki 31.000 TL'nin kime gerektiğini anlattık.",
+  "kisa": "Film ve konsol için iFFALCON 65U95A bir sınıf önde, ama yaklaşık iki kat pahalı ve 24 Aralık 2026'da mağazalarda bulunmuyordu. Uydu yayını, dizi ve YouTube izliyorsanız 28.000 TL'lik Onvo 65VQ90F3UA yeterli."
  },
  "t47|t49": {
   "tarih": "2026-12-07",
@@ -808,12 +812,14 @@
   "sonuc": "Çoğu kullanıcı için Redmi Pad 2 daha dengeli paket: daha keskin ekran, daha büyük pil ve kalem desteği. Akıcı kaydırma ve geniş ekran daha önemliyse HONOR Pad X9a."
  },
  "n13|poco_pad_x1": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: Redmi Pad 2 Pro mu, POCO Pad X1 mi?",
   "metin": [
-   "İkisi de Xiaomi'nin şemsiyesi altında ama farklı önceliklere sahip. Redmi Pad 2 Pro'nun öne çıkan özelliği 12.000 mAh'lik pil ve 12,1 inçlik geniş ekran. POCO Pad X1 ise performans ve ekran akıcılığına odaklanıyor.",
-   "Performans tarafında POCO Pad X1 önde: Snapdragon 7+ Gen 3, Redmi'deki Snapdragon 7s Gen 4'ten daha güçlü bir işlemci. Ekranı da 11,2 inç, 3200x2136 çözünürlük ve 144 Hz ile daha keskin ve daha akıcı. Depolama 512 GB, Redmi'de 256 GB. 500 g ağırlık ve 6,18 mm kalınlık, 610 g'lık Redmi'ye göre elde daha rahat.",
-   "Redmi Pad 2 Pro'nun cevabı pil ve boyut. 12.000 mAh pil uzun video ve ders günlerinde fark yaratıyor; 12,1 inç ekran film izlerken ve yan yana iki uygulama açarken daha ferah. IP54 sertifikası da sıçramalara karşı ek koruma sağlıyor. Her iki tablet de kalem ve klavye aksesuarlarını destekliyor."
+   "İkisi de Xiaomi'nin tableti ama farklı iş için tasarlanmış. Kararı tek soru belirliyor: tablette oyun oynayacak mısınız?",
+   "Pad X1'in Snapdragon 7+ Gen 3 işlemcisi, Redmi'deki Snapdragon 7s Gen 4'ten belirgin güçlü. Ekranı 11,2 inç, 3200 x 2136 ve 144 Hz. Yazılar daha keskin, kaydırma daha akıcı. 500 gram ve 6,18 mm ile elde tutması da kolay.",
+   "Redmi Pad 2 Pro'nun cevabı 12.000 mAh pil ve 12,1 inç ekran. Pad X1'in pili 8.850 mAh. Redmi 610 gram, yani kucakta uzun okuma için ağır, masada film için ideal. IP54 sertifikası ve hafıza kartı desteği de var, 2 TB'a kadar kart takılabiliyor.",
+   "Şarjda Pad X1 45 W, Redmi 33 W. Redmi'nin pili daha büyük olduğu için tam dolum belirgin uzun sürer, geceleri şarja takacaksanız önemi yok. Xiaomi, Redmi'nin kutusuna adaptör koymadığını belirtiyor.",
+   "Kalem ve klavye ikisinde de ayrı satılıyor. Not almak için alacaksanız fiyatı aksesuarlarla birlikte hesaplayın, sıralama değişebilir."
   ],
   "secim": [
    {
@@ -825,7 +831,10 @@
     "metin": "Pil süresini ve büyük ekranı her şeyin önüne koyan, ağırlıklı olarak video ve ders için kullanacaklar için."
    }
   ],
-  "sonuc": "Performans ve ekran kalitesi arıyorsanız POCO Pad X1, uzun pil ve büyük ekran arıyorsanız Redmi Pad 2 Pro. Oyun oynamayacaksanız Redmi'nin pili günlük kullanımda daha çok işinize yarar."
+  "sonuc": "Oyun oynamıyorsanız Redmi Pad 2 Pro alın, kalan parayla kalem ve klavye eklersiniz. Oyun önceliğinizse Pad X1.",
+  "seoTitle": "POCO Pad X1 mi Redmi Pad 2 Pro mu? Oyun, Pil ve Ekran Farkı",
+  "seoDescription": "Pad X1 daha hızlı ve hafif, Redmi Pad 2 Pro daha büyük ve uzun pilli. İşlemci, ekran, şarj ve Aralık 2026 fiyatlarıyla hangisi kime uygun.",
+  "kisa": "Oyun ve hız için POCO Pad X1, video, ders ve uzun pil için Redmi Pad 2 Pro alın. Fiyat farkı büyüyünce Redmi öne geçiyor: 24 Aralık 2026'da Redmi 17.687 TL, Pad X1 26.630 TL'den listeleniyordu."
  },
  "t26|x29": {
   "tarih": "2026-12-07",
@@ -2030,5 +2039,83 @@
    }
   ],
   "sonuc": "Telefonunuza göre seçin. Haftalarca pil istiyorsanız ikisi de size göre değil, Huawei ya da Amazfit'e bakın."
+ },
+ "poco-f9-pro-2026|poco-f9-ultra-2026": {
+  "tarih": "2026-12-24",
+  "baslik": "POCO F9 Pro mu, F9 Ultra mı? Farklar ve Seçim",
+  "seoTitle": "POCO F9 Pro vs F9 Ultra: Fark Zoom, Pil ve Boyutta",
+  "seoDescription": "İşlemci ve 200 MP ana kamera aynı. Ultra'yı ayıran 5x zoom, 8.050 mAh pil ve 6,9 inç ekran. 15.000 TL'lik fark kime gerekli?",
+  "kisa": "Çoğu kişi için POCO F9 Pro doğru seçim: aynı ana kamera, benzer hız, daha küçük ve 15.000 TL daha ucuz. F9 Ultra'yı 5x yakınlaştırma, 8.050 mAh pil ya da 6,9 inç ekran için alın.",
+  "metin": [
+   "İki telefonun ortak yanı farkından çok. 200 MP ana kamera, 185 Hz AMOLED ekran, 100 W kablolu ve 50 W kablosuz şarj ikisinde de var. İkisi de IP68 sertifikalı ve Snapdragon 8 Elite Gen 5 ailesinden işlemci kullanıyor.",
+   "Fark önce elde başlıyor. F9 Pro 6,59 inç ve 206 gram. F9 Ultra 6,9 inç ve 235 gram. Telefonu tek elle kullanan ya da cebinde taşıyan biri bunu ilk gün hisseder.",
+   "Kamerada ayrışma yakınlaştırma ve geniş açıda. Pro'da 2,5x, Ultra'da 5x telefoto lens var. Konserde ya da maçta uzaktan çekim yapıyorsanız Ultra gerçekten fark yaratır. Geniş açıda da Pro 8 MP, Ultra 50 MP kullanıyor, manzara ve kalabalık masa çekimlerinde görülür.",
+   "Pilde Ultra 8.050, Pro 6.330 mAh. Pro yoğun bir günü rahat bitirir, Ultra bazı kullanıcılarda ikinci güne sarkar. Ultra'nın ekranı da büyük olduğu için aradaki farkın tamamı süreye yansımaz.",
+   "24 Aralık 2026'da Akakçe'de 512 GB F9 Pro 69.999 TL, 512 GB F9 Ultra 84.999 TL'den listeleniyordu. 256 GB sürümlerde fiyatlar 64.999 ve 79.999 TL. İki durumda da fark 15.000 TL."
+  ],
+  "secim": [
+   {
+    "urun": "poco-f9-pro-2026",
+    "metin": "Hızlı ama elde büyük durmayan bir telefon isteyenler, oyun oynayanlar ve ana kamerayla yetinenler için."
+   },
+   {
+    "urun": "poco-f9-ultra-2026",
+    "metin": "Uzaktan çekim yapan, şarjı iki güne yaymak isteyen ve büyük ekranda video izleyenler için."
+   }
+  ],
+  "sonuc": "5x zoom sizin için vazgeçilmez değilse F9 Pro alın, 15.000 TL cebinizde kalsın."
+ },
+ "n51|p10": {
+  "tarih": "2026-12-24",
+  "baslik": "FreeBuds SE 4 ANC mi, JBL Wave Beam 2 mi? Farklar ve Seçim",
+  "seoTitle": "FreeBuds SE 4 ANC mi JBL Wave Beam 2 mi? Hangisi Alınır",
+  "seoDescription": "İkisinde de gürültü engelleme var. FreeBuds SE 4 ANC 50 saat pil ve düşük fiyatla, Wave Beam 2 bas ağırlıklı ses ve çoklu bağlantıyla öne çıkıyor.",
+  "kisa": "Fiyat ve pil önceliğinizse Huawei FreeBuds SE 4 ANC alın: kutuyla 50 saat ve 24 Aralık 2026'da yaklaşık 380 TL daha ucuzdu. Bası güçlü bir ses ve aynı anda iki cihaza bağlanma istiyorsanız JBL Wave Beam 2.",
+  "metin": [
+   "Bu ikiliyi karşılaştırırken sık yapılan hata, Wave Beam 2'de gürültü engelleme olmadığını sanmak. JBL'in ürün sayfasında etkin gürültü engelleme ve ortam sesi modu açıkça yazıyor. Yani ikisi de ANC'li.",
+   "Huawei gürültü engelleme için ortalama 24 dB değeri veriyor ve üç kademe sunuyor. JBL bir rakam açıklamıyor. İkisi de giriş sınıfında, metronun uğultusunu azaltır ama yanınızdaki konuşmayı silmez.",
+   "Pilde kulaklıkların kendisi eşit, ANC kapalıyken 10 saat. Fark kutuda: Huawei toplam 50, JBL 40 saat veriyor. Hızlı şarjda da Huawei önde, 10 dakikada 4 saat. JBL'de aynı sürede 3 saat.",
+   "JBL'in kozu ses ve bağlantı. Pure Bass ayarı pop ve hip hop dinleyenlerin sevdiği dolgun bir ses veriyor. Çoklu bağlantıyla bilgisayarda film izlerken telefona gelen aramayı kaçırmıyorsunuz. Konuşma için dört mikrofonu var, Huawei'de üç.",
+   "İkisi de IP54, spor terine ve yağmura dayanır. İkisinde de kablosuz şarj yok. 24 Aralık 2026'da Akakçe'de Huawei 2.318 TL, JBL 2.699 TL'den başlıyordu."
+  ],
+  "secim": [
+   {
+    "urun": "n51",
+    "metin": "Az şarj eden, bütçesini koruyan ve Android ya da Huawei telefon kullananlar için."
+   },
+   {
+    "urun": "p10",
+    "metin": "Bas ağırlıklı müzik dinleyen, telefon ve bilgisayar arasında gidip gelenler için."
+   }
+  ],
+  "sonuc": "Fiyat farkı sürüyorsa FreeBuds SE 4 ANC daha çok şey veriyor. İki cihazla çalışıyorsanız JBL'in farkı kendini öder."
+ },
+ "tv35|tv50": {
+  "tarih": "2026-12-24",
+  "rehber": {
+   "ad": "TCL 65C6K, 65P8L ve iFFALCON 65U95A: 65 inçte hangisi alınır?",
+   "url": "../rehber/tcl-65c6k-65p8l-iffalcon-65u95a-hangisi.html"
+  },
+  "baslik": "TCL 55Q6C mi, 55C6K mı? Farkları Var mı?",
+  "seoTitle": "TCL 55Q6C mi 55C6K mı? Aynı TV mi, Farkı Ne?",
+  "seoDescription": "Q6C ve C6K'nın paneli, HDR desteği ve sesi neredeyse aynı. Seçimi fiyat ve garanti belirliyor. Aralık 2026 fiyatlarıyla hangisi mantıklı.",
+  "kisa": "İkisi pratikte aynı televizyon, ucuz olanı alın. 24 Aralık 2026'da 55Q6C 49.771 TL, 55C6K 53.549 TL idi. TCL Türkiye'nin Q6C sayfasında C6K'nın görselleri kullanılıyor ve listelenen özellikler örtüşüyor.",
+  "metin": [
+   "Model kodu farklı olduğu için birinin üst model olduğu düşünülüyor. Özellikleri yan yana koyunca durum öyle görünmüyor: ikisi de 55 inç, QD-Mini LED, 144 Hz, 40 W ses ve Google TV. Dolby Vision, HDR10+, HDR10 ve HLG desteği de ikisinde var.",
+   "TCL aynı televizyonu farklı mağaza ve ülkelerde farklı kodla satabiliyor. Bazı inceleme siteleri de modeli \"C6K / Q6C\" diye tek başlıkta ele alıyor. C6K'nın 55 inç sürümünü inceleyen choose.tv yaklaşık 180 karartma bölgesi saymış. TCL iki model için ayrı bir sayı yayımlamadığı için Q6C'nin birebir aynı olduğunu kesin söyleyemiyoruz.",
+   "Kararı fiyat, garanti ve teslimat versin. Aynı gün aradaki fark 3.800 TL kadardı. C6K daha uzun süredir satıldığı için kullanıcı yorumu bol, Q6C'de yorum bulmak zor olabilir.",
+   "Sipariş verirken faturada yazan kodu kontrol edin. İade ya da servis gerektiğinde ilandaki kodla kutudaki kodun aynı olması işinizi kolaylaştırır."
+  ],
+  "secim": [
+   {
+    "urun": "tv35",
+    "metin": "C6K'dan ucuzsa. Aynı özellikler için fazla ödemezsiniz."
+   },
+   {
+    "urun": "tv50",
+    "metin": "Fiyat eşitse ya da kampanyayla daha ucuza geldiyse. Hakkında daha çok kullanıcı yorumu var."
+   }
+  ],
+  "sonuc": "Fiyat etiketine bakın, küçük olanı alın."
  }
 }

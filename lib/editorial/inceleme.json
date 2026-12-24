@@ -97,16 +97,100 @@
   "sonKarar": "S22 Ultra, doğru fiyattan ikinci el olarak hâlâ alınabilir. Sıfır fiyatına almak için artık yaşlı bir model."
  },
  "z4": {
-  "tarih": "2026-10-18",
-  "kisa": "General Mobile GM 26 Pro 5G, arka yüzündeki ikinci ekranı ve yerli marka olmasıyla dikkat çeken orta segment bir telefon. 120 Hz AMOLED ekranı ve 5000 mAh pili güçlü yanları.",
-  "metin": [
-   "GM 26 Pro'nun en farklı özelliği arka yüzdeki küçük ekran. Bildirimleri görmek, saati kontrol etmek ve arka kamerayla selfie çekerken kadrajı görmek için kullanılıyor. Ön tarafta 6,67 inç 120 Hz AMOLED ekran var; renkler canlı, kaydırma akıcı.",
-   "İşlemci MediaTek Dimensity 7060. Sosyal medya, video ve günlük uygulamalarda rahat; ağır oyunlarda ise grafik ayarlarını düşürmeniz gerekebilir. 5000 mAh pil normal kullanımda bir günü rahat çıkarıyor. 50 MP ana kamera gün ışığında iyi sonuç veriyor. Gövde 7,55 mm kalınlığında ve 182 g; elde ince ve hafif.",
-   "Dikkat edilmesi gereken nokta suya dayanıklılık: telefon IPX4 sınıfında, yani su sıçramasına dayanıklı ama suya düşmeye dayanıklı değil. General Mobile'ın Türkiye'deki servis ağı ise yerli marka olmasının pratik bir avantajı."
+  "tarih": "2026-12-24",
+  "kisa": "General Mobile GM 26 Pro 5G, arkasındaki 1,6 inçlik ikinci ekranıyla ayrışan, günlük kullanım için yeterli bir telefon. Ultra geniş kamerası yok ve işlemcisi orta sınıf. 22.000 TL civarında rakibi çok.",
+  "bolumler": [
+   {
+    "h": "Arka ekran gerçekten işe yarıyor mu?",
+    "p": [
+     "Kamera adasının yanındaki 1,6 inç AMOLED ekran saati, bildirimi, pil durumunu ve çalan şarkıyı gösteriyor. Telefon masada yüzüstü dururken kimin aradığını görmek hoş bir kolaylık.",
+     "En somut faydası özçekimde. Kadrajı arka ekranda görüp 50 MP ana kamerayla çekiyorsunuz. Ön kamera 8 MP olduğu için aradaki kalite farkı büyük. Buna karşılık CHIP Online'ın incelemesine göre üçüncü taraf uygulama desteği sınırlı, birçok iş için yine ön ekrana dönüyorsunuz."
+    ]
+   },
+   {
+    "h": "Performans ve ısınma",
+    "p": [
+     "Dimensity 7060 mesajlaşma, harita, video ve bankacılık uygulamalarında rahat. Telefonu test eden CHIP Online, popüler mobil oyunların orta ve yüksek ayarda akıcı çalıştığını, en yüksek ayarda kare hızının düştüğünü yazmış. Yarım saatlik oyunda ısınma fark ediliyor ama rahatsız etmiyor.",
+     "8 GB RAM ve 256 GB depolama bu fiyat için iyi. 1 TB'a kadar hafıza kartı da takılabiliyor, bu yeni telefonlarda azalan bir özellik."
+    ]
+   },
+   {
+    "h": "Kamera: bir lens eksik",
+    "p": [
+     "50 MP ana kamera gündüz iyi sonuç veriyor. Yanındaki 2 MP lens gösterişten öteye geçmiyor. Asıl eksik ultra geniş açı. Kalabalık bir masayı ya da dar bir odayı tek kareye sığdırmak istediğinizde geri adım atmanız gerekir. Aynı fiyattaki birçok rakipte bu lens var.",
+     "Gece çekimlerinde ayrıntı kaybı ve parazit beklemelisiniz."
+    ]
+   },
+   {
+    "h": "Pil, şarj ve gövde",
+    "p": [
+     "5.000 mAh pil karma kullanımda akşama yüzde 25 ile 30 arası şarj bırakıyor. 33 W şarj bugünün ölçülerinde yavaş, dolum bir saati buluyor. Adaptör kutudan çıkıyor, kablosuz şarj yok.",
+     "7,55 mm kalınlık ve 182 gram ağırlık telefonun güçlü yanı. Elde ince ve hafif duruyor. IP54 sertifikası yağmur ve sıçrama için yeterli, suya düşürmek için değil."
+    ]
+   },
+   {
+    "h": "Satın almadan önce sorulacak iki soru",
+    "p": [
+     "Birincisi güncelleme: kaç yıl Android sürümü ve güvenlik yaması verileceğini General Mobile'dan yazılı öğrenin. Samsung'un bu fiyat aralığındaki taahhüdü uzun. İkincisi servis: yerli marka olmanın avantajı servis ağı, yaşadığınız ilde yetkili servis olup olmadığını kontrol edin."
+    ]
+   }
   ],
-  "kimlerAlmali": "Orta bütçeyle canlı ekranlı, ince ve hafif bir telefon isteyenler; arka ekran gibi farklı bir özelliği sevenler ve yerli markayı tercih edenler.",
-  "kimlerAlmamali": "Yoğun oyun oynayanlar ve telefonun suya düşmeye dayanıklı olmasını önemseyenler.",
-  "sonKarar": "GM 26 Pro 5G, fiyatına göre dengeli bir telefon. Aynı fiyattaki Samsung Galaxy A ve Xiaomi Redmi Note modelleriyle karşılaştırarak karar vermenizi öneririz."
+  "kimlerAlmali": "İnce ve hafif telefon sevenler, arka kamerayla özçekim yapanlar, hafıza kartı isteyenler ve yerli markayı tercih edenler.",
+  "kimlerAlmamali": "Ultra geniş açıyla çok çekim yapanlar, hızlı şarj bekleyenler ve telefonu dört yıldan uzun kullanmayı planlayanlar.",
+  "sonKarar": "Arka ekran sizi heyecanlandırıyorsa alınır, onu hiç kullanmayacaksanız aynı paraya daha dengeli telefonlar var. Önce bir mağazada elinize alıp ikinci ekranı deneyin.",
+  "artilar": [
+   "İşlevli 1,6 inç arka ekran",
+   "182 gram, 7,55 mm ince gövde",
+   "120 Hz AMOLED ana ekran",
+   "Hafıza kartı desteği"
+  ],
+  "eksiler": [
+   "Ultra geniş kamera yok",
+   "33 W şarj rakiplerin gerisinde",
+   "Arka ekranda uygulama desteği sınırlı"
+  ],
+  "rakipler": [
+   "samsung-galaxy-a37-5g",
+   "redmi-note-17-5g",
+   "p_a26_5g"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Kamera (MP)",
+   "Su Geçirmezlik",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "GM 26 Pro 5G arka ekranı ne işe yarıyor?",
+    "a": "Saat, bildirim, müzik kontrolü ve arka kamerayla özçekimde kadraj görmek için kullanılıyor."
+   },
+   {
+    "q": "GM 26 Pro suya dayanıklı mı?",
+    "a": "IP54 sertifikalı. Yağmura ve sıçramaya dayanır, suya batırılmaz."
+   },
+   {
+    "q": "PUBG Mobile oynanır mı?",
+    "a": "Evet, orta ve yüksek ayarlarda. En yüksek ayarda kare hızı düşüyor."
+   },
+   {
+    "q": "Kablosuz şarj var mı?",
+    "a": "Hayır. Kabloyla 33 W şarj destekleniyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "General Mobile ürünler",
+    "url": "https://www.generalmobile.com/products/"
+   },
+   {
+    "ad": "CHIP Online: GM 26 Pro 5G incelemesi",
+    "url": "https://www.chip.com.tr/inceleme/general-mobile-gm-26-pro-5g-inceleme_182788.html"
+   }
+  ]
  },
  "h22": {
   "tarih": "2026-10-18",

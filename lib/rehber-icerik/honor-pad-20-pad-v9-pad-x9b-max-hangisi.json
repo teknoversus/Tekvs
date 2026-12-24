@@ -1,0 +1,201 @@
+{
+ "slug": "honor-pad-20-pad-v9-pad-x9b-max-hangisi",
+ "updated": "2026-12-24",
+ "title": "HONOR Pad 20 mi, Pad V9 mu, Pad X9b Max mı? Farkları ve Seçim",
+ "description": "HONOR'un üç tableti aynı 10.100 mAh pili kullanıyor ama işlemci, ekran ve ağırlık çok farklı. Resmî özellikler ve 24 Aralık 2026 fiyatlarıyla hangisi kime uygun.",
+ "tldr": "Çoğu kişi için doğru seçim HONOR Pad 20: keskin 12,1 inç ekran, orta sınıf Snapdragon 7 Gen 3 ve 17.859 TL fiyat. Yalnızca video ve ders izlenecekse 13 inçlik Pad X9b Max 10.780 TL'ye çok ucuz, ama işlemcisi giriş seviyesinde. Oyun için en güçlüsü Pad V9, fakat bu yazı hazırlanırken mağazalarda bulunmuyordu.",
+ "intro": [
+  "HONOR'un tablet isimleri kafa karıştırıyor. Pad 20, Pad V9 ve Pad X9b Max arasında hangisinin üst model olduğu isimden anlaşılmıyor, pil kapasitesi de üçünde birebir aynı.",
+  "HONOR Türkiye'nin teknik sayfalarını karşılaştırdık. Tabletleri kendimiz test etmedik, performans yorumlarımız işlemci sınıfına dayanıyor."
+ ],
+ "sections": [
+  {
+   "h": "Üç tablet yan yana",
+   "urunler": {
+    "head": [
+     "Model",
+     "24 Aralık fiyatı",
+     "Ekran",
+     "İşlemci",
+     "Ağırlık"
+    ],
+    "rows": [
+     {
+      "id": "hon_pad20",
+      "cells": [
+       "17.859 TL (128 GB)",
+       "12,1 inç, 3000 x 1872, 120 Hz",
+       "Snapdragon 7 Gen 3",
+       "525 g"
+      ]
+     },
+     {
+      "id": "t33",
+      "cells": [
+       "Satışta görünmüyor",
+       "11,5 inç, 2800 x 1840, 144 Hz",
+       "Dimensity 8350 Elite",
+       "475 g"
+      ]
+     },
+     {
+      "id": "hon_pad_x9b_max",
+      "cells": [
+       "10.780 TL (4/128 GB), 16.170 TL (6/128 GB)",
+       "13 inç, 2500 x 1560, 120 Hz",
+       "Snapdragon 6s 4G Gen 2",
+       "618 g"
+      ]
+     }
+    ],
+    "aciklama": "Fiyatlar Akakçe'deki en düşük teklif. Üç tablette de pil 10.100 mAh ve ekran LCD."
+   }
+  },
+  {
+   "h": "İşlemci sıralaması isimlerden farklı",
+   "p": [
+    "En güçlüsü Pad V9'daki Dimensity 8350 Elite. Ağır oyun, büyük çizim dosyası ve video düzenleme için bu üçlüde doğru işlemci o. Pad 20'deki Snapdragon 7 Gen 3 bir basamak aşağıda, ofis işleri, bölünmüş ekran ve popüler oyunlar için rahat.",
+    "Pad X9b Max'teki Snapdragon 6s 4G Gen 2 ise giriş seviyesi. İçindeki Cortex-A73 ve A53 çekirdekler eski bir tasarım. Video, PDF ve tarayıcı için yeter. Birkaç uygulama arasında hızlı geçiş yaparken ya da ağır bir oyunda yavaşlık beklemelisiniz."
+   ]
+  },
+  {
+   "h": "13 inç daha büyük, ama daha keskin değil",
+   "p": [
+    "X9b Max'in ekranı en büyüğü. Buna karşılık inç başına 228 piksel var, Pad 20'de bu değer 292. Dizi izlerken fark etmezsiniz. Küçük puntolu ders notu ya da nota okurken Pad 20'de harflerin kenarı daha temiz görünür.",
+    "Pad V9'un ekranı en küçüğü ama 144 Hz ile en akıcısı. Tek elle tutmak için de en rahatı, X9b Max'ten 143 gram hafif. Kucakta ya da yatakta uzun okuyorsanız bu fark kolda hissedilir. X9b Max masada, kılıfın standında dururken anlam kazanıyor."
+   ]
+  },
+  {
+   "h": "X9b Max alacaksanız RAM'e dikkat",
+   "p": [
+    "Türkiye'de iki sürümü var: 4 GB ve 6 GB RAM. İkisinde de depolama 128 GB. 24 Aralık'ta aralarında 5.390 TL fark vardı.",
+    "6 GB'lık sürümün 16.170 TL'lik fiyatı Pad 20'ye 1.700 TL kadar yaklaşıyor. O noktada Pad 20'nin daha iyi işlemcisi ve ekranı varken X9b Max'i seçmenin tek sebebi 13 inç olabilir. Bu modelin cazip olanı ucuz sürüm, onu da yalnızca izlemek ve okumak için düşünün."
+   ],
+   "note": "\"18 GB RAM\" yazan ilanlarda bunun 12 GB'ı depolamadan ayrılan sanal bellektir. Gerçek RAM 6 GB."
+  },
+  {
+   "h": "Ayrıntıda kalan farklar",
+   "table": {
+    "head": [
+     "Özellik",
+     "Pad 20",
+     "Pad V9",
+     "Pad X9b Max"
+    ],
+    "rows": [
+     [
+      "Arka kamera",
+      "8 MP",
+      "13 MP",
+      "5 MP"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6",
+      "Wi-Fi 6",
+      "Wi-Fi 5"
+     ],
+     [
+      "Bluetooth",
+      "5.3",
+      "5.2",
+      "5.1"
+     ],
+     [
+      "Çıkış yazılımı",
+      "MagicOS 10, Android 16",
+      "MagicOS 9, Android 15",
+      "MagicOS 10, Android 16"
+     ],
+     [
+      "Kalınlık",
+      "6,29 mm",
+      "6,1 mm",
+      "6,72 mm"
+     ],
+     [
+      "Parlaklık",
+      "700 nit",
+      "Türkiye sayfasında yazmıyor",
+      "700 nit"
+     ]
+    ]
+   },
+   "p": [
+    "Evinizde Wi-Fi 6 modem varsa X9b Max bundan yararlanamaz. Film indirmede hissedilir, yayın izlerken sorun çıkarmaz."
+   ]
+  },
+  {
+   "h": "Kim hangisini almalı?",
+   "list": [
+    "Üniversite öğrencisi, not ve PDF: Pad 20. Kalem ve klavye paketli ilanları ayrı ayrı almaktan ucuz olabiliyor.",
+    "Evde dizi, YouTube ve çevrimiçi ders: Pad X9b Max 4 GB.",
+    "Oyun ve hız: Pad V9 stok gelirse. Bekleyemiyorsanız başka marka bir üst sınıf tablete bakın.",
+    "Göz yorgunluğundan şikâyetçi olanlar: Pad 20'nin mat ekranlı Paperlike sürümü. 256 GB modeli 24.999 TL'den listeleniyordu.",
+    "Fotoğraf çekmek isteyenler: Üçü de uygun değil, belge taramak için yeterliler."
+   ]
+  },
+  {
+   "h": "Aynı paraya bir seçenek daha: HONOR Pad 10",
+   "p": [
+    "Pad 20 alırken HONOR Pad 10'un fiyatına da bakın. 256 GB depolamalı sürümü 24 Aralık'ta 17.699 TL'den satılıyordu. İşlemcisi Pad 20 ile aynı, ekranı da 12,1 inç, yalnızca çözünürlüğü daha düşük. Çok dosya indirenler için iki kat depolama, keskin ekrandan daha değerli olabilir."
+   ]
+  },
+  {
+   "h": "İkili karşılaştırmalar",
+   "p": [
+    "Tüm teknik satırları yan yana görmek için ikili sayfalarımıza bakabilirsiniz."
+   ],
+   "linkler": [
+    {
+     "t": "HONOR Pad 20 ve HONOR Pad V9 karşılaştırması",
+     "u": "../karsilastir/honor-pad-20-vs-honor-pad-v9-db3e18b79b50.html"
+    },
+    {
+     "t": "HONOR Pad X9b Max ve HONOR Pad 20 karşılaştırması",
+     "u": "../karsilastir/honor-pad-x9b-max-vs-honor-pad-20-25c419bd99ba.html"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "HONOR Pad X9b Max'in işlemcisi ne?",
+   "a": "HONOR Türkiye'nin teknik sayfasına göre Snapdragon 6s 4G Gen 2. Sekiz çekirdekli, giriş seviyesi bir işlemci."
+  },
+  {
+   "q": "Bu tabletlere SIM kart takılıyor mu?",
+   "a": "HONOR'un Türkiye teknik sayfalarında yalnızca Wi-Fi ve Bluetooth listeleniyor. Dışarıda internet için telefondan paylaşım yapabilirsiniz."
+  },
+  {
+   "q": "HONOR Pad 20 ile Pad 20 Paperlike arasındaki fark ne?",
+   "a": "Paperlike sürümün ekranı mat ve kâğıt hissi veriyor, yansımayı azaltıyor. Mat yüzey renkleri biraz daha sönük gösterebilir."
+  },
+  {
+   "q": "Kalem ve klavye kutudan çıkıyor mu?",
+   "a": "HONOR'un standart kutu listesinde yok. Bazı mağazalar kalem ve klavyeli paket satıyor, ilandaki içeriği okuyun."
+  },
+  {
+   "q": "Hangisinin pili daha uzun gider?",
+   "a": "Kapasite üçünde de 10.100 mAh. Süre ekran boyutuna, parlaklığa ve kullandığınız uygulamaya göre değişir, HONOR'un verileri birebir kıyaslanabilir değil."
+  }
+ ],
+ "sources": [
+  {
+   "t": "HONOR Türkiye: Pad 20 teknik özellikler",
+   "u": "https://www.honor.com/tr/tablets/honor-pad-20/spec/"
+  },
+  {
+   "t": "HONOR Türkiye: Pad V9 teknik özellikler",
+   "u": "https://www.honor.com/tr/tablets/honor-pad-v9/spec/"
+  },
+  {
+   "t": "HONOR Türkiye: Pad X9b Max teknik özellikler",
+   "u": "https://www.honor.com/tr/tablets/honor-pad-x9b-max/spec/"
+  },
+  {
+   "t": "Akakçe: HONOR tablet fiyatları",
+   "u": "https://www.akakce.com/tablet/honor.html"
+  }
+ ]
+}

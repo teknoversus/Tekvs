@@ -1,12 +1,13 @@
 {
  "_aciklama": "Elle yazılmış karşılaştırma değerlendirmeleri. Anahtar: iki ürün id'si, alfabetik sıralı, '|' ile. 'secim' içindeki 'urun' alanı ürün id'sidir. Fiyat yazmıyoruz; güncel fiyat sayfanın üstünde zaten gösteriliyor.",
  "n7|n8": {
-  "tarih": "2026-10-18",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: iFFALCON 65U95A mı, TCL 65C6K mı?",
   "metin": [
    "Önce sık sorulan soruyu cevaplayalım: iFFALCON, TCL'nin kendi markası. Bu yüzden iki televizyon aynı aileden geliyor ve kâğıt üzerinde birbirine çok benziyor. İkisinde de 65 inç 4K QD-Mini LED panel, 144 Hz yenileme hızı, Dolby Vision ve HDR10+ desteği, HDMI 2.1 girişleri ve Google TV var. Ses tarafında da iki model 30 W çıkış gücünde.",
    "Asıl fark yaşta ve fiyatta. TCL 65C6K, TCL'nin 2025 C6K serisinden; piyasada daha uzun süredir var, kullanıcı yorumu ve yazılım güncellemesi geçmişi daha fazla. iFFALCON 65U95A ise 2026 modeli olarak satılıyor ve genelde benzer donanımı daha uygun fiyata sunmayı hedefliyor. Panel teknolojisi aynı sınıfta olduğu için resim kalitesinde gözle görülür bir fark beklemeyin; iki modelde de yerel karartma sayesinde kontrast iyi, ama OLED seviyesinde siyah yok.",
-   "İkisi de VA tipi panel kullanıyor. Bu, karşıdan bakınca güçlü kontrast demek; ama televizyonu yan açılardan izleyecek geniş bir oturma düzeniniz varsa renkler soluklaşabilir. U95A serisi kullanıcıları karanlık sahnelerde zaman zaman iz kalması (ghosting) bildirdi; sonraki yazılım güncellemeleriyle bunun azaldığı belirtiliyor. Kurulumdan sonra güncellemeleri yapmanızı öneririz."
+   "İkisi de VA tipi panel kullanıyor. Bu, karşıdan bakınca güçlü kontrast demek; ama televizyonu yan açılardan izleyecek geniş bir oturma düzeniniz varsa renkler soluklaşabilir. U95A serisi kullanıcıları karanlık sahnelerde zaman zaman iz kalması (ghosting) bildirdi; sonraki yazılım güncellemeleriyle bunun azaldığı belirtiliyor. Kurulumdan sonra güncellemeleri yapmanızı öneririz.",
+   "Stok durumunu da hesaba katın: 24 Aralık 2026'da 65U95A'yı Akakçe ve Cimri'de satan mağaza yoktu, C6K 64.566 TL'den satıştaydı. iFFALCON'un son görülen fiyatı 59.999 TL idi."
   ],
   "secim": [
    {
@@ -18,7 +19,12 @@
     "metin": "Aynı özellikleri daha düşük fiyata almak istiyorsanız. Fiyat farkı belirginse, aynı panel sınıfına daha az ödemiş olursunuz."
    }
   ],
-  "sonuc": "Kısacası, bu ikili arasında kararı özellikler değil fiyat verir. Sayfanın üstündeki güncel fiyatlara bakın; fark anlamlıysa ucuz olanı almak mantıklı."
+  "sonuc": "Özellikler neredeyse aynı, kararı fiyat ve stok verir. iFFALCON yeniden satışa çıkar ve belirgin şekilde ucuz olursa alın, aksi halde C6K daha kolay bulunan seçenek.",
+  "rehber": {
+   "ad": "TCL 65C6K, 65P8L ve iFFALCON 65U95A: 65 inçte hangisi alınır?",
+   "url": "../rehber/tcl-65c6k-65p8l-iffalcon-65u95a-hangisi.html"
+  },
+  "kisa": "İki televizyonun özellikleri neredeyse aynı, kararı fiyat ve stok verir. 24 Aralık 2026'da iFFALCON 65U95A'yı satan mağaza bulamadık, TCL 65C6K ise kolay bulunuyordu."
  },
  "h3|s2": {
   "tarih": "2026-10-18",
@@ -689,44 +695,57 @@
   "sonuc": "Fiyat farkı küçük olduğu için çoğu kullanıcıya POCO X7'yi öneriyoruz. Redmi 17 5G'yi yalnızca pil süresi tek kriterse seçin."
  },
  "n71|p04": {
-  "tarih": "2026-12-07",
-  "baslik": "Editör Değerlendirmesi: JBL Tune 520BT mi, Tune 530BT mi?",
+  "tarih": "2026-12-24",
+  "baslik": "JBL Tune 520BT mi, Tune 530BT mi? Farklar ve Seçim",
   "metin": [
-   "Tune 530BT, Tune 520BT'nin halefi. Dışarıdan bakınca iki kulaklık neredeyse aynı: ikisi de kulak üstü, katlanabilir, 33 mm sürücülü ve JBL Pure Bass ses karakterine sahip. İkisi de iki cihaza aynı anda bağlanabiliyor ve JBL Headphones uygulamasıyla EQ ayarı yapılabiliyor. İkisinde de aktif gürültü engelleme (ANC) yok.",
-   "Asıl fark pil tarafında. JBL'in resmî verilerine göre Tune 520BT tek şarjla 57 saate kadar çalışırken Tune 530BT 76 saate çıkıyor. Hızlı şarjda da fark var: 520BT'de 5 dakikalık şarj yaklaşık 3 saat, 530BT'de 5 saat müzik veriyor. Günde birkaç saat dinleyen biri için bu, şarj aletine haftada bir yerine on günde bir uğramak demek.",
-   "İkinci fark görüşmelerde. 530BT'de sesinizi ayırıp arka plan gürültüsünü azaltan iki ışın yönlendirmeli (beamforming) mikrofon var; uygulamada da Varsayılan, Bas ve Vokal gibi hazır EQ modları sunuluyor. Ses karakteri iki modelde de bas ağırlıklı ve birbirine çok yakın; müzik dinlerken aradaki farkı duymanız zor."
+   "Tune 530BT, Tune 520BT'nin yerine gelen model. İkisi de kulak üstü, katlanabilir, 157 gram ve 33 mm sürücülü. İkisi de iki cihaza aynı anda bağlanıyor ve JBL Headphones uygulamasıyla ekolayzır ayarı yapılabiliyor. Elinize aldığınızda hangisinin yeni olduğunu anlamanız zor.",
+   "1. Pil: JBL'in verisine göre 520BT 57 saat, 530BT 76 saat çalışıyor. Günde üç saat dinleyen biri birini 19 günde, diğerini 25 günde bir şarj eder. İkisi de uzun, fark hayat değiştirmez.",
+   "2. Hızlı şarj: 5 dakika prizde kalınca 520BT 3 saat, 530BT 5 saat müzik veriyor. Evden çıkarken pilin bittiğini fark edenler için bu, toplam süreden daha işe yarar bir fark.",
+   "3. Mikrofon: 530BT'de sesinizi arka plandan ayıran iki ışın yönlendirmeli mikrofon var. Kulaklıkla iş görüşmesi yapıyorsanız seçim sebebi olabilir.",
+   "4. Ses: Burada fark aramayın. İkisinde de bası öne çıkan JBL Pure Bass ayarı var. 530BT'de uygulamadaki hazır modlar arasında Bas ve Vokal bulunuyor.",
+   "5. Fiyat: Yeni model her zaman pahalı değil. 24 Aralık 2026'da Akakçe'de siyah 530BT 1.889 TL, siyah 520BT 1.975 TL idi. Renge göre fiyat birkaç yüz lira oynuyor, o yüzden iki modelin bütün renklerine bakın.",
+   "İkisinde de olmayanları bilerek alın: gürültü engelleme yok, su ve ter dayanımı yok. Kulak üstü yapı uzun kullanımda kulağa bastırabilir. Gözlük takıyorsanız ya da evde saatlerce dinliyorsanız kulağı saran Tune 730BT aynı pil süresini 2.175 TL'den sunuyordu."
   ],
   "secim": [
    {
     "urun": "n71",
-    "metin": "Fiyat farkı belirginse ve 57 saatlik pil size zaten yetiyorsa. Müzik dinleme deneyimi neredeyse aynı."
+    "metin": "530BT'den en az 300 TL ucuza bulduysanız ve kulaklığı yalnızca müzik için kullanacaksanız."
    },
    {
     "urun": "p04",
-    "metin": "Çok telefon görüşmesi yapıyorsanız, kalabalık ortamda konuşuyorsanız ya da şarjı unutmayı sevmiyorsanız. Fiyat farkı küçükse tercih bu olmalı."
+    "metin": "Fiyatlar yakınsa her durumda. Görüşme yapanlar ve şarjı unutanlar için fark daha belirgin."
    }
   ],
-  "sonuc": "İkisi de aynı ses karakterinde, ANC'siz, uygun fiyatlı kulak üstü kulaklıklar. 530BT daha uzun pil, daha hızlı şarj ve daha iyi mikrofon getiriyor; fark birkaç yüz lira ise 530BT'yi alın, belirgin bir indirim varsa 520BT hâlâ mantıklı."
+  "sonuc": "Aynı sesi veren iki kulaklık arasında yeni olanı seçmek kolay karar, yeter ki fiyat farkı küçük olsun.",
+  "seoTitle": "JBL Tune 520BT mi 530BT mi? 5 Fark ve Hangisi Alınır",
+  "seoDescription": "Ses aynı, fark pilde ve mikrofonda: 520BT 57 saat, 530BT 76 saat çalışıyor. Hızlı şarj, görüşme ve fiyat farkıyla hangisini almanız gerektiği.",
+  "kisa": "Fiyatları yakınsa JBL Tune 530BT alın: 57 yerine 76 saat pil, daha hızlı şarj ve görüşmede daha iyi mikrofon sunuyor. Ses karakteri aynı olduğu için Tune 520BT yalnızca belirgin şekilde ucuzsa mantıklı."
  },
  "n8|tv4": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: TCL 65C6K mı, TCL 65P8L mi?",
   "metin": [
-   "İki televizyon da TCL'nin 65 inç QD-Mini LED modelleri ve kâğıt üzerinde birbirine çok yakın: 4K çözünürlük, 144 Hz panel, Dolby Vision ve HDR10+ desteği, Google TV ve dahili uydu alıcısı her ikisinde de var. Yani Mini LED'in getirdiği yüksek parlaklık ve güçlü kontrast iki modelde de mevcut.",
-   "Farklar ayrıntıda. C6K, TCL'nin P serisinin üstünde konumlanan C serisinden geliyor; HDMI 2.1 bağlantısı ve 30 W ses çıkışı var. P8L ise Mini LED'i daha uygun fiyatlı P serisine taşıyan model ve ses çıkışı 35 W ile kâğıt üzerinde biraz daha yüksek.",
-   "Oyun açısından ikisi de 144 Hz desteğiyle PS5 ve Xbox Series X için uygun. Resim kalitesinde gözle görülür bir fark beklemeyin; seçimi büyük ölçüde fiyat ve mağazadaki stok durumu belirleyecek. Kurulumdan sonra yazılım güncellemelerini yapmayı unutmayın, TCL bu modellerde görüntü işleme ayarlarını güncellemelerle iyileştiriyor."
+   "Kâğıt üzerinde birbirinin aynı gibi duruyorlar: 65 inç, 4K, QD-Mini LED, 144 Hz, Dolby Vision, HDR10+, Google TV ve dahili uydu alıcısı ikisinde de var. Asıl fark ekranın arkasında.",
+   "Mini LED'de görüntüyü belirleyen, ışığın kaç ayrı bölgede kısılabildiği. Stuff'ın incelediği 65 inç C6K'da yaklaşık 242, What Hi-Fi?'ın incelediği 65 inç P8L'de 72 bölge var. Karanlık filmde altyazı ya da ay gibi parlak nesnelerin çevresi P8L'de daha geniş aydınlanıyor. Gündüz izlenen haber ve dizide bu fark küçülüyor.",
+   "P8L daha yeni ve ses çıkışı 35 W ile 30 W'lık C6K'nın biraz üstünde. Oyun tarafında ikisi de 4K 120 Hz'lik konsolları karşılıyor.",
+   "Fiyat günden güne değişiyor. P8L 1 Aralık'ta 51.772 TL iken 24 Aralık'ta 64.598 TL'ye çıktı, C6K aynı gün 64.566 TL idi."
   ],
   "secim": [
    {
     "urun": "n8",
-    "metin": "TCL'nin bir üst serisini tercih eden ve fiyat farkı küçükse C serisinin görüntü işlemesine güvenmek isteyenler için."
+    "metin": "Akşam karanlık odada film izliyorsanız ya da iki modelin fiyatı yakınsa."
    },
    {
     "urun": "tv4",
-    "metin": "Biraz daha güçlü dahili ses ve aynı Mini LED deneyimini genellikle daha düşük fiyata isteyenler için."
+    "metin": "C6K'dan en az 7.000 TL ucuzsa ve televizyonu çoğunlukla gündüz izliyorsanız."
    }
   ],
-  "sonuc": "65 inçte Mini LED ve 144 Hz isteyen biri için ikisi de doğru seçim. Aralarındaki fark küçük; sayfanın üstündeki güncel fiyatlara bakın, ucuz olanı alın."
+  "sonuc": "Fiyatlar eşitken C6K. P8L, eski indirimli fiyatlarına dönerse yeniden düşünülür.",
+  "rehber": {
+   "ad": "TCL 65C6K, 65P8L ve iFFALCON 65U95A: 65 inçte hangisi alınır?",
+   "url": "../rehber/tcl-65c6k-65p8l-iffalcon-65u95a-hangisi.html"
+  },
+  "kisa": "Fiyatlar aynıyken TCL 65C6K alın. Bağımsız testlerde 65 inçte C6K'da yaklaşık 242, P8L'de 72 karartma bölgesi sayıldı, bu da karanlık sahnelerde C6K'yı öne geçiriyor."
  },
  "tv5|tv50": {
   "tarih": "2026-12-07",
@@ -889,32 +908,39 @@
   "sonuc": "Kâğıt üzerinde HONOR çok daha fazla donanım sunuyor. Apple ekosistemindeyseniz ve iPad'e özgü uygulamaları kullanacaksanız iPad 11 daha güvenli; değilseniz HONOR Pad 20 Pro Paperlike daha çok şey veriyor."
  },
  "hon_pad20|hon_pad_x9b_max": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: HONOR Pad X9b Max mı, HONOR Pad 20 mi?",
   "metin": [
-   "İki tablet de 6 GB RAM, 128 GB depolama ve 10.100 mAh pille Türkiye'de satılıyor ve ikisi de kalem ile klavye destekliyor. Fark ekran boyutu ve kalitesinde.",
-   "X9b Max'in 13 inçlik ekranı daha büyük; film izlerken ve ekranı bölerek çalışırken daha ferah. HONOR Pad 20 ise 12,1 inç ama 3000x1872 (3K) çözünürlükte; metin ve fotoğraflar daha keskin görünüyor. Pad 20'nin Snapdragon 7 Gen 3 işlemcisi orta segmentte güçlü bir seviye.",
-   "X9b Max'in işlemcisi katalog verilerimizde netleşmedi; ağır kullanım planlıyorsanız satın almadan önce kontrol edin. Fiyat olarak X9b Max genellikle daha uygun."
+   "İki tabletin pili aynı, 10.100 mAh. Fark ekranda ve işlemcide, ikisi de fiyatı açıklıyor.",
+   "X9b Max'in 13 inçlik ekranı daha büyük ama çözünürlüğü 2500 x 1560. Pad 20, 12,1 inçte 3000 x 1872 piksel sunuyor ve yazılar belirgin biçimde daha keskin. Ağırlıkta da Pad 20 önde: 525 grama karşı 618 gram.",
+   "HONOR Türkiye'ye göre X9b Max, giriş seviyesi Snapdragon 6s 4G Gen 2 kullanıyor. Pad 20'deki Snapdragon 7 Gen 3 bunun birkaç basamak üstünde. Video ve okuma için ikisi de yeter, bölünmüş ekran ve oyunda fark hissedilir.",
+   "24 Aralık 2026'da X9b Max'in 4 GB RAM'li sürümü 10.780 TL, 6 GB'lık sürümü 16.170 TL idi. Pad 20'nin fiyatı 17.859 TL."
   ],
   "secim": [
    {
     "urun": "hon_pad_x9b_max",
-    "metin": "En büyük ekranı en uygun fiyata isteyen, ağırlıklı olarak video izleyenler için."
+    "metin": "Büyük ekranda dizi, YouTube ve ders izlemek için, 4 GB'lık ucuz sürümü."
    },
    {
     "urun": "hon_pad20",
-    "metin": "Keskin 3K ekran ve bilinen güçlü işlemci isteyenler için."
+    "metin": "Not almak, çalışmak ve oyun oynamak için. 6 GB'lık X9b Max ile aradaki fark küçükse her durumda."
    }
   ],
-  "sonuc": "Büyüklük önceliğinizse X9b Max, keskinlik ve performans önceliğinizse HONOR Pad 20."
+  "sonuc": "Yalnızca izlemek için X9b Max çok ucuz. Tableti çalışmak için de kullanacaksanız Pad 20.",
+  "rehber": {
+   "ad": "HONOR Pad 20, Pad V9 ve Pad X9b Max: hangisi kime uygun?",
+   "url": "../rehber/honor-pad-20-pad-v9-pad-x9b-max-hangisi.html"
+  },
+  "kisa": "Çalışmak, not almak ve oyun için HONOR Pad 20 alın: işlemcisi daha güçlü, ekranı daha keskin. Yalnızca video ve ders izleyecekseniz 13 inçlik Pad X9b Max'in 4 GB'lık sürümü çok daha ucuz."
  },
  "hon_pad20|t33": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-24",
   "baslik": "Editör Değerlendirmesi: HONOR Pad 20 mi, HONOR Pad V9 mu?",
   "metin": [
    "İki model de HONOR'un orta-üst tabletleri ve 10.100 mAh pil kullanıyor, ama önceliklerine göre ayrışıyorlar. Pad V9 performans ve akıcılıkta, Pad 20 ise ekran boyutu ve keskinlikte öne çıkıyor.",
    "Pad V9'daki MediaTek Dimensity 8350 Elite, Pad 20'deki Snapdragon 7 Gen 3'ten daha güçlü; oyunlarda fark hissedilir. V9'un 11,5 inçlik 2800x1840 ekranı 144 Hz'e çıkıyor, 8 GB RAM ve 256 GB depolama sunuyor. 475 gramlık gövde de hafif.",
-   "Pad 20'nin cevabı 12,1 inçlik 3K ekran. Daha büyük ve biraz daha keskin. Ancak Türkiye'deki 6 GB RAM ve 128 GB depolamalı sürüm, V9'un hafıza tarafında gerisinde kalıyor."
+   "Pad 20'nin cevabı 12,1 inçlik 3K ekran. Daha büyük ve biraz daha keskin. Ancak Türkiye'deki 6 GB RAM ve 128 GB depolamalı sürüm, V9'un hafıza tarafında gerisinde kalıyor.",
+   "24 Aralık 2026'da Pad 20'nin 128 GB sürümü Akakçe'de 17.859 TL'den satılıyordu, Pad V9 için teklif bulunmuyordu. V9'u yalnızca güvenilir bir satıcıda stok görürseniz düşünün."
   ],
   "secim": [
    {
@@ -926,7 +952,12 @@
     "metin": "Daha büyük ve keskin bir ekranda film izlemek ve okumak isteyenler için."
    }
   ],
-  "sonuc": "Çoğu kullanıcı için Pad V9 daha dengeli: daha güçlü işlemci, daha fazla RAM ve depolama. Ekran boyutu sizin için en önemli şeyse Pad 20."
+  "sonuc": "Özellik olarak Pad V9 daha güçlü: daha hızlı işlemci, daha fazla RAM ve depolama. Bugün mağazada bulabileceğiniz ise Pad 20, o da bu fiyata iyi bir seçim.",
+  "rehber": {
+   "ad": "HONOR Pad 20, Pad V9 ve Pad X9b Max: hangisi kime uygun?",
+   "url": "../rehber/honor-pad-20-pad-v9-pad-x9b-max-hangisi.html"
+  },
+  "kisa": "Pad V9'un işlemcisi daha güçlü, RAM ve depolaması daha fazla, ama 24 Aralık 2026'da mağazalarda bulunmuyordu. Bugün alacaklar için doğru seçim, ekranı daha büyük olan HONOR Pad 20."
  },
  "n13|poco_pad_m1": {
   "tarih": "2026-12-08",

@@ -124,7 +124,7 @@
   "tarih": "2026-11-24",
   "metin": [
    "65P8L, TCL'nin Mini LED teknolojisini daha geniş kitleye sunan modellerinden. 65 inç ekran, Dolby Vision ve HDR10+ desteği, 144 Hz oyun modu ve Google TV ile fiyatına göre dolu bir paket. Bölgesel karartma sayesinde standart LED televizyonlara göre çok daha iyi kontrast sunuyor.",
-   "C serisine göre karartma bölgesi sayısı ve tepe parlaklığı daha düşük. HDR'de etkileyici ama üst modeller kadar çarpıcı değil. Ses tarafında 35 W yeterli; geniş salonlar için soundbar iyi olur. Fiyatı, 65 inç Mini LED arayanlar için piyasadaki en erişilebilir seçeneklerden biri."
+   "C serisine göre karartma bölgesi sayısı ve tepe parlaklığı daha düşük. HDR'de etkileyici ama üst modeller kadar çarpıcı değil. Ses tarafında 35 W yeterli; geniş salonlar için soundbar iyi olur. Fiyatı sık değişiyor, C6K ile aynı seviyeye çıktığında C6K daha doğru seçim."
   ],
   "kimler": "Büyük ekranda Mini LED deneyimini makul bütçeyle isteyenler için. Daha iyi HDR ve ses için C6K'ya bakmaya değer."
  },
@@ -2428,11 +2428,11 @@
   "kimler": "Kutudan çıkan kalemle not almak ve büyük ekranda video izlemek isteyen öğrenciler ve aileler için."
  },
  "hon_pad_x9b_max": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-24",
   "metin": [
-   "HONOR Pad X9b Max, adından da anlaşılacağı gibi büyüklüğüyle öne çıkıyor: 13 inçlik ekran, bu fiyat aralığında az bulunan bir boyut. Film izlemek, iki uygulamayı yan yana açmak ve ders çalışmak için laptop ekranına yakın bir alan sunuyor.",
-   "10.100 mAh pil ve 120 Hz ekran var. Türkiye'de 6 GB RAM ve 128 GB depolama seçeneğiyle satılıyor; klavye ve kalemli paket de bulunuyor.",
-   "6 GB RAM, ağır çoklu görevde sınırlı kalabilir. Katalog verilerimizde işlemci bilgisi netleşmedi; satın almadan önce satıcı sayfasından kontrol etmenizi öneririz. Büyük ekranı uygun fiyata isteyenler için ilginç bir seçenek."
+   "HONOR Pad X9b Max büyüklüğüyle öne çıkıyor: 13 inçlik ekran bu fiyatta az bulunuyor. Çözünürlüğü 2500 x 1560, yenileme hızı 120 Hz. Film izlemek ve ders takip etmek için ferah, küçük puntolu metinde ise üst modeller kadar keskin değil.",
+   "İşlemcisi giriş seviyesi Snapdragon 6s 4G Gen 2. Video, tarayıcı ve belge için yeterli, ağır oyun ve yoğun çoklu görev için değil. 618 gram ağırlığıyla elde uzun tutmaktan çok masada kullanılacak bir tablet.",
+   "Türkiye'de 4 GB ve 6 GB RAM'li iki sürümü satılıyor. Ucuz olan izlemek için iyi fiyatlı. 6 GB'lık sürüm Pad 20'nin fiyatına yaklaştığında Pad 20 daha doğru seçim."
   ],
   "kimler": "Büyük ekranda film izlemek ve tableti laptop gibi kullanmak isteyen, bütçesi sınırlı kullanıcılar için."
  },

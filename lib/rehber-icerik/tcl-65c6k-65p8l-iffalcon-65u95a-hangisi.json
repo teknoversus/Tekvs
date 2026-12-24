@@ -1,0 +1,197 @@
+{
+ "slug": "tcl-65c6k-65p8l-iffalcon-65u95a-hangisi",
+ "updated": "2026-12-24",
+ "title": "TCL 65C6K mı, 65P8L mi, iFFALCON 65U95A mı? 65 İnçte Hangisi Alınır",
+ "description": "Üçü de 65 inç QD-Mini LED ve 144 Hz. Karartma bölgesi sayısı, HDMI, ses ve 24 Aralık 2026 fiyatlarıyla TCL 65C6K, 65P8L ve iFFALCON 65U95A karşılaştırması.",
+ "tldr": "Fiyatlar aynıyken TCL 65C6K alın. Bağımsız testlerde 65 inçlik C6K'da yaklaşık 242, P8L'de 72 karartma bölgesi sayıldı ve bu, karanlık sahnelerde doğrudan görülen bir fark. P8L ancak birkaç bin lira ucuzladığında mantıklı. iFFALCON 65U95A ise bu yazı hazırlanırken fiyat karşılaştırma sitelerinde satışta görünmüyordu. Stok gelirse C6K'nın belirgin altında bir fiyata düşünülür.",
+ "intro": [
+  "Bu üç televizyonun ürün sayfasını yan yana açınca aynı cihazı üç kez okuyormuş gibi olursunuz: 65 inç, 4K, QD-Mini LED, 144 Hz, Google TV, dahili uydu alıcısı. Üstelik iFFALCON da TCL'nin markası. Mağazada satıcının \"hepsi aynı\" demesi bu yüzden.",
+  "Aynı değiller. Fark, tanıtım sayfalarında yazmayan ya da küçük dipnotta geçen yerlerde. Aşağıda resmî bilgilerle bağımsız test sonuçlarını ayrı ayrı belirttik, televizyonları kendimiz ölçmedik."
+ ],
+ "sections": [
+  {
+   "h": "Üç model tek tabloda",
+   "urunler": {
+    "head": [
+     "Model",
+     "24 Aralık fiyatı",
+     "65 inçte karartma bölgesi",
+     "144 Hz HDMI",
+     "Ses"
+    ],
+    "rows": [
+     {
+      "id": "n8",
+      "cells": [
+       "64.566 TL",
+       "Yaklaşık 242 (Stuff testi)",
+       "2 giriş (Stuff testi)",
+       "30 W, 2.1 kanal"
+      ]
+     },
+     {
+      "id": "tv4",
+      "cells": [
+       "64.598 TL",
+       "72 (What Hi-Fi? sayımı)",
+       "2 giriş, HDMI 1 ve 2",
+       "35 W, 2.1 kanal"
+      ]
+     },
+     {
+      "id": "n7",
+      "cells": [
+       "Satışta görünmüyor, son fiyat 59.999 TL",
+       "65 inç için açıklanmamış",
+       "HDMI 1 ve 2",
+       "30 W, 2.1 kanal"
+      ]
+     }
+    ],
+    "aciklama": "Fiyatlar Akakçe'deki en düşük teklif. iFFALCON'un son fiyatı Cimri'de 19 Aralık 2026 tarihli."
+   }
+  },
+  {
+   "h": "Asıl fark: ekranın arkasındaki bölge sayısı",
+   "p": [
+    "Mini LED televizyonda ekranın arkası karelere bölünür ve her karenin ışığı ayrı kısılır. Kare sayısı arttıkça gece gökyüzü siyah kalırken ay parlak görünebilir. Sayı azaldıkça ayın çevresindeki siyahlık da aydınlanır.",
+    "TCL, C6K için \"512 bölgeye kadar\" diyor. Aynı sayfanın dipnotunda bu sayının 98 inçlik modele ait olduğu yazıyor. 65 inçlik modeli inceleyen Stuff yaklaşık 242 bölge bildirdi. What Hi-Fi? ise 65 inç P8L'de 72 bölge saydı. Yani C6K'da aynı ekran üç kattan fazla parçaya ayrılıyor.",
+    "Bunu günlük hayatta altyazıda fark edersiniz. Karanlık bir filmde beyaz yazının etrafı P8L'de daha geniş aydınlanır. What Hi-Fi? bu haleyi rahatsız etmeyecek kadar yumuşak buldu, C6K'da da hale tümüyle yok olmuyor. Gündüz haber ve dizi izleyen biri ise iki ekranı ayırt etmekte zorlanır."
+   ],
+   "note": "Mağazada \"512 bölge\" ifadesini görürseniz hangi boy için olduğunu sorun. Bu sayı 65 inç için geçerli değil."
+  },
+  {
+   "h": "P8L'in güçlü olduğu yerler",
+   "p": [
+    "P8L 2026 modeli, C6K ise 2025 serisinden. P8L'de TCL'nin 6000:1 doğal kontrast verdiği HVA panel ve 65 inçten itibaren 2.1 kanallı Onkyo ses sistemi var. What Hi-Fi? diyaloğun ekrana iyi oturduğunu, buna karşılık kalın erkek seslerinin zayıf kaldığını yazdı.",
+    "Aynı incelemede iki zayıf nokta daha geçiyor: ekran yüzeyi parlak ışıkta yansıma yapıyor ve hareket ayarı fabrikadan fazla yumuşatılmış geliyor. İkincisi için Hareket Netliği ayarını Düşük ya da Kapalı konuma almak yeterli."
+   ]
+  },
+  {
+   "h": "iFFALCON 65U95A neden listede ama önermiyoruz?",
+   "p": [
+    "iFFALCON'un Türkiye sayfasında U95A için 144 Hz doğal yenileme hızı, HVA panel ve 1000 nit HDR geçiyor. 65 inçte ses sistemi 2.1 kanallı. Kâğıt üzerinde C6K'nın ikizi. Mat ekran ise yalnızca 85 ve 98 inçte var, 65 inçte yok.",
+    "24 Aralık'ta Akakçe ve Cimri'de 65 inçlik modeli satan mağaza bulamadık. Serinin 50, 75 ve 85 inç modelleri satışta. Arama sonuçlarında eski, düşük bir fiyat görürseniz sipariş vermeden önce satıcının puanına ve ürünün gerçekten stokta olduğuna bakın.",
+    "Yeriniz varsa şu seçenek ilginç: aynı gün 75 inç U95A 69.999 TL'den listeleniyordu. 65 inç C6K'ya göre yaklaşık 5.400 TL farkla ekran 10 inç büyüyor."
+   ]
+  },
+  {
+   "h": "Kullanımınıza göre hangisi?",
+   "table": {
+    "head": [
+     "Ne izliyorsunuz?",
+     "Seçim",
+     "Neden"
+    ],
+    "rows": [
+     [
+      "Akşam karanlık odada film ve dizi",
+      "TCL 65C6K",
+      "Daha çok karartma bölgesi, daha az hale"
+     ],
+     [
+      "Gündüz haber, dizi, uydu yayını",
+      "Hangisi ucuzsa",
+      "Aydınlık sahnede fark küçülür"
+     ],
+     [
+      "PS5 ya da Xbox Series X",
+      "TCL 65C6K",
+      "İkisi de 4K 120 Hz'i karşılar, karanlık oyunlarda C6K önde"
+     ],
+     [
+      "Oyuncu bilgisayarı",
+      "TCL 65C6K ya da P8L",
+      "İkisinde de 144 Hz için doğru HDMI girişini kullanın"
+     ],
+     [
+      "Geniş koltuk, yandan izleme",
+      "Üçü de ideal değil",
+      "HVA panellerde renk yandan soluklaşır, IPS ya da OLED modellere bakın"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Fiyat ne kadar oynuyor?",
+   "p": [
+    "P8L'in en düşük fiyatı Akakçe kaydına göre 1 Aralık'ta 51.772 TL idi, 24 Aralık'ta 64.598 TL. Üç haftada 12.800 TL fark demek. C6K da ekimde 54.320 TL'ye kadar inmişti.",
+    "Aceleniz yoksa fiyat alarmı kurun. C6K için 55.000 TL çevresi iyi fiyat sayılır. P8L'i ise C6K'dan en az 7.000 ile 8.000 TL ucuzken almak mantıklı olur, bu bizim değerlendirmemizdir."
+   ]
+  },
+  {
+   "h": "Kurulumdan sonra ilk yapılacaklar",
+   "ol": [
+    "Televizyonu internete bağlayıp yazılım güncellemesini yapın.",
+    "Konsolu ya da bilgisayarı HDMI 1 veya 2'ye takın ve o girişin yüksek bant genişliği ayarını açın.",
+    "Resim modunu Film ya da Filmmaker yapın, Standart mod renkleri olduğundan soğuk gösterir.",
+    "Hareket yumuşatmayı düşürün. Filmde görüntü pembe dizi gibi akıyorsa sebebi bu ayardır.",
+    "Kutuyu ve faturayı en az iki hafta saklayın, karanlık odada tek renk ekranla ölü piksel kontrolü yapın."
+   ]
+  },
+  {
+   "h": "İkili karşılaştırmalar",
+   "p": [
+    "Teknik tabloyu satır satır görmek isterseniz ikili sayfalarımıza bakabilirsiniz."
+   ],
+   "linkler": [
+    {
+     "t": "iFFALCON 65U95A ve TCL 65C6K karşılaştırması",
+     "u": "../karsilastir/iffalcon-65u95a-vs-tcl-65c6k-390637a03c75.html"
+    },
+    {
+     "t": "TCL 65C6K ve TCL 65P8L karşılaştırması",
+     "u": "../karsilastir/tcl-65c6k-vs-tcl-65p8l-f92b8bd69a9b.html"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "iFFALCON ile TCL aynı marka mı?",
+   "a": "iFFALCON, TCL'ye ait bir marka. U95A ile C6K'nın resmî özellikleri büyük ölçüde örtüşüyor."
+  },
+  {
+   "q": "TCL 65C6K'da kaç karartma bölgesi var?",
+   "a": "TCL 65 inç için ayrı sayı vermiyor. Stuff'ın 65 inç incelemesinde yaklaşık 242 bölge geçiyor. 512 sayısı 98 inçlik modele ait."
+  },
+  {
+   "q": "TCL P8L, C6K'dan daha yeni. Daha iyi değil mi?",
+   "a": "Daha yeni ama bir alt seride. 65 inçte karartma bölgesi sayısı C6K'nın üçte birinden az, bu yüzden karanlık sahnede C6K önde."
+  },
+  {
+   "q": "Bu televizyonlar PS5 için uygun mu?",
+   "a": "Evet. Üçü de 144 Hz panel kullanıyor, PS5'in 4K 120 Hz çıkışı için yeterli."
+  },
+  {
+   "q": "65 inç televizyon kaç metreden izlenir?",
+   "a": "4K içerikte 2 ile 2,8 metre arası rahat. Daha uzakta oturuyorsanız 75 inçi düşünün."
+  }
+ ],
+ "sources": [
+  {
+   "t": "TCL Türkiye: 65C6K",
+   "u": "https://www.tcl.com/tr/tr/tvs/65c6k"
+  },
+  {
+   "t": "TCL Türkiye: P8L serisi",
+   "u": "https://www.tcl.com/tr/tr/tvs/p8l"
+  },
+  {
+   "t": "iFFALCON Türkiye: U95A",
+   "u": "https://www.iffalcon.com/tr/en/tvs/u95a"
+  },
+  {
+   "t": "What Hi-Fi?: TCL 65P8L incelemesi",
+   "u": "https://www.whathifi.com/tv-home-cinema/televisions/tcl-p8l-65p8l-uk"
+  },
+  {
+   "t": "Stuff South Africa: TCL 65C6K incelemesi",
+   "u": "https://stuff.co.za/2025/12/31/tcl-65c6k-tv-review-more-than-you-pay-for/"
+  },
+  {
+   "t": "Akakçe: TCL 65P8L fiyat geçmişi",
+   "u": "https://www.akakce.com/televizyon/en-ucuz-tcl-65p8l-premium-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-qled-tv-fiyati,1363645404.html"
+  }
+ ]
+}

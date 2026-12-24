@@ -1293,5 +1293,56 @@
     "url": "https://panasonicjp.scene7.com/is/image/panasonicjp/TX3k_slant?wid=1200",
     "credit": "Panasonic",
     "trim": true
+  },
+  "tv119": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/tr/ms/lgcom/2026/tv-audio-video/oled-evo/gallery-update/c6/c6-2010-update.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
+    "credit": "LG"
+  },
+  "tv11": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/uk/tv-audio-video/tv-soundbar/oled-evo/c5/oled55c54la/gallery/OLED55C54LA_2010x1334_1.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
+    "credit": "LG",
+    "trim": true
+  },
+  "t45": {
+    "url": "https://www.apple.com/v/ipad-air/ah/images/meta/ipad-air_overview__bc2fd15uec0y_og.png",
+    "credit": "Apple"
+  },
+  "t34": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-11-5-s-2026/images/hero/huawei-matepad-11-5-s-kv-2x.webp",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_new_005": {
+    "url": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-watch-5/pc/41f7422d635a28113000438c1d8ae863.jpg",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p09": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3024ebad/01.LS_JBL_Tune%20Beam%202_Product%20Image_Hero_.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "g06": {
+    "url": "https://assets2.razerzone.com/images/pnx.assets/866d791d3c6ec6bc6b0ec3b66116b696/razer-blackshark-v3-hero-3d-static-desktop.webp",
+    "credit": "Razer"
+  },
+  "trend_2026090501": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/F31D9BD8-34F4-442B-8053-7FDE1BF7189C",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "laptop_20260924_008": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/12A6D30F-E19C-4FBB-8EBD-629EEA40570A",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "amazon_20260924_013": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/7d7cf974-8597-4fde-bf0f-6cfbd81ed2ec/",
+    "credit": "ASUS"
+  },
+  "amazon_20260924_020": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15ARP10E/Compressedimage/LOQ_15ARP10E_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
   }
 }

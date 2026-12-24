@@ -21,5 +21,264 @@
   "Fiyat aralığı geniş. 1.000-3.000 TL bandında JBL Tune serisi, Sony WH-CH520 ve Soundcore modelleri temel Bluetooth kulaklık ihtiyacını karşılıyor; bu bantta aktif gürültü engelleme nadir. Orta segmentte Sony WH-CH720N, JBL Tune 770NC ve Soundcore Space One gibi ANC'li modeller öne çıkıyor. Üst segmentte Sony WH-1000XM serisi, Bose QuietComfort Ultra, Sennheiser Momentum 4 ve AirPods Max var; burada gürültü engelleme kalitesi, mikrofon performansı ve konfor belirleyici.",
   "Pil süresi bu kategoride TWS kulaklıklardan belirgin şekilde uzun. Kafa üstü modellerin çoğu tek şarjla 30 saatin üzerine çıkıyor, bazıları 60-100 saate kadar dayanıyor. Uçakta ya da uzun yolculuklarda kullanacaksanız ANC'yi ve pil süresini birlikte değerlendirin; ANC açıkken süre kısalır.",
   "Kulak içi kablosuz kulaklık arıyorsanız TWS sayfamıza, yalnızca gürültü engellemeli modelleri görmek istiyorsanız ANC kulaklık sayfamıza bakın."
- ]
+ ],
+ "iphone": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Hangi iPhone Alınır? 2026 Sonu iPhone Fiyatları ve Öneriler",
+  "seoDesc": "iPhone 13 almak neden mantıksız, 16e kime yeter, 17 mi 18 Pro mu? Güncel fiyatlarla bütçeye göre iPhone seçimi.",
+  "kisa": "Çoğu kişi için doğru iPhone, iPhone 17. Bütçe 50 bin TL civarındaysa iPhone 16e alın. iPhone 13, 14 ve 15 bugün bu yeni modellerle aynı fiyata satıldığı için sıfır alınmamalı.",
+  "metin": [
+   "Eski iPhone'un ucuz olduğu düşüncesi artık geçerli değil. 24 Aralık 2026'da kataloğumuzda iPhone 13 49.900 TL, ondan üç nesil yeni işlemcili iPhone 16e ise 49.499 TL. iPhone 14 57.890 TL ile 16e'den pahalı. Stoku azalan modelin fiyatı düşmüyor, satıcı elindekini yüksekten tutuyor.",
+   "60 bin TL civarında iPhone 17e, 80 bin TL civarında iPhone 17 var. Aradaki farkın karşılığı 120 Hz ekran. iPhone 16 ve öncesi standart modellerin hepsi 60 Hz, kaydırırken fark görülüyor. Akıcı ekranı önemsemiyorsanız 17e aynı işi görür.",
+   "Pro modeller telefoto kamera ve daha uzun pil için alınır. Fotoğrafı yalnız sosyal medyaya çekiyorsanız 17 ile 18 Pro arasındaki yaklaşık 40 bin TL başka yerde daha çok işe yarar. İkinci el bakıyorsanız pil sağlığını ayarlardan görmeden ödeme yapmayın."
+  ],
+  "sss": [
+   {
+    "q": "iPhone 13 hâlâ alınır mı?",
+    "a": "Sıfır olarak hayır. Aynı fiyata iPhone 16e var, işlemcisi daha yeni ve yazılım desteği daha uzun sürecek."
+   },
+   {
+    "q": "Hangi iPhone'larda 120 Hz ekran var?",
+    "a": "iPhone 17, iPhone Air, 17 Pro, 18 Pro serisi ve 13 Pro'dan bu yana çıkan Pro modellerde. 16e, 17e, 16 ve daha eski standart modeller 60 Hz."
+   }
+  ]
+ },
+ "macbook": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Hangi MacBook Alınır? Air mi Pro mu, M4 mü M5 mi?",
+  "seoDesc": "8 GB bellekli MacBook neden alınmaz, MacBook Neo kime yeter, Pro'ya kim ihtiyaç duyar? Güncel fiyatlarla seçim rehberi.",
+  "kisa": "Çoğu kişi için en iyi alışveriş 16 GB bellekli MacBook Air M4. 24 Aralık 2026'da kataloğumuzda 49.999 TL. 8 GB bellekli M2 ve M3 modelleri biraz ucuz olsa da almayın.",
+  "metin": [
+   "MacBook'ta bellek sonradan artırılamıyor, bu yüzden ilk bakılacak rakam 16 GB. Kataloğumuzda 8 GB'lık Air M3 42.899 TL, 8 GB'lık Air M2 47.599 TL. 16 GB'lık Air M4 ise 49.999 TL. Yedi bin TL'lik fark, bilgisayarın üç yıl sonra hâlâ rahat çalışmasını satın alıyor.",
+   "MacBook Neo, telefon işlemcisi A18 Pro ile çalışan giriş modeli. Tarayıcı, ofis ve çevrimiçi ders için yeterli. 8 GB bellekle geldiği ve fiyatı 43.800 TL olduğu için M4 Air kampanyada 50 bin TL'nin altındayken savunması zor.",
+   "MacBook Pro'yu uzun video kurgusu, 120 Hz ekran ya da daha çok bağlantı girişi gerekenler almalı. Air'de fan yok, dakikalarca süren ağır işlerde yavaşlar. Word, Excel ve fotoğraf için bunu hiç görmezsiniz."
+  ],
+  "sss": [
+   {
+    "q": "MacBook Air mı Pro mu?",
+    "a": "Ofis, okul ve hafif fotoğraf işi için Air. Her gün video kurgulayan ya da kod derleyen biri için Pro."
+   },
+   {
+    "q": "256 GB yeter mi?",
+    "a": "Belgeler ve bulutla çalışan için yeter. Fotoğraf arşivi ya da video varsa 512 GB alın, harici disk günlük kullanımda can sıkıyor."
+   }
+  ]
+ },
+ "oyun-laptoplari": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Oyun Laptopu Alırken Neye Bakılır? Bütçeye Göre Modeller",
+  "seoDesc": "Aynı RTX 5060 neden bir bilgisayarda hızlı, diğerinde yavaş? TGP, ekran ve Windows masrafıyla oyun laptopu seçimi.",
+  "kisa": "50 bin TL civarında RTX 5050, 70-80 bin TL'de 115 W çalışan RTX 5060, 125 bin TL ve üstünde 12 GB bellekli RTX 5070 Ti hedefleyin. Ekran kartının adından önce güç sınırına (TGP) bakın.",
+  "metin": [
+   "Oyun laptopunda en sık yapılan hata, yalnızca kartın adına bakmak. Kataloğumuzda 74.950 TL'lik MSI Cyborg 15'in RTX 5060'ı 55 W ile çalışıyor. Neredeyse aynı fiyattaki MSI Katana 17 HX'te aynı kart 115 W alıyor. İkincisi oyunlarda belirgin daha hızlı. İlanda TGP yazmıyorsa satıcıya sorun.",
+   "RTX 5070 ile RTX 5070 Ti arasındaki tek harf farkı da pahalıya patlayabilir. RTX 5070'lerin çoğu 8 GB, Ti ise 12 GB bellekli. 2560x1600 ekranda yeni oyunları yüksek ayarda oynayacaksanız 8 GB dar geliyor.",
+   "Fiyatları karşılaştırırken FreeDOS yazanlara Windows lisansını ekleyin. 512 GB disk iki üç büyük oyunla dolar, boş ikinci SSD yuvası olup olmadığını sorun. 1920x1200 ekran RTX 5060'a kadar uygun, daha güçlü kartta 2560x1600 arayın."
+  ],
+  "sss": [
+   {
+    "q": "Oyun için kaç GB RAM gerekir?",
+    "a": "16 GB başlangıç için yeter. RAM yuvası boş ya da değiştirilebilir bir model seçerseniz sonradan 32 GB yapabilirsiniz."
+   },
+   {
+    "q": "RTX 4060 mı RTX 5050 mi?",
+    "a": "Aynı fiyattaysa RTX 4060 çoğu oyunda bir adım önde. RTX 5050'nin artısı DLSS çoklu kare üretimi. İkisinde de güç sınırına bakın."
+   }
+  ]
+ },
+ "ogrenci-laptoplari": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Öğrenci İçin Laptop Önerileri: 15-40 Bin TL Arası Seçim",
+  "seoDesc": "Ödev için ne kadar RAM gerekir, N150 işlemci yeter mi, Windows'suz modele ne kadar eklenir? Öğrenciye uygun laptoplar.",
+  "kisa": "Üniversite için en az 16 GB bellek ve i5 ya da Ryzen 5 işlemci alın. 24 Aralık 2026'da kataloğumuzda bu ikisini en ucuza veren modellerden biri 22.582 TL'lik ASUS Vivobook Go 15.",
+  "metin": [
+   "Öğrencinin bilgisayarı dört yıl dayanmalı. Bugün 8 GB bellekle rahat açılan tarayıcı, üçüncü sınıfta yirmi sekme ve bir PDF okuyucuyla zorlanır. 16 GB'lık modeller 22-24 bin TL'den başlıyor, 8 GB'lık Inspiron 15 3520 ise 15.449 TL. Aradaki fark ilk yıl gereksiz, üçüncü yıl değerli görünür.",
+   "Intel N150 işlemcili modeller yalnızca yazı yazmak ve video izlemek için. Mühendislik, mimarlık ya da istatistik programı kullanacaksanız uzak durun. Bilgisayar destekli tasarım dersi varsa ekran kartlı bir oyun laptopu daha doğru.",
+   "Fiyatı düşük görünen modellerin bir kısmı Linux ya da FreeDOS ile geliyor. Okulunuz öğrencilere ücretsiz Windows ve Office veriyorsa bu avantaj, vermiyorsa ek masraf. Kayıt olduktan sonra okul e-postanızla kontrol edin."
+  ],
+  "sss": [
+   {
+    "q": "Öğrenci için i3 yeter mi?",
+    "a": "Ödev, araştırma ve video için evet. Dört yıl kullanacaksanız i5 ya da Ryzen 5 daha güvenli."
+   },
+   {
+    "q": "Tablet laptopun yerini tutar mı?",
+    "a": "Not almak için evet, tez yazmak ve bölüm programlarını çalıştırmak için hayır."
+   }
+  ]
+ },
+ "ultrabook": {
+  "tarih": "2026-12-24",
+  "seoTitle": "İnce ve Hafif Laptoplar: 1,4 Kilonun Altında Ne Alınır?",
+  "seoDesc": "1 kilonun altındaki Zenbook'tan MacBook Air'e, hafif laptoplarda ağırlık, pil ve ekran karşılaştırması.",
+  "kisa": "Her gün taşınacak bilgisayar için 1,4 kilogram üst sınır olsun. Windows'ta ASUS Zenbook ve Vivobook S14, macOS'ta MacBook Air M4 en dengeli seçenekler.",
+  "metin": [
+   "Kâğıt üzerinde 300 gram az görünür, sırt çantasında şarj aletiyle birlikte her gün hissedilir. Kataloğumuzun en hafifi 990 gramlık Zenbook A14. LG Gram 16 ise büyük ekranına rağmen 1.199 gram.",
+   "Zenbook A14'te Qualcomm işlemci var. Office, tarayıcı ve toplantı programları sorunsuz çalışıyor. Eski yazıcı sürücüleri, bazı muhasebe ve bankacılık eklentileri çalışmayabilir. İşyeri programınız özel yazılımsa Intel ya da AMD işlemcili bir model alın.",
+   "Bu sınıfta bellek hemen hep lehimli geliyor. 16 GB'ın altına inmeyin, sonradan ekleyemezsiniz. Girişleri de sayın: XPS 13 gibi modellerde yalnız USB-C bulunur, Vivobook S14'te HDMI ve normal USB de vardır."
+  ],
+  "sss": [
+   {
+    "q": "Ultrabook ile oyun oynanır mı?",
+    "a": "Hafif ve eski oyunlar açılır. Yeni oyunlar için ayrı ekran kartı gerekir, o da ağırlığı 1,8 kilogramın üzerine çıkarır."
+   },
+   {
+    "q": "En hafif laptop hangisi?",
+    "a": "Kataloğumuzda 990 gramla ASUS Zenbook A14 UX3407NA."
+   }
+  ]
+ },
+ "tws": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Kablosuz Kulak İçi Kulaklıklar (TWS): Bütçeye Göre Seçim",
+  "seoDesc": "1.000 TL'den 15.000 TL'ye TWS kulaklıklar. Hangi fiyatta ne değişiyor, saplı mı sapsız mı, iPhone ile hangisi?",
+  "kisa": "2 bin TL civarında JBL Wave Buds 2 ve FreeBuds SE 4 ANC, 4-5 bin TL'de Soundcore Liberty 5 ve Nothing Ear alınır. iPhone kullananlar için AirPods 5 ve Pro 3 en sorunsuz yol.",
+  "metin": [
+   "Bin TL'nin altındaki kulaklıkla da müzik dinlenir. Para arttıkça önce gürültü engelleme, sonra mikrofon, en son ses ayrıntısı iyileşiyor. Telefonla çok konuşuyorsanız önceliğiniz mikrofon olsun, bunu ancak kullananların yorumlarından anlarsınız.",
+   "Saplı modeller rüzgârda ve görüşmede avantajlı. Sapsız modeller kask altında ve yan yatınca rahat. Açık kulak tasarımı, örneğin JBL Soundgear Clips, trafikte çevreyi duymak isteyen bisikletçiler için. Bunlarda bas zayıf kalır.",
+   "Pil rakamında kutuyu değil kulaklığın kendisini karşılaştırın. ANC açıkken 6 saatin altı bir iş gününü çıkarmaz. Samsung telefonla Galaxy Buds, iPhone ile AirPods ek özellikler açıyor. Farklı marka telefonda bu özelliklerin parasını boşa ödersiniz."
+  ],
+  "sss": [
+   {
+    "q": "TWS ne demek?",
+    "a": "İki kulaklık arasında kablo bulunmayan, kutusunda şarj olan kulak içi kulaklık."
+   },
+   {
+    "q": "Bir teki kaybolursa ne olur?",
+    "a": "Büyük markalar tek kulaklık satıyor. Ucuz modellerde yedek parça genelde yok, tamamını almanız gerekir."
+   }
+  ]
+ },
+ "anc-kulaklik": {
+  "tarih": "2026-12-24",
+  "canonical": "liste/anc-kulaklik.html"
+ },
+ "aynasiz-kamera": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Aynasız Fotoğraf Makinesi Önerileri: Başlangıçtan Profesyonele",
+  "seoDesc": "Nikon Z50'den Sony A7 V'e aynasız kameralar. APS-C mi tam kare mi, bütçenin ne kadarı lense ayrılmalı?",
+  "kisa": "İlk aynasız kamera için Canon EOS R50 ya da Sony a6400, video için Fujifilm X-M5 mantıklı. Tam kareye geçiş 65-85 bin TL'de Canon EOS R8 ve Nikon Z5 II ile başlıyor.",
+  "metin": [
+   "Yeni başlayanlar parayı gövdeye harcayıp yanındaki ucuz lensle kalıyor. Tersini yapın. 42 bin TL'lik bir R50'ye takılan iyi bir 50 mm lens, 85 bin TL'lik gövdeye takılı kit lensten daha güzel portre çeker. Bütçenin en az üçte birini lense ayırın.",
+   "APS-C sensörlü modeller hafif, lensleri ucuz. Tam kare düşük ışıkta daha temiz sonuç veriyor ve arka planı daha çok bulanıklaştırıyor. Düğün ve kapalı mekân çekmeyecekseniz APS-C yeter. X-T50 ve X-E5 gibi Fujifilm'ler renkleriyle bilgisayarda düzenlemeye gerek bırakmıyor.",
+   "Lens sistemi kameradan uzun ömürlü. Sony E ve Canon RF'nin, Türkiye'de ikinci elde de bulunan geniş lens seçeneği var. Arkadaşınızın sistemi hangisiyse onu seçmek de makul, lens paylaşırsınız.",
+   "Aksiyon kameraları ve lensi değişmeyen cep makineleri bu listede yok, onları ayrı sayfalarda topladık."
+  ],
+  "sss": [
+   {
+    "q": "DSLR mı aynasız mı?",
+    "a": "Yeni alıyorsanız aynasız. Üreticiler yeni lens ve gövdeleri aynasız sistemlere çıkarıyor. DSLR yalnız ikinci elde çok ucuza bulunursa mantıklı."
+   },
+   {
+    "q": "Kaç megapiksel gerekir?",
+    "a": "24 megapiksel, A3 baskı dahil çoğu işe yeter. Daha yükseği çok kırpma yapanlar ve ticari baskı için."
+   }
+  ]
+ },
+ "aksiyon-kamerasi": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Aksiyon Kamerası Önerileri: GoPro mu DJI mı Insta360 mı?",
+  "seoDesc": "Motosiklet, dalış ve seyahat için aksiyon kameraları. Kılıfsız kaç metreye iner, 360 derece kime gerekir?",
+  "kisa": "Çoğu kişi için DJI Osmo Action 5 Pro ya da Insta360 Ace Pro 2 alınır. Bütçe 15 bin TL'nin altındaysa Osmo Action 4 hâlâ iyi. 360 derece çekim istiyorsanız Insta360 X5'e bakın.",
+  "metin": [
+   "Önce nereye takacağınıza karar verin. Kask için hafiflik, dalış için derinlik, vlog için ön ekran önemli. DJI Osmo Action 5 Pro ve 6 kılıfsız 20 metreye iniyor. GoPro HERO serisinde bu sınır 10 metre, daha derini için kılıf gerekiyor.",
+   "360 derece kameralar her yönü birden kaydediyor, kadrajı sonra bilgisayarda seçiyorsunuz. Motosiklette ve kayakta çok rahat. Karşılığında her videoya düzenleme vakti ayırmanız lazım. Çekip hemen paylaşmak istiyorsanız klasik model alın.",
+   "Osmo Pocket serisi aksiyon kamerası değil, küçük bir gimbal kamera. Yürürken çok düzgün görüntü verir ama suya dayanıklı değildir. 6-7 bin TL'lik AKASO modelleri gündüz ve sakin çekimde iş görür, hızlı harekette titremeyi pahalı modeller kadar toparlayamaz.",
+   "Bütçeye hafıza kartını ve ikinci pili ekleyin. Soğuk havada pil hızla düşer, kayak yapanlar için yedek pil şart."
+  ],
+  "sss": [
+   {
+    "q": "GoPro mu DJI mı?",
+    "a": "Gece çekimi, derinlik ve pil için DJI Osmo Action. Aksesuar çeşidi ve alıştığınız uygulama için GoPro."
+   },
+   {
+    "q": "Motosiklet için hangisi?",
+    "a": "Kask montajında Insta360 X5 kadraj derdi bırakmıyor. Tek yöne çekim yetiyorsa Osmo Action 5 Pro daha ucuz."
+   }
+  ]
+ },
+ "apple-watch": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Hangi Apple Watch Alınır? SE 3, Series 12 ve Ultra 4",
+  "seoDesc": "Apple Watch SE 3 kime yeter, eski Series modeller neden mantıksız, Ultra farkına değer mi? Fiyatlarıyla seçim.",
+  "kisa": "İlk Apple Watch için SE 3 yeterli. EKG isteyen Series 12'yi, dalış ve uzun yürüyüş yapan Ultra'yı alsın. Series 6, 7 ve 8'i sıfır fiyatına almayın.",
+  "metin": [
+   "24 Aralık 2026'da kataloğumuzda SE 3 12.018 TL, Series 6 ise 11.999 TL. Altı yıllık saatle bu yılın saati aynı fiyata satılıyor. Series 9 da 18.383 TL ile iki nesil yeni Series 11'e neredeyse eşit. Eski modele yalnız belirgin indirimde ya da ikinci elde bakın.",
+   "SE 3'te nabız, düşme algılama, uyku ve spor takibi var. Series 12'nin üstüne eklediği başlıca şey EKG gibi sağlık özellikleri ve daha parlak, daha ince çerçeveli ekran. Saat tıbbi cihaz değildir, sonuçları doktorunuza göstermek için kullanın.",
+   "Ultra modeller 46 bin TL'den başlıyor ve bilekte ağır. Farkını ancak dağda, denizde ya da maratonda görürsünüz. Apple Watch'ların hiçbiri Android telefonla çalışmıyor, telefon değiştirmeyi düşünüyorsanız bunu hesaba katın."
+  ],
+  "sss": [
+   {
+    "q": "Apple Watch Android ile çalışır mı?",
+    "a": "Hayır. Kurulum için iPhone gerekiyor."
+   },
+   {
+    "q": "Hücresel model gerekli mi?",
+    "a": "Telefonsuz koşuya çıkıp aranmak istiyorsanız evet. Operatörden ayrı bir tarife gerekir, telefon hep yanınızdaysa GPS modeli yeter."
+   }
+  ]
+ },
+ "spor-saatleri": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Garmin Spor Saatleri: Hangi Model Kime Uygun?",
+  "seoDesc": "Forerunner, Venu, Instinct ve fēnix arasındaki fark. Koşu, dağ, yüzme ve günlük kullanım için Garmin seçimi.",
+  "kisa": "Koşuya başlayan için Forerunner 55 ya da 165, dağ ve kamp için Instinct 3, günlük şık kullanım için Venu 3 uygun. fēnix ve üstü yalnızca haritayla uzun doğa sporu yapanlara gerekli.",
+  "metin": [
+   "Garmin'in model adları karışık ama mantığı basit. Forerunner koşu ve triatlon, Venu ve vívoactive günlük hayat, Instinct darbeye dayanıklı açık hava, fēnix ise hepsinin en donanımlısı. Yanlış seriyi almak, doğru serinin eskisini almaktan daha pahalı bir hatadır.",
+   "24 Aralık 2026'da kataloğumuzdaki en uygun Garmin 18.999 TL'lik Forerunner 55. 37 gram ve iki haftalık pille yeni başlayan koşucuya yeter. AMOLED ekran isteyen 24.749 TL'lik Forerunner 165'e çıkabilir. Forerunner 245 gibi eski modeller 30 bin TL'nin üzerinde kalmış, almayın.",
+   "Harita isterseniz Forerunner 955, 965 ve fēnix serisine bakın. Güneşle şarj olan modeller pili tamamen doldurmaz, süreyi uzatır. Günde üç saatten az dışarıdaysanız bu özelliğe para vermeyin.",
+   "Garmin'de telefon gibi zengin uygulama mağazası yok. Mesaja yanıt ve uygulama önceliğinizse Apple Watch ya da Galaxy Watch daha uygun."
+  ],
+  "sss": [
+   {
+    "q": "Garmin iPhone ile çalışır mı?",
+    "a": "Evet, Android ile de çalışır. iPhone'da bildirimleri görürsünüz ama saatten yanıt yazamazsınız."
+   },
+   {
+    "q": "Forerunner 165 mi 265 mi?",
+    "a": "165 çoğu koşucuya yeter. 265, çift bantlı GPS ve antrenman hazırlık puanı isteyenler için."
+   }
+  ]
+ },
+ "kamera-telefonlari": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Kamerası En İyi Telefonlar: Megapiksele Aldanmadan Seçim",
+  "seoDesc": "200 MP her zaman iyi mi? Telefoto, sensör ve video için kamerası güçlü telefonlar ve fiyatları.",
+  "kisa": "Yakınlaştırma için Samsung Galaxy S26 Ultra ve Xiaomi 17 Ultra, video için iPhone Pro, orta bütçede telefoto lensli bir önceki nesil amiral gemileri. 20 bin TL'lik 200 MP telefon bunlarla yarışmaz.",
+  "metin": [
+   "200 MP yazan 20 bin TL'lik telefonla 80 bin TL'lik telefon aynı fotoğrafı çekmez. Ucuz modeldeki sensör küçük, gece pikselleri birleştirse de az ışık topluyor. Megapiksel yerine sensör boyutuna ve optik sabitleme (OIS) olup olmadığına bakın.",
+   "Asıl farkı telefoto lens yaratıyor. Çocuğun sahnedeki gösterisi, portre ve konser için en az 3 kat optik yakınlaştırma arayın. Orta sınıf telefonların çoğunda bu lens yok, yerine işe pek yaramayan 2 MP makro kamera konuyor.",
+   "Video çekiyorsanız iPhone Pro modelleri sabitleme ve renk tutarlılığında hâlâ güvenli. Fotoğraf ağırlıklıysa Xiaomi 17 Ultra ve HUAWEI Pura serisi çok güçlü. Huawei'de Google servislerinin bulunmadığını unutmayın."
+  ],
+  "sss": [
+   {
+    "q": "Kamera için kaç megapiksel yeter?",
+    "a": "50 megapiksel fazlasıyla yeter. Sensör büyüklüğü ve OIS sonucu daha çok etkiler."
+   },
+   {
+    "q": "Eski amiral gemisi mi yeni orta sınıf mı?",
+    "a": "Kamera için eski amiral gemisi. Telefoto lensi ve büyük sensörü vardır. Kalan güncelleme süresini kontrol edin."
+   }
+  ]
+ },
+ "butce-dostu-telefonlar": {
+  "tarih": "2026-12-24",
+  "seoTitle": "20 Bin TL Altı Telefonlar: Paranın Karşılığını Verenler",
+  "seoDesc": "20 bin TL'nin altında AMOLED ekran, 8 GB RAM ve NFC nasıl bulunur? Uzak durulacak modeller ve öneriler.",
+  "kisa": "13 bin TL'ye Redmi Note 14, 17-18 bin TL'ye Samsung Galaxy A17 5G ve A26 5G iyi seçimler. 4 GB bellekli telefonlardan, fiyatı ne olursa olsun kaçının.",
+  "metin": [
+   "Bu bütçede ilk eleyeceğiniz şey 4 GB bellek. İlk hafta çalışır, altı ay sonra WhatsApp'tan kameraya geçerken beklersiniz. Redmi Note 14, 12.899 TL'ye 8 GB bellek ve 120 Hz AMOLED ekran veriyor. Aynı parayı 4 GB'lık bir modele vermeyin.",
+   "Uzun kullanım istiyorsanız Samsung öne çıkıyor. Galaxy A17 5G ve A26 5G altı yıl güncelleme alacak. Bankacılık uygulamaları eski Android sürümlerini zamanla bıraktığı için bu süre ucuz telefonda da önemli.",
+   "Pil önceliğinizse Redmi 17 ailesi 7.500 mAh ile iki günü zorlar. Listede Redmi Note 9 ve Galaxy A12 gibi beş altı yıllık modeller de var, bunlar artık güncelleme almıyor. Temassız ödeme kullanıyorsanız NFC'yi ilandan teyit edin, aynı modelin NFC'siz sürümü satılabiliyor."
+  ],
+  "sss": [
+   {
+    "q": "10 bin TL'ye telefon alınır mı?",
+    "a": "Arama, mesaj ve yaşlı bir yakın için evet. Ana telefonunuz olacaksa 13 bin TL'ye çıkıp 8 GB bellek alın."
+   },
+   {
+    "q": "Bu fiyatlarda 5G gerekli mi?",
+    "a": "Oturduğunuz yerde kapsama varsa ve telefonu dört yıl tutacaksanız iyi olur. İyi ekran ile 5G arasında kaldıysanız ekranı seçin."
+   }
+  ]
+ }
 }

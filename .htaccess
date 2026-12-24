@@ -98,6 +98,7 @@ ErrorDocument 404 /404.html
 # ters sıralı adresler 301 ile doğru adrese yönlendiriliyor; böylece
 # hem 404 hatası hem de biriken tarama değeri kaybı önleniyor.
 Redirect 301 /marka-karsilastir/vestel-vs-tcl-televizyon.html /marka-karsilastir/tcl-vs-vestel-televizyon.html
+Redirect 301 /kategori/dslr.html /kategori/aynasiz-kamera.html
 
 # ============================================================
 # Performans — sıkıştırma ve tarayıcı önbelleği

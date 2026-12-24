@@ -1144,6 +1144,7 @@ g49|p04	asus-tuf-gaming-h3-vs-jbl-tune-530bt-db331603db05.html
 g49|p22	asus-tuf-gaming-h3-vs-qcy-t13-anc-2-66f011fce2bf.html
 amazon_20260924_028|x14	asus-vivobook-15-x1504va-bq4126w-vs-acer-aspire-5-a515-56g-nx-at1ey-00-8086a855076c.html
 amazon_20260924_028|comp_20260924_09	asus-vivobook-15-x1504va-bq4126w-vs-dell-alienware-16-aurora-ac16250-r-a47790107ca0.html
+amazon_20260924_028|amazon_20260924_latest_022	asus-vivobook-15-x1504va-bq4126w-vs-dell-vostro-3530-n3404pvnb3530u-62d1afa44f86.html
 amazon_20260924_028|x11	asus-vivobook-15-x1504va-bq4126w-vs-hp-omen-16-e8239b3db4de.html
 amazon_20260924_028|comp_20260924_14	asus-vivobook-15-x1504va-bq4126w-vs-lenovo-ideapad-gaming-3-82sa0065tx-6484ac09f11b.html
 amazon_20260924_028|x37	asus-vivobook-15-x1504va-bq4126w-vs-lenovo-ideapad-slim-3-3ce7ef02e51a.html
@@ -1655,6 +1656,7 @@ g18|h19	corsair-virtuoso-max-wireless-vs-wh-1000xm4-ae19ac9b9c4c.html
 comp_20260924_09|trend_2026090519	dell-alienware-16-aurora-ac16250-r-vs-asus-tuf-gaming-a16-fa607nuq-rl048-ed923e03cc89.html
 comp_20260924_09|trend_2026090532	dell-alienware-16-aurora-ac16250-r-vs-hp-victus-gaming-15-fb3038nt-bx9u9-436e4bf856f2.html
 comp_20260924_09|comp_20260924_14	dell-alienware-16-aurora-ac16250-r-vs-lenovo-ideapad-gaming-3-82sa0065tx-8370b0f34390.html
+comp_20260924_09|x37	dell-alienware-16-aurora-ac16250-r-vs-lenovo-ideapad-slim-3-b22431512349.html
 amazon_20260924_latest_011|p_2026090501	dell-alienware-16x-aurora-ac16251-vs-apple-macbook-pro-14-m5-9dca64b41270.html
 amazon_20260924_latest_011|x17	dell-alienware-16x-aurora-ac16251-vs-casper-excalibur-g915-1362-8n70a-c-19a19f9e667b.html
 amazon_20260924_latest_011|x17	dell-alienware-16x-aurora-ac16251-vs-casper-excalibur-g915-1362-cq70a-c-19a19f9e667b.html
@@ -1703,6 +1705,7 @@ amazon_20260924_latest_023|comp_20260924_09	dell-pro-15-essential-pv15255-vs-del
 amazon_20260924_latest_023|comp_20260924_08	dell-pro-15-essential-pv15255-vs-hp-hyperx-omen-15-gb0008nt-d2qw4ea-4cbf4f5e7d0f.html
 amazon_20260924_latest_023|comp_20260924_13	dell-pro-15-essential-pv15255-vs-hp-hyperx-omen-15-gb0015nt-d62c9ea-9d7a0b200c0d.html
 amazon_20260924_latest_023|comp_20260924_14	dell-pro-15-essential-pv15255-vs-lenovo-ideapad-gaming-3-82sa0065tx-20382a91d102.html
+amazon_20260924_latest_023|x37	dell-pro-15-essential-pv15255-vs-lenovo-ideapad-slim-3-0bf5e97964ae.html
 amazon_20260924_latest_023|amazon_20260924_latest_025	dell-pro-15-essential-pv15255-vs-lenovo-ideapad-slim-3-82xq00jktx-d5c038b65b9e.html
 amazon_20260924_latest_023|comp_20260924_10	dell-pro-15-essential-pv15255-vs-lenovo-ideapad-slim-3-82xq00rwtx-38defe55dc8d.html
 trend_2026090553|trend_2026090574	dell-pro-max-18-plus-64gb-4tb-vs-asus-rog-strix-g16-g615pr-da6b4efde5b6.html
@@ -4318,6 +4321,7 @@ t51|xia_6spro	lenovo-idea-tab-vs-xiaomi-pad-6s-pro-12-4-041084ccdfc9.html
 comp_20260924_15|monster_20260901	lenovo-ideapad-gaming-3-82sa0063tx-vs-monster-abra-a5-v22-2-5-8580b7a0b38f.html
 comp_20260924_14|y15	lenovo-ideapad-gaming-3-82sa0065tx-vs-dell-inspiron-15-3520-4b27ef13920e.html
 comp_20260924_14|trend_2026090532	lenovo-ideapad-gaming-3-82sa0065tx-vs-hp-victus-gaming-15-fb3038nt-bx9u9-d8c5a1b43cfa.html
+comp_20260924_14|x37	lenovo-ideapad-gaming-3-82sa0065tx-vs-lenovo-ideapad-slim-3-681c8f6a247a.html
 amazon_20260924_037|trend_2026090561	lenovo-ideapad-slim-3-15abr8-82xm0-vs-acer-nitro-v-16-anv16-71-751z-nh-q-f6a298b14356.html
 amazon_20260924_037|trend_2026090529	lenovo-ideapad-slim-3-15abr8-82xm0-vs-apple-macbook-air-13-6-m4-mw0w3tu-abf8ba863305.html
 amazon_20260924_037|comp_20260924_02	lenovo-ideapad-slim-3-15abr8-82xm0-vs-asus-tuf-gaming-a16-fa608um-rv130-722c8dd72c0e.html
@@ -4423,6 +4427,7 @@ amazon_20260924_latest_025|comp_20260924_07	lenovo-ideapad-slim-3-82xq00jktx-vs-
 comp_20260924_10|y15	lenovo-ideapad-slim-3-82xq00rwtx-vs-dell-inspiron-15-3520-0a2c5579c5cb.html
 comp_20260924_10|comp_20260924_13	lenovo-ideapad-slim-3-82xq00rwtx-vs-hp-hyperx-omen-15-gb0015nt-d62c9ea-5b9c252c0e6e.html
 comp_20260924_10|comp_20260924_14	lenovo-ideapad-slim-3-82xq00rwtx-vs-lenovo-ideapad-gaming-3-82sa0065tx-ef3ccfb46518.html
+comp_20260924_10|x37	lenovo-ideapad-slim-3-82xq00rwtx-vs-lenovo-ideapad-slim-3-ee1d1b3c5159.html
 amazon_20260924_latest_006|comp_20260924_12	lenovo-ideapad-slim-3-83k1004etr02-vs-asus-tuf-gaming-a16-fa607nuq-rl071-08886c4c6673.html
 amazon_20260924_latest_006|amazon_20260924_latest_011	lenovo-ideapad-slim-3-83k1004etr02-vs-dell-alienware-16x-aurora-ac16251-3718be0061dc.html
 amazon_20260924_latest_006|trend_2026090532	lenovo-ideapad-slim-3-83k1004etr02-vs-hp-victus-gaming-15-fb3038nt-bx9u9-3c943dcb30fd.html
@@ -6747,6 +6752,7 @@ p_child_016|p_child_023	reeder-kiddo-vs-xiaomi-mibro-p5-67f0e9513b50.html
 p_child_016|p_zeblaze_024	reeder-kiddo-vs-zeblaze-gtr-3-pro-1708472459ec.html
 ree_m10blue|t50	reeder-m10-blue-max-lte-vs-honor-pad-9-889223bd7340.html
 ree_m10blue|x29	reeder-m10-blue-max-lte-vs-huawei-matepad-11-5-94e5344a3499.html
+ree_m10blue|x30	reeder-m10-blue-max-lte-vs-lenovo-tab-m10-plus-a9cc735096cd.html
 ree_m10blue|y46	reeder-m10-blue-max-lte-vs-samsung-galaxy-tab-a9-0a643a42ed31.html
 ree_m10blue|t37	reeder-m10-blue-max-lte-vs-samsung-galaxy-tab-s10-lite-eb93efe4d808.html
 ree_m10blue|sam_s9feplus	reeder-m10-blue-max-lte-vs-samsung-galaxy-tab-s9-fe-77a5064ec869.html
@@ -7115,6 +7121,8 @@ tv123|tv134	samsung-85qn990f-vs-tcl-85c7k-a59b796339c2.html
 tv124|tv136	samsung-85r95h-vs-lg-oled65g55lw-d2c09956bdea.html
 tv124|tvpop024	samsung-85r95h-vs-lg-oled77w69la-f422792b6787.html
 tv124|tv126	samsung-85r95h-vs-lg-oled83c54la-187edcd9cb68.html
+tv124|tv127	samsung-85r95h-vs-samsung-65s95f-edddb34bdfa8.html
+tv124|tv131	samsung-85r95h-vs-samsung-83s90f-d35ff4858c68.html
 tv124|tv134	samsung-85r95h-vs-tcl-85c7k-996ef7cd48f9.html
 tv128|tvpop023	samsung-98qn100b-vs-lg-100qned86a6-ae34f78aa493.html
 tv128|tvpop006	samsung-98qn100b-vs-samsung-65qn90f-2e7fd0f7794b.html
@@ -9189,6 +9197,7 @@ t27|t29	xiaomi-pad-7-vs-xiaomi-pad-8-f6725057857d.html
 t30|x29	xiaomi-pad-8-pro-vs-huawei-matepad-11-5-69b19164c83e.html
 t30|x30	xiaomi-pad-8-pro-vs-lenovo-tab-m10-plus-671b5333e813.html
 t30|y46	xiaomi-pad-8-pro-vs-samsung-galaxy-tab-a9-001a4728b239.html
+t30|tcl_10gen2	xiaomi-pad-8-pro-vs-tcl-tab-10-gen-2-0a1c663861c4.html
 t29|t50	xiaomi-pad-8-vs-honor-pad-9-7d4e513db6a6.html
 t29|t54	xiaomi-pad-8-vs-huawei-matepad-11-5-s-papermatte-ae06fe71f2e3.html
 t29|x30	xiaomi-pad-8-vs-lenovo-tab-m10-plus-9e008091da21.html

@@ -27,10 +27,10 @@
  "tv20": {
   "tarih": "2026-11-24",
   "metin": [
-   "65U75A, 65 inçlik bir QLED televizyonu giriş segmenti fiyatına getiriyor. iFFALCON, TCL'nin alt markası olduğu için panel ve yazılım tarafında TCL'nin altyapısından yararlanıyor. Dolby Vision ve HDR10+ desteği bu fiyatta güzel bir artı. 144 Hz'e kadar çıkan oyun modu da konsol ve PC oyuncularına hitap ediyor.",
+   "65U75A, 65 inçlik bir QLED ekranı 144 Hz ile birleştiriyor. 24 Aralık 2026'da en düşük fiyatı 43.399 TL. iFFALCON, TCL'nin alt markası olduğu için panel ve yazılım tarafında TCL'nin altyapısından yararlanıyor. Dolby Vision ve HDR10+ desteği bu fiyatta güzel bir artı. 144 Hz'e kadar çıkan oyun modu da konsol ve PC oyuncularına hitap ediyor.",
    "Beklentiyi doğru kurmak gerekiyor: bu model Mini LED değil. Arka aydınlatma bölgesel karartma açısından sınırlı, karanlık sahnelerde siyahlar gri kaçabiliyor. HDR içerikte parlaklık da üst modellerin gerisinde. Ses tarafında 20 W yeterli ama film keyfi için bir soundbar düşünülebilir."
   ],
-  "kimler": "Büyük ekranı en düşük bütçeyle almak isteyenler, ağırlıkla dizi, spor ve YouTube izleyenler için. Karanlık odada film izliyorsanız U95A serisine bakın."
+  "kimler": "65 inçte konsol ya da bilgisayar bağlayacaklar, spor izleyenler için. Karanlık odada film izliyorsanız U95A serisine bakın."
  },
  "p03": {
   "tarih": "2026-11-24",
@@ -2079,7 +2079,7 @@
    "Ekran 6,78 inç, 2772 x 1272 çözünürlüklü bir AMOLED panel. Günlük kullanımda 1-120 Hz arasında uyarlanıyor; 144 Hz ise yalnızca bazı oyunlarda devreye giriyor, bunu bilmekte fayda var. Tipik HBM parlaklığı 2.000 nit. Parmak izi okuyucu ultrasonik, yani ıslak parmakla da daha tutarlı çalışması bekleniyor.",
    "Pil 8.000 mAh. Bu kapasite, 233-235 gramlık ağırlığın ve 8,4 mm kalınlığın da başlıca sebebi. Şarjda 80 W SUPERVOOC kablolu ve 50 W AIRVOOC kablosuz destek var; kutudan şarj cihazı ve kılıf çıkıyor. IP66, IP68 ve IP69 sertifikaları telefonu yalnızca suya batırmaya değil, basınçlı ve sıcak suya karşı da koruma altına alıyor.",
    "Donanımın geri kalanı da üst segment: MediaTek Dimensity 9600 Pro işlemci, LPDDR5X bellek, UFS 4.1 depolama, Wi-Fi 7, Bluetooth 6.2, eSIM ve kızılötesi kumanda. Hafıza kartı desteği yok; Türkiye'de satılan tek sürüm 12 GB RAM ve 512 GB depolamalı olduğu için bu çoğu kullanıcı için sorun olmayacaktır.",
-   "Türkiye fiyatı 154.999 TL. Aynı ailenin Find X10 modeli 114.999 TL. Aradaki 40 bin TL'lik fark esas olarak 200 MP ultra geniş açıya ve daha büyük ekrana ödeniyor. Bu değerlendirme OPPO'nun resmî teknik verilerine dayanıyor; cihazı elimizde test etmedik."
+   "Türkiye fiyatı 154.999 TL. Aynı ailenin Find X10 modeli 99.999 TL. Aradaki 40 bin TL'lik fark esas olarak 200 MP ultra geniş açıya ve daha büyük ekrana ödeniyor. Bu değerlendirme OPPO'nun resmî teknik verilerine dayanıyor; cihazı elimizde test etmedik."
   ],
   "kimler": "Telefonu öncelikle kamera olarak kullananlar, özellikle ultra geniş açı ve telefotoyu sık kullananlar için. Hafif ve tek elle kullanılabilecek bir telefon arıyorsanız ya da bütçeniz sınırlıysa Find X10 daha mantıklı bir tercih."
  },
@@ -5403,8 +5403,8 @@
  "redmi-note-17-pro-5g": {
   "tarih": "2026-12-23",
   "metin": [
-   "Donanımı POCO X8 ile neredeyse birebir aynı: işlemci, pil ve ekran boyutu ortak. POCO X8 ise kataloğumuzda ve Xiaomi Türkiye sayfasında belirgin daha ucuz.",
-   "Redmi'nin farkı IP69K koruma ve tasarım. Basınçlı suyla yıkanan bir telefona ihtiyacınız yoksa o farkı POCO'da bırakmak mantıklı. 36 bin liraya Note 17 Pro Max'in 10.000 mAh pili ya da HONOR 600 da alınabiliyor."
+   "Donanımı POCO X8 ile neredeyse birebir aynı: işlemci, pil ve ekran boyutu ortak. POCO X8 ise kataloğumuzda yaklaşık 2.700 TL daha ucuz.",
+   "Redmi'nin farkı IP69K koruma ve tasarım. Basınçlı suyla yıkanan bir telefona ihtiyacınız yoksa o farkı POCO'da bırakmak mantıklı. 5.000 TL kadar üstünde HONOR 600, 37 bin lirada ise Note 17 Pro Max'in 10.000 mAh pili duruyor."
   ],
   "kimler": "Tasarımını beğenen ve iyi indirimde bulanlar. Normal fiyatında POCO X8 daha akıllıca."
  },
@@ -5540,7 +5540,7 @@
   "tarih": "2026-12-23",
   "metin": [
    "17 Ultra'nın arkasındaki büyük kamera adası rastgele değil, içinde bir inçlik ana sensör ve optik yakınlaştırması değişken 200 MP telefoto var. Kadrajı kırpmadan yaklaştırabilmek portrede gerçek bir rahatlık.",
-   "82 bin lirayla S26 Ultra'nın hemen yanında. Samsung kalem, servis ve ikinci el değeri sunuyor, Xiaomi fotoğraf kalitesi ve pil. Kamera adası yüzünden telefon masada sallanıyor ve parmağınız merceğe değebiliyor, mağazada tutup deneyin."
+   "82 bin lirayla S26 Ultra'nın biraz altında. Samsung kalem, servis ve ikinci el değeri sunuyor, Xiaomi fotoğraf kalitesi ve pil. Kamera adası yüzünden telefon masada sallanıyor ve parmağınız merceğe değebiliyor, mağazada tutup deneyin."
   ],
   "kimler": "Fotoğrafı ön planda tutan ve telefonu uzun süre kullanacaklar."
  },

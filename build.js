@@ -30,6 +30,7 @@ const { generatePopulerKarsilastirmalar } = require('./lib/generate-populer-kars
 const { generateTurkiyePopuler } = require('./lib/generate-turkiye-populer');
 const { generateLandingPages } = require('./lib/generate-landing-pages');
 const { generateFiyatPerformansIndeksi } = require('./lib/generate-fiyat-performans-indeksi');
+const { generatePuanlama } = require('./lib/generate-puanlama');
 const { applyTitleLimit } = require('./lib/baslik-kisalt');
 const { applyOrphanLinks } = require('./lib/yetim-baglanti');
 const { injectPwaTags } = require('./lib/pwa-inject');
@@ -76,6 +77,7 @@ function loadHelpers(){
     colorFor: vm.runInContext('colorFor', context),
     fmtDate: vm.runInContext('fmtDate', context),
     computeScores: vm.runInContext('computeScores', context),
+    scoreFeatures: vm.runInContext('SCORE_FEATURES', context),
     computePerfScores: vm.runInContext('computePerfScores', context),
     productSlug: vm.runInContext('productSlug', context),
     // 23 Aralık 2026: megapiksel artı/eksi sayılmaz. Ortalamayı 108-200 MP'lik uygun fiyatlı telefonlar
@@ -308,6 +310,7 @@ async function main(){
   generateLandingPages({ products, computeScores: helpers.computeScores, rootDir });
 
   console.log('→ Fiyat/Performans İndeksi (linkable asset) üretiliyor...');
+  generatePuanlama({ products, computeScores: helpers.computeScores, computePerfScores: helpers.computePerfScores, scoreFeatures: helpers.scoreFeatures, productSlug: helpers.productSlug, rootDir });
   generateFiyatPerformansIndeksi({ products, computeScores: helpers.computeScores, productSlug: helpers.productSlug, rootDir });
 
   // Anasayfa blokları en sonda: inceleme, liste ve rehber sayfaları artık üretilmiş olduğu için

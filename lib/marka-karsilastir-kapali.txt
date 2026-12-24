@@ -4,14 +4,10 @@ acer-vs-dell-dizustu
 acer-vs-msi-dizustu
 apple-vs-asus-dizustu
 apple-vs-dell-dizustu
-apple-vs-huawei-tablet
 apple-vs-msi-dizustu
 apple-vs-oppo-telefon
-apple-vs-samsung-telefon
-apple-vs-xiaomi-telefon
 asus-vs-dell-dizustu
 asus-vs-msi-dizustu
-canon-vs-sony-kamera
 casper-vs-hp-dizustu
 casper-vs-monster-dizustu
 casper-vs-msi-dizustu
@@ -20,9 +16,7 @@ dell-vs-lenovo-dizustu
 dell-vs-msi-dizustu
 huawei-vs-realme-telefon
 huawei-vs-tecno-telefon
-lg-vs-samsung-televizyon
 monster-vs-msi-dizustu
-nikon-vs-sony-kamera
 oppo-vs-poco-telefon
 oppo-vs-realme-telefon
 realme-vs-samsung-telefon

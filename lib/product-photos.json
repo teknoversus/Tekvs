@@ -1238,5 +1238,59 @@
   "tv47": {
     "url": "https://image03.idefix.com/resize/1200/0/product/24514921/tcl-65t61c-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-qled-tv-69f30ea680d4b.jpg",
     "credit": "TCL"
+  },
+  "s5": {
+    "url": "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
+    "credit": "Apple"
+  },
+  "rz01": {
+    "url": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h88/h6e/9939311525918/bs-v3-x-hp-black-1500x1000-2.jpg",
+    "credit": "Razer",
+    "yedek": "https://assets2.razerzone.com/images/pnx.assets/b8c92c1b70690b96602d95374975ef3d/blackshark-v3-x-hyperspeed-og.webp"
+  },
+  "g33": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6fee10a0/JBL_Quantum_three60_Wireless_Product_Image_Angle_Black.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "p_child_024": {
+    "url": "https://cdn.shopify.com/s/files/1/0651/4992/7604/files/MibroKidsWatchPhoneS1_L_TwilightBlack.jpg",
+    "credit": "Mibro",
+    "trim": true
+  },
+  "g47": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/lbX9uS3lWOQ6bHdNx5I0X/20634373e8b58266a9f8b619ac3d30ac/imgbuy_tusq_002.png__1920x1080_crop-fit_optimize_subsampling-2-952.png",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "trend_2026090517": {
+    "url": "https://hp.widen.net/content/1hjobnoyal/png/1hjobnoyal.png",
+    "credit": "HP",
+    "trim": true
+  },
+  "t30": {
+    "url": "https://i02.appmifile.com/218_operatorx_operatorx_xm/20/02/2026/38f37b6999ec21ba8715ca36b1b9a1f2.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p04": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw68249d63/01.LS_JBL_Tune_530BT_Product-Image_Hero_Purple.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "x1": {
+    "url": "https://i02.appmifile.com/13_operatorx_operatorx_opx/11/01/2024/25da829b5997ff8aea28af388df3b8df.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "x37": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15IRU8/Compressedimage/IdeaPad_Slim_3_15IRU8_CT1_06.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "add25": {
+    "url": "https://panasonicjp.scene7.com/is/image/panasonicjp/TX3k_slant?wid=1200",
+    "credit": "Panasonic",
+    "trim": true
   }
 }

@@ -1,0 +1,5 @@
+{
+ "_aciklama": "Kataloğundan tamamen çıkarılan markalar (sayfa slug'ı). lib/yonlendirme-iyilestir.js karşılaştırma adreslerini sitede kalan markanın sayfasına yönlendirir.",
+ "televizyon": ["altus", "arcelik", "blaupunkt", "grundig", "profilo", "saba", "telefunken"],
+ "akilli-saat": ["bilicra", "cmf", "fitbit", "havit", "haylou", "mibro", "philips", "polar", "ticwatch", "wiky", "withings", "zeblaze"]
+}

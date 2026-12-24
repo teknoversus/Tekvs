@@ -36,6 +36,7 @@ const { injectPwaTags } = require('./lib/pwa-inject');
 const { planFromRegistry, writeRegistry } = require('./lib/pair-registry');
 const { writeDeletedProductRedirects } = require('./lib/deleted-redirects');
 const { writeDirIndexRedirects } = require('./lib/dir-redirects');
+const { applyRedirectImprovements } = require('./lib/yonlendirme-iyilestir');
 const { writeLegacyPageRedirects } = require('./lib/legacy-pages');
 const { splitSitemap } = require('./lib/split-sitemap');
 const { applySocialLinks, applyAdLink } = require('./lib/social-links');
@@ -337,6 +338,9 @@ async function main(){
 
   // ---- Link almayan indeksli sayfalar + index.html linkleri (lib/yetim-baglanti.js; tüm noindex kararlarından sonra) ----
   applyOrphanLinks({ rootDir, products, productSlug: helpers.productSlug });
+
+  // ---- Yönlendirmeler açık sayfalara; açık incelemesi olan "alınır mı" -> inceleme (hiçbir noindex sayfa açılmaz) ----
+  applyRedirectImprovements({ rootDir });
 
   // ---- 65 karakteri aşan başlıklar (lib/baslik-kisalt.js) ----
   applyTitleLimit({ rootDir });

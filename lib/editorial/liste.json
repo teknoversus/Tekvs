@@ -114,14 +114,14 @@
  "rtx-4050-dizustu": {
   "tarih": "2026-11-25",
   "metin": [
-   "RTX 4050 ekran kartlı dizüstüler, oyun için giriş seviyesinin üst kısmı. Kataloğumuzda yaklaşık 12 model var ve fiyatlar 40.000 TL ile 70.000 TL arasında, ortanca 48.000 TL. MSI altı modelle en kalabalık marka; ASUS TUF Gaming A16, Lenovo LOQ, Dell Alienware ve Acer Nitro 16 da listede. HP Victus 15 40.000 TL'nin altında ve bu bandın en ucuz seçeneği.",
-   "RTX 4050, 6 GB bellekle 1080p oyunlarda orta-yüksek ayarlarda yeterli; ancak yeni oyunlarda bellek sınırı hissedilebiliyor. 2025'ten beri çıkan RTX 5050 modelleri benzer fiyata daha yeni mimari sunuyor, bu yüzden 4050'li bir dizüstü almak için indirimli fiyat veya özel bir donanım avantajı aramalısınız. Soğutma, ekran yenileme hızı ve RAM miktarı aynı kartlı modeller arasında fiyat farkını açıklıyor."
+   "RTX 4050 ekran kartlı dizüstüler, oyun için giriş seviyesinin üst kısmı. Kataloğumuzda yaklaşık 12 model var. 24 Aralık 2026'da güncel satıcısı olanlar içinde en ucuzu 52.079 TL'lik HP Victus 15-fb3038nt. ASUS TUF Gaming A16 60.000 TL, MSI Cyborg 15 ise 64.000 TL civarında başlıyor.",
+   "RTX 4050, 6 GB bellekle 1080p oyunlarda orta-yüksek ayarlarda yeterli; ancak yeni oyunlarda bellek sınırı hissedilebiliyor. 2025'ten beri çıkan RTX 5050 modelleri 64.000 TL'den başlıyor ve daha yeni mimari sunuyor, bu yüzden 60.000 TL'nin üstünde 4050'li bir dizüstü almak için indirimli fiyat veya özel bir donanım avantajı aramalısınız. Soğutma, ekran yenileme hızı ve RAM miktarı aynı kartlı modeller arasında fiyat farkını açıklıyor."
   ]
  },
  "rtx-5050-dizustu": {
   "tarih": "2026-11-25",
   "metin": [
-   "RTX 5050 ekran kartlı dizüstüler kataloğumuzda yaklaşık 13 model ve fiyatlar 47.000 TL ile 75.000 TL arasında, ortanca 66.000 TL. Lenovo LOQ, HP Victus ve OMEN, ASUS TUF ve ROG Strix, Monster Abra ve Acer Nitro bu listede. MSI Cyborg 15 en pahalı, Lenovo LOQ Essential 15 ise 47.000 TL civarında en uygun seçenek.",
+   "RTX 5050 ekran kartlı dizüstüler kataloğumuzda yaklaşık 13 model. 24 Aralık 2026'da güncel satıcısı olanlar 64.000 TL'den başlıyor ve 95.000 TL'nin üzerine çıkıyor. Lenovo LOQ, HP Victus ve OMEN, ASUS TUF ve ROG Strix, Monster Abra ve Acer Nitro bu listede. En uygun üç seçenek 63.840 TL'lik HP Victus 15, 64.999 TL'lik HP OMEN 15 ve aynı fiyattaki Lenovo LOQ 15AHP10.",
    "RTX 5050, Nvidia'nın yeni nesil mobil serisinin giriş kartı. 8 GB belleğiyle 4050'ye göre biraz daha rahat, DLSS 4 ve yeni nesil teknolojilere erişim sağlıyor. Fiyat farkı 4050 modellerine göre sınırlıysa 5050 daha mantıklı bir yatırım. İşlemci, RAM türü ve ekran yenileme hızı bu bantta modeller arasında belirgin fark yaratıyor; yalnızca ekran kartı adına değil bütün özelliklere bakın."
   ]
  },
@@ -135,7 +135,7 @@
  "rtx-5090-dizustu": {
   "tarih": "2026-11-25",
   "metin": [
-   "RTX 5090 ekran kartlı dizüstüler, dizüstü dünyasının en üst noktası. Kataloğumuzdaki 15 modelin dağılımı ASUS beş, Monster dört, MSI dört; Dell Alienware 18 Area-51 ve ERAZER Beast 16 da var. Fiyatlar 270.000 TL ile 526.000 TL arasında, ortanca yaklaşık 376.000 TL. MSI Titan 18 HX Dragon Edition ve ASUS ROG Strix SCAR 18 üst uçta duruyor.",
+   "RTX 5090 ekran kartlı dizüstüler, dizüstü dünyasının en üst noktası. Kataloğumuzdaki 15 modelin dağılımı ASUS beş, Monster dört, MSI dört; Dell Alienware 18 Area-51 ve ERAZER Beast 16 da var. Fiyatlar 270.000 TL civarında başlayıp 559.000 TL'ye kadar çıkıyor. Monster Semruk S8, MSI Titan 18 HX Dragon Edition ve ASUS ROG Strix SCAR 18 üst uçta duruyor.",
    "RTX 5090 mobil sürümü 24 GB belleğiyle şu an dizüstülerdeki en güçlü seçenek ve 4K ve yapay zeka işleri için tasarlanmış. Bu fiyat seviyesinde dizüstü genellikle masaüstü yerine geçecek makine olarak alınıyor; ağır, yüksek güç tüketimli ve fanları sesli. Aynı karta sahip modellerin fiyat farkları gövde, işlemci ve ekran kalitesinden kaynaklanıyor. Almadan önce güç adaptörü ve soğutma tasarımına bakmakta fayda var."
   ]
  },
@@ -249,9 +249,9 @@
   "tarih": "2026-12-24",
   "seoTitle": "120 Hz Laptoplar: Oyun Dışında da Değer mi?",
   "seoDesc": "120 Hz ve üzeri laptop ekranları. Ofis için uygun modeller, parlaklık tuzağı ve oyun için doğru Hz.",
-  "kisa": "Oyun için 144-165 Hz yeterli. Ofis için 120 Hz güzel bir ek ama önce parlaklığa ve bellek miktarına bakın. Dell Inspiron 15 3520, 15.449 TL ile en ucuz 120 Hz seçeneği.",
+  "kisa": "Oyun için 144-165 Hz yeterli. Ofis için 120 Hz güzel bir ek ama önce parlaklığa ve bellek miktarına bakın. 25.219 TL'lik Dell Pro 15 Essential PV15255 güncel satıcısı olan en ucuz 120 Hz seçeneği.",
   "metin": [
-   "Oyun laptoplarının neredeyse hepsi 144 Hz'in üzerinde geliyor, orada seçim ölçütü artık ekran kartı. Listedeki ilginç grup, ekran kartı olmayan 20 kadar model. Dell'in Inspiron, Vostro ve Pro Essential serileri 120 Hz ekranı 15-45 bin TL'ye getiriyor.",
+   "Oyun laptoplarının neredeyse hepsi 144 Hz'in üzerinde geliyor, orada seçim ölçütü artık ekran kartı. Listedeki ilginç grup, ekran kartı olmayan 20 kadar model. Dell'in Inspiron, Vostro ve Pro Essential serileri 120 Hz ekranı 25-48 bin TL'ye getiriyor.",
    "Dikkat edilecek nokta bu ucuz ekranların parlaklığı. Aynı sınıfta 220-250 nitlik paneller yaygın ve pencere kenarında yazı okumayı zorlaştırıyor. İlanda nit değeri yoksa üreticinin sayfasında arayın.",
    "Kare hızı sınırı ekran kartında. RTX 4050 ile ağır bir oyunda zaten 60-80 kare alırsınız, 240 Hz ekran bunu artırmaz. Rekabetçi oyuncular dışında kimsenin 165 Hz üzerine para vermesi gerekmiyor."
   ],
@@ -268,9 +268,9 @@
  },
  "12gb-ram-dizustu": {
   "tarih": "2026-12-24",
-  "seoTitle": "16 GB RAM'li Laptoplar: 22 Bin TL'den Başlayan Seçenekler",
+  "seoTitle": "16 GB RAM'li Laptoplar: 25 Bin TL'den Başlayan Seçenekler",
   "seoDesc": "12 GB ve üzeri RAM'li laptoplar. 16 GB kime yeter, 32 GB kime gerekir, lehimli bellek nasıl anlaşılır?",
-  "kisa": "2026'da yeni laptop alıyorsanız alt sınır 16 GB. Kataloğumuzda 22.582 TL'lik ASUS Vivobook Go 15 bu belleği en uygun fiyata veriyor.",
+  "kisa": "2026'da yeni laptop alıyorsanız alt sınır 16 GB. Kataloğumuzda 24.699 TL'lik ASUS Vivobook Go 15 bu belleği en uygun fiyata veriyor.",
   "metin": [
    "Windows 11 açılışta tek başına 5-6 GB bellek kullanabiliyor. 8 GB'lık bilgisayarda tarayıcı ve toplantı programı kalan yeri dolduruyor. 16 GB ile bu sıkışma bitiyor. 32 GB'ı video kurgusu, sanal makine ve büyük oyunlar için düşünün.",
    "Aynı 16 GB her modelde aynı hızda değil. İki modül halinde takılan bellek, tek modülden hızlı çalışır ve dahili ekran kartını da hızlandırır. Tek 16 GB takılı bir bilgisayar alırsanız ikinci yuvaya sonradan modül eklemek ucuz bir yükseltmedir.",
@@ -564,12 +564,12 @@
  "rtx-5060-dizustu": {
   "tarih": "2026-12-24",
   "seoTitle": "RTX 5060 Laptoplar: Aynı Kart, Farklı Hız",
-  "seoDesc": "RTX 5060'lı laptoplar 47 bin TL'den başlıyor. 55 W ile 115 W arasındaki fark, 8 GB bellek ve alınacak modeller.",
-  "kisa": "115 W çalışan bir RTX 5060 alın. 70-81 bin TL arasında Monster Tulpar T7, MSI Katana 17 HX ve ASUS TUF F16 bu değeri veriyor. 50-60 W'lık ince modeller belirgin yavaş.",
+  "seoDesc": "RTX 5060'lı laptoplar 70 bin TL'den başlıyor. 55 W ile 115 W arasındaki fark, 8 GB bellek ve alınacak modeller.",
+  "kisa": "115 W çalışan bir RTX 5060 alın. 87-97 bin TL arasında Casper Excalibur G870, ASUS TUF F16 ve MSI Katana 17 HX bu değeri veriyor. 50-60 W'lık ince modeller belirgin yavaş.",
   "metin": [
    "RTX 5060'ı satın alırken kartın değil soğutmanın parasını ödüyorsunuz. Kataloğumuzda MSI Cyborg 15'te kart 55 W, Lenovo LOQ 15IRX10'da 100 W, Katana 17 HX ve TUF F16'da 115 W alıyor. Üçünün de kutusunda aynı RTX 5060 yazıyor.",
    "8 GB ekran belleği 1920x1200 ekranda yeterli. 2560x1600'de yeni oyunların yüksek doku ayarı sığmayabilir, takılma başlar. O çözünürlükte oynayacaksanız RTX 5070 Ti'ye bütçe ayırın ya da dokuyu orta ayara çekin.",
-   "24 Aralık 2026'da en ucuz model 47.399 TL'lik LOQ 15IRX10. 512 GB disk ve FreeDOS ile geliyor. Windows yüklü, 1 TB'lık LOQ 17IRX10 ise 54.935 TL. Lisans ve disk masrafını eklediğinizde ikisi arasındaki fark kapanıyor."
+   "24 Aralık 2026'da güncel satıcısı olan en ucuz model 69.999 TL'lik HP OMEN 15-gb0015nt. Windows yüklü, 1 TB'lık Lenovo LOQ 17IRX10 ise 73.489 TL. Eylülde 50 bin TL civarında görülen ilanlar artık yok. LOQ 15IRX10'un 83JE00ENTR kodlu sürümü bugün 105 bin TL'ye yakın, yani aynı seride kod kod fiyat bakın."
   ],
   "sss": [
    {
@@ -585,11 +585,11 @@
  "rtx-5070-dizustu": {
   "tarih": "2026-12-24",
   "seoTitle": "RTX 5070 ve 5070 Ti Laptoplar: 8 GB mı 12 GB mı?",
-  "seoDesc": "RTX 5070 ile RTX 5070 Ti arasındaki bellek farkı neden önemli? 92 bin TL'den başlayan modeller ve öneriler.",
-  "kisa": "Mümkünse RTX 5070 Ti alın. 12 GB belleği, 8 GB'lık RTX 5070'e göre yıllarca daha uzun yeter. En uygun Ti modeli kataloğumuzda 125.999 TL'lik Acer Predator Helios Neo 16 AI.",
+  "seoDesc": "RTX 5070 ile RTX 5070 Ti arasındaki bellek farkı neden önemli? 100 bin TL'den başlayan modeller ve öneriler.",
+  "kisa": "Mümkünse RTX 5070 Ti alın. 12 GB belleği, 8 GB'lık RTX 5070'e göre yıllarca daha uzun yeter. Güncel satıcısı olan en uygun Ti modeli kataloğumuzda 153.115 TL'lik Acer Predator Helios Neo 16 AI.",
   "metin": [
    "RTX 5070 dizüstünde 8 GB bellekle geliyor, yani RTX 5060 ile aynı. Hızı daha yüksek ama bellek dolunca bu hız kullanılamıyor. RTX 5070 Ti'de 12 GB var. 2560x1600 ekranda oynayanlar için aradaki en önemli fark bu.",
-   "RTX 5070 yine de anlamsız değil. 92.118 TL'lik HP OMEN 16 gibi 1920x1200 ekranlı modellerde 8 GB rahat yetiyor. Bu ekranla RTX 5060'a göre yüksek kare hızı alırsınız. Fiyatı 120 bin TL'yi geçen RTX 5070'lerde ise Ti'ye çok yaklaşıyorsunuz, orada durmayın.",
+   "RTX 5070 yine de anlamsız değil. 1920x1200 ekranlı modellerde 8 GB rahat yetiyor ve RTX 5060'a göre yüksek kare hızı alırsınız. MSI Crosshair A16 HX 118.000 TL ile bu gruptan. Fiyatı 140 bin TL'yi geçen RTX 5070'lerde ise Ti'ye çok yaklaşıyorsunuz, orada durmayın.",
    "Bazı ilanlarda RTX 5070 için 12 GB yazıyor. Kataloğumuzda da böyle kayıtlar gördük. Üreticinin sayfasında Ti ibaresi yoksa 8 GB olarak kabul edin ve faturadan önce yazılı teyit isteyin."
   ],
   "sss": [
@@ -606,21 +606,21 @@
  "30000-60000-dizustu": {
   "tarih": "2026-12-24",
   "seoTitle": "30.000-60.000 TL Laptoplar: Ofis, Okul ve Oyun İçin Seçim",
-  "seoDesc": "30-60 bin TL'ye MacBook Air M4 de alınır, RTX 5060'lı oyun laptopu da. Kullanıma göre en doğru modeller.",
-  "kisa": "Taşımak için 49.999 TL'lik MacBook Air M4, oyun için 47.399 TL'lik RTX 5060'lı Lenovo LOQ, ofis için 36-39 bin TL'lik 16 GB'lık IdeaPad Slim 3 alınır.",
+  "seoDesc": "30-60 bin TL'ye 16 GB'lık ofis laptopu da alınır, RTX 4050'li oyun laptopu da. Kullanıma göre en doğru modeller.",
+  "kisa": "Ofis için 35-38 bin TL'lik 16 GB'lık IdeaPad Slim 3, oyun için 52.079 TL'lik RTX 4050'li HP Victus 15, taşımak için 59.900 TL'lik 1,36 kiloluk Lenovo ThinkBook 14 alınır.",
   "metin": [
-   "Bu aralık laptop pazarının en verimli yeri. Alt sınırda sağlam bir ofis bilgisayarı, üst sınırda yeni nesil oyun laptopu var. Karar vermeden önce tek soruya cevap verin: bilgisayar masada mı duracak, çantada mı gezecek?",
-   "Oyun için 45 bin TL'nin altında RTX 3050 ve RTX 3060'lı eski modeller göreceksiniz. 47 bin TL'de RTX 5050 ve 5060 başladığı için bunlar yalnız büyük indirimde alınır. MSI Katana 15 gibi RTX 4060'lı modeller 45 bin TL civarında hâlâ iyi alışveriş.",
+   "Bu aralık laptop pazarının en verimli yeri. Alt sınırda sağlam bir ofis bilgisayarı, üst sınırda RTX 4050'li oyun laptopu var. Karar vermeden önce tek soruya cevap verin: bilgisayar masada mı duracak, çantada mı gezecek?",
+   "Oyun için 49-56 bin TL arasında RTX 3050'li Lenovo LOQ, ASUS TUF F16 ve Acer Nitro Lite göreceksiniz. Aynı parada RTX 4050'li Victus 15 dururken bunlara gerek yok. RTX 5050 için 64 bin TL, RTX 5060 için 70 bin TL gerekiyor.",
    "Ofis için en pahalı işlemciyi kovalamayın. i5-13420H ya da Ryzen 7 5825U günlük işte i7'den ayırt edilmez. Farkı bellek, ekran parlaklığı ve klavye yaratır. 8 GB'lık modellere bu bütçede bakmayın, 16 GB'lık seçenek bol."
   ],
   "sss": [
    {
     "q": "50 bin TL'ye MacBook mu Windows mu?",
-    "a": "Oyun ve Windows'a özel program yoksa MacBook Air M4. Oyun varsa RTX 5050 ya da 5060'lı Windows laptop."
+    "a": "Bu parada Windows. Yeni MacBook Air modelleri 72 bin TL'den başlıyor, 40 bin TL'lik MacBook Neo ise 8 GB bellekli. 16 GB'lık bir Windows laptop daha uzun gider."
    },
    {
     "q": "40 bin TL'ye oyun laptopu olur mu?",
-    "a": "Hafif oyunlar için evet, RTX 3050 ve 4050'li modeller var. Biriktirip 47 bin TL'ye çıkmak çok daha uzun ömürlü bir kart verir."
+    "a": "Yeni ürün olarak zor, RTX 3050'li modeller bile 49 bin TL civarında. 52 bin TL'ye çıkarsanız RTX 4050'li Victus 15 alabilirsiniz."
    }
   ]
  },
@@ -628,16 +628,16 @@
   "tarih": "2026-12-24",
   "seoTitle": "60.000 TL Üstü Laptoplar: Fazla Para Neye Gidiyor?",
   "seoDesc": "60 bin TL üzeri laptoplarda oyun, iş ve içerik üretimi için seçim. Hangi basamakta durmak mantıklı?",
-  "kisa": "Çoğu oyuncu için 70-81 bin TL'deki RTX 5060, içerik üreticisi için 126 bin TL civarındaki RTX 5070 Ti yeterli. 200 bin TL'nin üstü yalnızca işini bilgisayarla kazananlara mantıklı.",
+  "kisa": "Çoğu oyuncu için 70-97 bin TL'deki RTX 5060, içerik üreticisi için 153 bin TL civarındaki RTX 5070 Ti yeterli. 200 bin TL'nin üstü yalnızca işini bilgisayarla kazananlara mantıklı.",
   "metin": [
-   "60 bin TL'yi geçince fiyat hızla, performans yavaş artıyor. 75 binden 125 bine çıkarken oyunda net bir sıçrama yaşarsınız. 250 binden 400 bine çıkarken çoğunlukla daha ince gövde, daha iyi ekran ve bir üst kartın son yüzde yirmisini alırsınız.",
-   "İş için bakanlar oyun laptopuna mecbur değil. ThinkPad ve EliteBook modelleri 61 bin TL'den başlıyor. Klavyesi, servis ağı ve yedek parçası oyun laptoplarından iyi. Muhasebe, avukatlık ya da saha işi için bunlar daha doğru.",
+   "60 bin TL'yi geçince fiyat hızla, performans yavaş artıyor. 90 binden 150 bine çıkarken oyunda net bir sıçrama yaşarsınız. 250 binden 400 bine çıkarken çoğunlukla daha ince gövde, daha iyi ekran ve bir üst kartın son yüzde yirmisini alırsınız.",
+   "İş için bakanlar oyun laptopuna mecbur değil. ThinkPad modelleri 64 bin TL'den başlıyor. Klavyesi, servis ağı ve yedek parçası oyun laptoplarından iyi. Muhasebe, avukatlık ya da saha işi için bunlar daha doğru.",
    "Pahalı modelde pazarlık konusu garanti olsun. Yerinde servis ve kaza sigortası, 150 bin TL'lik bilgisayarda gerçekten değerli. Pazaryerinde tek satıcıda görünen modeller ithal olabilir, garanti belgesindeki firma adını sorun."
   ],
   "sss": [
    {
     "q": "100 bin TL'ye hangi laptop?",
-    "a": "Oyun için RTX 5070'li 1920x1200 ekranlı modeller, taşımak için MacBook Air 15 M5 ya da OLED'li Zenbook."
+    "a": "Oyun için 115 W çalışan RTX 5060'lı modeller, taşımak için 72 bin TL'lik MacBook Air M5 ya da OLED'li Zenbook."
    },
    {
     "q": "Pahalı laptop daha mı uzun gider?",

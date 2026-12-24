@@ -822,58 +822,148 @@
   "sonuc": "Fiyatı belli, büyük ekran seçeneği olan model arıyorsanız Sunny."
  },
  "apple-vs-asus-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "MacBook mu ASUS mu? Zenbook, TUF ve Air Karşılaştırma",
+  "seoDescription": "MacBook Air M5 72.500 TL, 990 gramlık ASUS Zenbook A14 76.000 TL. Uygun fiyatlı Windows için 31.000 TL'lik Vivobook 15 hâlâ güçlü seçenek.",
+  "kisa": "Taşınabilir bir bilgisayara 70.000 TL ve üzeri ayırdıysanız MacBook Air M5 alın. 31.000 TL'ye iş görecek Windows bilgisayar için ASUS Vivobook 15 yeterli. Oyun ya da ekran kartı isteyen işler için ASUS TUF A16.",
   "metin": [
-   "Apple kataloğumuzda 15 MacBook modeliyle 34-217 bin TL aralığında yer alıyor; giriş noktası M1 ve M3'lü MacBook Air ile A18 Pro işlemcili MacBook Neo. Asus ise 35 modelle 22-515 bin TL aralığında, Vivobook ile bütçe, Zenbook ile ince-hafif, TUF ve ROG ile oyun serileri sunuyor.",
-   "Aynı 35-45 bin TL bandında ASUS, RTX 3050/4050'li TUF modelleri sunarken MacBook Air fansız ve sessiz bir deneyim veriyor. ASUS'un Zenbook OLED serisi ise ekran kalitesinde MacBook'a en yakın Windows alternatiflerinden."
+   "Apple bu ay ilginç bir şey yapıyor: yeni MacBook Air M5 yaklaşık 72.500 TL, eski M4'lü sürüm 80.000 TL. Kararınızı etkileyecek ASUS'ları da bu yüzden M5'in yanına koyuyoruz.",
+   "En yakın rakip Zenbook A14. 76.000 TL, 16 GB RAM, 512 GB disk ve 990 gram, yani Air'den 250 gram hafif. Ekranı 1920 x 1200, Air'inki 2560 x 1664. İşlemcisi Snapdragon olduğundan bazı eski Windows programları takılabilir. Uçakta yaşayan biri Zenbook'u sevebilir, ortalama kullanıcı için Air M5 daha sorunsuz.",
+   "Windows'a mecbur olup hafif model arayanlar ExpertBook P5'e baksın. 1,27 kilo, 144 Hz ve 68.800 TL. Intel işlemcili olduğu için program uyumu derdi yok, Windows'u ise ayrıca kurmanız gerekiyor.",
+   "Bütçe 30.000 TL dolayındaysa MacBook konuşmaya gerek yok. Vivobook 15 X1504VA-BQ4126W, 16 GB RAM ve Windows 11 ile 31.000 TL. MacBook Neo 39.500 TL ve 8 GB'ta kalıyor. Neo'yu daha hafif gövdesi ve ekranı için seçenler olur, bellek isteyen Vivobook'ta kalsın. Disk de Vivobook'ta iki katı, 512 GB.",
+   "Oyunda ASUS tek başına. TUF A16 FA608UM, RTX 5060 ve 32 GB RAM ile 89.300 TL. Kurgu yapıp oyun oynamayan için ise 103.000 TL'lik MacBook Pro 14 (M5), RTX 5070'li ProArt P16'dan 87.000 TL ucuz. Önce programınızın Mac sürümüne bakın."
   ],
-  "sonuc": "Oyun oynayacaksanız ya da Windows yazılımlarına ihtiyacınız varsa ASUS; uzun pil, sessizlik ve ekran kalitesi öncelikse MacBook Air."
+  "sonuc": "Taşınabilir günlük bilgisayar için MacBook Air M5, uygun fiyatlı Windows ve oyun için ASUS.",
+  "sss": [
+   {
+    "q": "Vivobook 15'in iki sürümünden hangisi?",
+    "a": "BQ4126W kodlu olan. 16 GB RAM ile 31.000 TL. NJ009W kodlusu aynı işlemciyi 8 GB bellekle taşıyor ve 34.800 TL istiyor. Mağaza görevlisi ikisine de Vivobook 15 diyecektir, kutunun üzerindeki kodu okuyun."
+   },
+   {
+    "q": "Air M5 mi, MacBook Pro 14 mü?",
+    "a": "İkisinde de M5 ve 16 GB RAM var. Pro 14 yaklaşık 103.000 TL'ye 120 Hz ekran ve 1 TB disk veriyor, 300 gram ağır. Uzun video dışa aktarmıyorsanız Air yeter, 30.000 TL size kalır."
+   }
+  ]
  },
  "apple-vs-casper-dizustu": {
   "tarih": "2026-12-24",
-  "seoTitle": "Casper mı MacBook mu? Öğrenci, Ofis ve Oyun İçin Hangisi",
-  "seoDescription": "Oyun için Casper Excalibur, ofis ve öğrenci kullanımı için MacBook Air. 14.000 TL'den başlayan modellerle hangi bütçede hangisi mantıklı.",
-  "kisa": "Oyun oynayacaksanız ya da Windows programı şartsa Casper, ders, ofis ve uzun yıllar kullanım için MacBook Air alın. Bütçe 25.000 TL'nin altındaysa seçenek Casper Nirvana. 50.000 TL civarında 16 GB RAM'li MacBook Air M4 çoğu kişi için daha doğru.",
+  "seoTitle": "Casper mı MacBook mu? Öğrenci, Ofis ve Oyun İçin",
+  "seoDescription": "MacBook Neo 39.500, Air M5 72.500 TL. RTX 5060'lı Casper Excalibur G870 ise 87.500 TL. Ders, ofis ve oyun için hangisi doğru seçim?",
+  "kisa": "Ders ve ofis için MacBook alın: dar bütçede Neo, uzun yıllar kullanacaksanız Air M5. Oyun oynuyorsanız ya da Windows programı şartsa Casper Excalibur G870'e bakın. Ucuz Casper Nirvana'ların güncel fiyatını bulamadık.",
   "metin": [
-   "Casper ile Apple'ı karşılaştıranların çoğu aslında bütçesini uzatıp uzatmamayı düşünüyor. Doğru cevap kullanacağınız programa bağlı, markaya değil.",
-   "25.000 TL'nin altında Apple'ın yeni ürünü yok. Casper Nirvana X500, Core i5-1235U işlemci ve 8 GB RAM ile yaklaşık 19.000 TL. Ödev, tarayıcı ve Office için yeter. Listede daha ucuz görünen S500'ün işlemcisi 10. nesil i5-10210U. Aradaki 5.000 TL'yi verip yeni nesli almak daha doğru.",
-   "34.000 ile 50.000 TL arasında işler değişiyor. MacBook Air M1 hâlâ satılıyor ama 8 GB RAM'i artırılamıyor. 50.000 TL civarındaki MacBook Air M4 ise 16 GB RAM'le geliyor. Fansız çalışıyor, pili gün boyu yetiyor ve ikinci elde değerini Windows bilgisayarlardan daha iyi koruyor.",
-   "Oyun söz konusuysa MacBook'u listeden çıkarın. Casper Excalibur G870, Core i7-13620H işlemciyle yaklaşık 52.000 TL'den başlıyor ve ayrı ekran kartı var. Karşılığında daha ağır, daha sesli ve prizden uzakta kısa ömürlü.",
-   "Bölümünüz mimarlık, makine ya da inşaatsa almadan önce derslerde kullanılan programlara bakın. SolidWorks ve benzeri birçok yazılım yalnızca Windows'ta çalışıyor. Muhasebe programları ve bazı kurum uygulamaları için de aynı durum geçerli."
+   "Casper ile Apple arasında kalanların çoğu iki sorudan birine takılıyor: oyun oynayacak mıyım, okuldaki program Mac'te çalışıyor mu? İkisine de hayır diyorsanız ya da yalnız ikincisine evet diyorsanız MacBook tarafındasınız.",
+   "MacBook Neo, 24 Aralık 2026'da kataloğumuzda yaklaşık 39.500 TL. 1,23 kilo, ekranı Full HD'den keskin, belleği 8 GB ve diski 256 GB. Not tutmak, araştırma yapmak ve dizi izlemek için uygun. Dört yıllık bölümü tek bilgisayarla bitirmek isteyen, 72.500 TL'lik Air M5'e çıkabiliyorsa çıksın; onda 16 GB RAM ve 512 GB disk var.",
+   "Casper'ın eli oyunda güçlü. Excalibur G870.1362-CF60A, RTX 5060, 24 GB RAM ve 165 Hz ekranla 87.500 TL. Ağırlığı 2,5 kilo, yani iki MacBook Air kadar. Her gün derse taşımadan önce çantanızı bununla bir tartın. Windows kaydımızda yazmıyor, yüklü gelip gelmediğini satıcıdan öğrenin.",
+   "Uygun fiyatlı Casper arayanlara kötü haberimiz var. Kataloğumuzdaki 11 modelden yalnız iki Excalibur'un güncel satıcısı bulundu. Mağazada bir Nirvana teklif edilirse işlemci kuşağına, RAM'e ve Windows'un lisanslı olup olmadığına bakın. 8 GB bellekli eski bir i5 için MacBook Neo'ya yaklaşan bir fiyat ödemeyin.",
+   "Mimarlık, makine ya da inşaat okuyacaklar bölümün program listesini istesin. SolidWorks gibi yazılımlar Windows istiyor, bu durumda MacBook ne kadar hafif olursa olsun işinizi görmez."
   ],
-  "sonuc": "Oyun ve Windows programı: Casper Excalibur. Ders, ofis ve uzun ömür: 16 GB RAM'li MacBook Air. En düşük bütçe: Casper Nirvana X500."
+  "sonuc": "Ders ve ofis için MacBook Neo ya da Air M5, oyun ve Windows'a bağlı bölümler için Casper Excalibur G870.",
+  "sss": [
+   {
+    "q": "64 GB RAM'li Casper Excalibur G915 öğrenciye gerekir mi?",
+    "a": "Gerekmez. Yaklaşık 155.000 TL ve ekran kartı, 87.500 TL'lik G870'teki gibi RTX 5060. Fazla belleği ağır üç boyutlu projeler doldurur. Lisans öğrencisi aradaki parayı monitöre ve yazılıma ayırırsa daha çok faydalanır."
+   },
+   {
+    "q": "MacBook Neo'nun 256 GB diski öğrenciye yeter mi?",
+    "a": "Belge, sunum ve PDF için yeter. Telefon fotoğraflarını ve videoları bilgisayarda biriktirirseniz dolar. Bulut aboneliği ya da küçük bir harici SSD bu açığı ucuza kapatır, baştan bunu bütçeye ekleyin."
+   }
+  ]
  },
  "apple-vs-dell-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Dell mi MacBook mu? Vostro, Neo ve Air Farkı",
+  "seoDescription": "Dell Vostro 3530 45.000 TL ve Windows'suz, MacBook Neo 39.500 TL. XPS 13'ün güncel fiyatı yok. Ofis ve okul için hangisi doğru, anlattık.",
+  "kisa": "Windows zorunluluğunuz yoksa MacBook alın: dar bütçede Neo, uzun kullanımda Air M5. Dell'i şirket programları Windows istiyorsa ve kurulumu yapacak biri varsa düşünün. Güncel fiyatlı dört Dell'in hiçbirinde Windows yüklü değil.",
   "metin": [
-   "Apple kataloğumuzda 15 MacBook modeliyle 34-217 bin TL aralığında yer alıyor; giriş noktası M1 ve M3'lü MacBook Air ile A18 Pro işlemcili MacBook Neo. Dell ise 14 modelle 15-363 bin TL aralığında, Inspiron ve Vostro ile iş ve günlük kullanım, XPS ve Alienware ile üst segment sunuyor.",
-   "Dell'in Vostro ve Pro Essential modelleri entegre grafikli, iş odaklı ve genelde MacBook Air'den ucuz; ancak ekran parlaklığı ve pil ömrü belirgin şekilde geride. Kurumsal yazılım ve Windows zorunluluğu varsa Dell mantıklı."
+   "Dell almaya niyetlenenlerin aklında çoğunlukla XPS 13 ya da Alienware var. İkisinin de 24 Aralık 2026'da güncel fiyatı bulunamadı. Kataloğumuzdaki 14 Dell'den geriye satıcısı olan dört sade ofis modeli kalıyor, karşılaştırma da onların üzerinden yürüyor.",
+   "Vostro 3530 yaklaşık 45.000 TL. Core i5-1334U, 16 GB RAM ve 120 Hz Full HD ekran, 1,63 kilo, FreeDOS. MacBook Neo 39.500 TL, 1,23 kilo ve açar açmaz kullanıma hazır. Dell'in belleği de diski de iki katı, Neo'nun ekranı daha keskin. Evde tek başına kullanacak birine Neo, muhasebe programı çalıştıracak ofise Vostro uyar.",
+   "25.000 TL civarında Apple yok. Dell Pro 15 Essential PV15255, Ryzen 5 7520U ve 8 GB RAM ile 25.200 TL. Kardeşi PV15250 Ubuntu ile geliyor, 280 gram daha hafif ama işlemcisi Core 3. Bu paraya Windows'suz Dell almadan önce Windows'lu Lenovo IdeaPad Slim 3'e de bakın, 24.800 TL.",
+   "Bütçesi geniş olana Dell'de gösterecek güncel bir model bulamıyoruz. MacBook Air M5, 16 GB RAM ve 512 GB diskle 72.500 TL ve 1,24 kilo. Kendi işini yapan danışman, öğretmen ya da öğrenci için bu sayfadaki en rahat bilgisayar o.",
+   "XPS 13 teklifi alırsanız elinizdeki ölçü Air M5 olsun. Windows size lazım değilse Air'den pahalı bir XPS'e para vermeyin."
   ],
-  "sonuc": "Kurumsal kullanım ve Windows için Dell; hafiflik, pil ve sessizlik için MacBook Air."
+  "sonuc": "Kişisel kullanımda MacBook Neo ya da Air M5, Windows'a bağlı ofiste kurulumu göze alarak Dell Vostro 3530.",
+  "sss": [
+   {
+    "q": "Dell Pro 15 Essential'ın 48.000 TL'lik sürümü alınır mı?",
+    "a": "Hayır. Core i5-1334U, 16 GB RAM ve 512 GB diskle geliyor, yani donanımı Vostro 3530 ile aynı. Vostro 3.300 TL daha ucuz. İkisinde de Windows yok, lisans masrafı aynı kalıyor."
+   },
+   {
+    "q": "Şirket için Dell alırken Windows nasıl çözülür?",
+    "a": "Fatura kesen bayiden Windows 11 Pro lisansını ve kurulumu aynı teklifte isteyin. Böylece bilgisayarın gerçek maliyetini görürsünüz. Aynı anda birkaç cihaz alıyorsanız Windows'lu başka markalardan da teklif toplayın."
+   }
+  ]
  },
  "apple-vs-hp-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "HP mi MacBook mu? İş, Okul ve Oyun İçin Hangisi",
+  "seoDescription": "RTX 4050'li HP Victus 52.000 TL, MacBook Air M5 72.500 TL. Günlük iş, taşınabilirlik ve oyun için hangisi mantıklı, Aralık 2026 fiyatlarıyla.",
+  "kisa": "Oyun oynuyorsanız HP Victus ya da OMEN alın, MacBook bu iş için yapılmadı. Oyun yoksa ve bilgisayar her gün çantada gezecekse 72.500 TL'lik MacBook Air M5, bütçe 40.000 TL civarındaysa MacBook Neo daha iyi seçim.",
   "metin": [
-   "Apple kataloğumuzda 15 MacBook modeliyle 34-217 bin TL aralığında yer alıyor; giriş noktası M1 ve M3'lü MacBook Air ile A18 Pro işlemcili MacBook Neo. HP ise 21 modelle 25-174 bin TL aralığında, Pavilion ve HP 15 ile günlük kullanım, Victus ve OMEN ile oyun modelleri sunuyor.",
-   "HP'nin Victus ve OMEN modelleri 40-55 bin TL bandında RTX 4050-5050 kartlarla oyun oynatabiliyor; MacBook Air bu bütçede oyun yerine sessizlik ve pil ömrü sunuyor. HP'nin yaygın servis ağı satın alma sonrası destekte avantaj."
+   "HP'nin kataloğumuzdaki 16 dizüstünden yalnız yedisi için güncel satıcı bulabildik ve bunların beşi oyuncu modeli. Bu yüzden karşılaştırma kendiliğinden ikiye ayrılıyor: oyun oynayanlar ve oynamayanlar.",
+   "Oynayanlardan başlayalım. Victus 15-fb3038nt, 24 Aralık 2026'da yaklaşık 52.000 TL; RTX 4050, 16 GB RAM ve Windows 11 bir arada. OMEN 15-gb0015nt ise RTX 5060 ile 70.000 TL, fakat FreeDOS ile geldiği için Windows'u sizin kurmanız gerekiyor. Aynı paraya MacBook Air alan biri daha ince bir bilgisayar kazanır, oyun kütüphanesinin çoğunu kaybeder.",
+   "Oyun oynamayanlar için tablo Apple'dan yana. HP AI 15 yaklaşık 47.000 TL, 16 GB RAM'li ve 1,65 kilo. MacBook Neo 39.500 TL, 1,23 kilo, ekranı da daha keskin. Neo'nun zayıf tarafı 8 GB bellek ile 256 GB disk. Onlarca sekme ve büyük Excel dosyalarıyla çalışıyorsanız HP'yi, ders ve yazı ağırlıklıysanız Neo'yu alın.",
+   "Bilgisayarı uzun yıllar kullanacaklara MacBook Air M5 öneriyoruz. 16 GB RAM ve 512 GB diskle 72.500 TL. Bir önceki M4'lü Air 80.000 TL'ye satılıyor ve diski yarısı kadar, yani mağazada \"M4 indirimde\" sözüne kanmayın.",
+   "HP 2N2N7EA'yı ise ucuz diye almayın. 27.000 TL'ye Core i3, 8 GB RAM ve 256 GB disk veriyor, üstelik Windows'u yok. Bu bütçede biraz bekleyip Neo'ya para biriktirmek ya da başka markaların Windows'lu modellerine bakmak daha akıllıca."
   ],
-  "sonuc": "Oyun ve Windows ekosistemi için HP; pil ömrü ve yapı kalitesi için MacBook."
+  "sonuc": "Oyun için HP Victus ya da OMEN, taşınacak günlük bilgisayar için MacBook Air M5, daha dar bütçede MacBook Neo.",
+  "sss": [
+   {
+    "q": "Victus'un RTX 4050'li modeli mi, RTX 5050'li modeli mi?",
+    "a": "RTX 5050'li Victus 15-fa2021nt yaklaşık 64.000 TL, RTX 4050'li olan 52.000 TL. İkisinde de 16 GB RAM ve Windows var. Bütçeniz 64.000 TL'ye çıkıyorsa 1.000 TL daha ekleyip 24 GB bellekli OMEN 15-gb0008nt'ye bakın."
+   },
+   {
+    "q": "MacBook'ta Excel ve Word sorunsuz çalışır mı?",
+    "a": "Evet, Office'in Mac sürümü var. Sıkıntı makro kullanan eski Excel dosyalarında ve yalnız Windows için yazılmış muhasebe programlarında çıkabilir. İş yerinizin kullandığı programları satın almadan önce sorun."
+   }
+  ]
  },
  "apple-vs-lenovo-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "MacBook mu Lenovo mu? Bütçeye Göre Hangisi Alınır",
+  "seoDescription": "Windows yüklü IdeaPad Slim 3 24.800 TL, MacBook Neo 39.500 TL, Air M5 72.500 TL. Ders, ofis ve oyun için bütçe basamaklarıyla karşılaştırma.",
+  "kisa": "35.000 TL'ye kadar Lenovo IdeaPad Slim 3 alın, bu parayla yeni MacBook gelmiyor. 70.000 TL civarında Windows şart değilse MacBook Air M5, şartsa Lenovo Yoga 7 2-in-1 doğru tercih. Oyun için LOQ 17IRX10'a bakın.",
   "metin": [
-   "Apple kataloğumuzda 15 MacBook modeliyle 34-217 bin TL aralığında yer alıyor; giriş noktası M1 ve M3'lü MacBook Air ile A18 Pro işlemcili MacBook Neo. Lenovo ise 45 modelle 20-297 bin TL aralığında, IdeaPad ile bütçe, ThinkPad ile iş, Yoga ile ince-premium ve LOQ/Legion ile oyun serileri sunuyor.",
-   "Lenovo 45 modelle en geniş seçeneği sunuyor; IdeaPad Slim modelleri MacBook Air'in yarı fiyatına iniyor ama ekran ve pil kalitesi o seviyede değil. ThinkPad klavyesi ve dayanıklılığı yazı ağırlıklı çalışanlar için MacBook'a güçlü bir alternatif."
+   "Cebinizde 25.000 TL varsa cevap kısa: Lenovo. IdeaPad Slim 3'ün 82XQ00JKTX kodlu sürümü yaklaşık 24.800 TL ve Windows 11 yüklü. 8 GB RAM'i ödev, e-posta ve video için yeter.",
+   "35.000 TL'de hâlâ Lenovo. Slim 3 15ABR8, Ryzen 7 5825U ve 16 GB bellekle 35.300 TL. MacBook Neo 39.500 TL; 8 GB RAM ve 256 GB disk taşıyor. Neo daha hafif, ekranı daha keskin. Yine de aynı anda çok program açan birine 16 GB'lık Lenovo'yu öneririz.",
+   "Asıl karşılaşma 70.000 TL dolayında. MacBook Air M5 yaklaşık 72.500 TL, 16 GB RAM, 512 GB disk ve 1,24 kilo. Lenovo Yoga 7 2-in-1 ise 66.600 TL; Windows 11, 1 TB disk ve 1,38 kilo. Yoga'nın ekranı geriye katlanıyor, toplantıda tablet gibi tutulabiliyor. Air'in ekranı daha yüksek çözünürlüklü ve fansız olduğu için ses çıkarmıyor. Programlarınız Mac'te varsa Air'i alın.",
+   "ThinkPad'e adı için yönelenler etiketi iyi okusun. E14 Gen 5, 8 GB RAM ve FreeDOS ile 64.500 TL istiyor. Bu paraya Yoga varken bunu savunamayız.",
+   "Oyunda MacBook yarışa girmiyor. LOQ 17IRX10 (83JE012MTR), RTX 5060 ve Windows 11 ile 73.500 TL. 2,9 kiloluk gövdesi yüzünden onu masada duracak bilgisayar olarak düşünün. Okula taşınacak oyun bilgisayarı arıyorsanız 15 inçlik LOQ 15AHP10, 2,4 kilo ve 78.200 TL."
   ],
-  "sonuc": "Seçenek çeşitliliği ve oyun için Lenovo; uzun pil ve sessizlik için MacBook Air."
+  "sonuc": "35.000 TL'ye kadar ve oyunda Lenovo, 70.000 TL civarında günlük kullanım için MacBook Air M5.",
+  "sss": [
+   {
+    "q": "MacBook Air M1 hâlâ alınır mı?",
+    "a": "Bu fiyatla hayır. Kataloğumuzda yaklaşık 49.400 TL ve 8 GB RAM ile 256 GB diskli. Daha yeni işlemcili MacBook Neo aynı bellek ve diskle 39.500 TL. M1'i ancak çok ucuza ikinci el bulursanız düşünün."
+   },
+   {
+    "q": "Lenovo'da FreeDOS yazması neyi değiştirir?",
+    "a": "Bilgisayar Windows'suz gelir, kurulum ve lisans size kalır. IdeaPad Slim 3'ün iki yakın sürümünden 82XQ00RWTX FreeDOS'lu olduğu halde 25.800 TL, Windows'lu 82XQ00JKTX ise 24.800 TL. Kod okumak burada para kazandırıyor."
+   }
+  ]
  },
  "apple-vs-monster-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Monster mı MacBook mu? Oyun ve Okul İçin Hangisi",
+  "seoDescription": "Monster Tulpar T7 RTX 5060 ile 103.000 TL, MacBook Air M5 72.500 TL. Oyun, ağırlık ve bölüm programlarına göre hangisi size uygun?",
+  "kisa": "Oyun oynuyor ya da ekran kartı isteyen Windows programları kullanıyorsanız Monster Tulpar T7 alın, 103.000 TL'den başlıyor. Oyun yoksa ve bilgisayar her gün çantada taşınacaksa 72.500 TL'lik MacBook Air M5 hem ucuz hem rahat.",
   "metin": [
-   "Apple kataloğumuzda 15 MacBook modeliyle 34-217 bin TL aralığında yer alıyor; giriş noktası M1 ve M3'lü MacBook Air ile A18 Pro işlemcili MacBook Neo. Monster ise 16 modelle 34-442 bin TL aralığında, tamamen oyun odaklı Tulpar ve Abra serileri sunuyor.",
-   "Monster'ın her modeli harici ekran kartlı ve oyun için tasarlanmış; MacBook'la aynı ihtiyaca hitap etmiyor. Monster'ın avantajı yükseltilebilir RAM/SSD ve yerli servis; MacBook'un avantajı taşınabilirlik ve pil ömrü."
+   "2,65 kiloya karşı 1,24 kilo. Tulpar T7 ile MacBook Air'i yan yana koyunca ilk hissedeceğiniz fark bu. Biri masada güç üretmek için, öteki yanınızda gezmek için tasarlanmış ve karar çoğu kişide burada bitiyor.",
+   "Monster'da oyun için başlangıç modelimiz Tulpar T7 V26.3.3. Markanın kendi mağazasında 24 Aralık 2026'da yaklaşık 103.000 TL; 115 W'lık RTX 5060, 16 GB RAM ve Windows 11 var. Aynı paraya Apple'da MacBook Pro 14 (M5) alınıyor: 120 Hz keskin ekran, 1 TB disk ve 1,55 kilo. Oyuncu Tulpar'ı, video kurgulayan Mac'i seçsin.",
+   "60.000 TL'lik Abra A5 V21.6'ya gelince, onu önermiyoruz. Ekran kartı 4 GB bellekli RTX 3050, Windows da yüklü değil. Oyun bütçeniz bu kadarsa RTX 4050'li HP Victus 15-fb3038nt 52.000 TL'ye daha iyi iş görür.",
+   "Oyun oynamayan öğrenci için hesap kolay. MacBook Air M5, 16 GB RAM ve 512 GB diskle Tulpar'dan 30.000 TL ucuz. Daha dar bütçede MacBook Neo 39.500 TL, belleği 8 GB ve diski 256 GB. İkisi de Office ve tarayıcı için fazlasıyla yeterli.",
+   "Makine, inşaat ya da mimarlık okuyorsanız önce bölümün program listesine bakın. SolidWorks gibi yazılımlar Windows istediği için orada Monster daha güvenli. Ağır kasayı her gün taşımak gözünüzü korkutuyorsa 15 inçlik modelleri de araştırın."
   ],
-  "sonuc": "Oyun için kesinlikle Monster; oyun dışı her iş için MacBook Air daha uygun."
+  "sonuc": "Oyun ve Windows'a bağlı teknik bölümler için Monster Tulpar T7 V26.3.3, geri kalan herkes için MacBook Air M5.",
+  "sss": [
+   {
+    "q": "Tulpar T7'nin RTX 5070'li modeline çıkmaya değer mi?",
+    "a": "QHD ekranda oynayacaksanız değer. V26.5.1 yaklaşık 125.000 TL; RTX 5070, 165 Hz ekran, 1 TB disk ve Windows 11 ile geliyor. V26.3.3'ten 22.000 TL pahalı. Yalnız Full HD'de oynayan biri RTX 5060 ile yetinebilir."
+   },
+   {
+    "q": "MacBook Air M5 yerine M4 alınır mı?",
+    "a": "Şu an mantıklı değil. Air M4 yaklaşık 80.000 TL ve 256 GB diskli, Air M5 ise 72.500 TL ve 512 GB. Yeni model hem ucuz hem geniş diskli olduğu için M4'ü ancak ciddi bir indirimle düşünün."
+   }
+  ]
  },
  "apple-vs-msi-dizustu": {
   "tarih": "2026-11-25",
@@ -1101,12 +1191,28 @@
   "sonuc": "Görüntü teknolojisi ve seçenek için TCL; yerli servis güvencesi için Arçelik."
  },
  "asus-vs-casper-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Casper mı ASUS mu? Oyun ve Günlük Kullanım İçin",
+  "seoDescription": "RTX 5060'lı ASUS TUF A16 89.300 TL, Casper Excalibur G870 87.500 TL. Ders ve ofis için ise 31.000 TL'lik Vivobook 15 yeterli olabilir.",
+  "kisa": "ASUS alın. Oyunda 1.800 TL farkla daha iyi ekran ve 32 GB RAM veriyor, günlük kullanımda da 31.000 TL'lik Vivobook 15 var. Casper'ı Excalibur G870'te iyi bir kampanya yakalarsanız düşünün.",
   "metin": [
-   "ASUS kataloğumuzda 35 modelle 22-515 bin TL aralığında: Vivobook ile bütçe, Zenbook ile ince-hafif, TUF ve ROG ile oyun serileri var. Casper'ın Nirvana serisi günlük kullanıma, Excalibur serisi oyuna yönelik; kataloğumuzdaki 11 modelin fiyatları 14-158 bin TL arasında.",
-   "Oyun tarafında ASUS TUF ile Casper Excalibur aynı fiyatlarda benzer RTX kartlar sunuyor; Casper'ın artısı yerli servis, ASUS'un artısı daha geniş model seçeneği ve yüksek TGP'li kartlar."
+   "İki yakın fiyat, iki farklı paket. Casper Excalibur G870 (CF60A) yaklaşık 87.500 TL; RTX 5060, 24 GB RAM, Full HD ekran. ASUS TUF A16 FA608UM'un Ryzen 9'lu sürümü 89.300 TL; aynı kart, 32 GB RAM ve 2560 x 1600 ekran, Windows 11 de yüklü. Biz ASUS'u alırdık, 300 gram da hafif.",
+   "Casper cephesinde seçenek azaldı. Kataloğumuzdaki 11 modelin yalnız ikisinde bugün geçerli bir fiyat bulabildik, ikisi de Excalibur. Nirvana serisinin güncel fiyatı bulunamadı. Mağazada bir Nirvana görürseniz işlemcinin kaçıncı kuşak olduğuna ve RAM miktarına bakın; 10. nesil i5 ile 8 GB bellek için yüksek para vermeyin.",
+   "Ofis ve okul için ASUS'un cevabı hazır. Vivobook 15 X1504VA-BQ4126W, Core i5-1335U, 16 GB RAM ve Windows 11 ile 31.000 TL civarında. Daha ucuzu Vivobook Go 15 E1504FA, 24.700 TL'ye yine 16 GB sunuyor, ancak FreeDOS'lu.",
+   "İkinci Casper, 64 GB RAM'li Excalibur G915. RTX 5060 ile 155.000 TL istiyor. ASUS ROG Strix G18 ise 162.000 TL'ye RTX 5070 ve 240 Hz ekran veriyor. Oyun için alıyorsanız bellek bolluğu yerine güçlü ekran kartına para verin.",
+   "100.000 TL'ye yaklaşmak istemeyen oyuncuya da TUF A16 FA607NUQ'yu hatırlatalım. RTX 4050'yi 140 W'a kadar kullanan RL048 kodlu sürüm 60.000 TL. Windows'u siz kuruyorsunuz."
   ],
-  "sonuc": "Seçenek ve küresel destek için ASUS; yerli servis isteyenler için Casper."
+  "sonuc": "Günlük kullanımda ASUS Vivobook 15, oyunda ASUS TUF A16; Casper ancak Excalibur G870'te belirgin indirim olursa.",
+  "sss": [
+   {
+    "q": "ASUS TUF alırken aynı isimli modelleri nasıl ayırırım?",
+    "a": "Kodun sonuna bakın. TUF F16 FX608JMR'nin RV078 sürümü 32 GB RAM ile 92.000 TL, RV024 sürümü 16 GB RAM ile 145.000 TL. İkisinde de RTX 5060 var. İlan başlığı neredeyse aynı göründüğü için hata yapmak kolay."
+   },
+   {
+    "q": "Casper Excalibur G870'te Windows yüklü mü?",
+    "a": "CF60A kodlu sürümün kaydında işletim sistemi belirtilmiyor. Satıcıya yazılı sorun, FreeDOS çıkarsa Windows lisansı fiyata eklenir. Bu masraf, ASUS TUF A16 ile arasındaki 1.800 TL'lik farkı kolayca tersine çevirir."
+   }
+  ]
  },
  "asus-vs-dell-dizustu": {
   "tarih": "2026-11-25",
@@ -1117,20 +1223,52 @@
   "sonuc": "Oyun ve ince-hafif seçenekler için ASUS; kurumsal kullanım için Dell."
  },
  "asus-vs-hp-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "ASUS mu HP mi? Laptop Alırken Hangisi Mantıklı",
+  "seoDescription": "RTX 5060'ta HP OMEN 70.000, ASUS TUF 89.300 TL. Günlük kullanımda ise ASUS Vivobook 15 31.000 TL ile önde. Hangi işe hangi marka?",
+  "kisa": "Oyun bilgisayarı için HP alın, RTX 4050'den RTX 5070'e kadar her basamakta ASUS'tan ucuz. Ders, ofis ve hafif bilgisayar için ASUS seçin; Vivobook 15 ve Zenbook A14'ün HP'de aynı fiyata karşılığı yok.",
   "metin": [
-   "ASUS kataloğumuzda 35 modelle 22-515 bin TL aralığında: Vivobook ile bütçe, Zenbook ile ince-hafif, TUF ve ROG ile oyun serileri var. HP'nin serisi Pavilion ile günlük kullanım, Victus ve OMEN ile oyun modellerinden oluşuyor; kataloğumuzdaki 21 modelin fiyatları 25-174 bin TL arasında.",
-   "Giriş seviyesinde Vivobook ile HP 15/Pavilion benzer işlemciler sunuyor; oyun tarafında ASUS TUF ile HP Victus doğrudan rakip. Fark ekran kalitesi, RAM'in yükseltilebilirliği ve soğutmada ortaya çıkıyor."
+   "Oyuncular bu ay HP'ye baksın. RTX 5060'lı OMEN 15-gb0015nt 70.000 TL, ASUS'ta aynı kartın en ucuzu 89.300 TL'lik TUF A16 FA608UM. TUF 32 GB RAM, 1 TB disk ve Windows ile geliyor, OMEN'de 16 GB, 512 GB ve FreeDOS var. Belleği ve diski sonradan büyütmeye razı olan OMEN ile kârlı çıkar.",
+   "RTX 5050'de makas daha açık. Victus 15-fa2021nt Windows dahil 64.000 TL, ASUS TUF F16 FX608JH ise FreeDOS'lu haliyle 87.500 TL. ASUS'un kartı 115 W ile çalışıyor, bu iyi bir özellik, 23.500 TL'lik fark için yetersiz.",
+   "Daha düşük bütçede de HP: RTX 4050'li Victus 15-fb3038nt 52.000 TL ve Windows hazır. ASUS'un aynı karttaki TUF A16'sı 60.000 TL. Kurulumla uğraşmak istemeyen lise öğrencisi için en pratik oyun bilgisayarı bu Victus.",
+   "Oyun lafı geçmiyorsa sayfayı ters çevirin. ASUS Vivobook 15 X1504VA-BQ4126W, 16 GB RAM ve Windows ile 31.000 TL. HP'nin 16 GB'lık günlük modeli AI 15 ise 47.000 TL. HP'nin işlemcisi daha yeni, ama Word ve tarayıcı bunu size hissettirmez. 27.000 TL'lik HP 2N2N7EA da Core i3'üyle rakip olamıyor.",
+   "Çantada taşınacak model arayanlar için HP'de güncel fiyatlı aday bulamadık. ASUS'ta 990 gramlık Zenbook A14 76.000 TL, 1,27 kiloluk ExpertBook P5 68.800 TL. İkincisi FreeDOS'lu, buna karşılık bildik Windows programlarıyla uyum derdi çıkarmaz."
   ],
-  "sonuc": "İki marka da dengeli; aynı fiyatta ekran kartı, RAM ve ekran kalitesini karşılaştırın."
+  "sonuc": "Oyun için HP Victus ve OMEN, günlük iş ile hafif bilgisayar için ASUS.",
+  "sss": [
+   {
+    "q": "Zenbook A14'ün Snapdragon işlemcisi sorun olur mu?",
+    "a": "Tarayıcı, Office ve video için olmaz. Eski muhasebe programları, özel sürücü isteyen yazıcılar ve bazı oyunlar çalışmayabilir. Kullandığınız programın ARM işlemcili Windows'u destekleyip desteklemediğini geliştiricisine sorun."
+   },
+   {
+    "q": "RTX 5070 isteyen hangisini almalı?",
+    "a": "HP Omen 16-AP0006NT, 32 GB RAM ile yaklaşık 127.000 TL. ASUS'ta aynı kart ROG Strix G18 ile 162.000 TL'den başlıyor, onun ekranı 18 inç ve 240 Hz. Büyük ekran şart değilse HP'yi seçin."
+   }
+  ]
  },
  "asus-vs-lenovo-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "ASUS mu Lenovo mu? Hangi Bütçede Hangisi Alınır",
+  "seoDescription": "Günlük kullanımda ASUS Vivobook 15 31.000 TL, oyunda RTX 5060'lı Lenovo LOQ 73.500 TL ile daha ucuz. Aralık 2026 fiyatlarıyla model model.",
+  "kisa": "40.000 TL'nin altında ASUS Vivobook 15 alın, 16 GB RAM ve Windows'u Lenovo'dan ucuza veriyor. Oyun için Lenovo LOQ 17IRX10 daha hesaplı. RTX 5070 Ti ve üstünü arıyorsanız adres yeniden ASUS.",
   "metin": [
-   "ASUS kataloğumuzda 35 modelle 22-515 bin TL aralığında: Vivobook ile bütçe, Zenbook ile ince-hafif, TUF ve ROG ile oyun serileri var. Lenovo'nun serisi IdeaPad, ThinkPad, Yoga ve LOQ/Legion ile en geniş yelpazelerden biri; kataloğumuzdaki 45 modelin fiyatları 20-297 bin TL arasında.",
-   "Bütçe segmentinde Vivobook ile IdeaPad Slim aynı fiyatlarda benzer donanım sunuyor; oyun tarafında TUF ile LOQ doğrudan rakip. ThinkPad'in klavye kalitesi ve dayanıklılığı iş kullanıcıları için Lenovo'yu öne çıkarıyor."
+   "31.000 TL'lik ASUS Vivobook 15 (BQ4126W) bu sayfanın en kolay önerisi. Core i5-1335U, 16 GB RAM, 512 GB disk ve Windows 11. Lenovo'da 16 GB belleğe geçmek için en az 34.700 TL ayırmanız gerekiyor. Lenovo'nun o modelinde işlemci de daha zayıf, yani fazla ödemenin karşılığı yok.",
+   "25.000 TL sınırında ise iş tercihe kalıyor. Vivobook Go 15 E1504FA 24.700 TL, 16 GB RAM'li ve FreeDOS'lu. IdeaPad Slim 3 82XQ00JKTX 24.800 TL, 8 GB RAM'li ve Windows'lu. İşlemcileri aynı. Windows kurmayı biliyorsanız ASUS, kutudan çıkarıp kullanacaksanız Lenovo.",
+   "Oyuna gelince Lenovo'nun eli güçleniyor. LOQ 17IRX10 83JE012MTR, RTX 5060, 1 TB disk ve Windows 11 ile 73.500 TL. ASUS TUF A16 FA608UM 89.300 TL istiyor; 32 GB RAM'i ve daha keskin ekranı var, 700 gram da hafif. Masada oynayan LOQ'yu, okula götüren TUF'u alsın.",
+   "RTX 5070 arayanlarda da benzer bir fark var. Legion Pro 5 16ADR10 133.400 TL, ROG Strix G18 162.000 TL. İkisinin ekranı da 240 Hz, bellekleri 32 GB. Daha büyük ekran istemiyorsanız Legion yeter. Yalnız ikisinde de Windows yok, lisans parasını iki tarafa da ekleyin.",
+   "Lenovo'nun kataloğumuzda çıkmadığı kat bundan sonrası. RTX 5070 Ti'li ROG Strix G16 168.000 TL, RTX 5080'li Zephyrus G16 ise 401.000 TL. Bu rakamları gördüyseniz masaüstü bir sistemin fiyatını da alın."
   ],
-  "sonuc": "Bütçe ve iş için Lenovo IdeaPad/ThinkPad; ince-hafif OLED ekranlı seçenekler için ASUS Zenbook."
+  "sonuc": "Günlük bilgisayar ve en üst sınıf ekran kartı için ASUS, RTX 5060 ve RTX 5070'li oyun bilgisayarı için Lenovo.",
+  "sss": [
+   {
+    "q": "İş için hafif bir model: Yoga 7 mi, ExpertBook P5 mi?",
+    "a": "Yoga 7 2-in-1 66.600 TL, Windows 11 ve 1 TB diskle geliyor. ExpertBook P5 68.800 TL, 100 gram kadar hafif ve ekranı 144 Hz, fakat FreeDOS'lu. Kurulumla uğraşmayacaksanız Yoga 7 daha rahat."
+   },
+   {
+    "q": "LOQ serisinde aynı isimle neden bu kadar fiyat farkı var?",
+    "a": "LOQ 15IRX10'un RTX 5060'lı 83JE00ENTR kodlusu 105.000 TL, daha iyi işlemcili 83JE01BETR 89.000 TL. Satıcı sayısı ve stok fiyatı oynatabiliyor. Seri adını değil tam kodu aratıp birkaç sürümü birlikte karşılaştırın."
+   }
+  ]
  },
  "asus-vs-msi-dizustu": {
   "tarih": "2026-11-25",
@@ -1285,12 +1423,28 @@
   "sonuc": "Yerli servis ve uygun fiyatlı oyun bilgisayarı için Casper Excalibur; marka çeşitliliği ve güncel işlemciler için HP."
  },
  "casper-vs-lenovo-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Casper mı Lenovo mu? Oyun ve Günlük İş İçin",
+  "seoDescription": "Lenovo LOQ 17IRX10, RTX 5060 ile 73.500 TL; Casper Excalibur G870 87.500 TL. Casper'da alırken nelere bakılacağını da anlattık.",
+  "kisa": "Lenovo alın. Günlük kullanımda 24.800 TL'den başlayan güncel fiyatlı modelleri var, oyunda da RTX 5060'ı Casper'dan ucuza veriyor. Casper Excalibur G870'in savunulacak yanı 24 GB RAM ve 165 Hz ekran.",
   "metin": [
-   "Lenovo kataloğumuzda 45 modelle en geniş dizüstü seçkisini sunuyor; Casper ise 11 modelle daha dar bir yelpazede. Giriş seviyesinde Casper Nirvana ile Lenovo IdeaPad Slim 3 benzer fiyatlarda.",
-   "IdeaPad modelleri daha güncel AMD Ryzen ve Intel işlemciler sunarken, Casper'ın bazı modelleri eski nesil işlemciler içerebiliyor. Oyun tarafında Lenovo LOQ ile Casper Excalibur rakip; Lenovo'nun ThinkPad serisi ise iş dünyası için Casper'da karşılığı olmayan bir seçenek."
+   "Casper'da karar vermeyi zorlaştıran şey fiyat bilgisinin azlığı. 11 modelden ikisi için güncel satıcı bulabildik, Lenovo'da ise 23 model için. Seçenek bolluğu tek başına sebep değil ama fiyat pazarlığında elinizi güçlendiriyor.",
+   "Casper'ın masadaki güçlü kozu Excalibur G870.1362-CF60A. Core i7-13620H, RTX 5060, 24 GB RAM ve 1 TB disk, 87.500 TL. Lenovo LOQ 17IRX10 aynı ekran kartıyla 73.500 TL, Windows 11 dahil. Casper'ın belleği ve ekran hızı daha iyi, gövdesi 400 gram hafif. Aradaki 14.000 TL'yi bu iki artı için ödemezdik; LOQ'ya sonradan RAM eklemek de mümkün.",
+   "15 inç şartsa LOQ 15AHP10 var; Ryzen 7 250 ve RTX 5060 ile 78.200 TL. O modelde Windows yok, disk 512 GB. Casper ile fark burada 9.000 TL'ye iniyor, G870'i ciddi olarak düşünebileceğiniz tek durum bu.",
+   "Excalibur G915'in 64 GB RAM'li sürümü 155.000 TL ve kartı yine RTX 5060. Lenovo Legion Pro 5 16ADR10, RTX 5070 ile 133.400 TL. Oyun için hangisinin alınacağı açık. 64 GB belleği ancak büyük video ya da üç boyutlu projelerle çalışan biri kullanır.",
+   "Ödev ve ofis için Casper Nirvana'ya bakıyorsanız güncel fiyatını bulamadığımızı bilin. Elinizdeki teklifi şununla kıyaslayın: Lenovo IdeaPad Slim 3 82XQ00JKTX, 8 GB RAM ve Windows 11 ile 24.800 TL. Nirvana'nın işlemcisi daha eskiyse belirgin biçimde ucuz olması gerekir."
   ],
-  "sonuc": "Seçenek, güncel işlemci ve iş bilgisayarı için Lenovo; yerli servis isteyenler için Casper."
+  "sonuc": "Hem günlük kullanımda hem oyunda Lenovo; Casper Excalibur G870 ancak fiyatı LOQ'ya yaklaşırsa.",
+  "sss": [
+   {
+    "q": "Casper alacaksam satıcıya ne sormalıyım?",
+    "a": "İşlemcinin tam adını, RAM'in kaç yuvada olduğunu ve Windows'un lisanslı gelip gelmediğini sorun. Excalibur'da ekran kartının watt değerini de isteyin. Seri adı aynı kalırken bunlar modelden modele değişiyor."
+   },
+   {
+    "q": "Lenovo'da 16 GB RAM'e geçmek ne kadar tutuyor?",
+    "a": "IdeaPad Slim 3 15AMN8 yaklaşık 34.700 TL. 600 TL kadar ekleyince daha güçlü Ryzen 7 5825U işlemcili 15ABR8 geliyor. İkisi arasında kaldıysanız 15ABR8'i alın, ekran ve disk aynı."
+   }
+  ]
  },
  "casper-vs-monster-dizustu": {
   "tarih": "2026-11-25",
@@ -1317,12 +1471,28 @@
   "sonuc": "Kurumsal kullanım ve sağlamlık için Dell; oyun seçenekleri için HP."
  },
  "dell-vs-lenovo-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Dell mi Lenovo mu? Ofis, Okul ve Oyun İçin Hangisi",
+  "seoDescription": "Lenovo IdeaPad Slim 3 Windows'la 24.800 TL, benzer Dell Pro 15 Essential Windows'suz 25.200 TL. Ofis ve oyun için güncel fiyatlı rehber.",
+  "kisa": "Lenovo alın. Aynı işlemciyi Windows yüklü halde Dell'den ucuza veriyor, 16 GB RAM'li modellerde de daha hesaplı. Dell'in güncel fiyatlı dört modeli var ve en iyi yanları 120 Hz ekran.",
   "metin": [
-   "Lenovo 45 modelle kataloğumuzun en geniş dizüstü markası; Dell ise 14 modelle daha seçici. İki marka da iş bilgisayarlarında güçlü: Lenovo ThinkPad ile Dell Latitude/Vostro doğrudan rakip.",
-   "ThinkPad klavyesi ve dayanıklılığıyla yazı ağırlıklı çalışanlar arasında efsane konumunda. Dell ise sade tasarım ve kurumsal destek hizmetleriyle öne çıkıyor. Bütçe segmentinde Lenovo IdeaPad, Dell Inspiron'a göre daha fazla model ve fiyat seçeneği sunuyor."
+   "Aynı işlemciyle iki bilgisayar düşünün. IdeaPad Slim 3 82XQ00JKTX ve Dell Pro 15 Essential PV15255, ikisi de Ryzen 5 7520U, 8 GB RAM ve 512 GB diskli. Lenovo 24.800 TL ve Windows 11 yüklü, Dell 25.200 TL ve FreeDOS'lu. Lenovo ayrıca 280 gram hafif. Dell'in cevabı 120 Hz ekran, o da yazı yazarken fark ettirmez.",
+   "16 GB RAM'e çıkınca durum değişmiyor. IdeaPad Slim 3 16IRH10, Core i5-13420H ve 16 inç ekranla 37.800 TL. Dell Vostro 3530 yaklaşık 45.000 TL ve Core i5-1334U'lu. Lenovo'nun işlemcisi daha güçlü çekirdeklere sahip, üstelik 7.000 TL ucuz. İşletim sistemini Lenovo ilanından teyit edin.",
+   "Dell'in XPS, Alienware ve Precision modelleri kataloğumuzda duruyor, güncel fiyatları ise bulunamadı. O serilerden birini istiyorsanız yetkili satıcıdan o güne ait teklif alın. İlanda aylar öncesinden kalan bir rakam görürseniz stok sormadan heveslenmeyin.",
+   "Kurumsal görünüm arayanlar ThinkPad'e yöneliyor. E16 21SR006RTX, Core Ultra 7 255H ve 16 GB RAM ile 73.300 TL. E14 Gen 5 ise 64.500 TL'ye 8 GB RAM veriyor, onu geçin. Hafiflik önemliyse 1,36 kiloluk ThinkBook 14 G7 59.900 TL.",
+   "Oyun için Dell'de bugün satın alınabilecek bir aday gösteremiyoruz. Lenovo LOQ 17IRX10, RTX 5060 ve Windows 11 ile 73.500 TL'ye bu işi üstleniyor."
   ],
-  "sonuc": "Seçenek çeşitliliği ve ThinkPad klavyesi için Lenovo; sade kurumsal kullanım için Dell."
+  "sonuc": "Ders, ofis ve oyunda Lenovo; Dell ancak Vostro 3530'da iyi bir kurumsal teklif alırsanız.",
+  "sss": [
+   {
+    "q": "Dell'in 120 Hz ekranı ofiste işe yarar mı?",
+    "a": "Uzun belge ve tablo kaydırırken görüntü daha akıcı olur, göze hoş gelir. Çözünürlük Full HD olduğu için yazı netliği değişmez. Bu özellik için Windows'tan ya da 16 GB RAM'den vazgeçmeye değmez."
+   },
+   {
+    "q": "Lenovo V15 ile Vostro 3530 arasında kaldım, hangisi?",
+    "a": "V15 83A100HXTR 48.000 TL; Core i7-1355U, 16 GB RAM ve 1 TB disk. Vostro 45.000 TL, i5 ve 512 GB. İkisi de FreeDOS'lu. Dosya biriktiren bir ofis için 3.000 TL'lik fark V15'e verilir."
+   }
+  ]
  },
  "dell-vs-msi-dizustu": {
   "tarih": "2026-11-25",
@@ -2212,20 +2382,52 @@
   ]
  },
  "lenovo-vs-monster-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "Monster mı Lenovo mu? Oyun Bilgisayarı Seçimi",
+  "seoDescription": "RTX 5060'ta Lenovo LOQ 73.500, Monster Tulpar T7 103.000 TL. RTX 5070'te ise Tulpar 120.000 TL ile ucuz kalıyor. Hangi bütçede hangisi?",
+  "kisa": "RTX 5060 için Lenovo LOQ 17IRX10 alın, Monster'dan 30.000 TL kadar ucuz. RTX 5070'te tablo değişiyor: 16 GB RAM size yetiyorsa 125.000 TL'lik Monster Tulpar T7 V26.5.1, Lenovo Legion'dan uygun fiyatlı ve Windows'u hazır.",
   "metin": [
-   "Lenovo 45 modelle 20-297 bin TL, Monster 16 modelle 34-442 bin TL aralığında. Oyun tarafında Lenovo LOQ ve Legion ile Monster Tulpar ve Abra rakip.",
-   "Lenovo LOQ serisi giriş seviyesi oyun bilgisayarlarında güçlü fiyat-performans sunuyor; Legion serisi ise soğutma ve yapı kalitesiyle öne çıkıyor. Monster'ın avantajı yüksek TGP'li ekran kartları, yükseltilebilir donanım ve yerli servis."
+   "Aynı RTX 5060, aynı 16 GB RAM, ikisinde de Windows 11. Lenovo LOQ 17IRX10 73.500 TL, Monster Tulpar T7 V26.3.3 103.000 TL. Üstelik LOQ'nun diski 1 TB, Tulpar'ınki 500 GB. Tulpar 250 gram hafif ve kartı 115 W ile çalışıyor, bunlar 30.000 TL'yi açıklamıyor.",
+   "RTX 5070'te Monster toparlanıyor. Bu sayfadaki Monster fiyatlarını markanın resmî mağazasından aldık: Tulpar T7 V26.5 120.000 TL'den başlıyor, Windows yüklü ve 1 TB diskli V26.5.1 ise 125.000 TL. Lenovo Legion Pro 5 16ADR10 133.400 TL istiyor ve Windows'suz geliyor.",
+   "Legion'un pahalı olması boşuna değil, onu da yazalım. 32 GB RAM ile 240 Hz ekranı var, Tulpar'da 16 GB ve 165 Hz. Tulpar'ı 32 GB bellekle isterseniz V26.5.5'e, yani 138.000 TL'ye çıkıyorsunuz. O noktada Windows kurmayı dert etmeyen Legion'u alsın.",
+   "50.000 ile 60.000 TL arasında iki marka da zayıf. Lenovo LOQ 15ARP10E 83S0002VTR 49.200 TL'ye 6 GB'lık RTX 3050 veriyor, Monster Abra A5 V21.6 60.000 TL'ye aynı kartın 4 GB'lığını. Mecbursanız LOQ, ama 52.000 TL'lik HP Victus 15-fb3038nt RTX 4050'siyle ikisini de geçiyor.",
+   "Ders ve ofis için bakan biri Monster'ı listeden çıkarabilir. Lenovo IdeaPad Slim 3 16IRH10, 16 GB RAM ve 16 inç ekranla 37.800 TL. Aradaki parayla güzel bir monitör de alınır."
   ],
-  "sonuc": "Bütçe oyun bilgisayarı için Lenovo LOQ; yüksek performans ve yerli servis için Monster."
+  "sonuc": "RTX 5060'a ve günlük kullanıma Lenovo, Windows'u hazır bir RTX 5070'li oyun bilgisayarına Monster Tulpar T7 V26.5.1.",
+  "sss": [
+   {
+    "q": "Tulpar T7'nin aynı fiyatlı sürümleri arasında ne fark var?",
+    "a": "İşletim sistemi. V26.5.1 ile V26.5.4 125.000 TL, donanımları aynı, ama ilkinde Windows 11, ikincisinde FreeDOS var. 32 GB'lık V26.5.5 ile V26.5.2'de de durum böyle. Özel bir sebebiniz yoksa Windows'lu kodu sipariş edin."
+   },
+   {
+    "q": "Lenovo LOQ 15IRX10 83JE00ENTR neden önerilmiyor?",
+    "a": "Fiyatı 105.000 TL'ye çıktı. Aynı RTX 5060'ı taşıyan LOQ 17IRX10 73.500 TL, 15 inçlik LOQ 15AHP10 ise 78.200 TL. İnternette bu model için gördüğünüz çok düşük fiyat eski bir ilandan kalmış olabilir."
+   }
+  ]
  },
  "lenovo-vs-msi-dizustu": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-24",
+  "seoTitle": "MSI mı Lenovo mu? Oyuncu Laptopunda Hangisi",
+  "seoDescription": "RTX 5060'lı Lenovo LOQ 73.500, MSI Cyborg 17 76.700 TL. Cyborg'da kart 55 W ile çalışıyor. RTX 5070'te MSI Crosshair 118.000 TL ile ucuz.",
+  "kisa": "RTX 5060 için Lenovo LOQ 17IRX10 alın. RTX 5070'te MSI Crosshair A16 HX daha ucuz ve o seviyede tercihimiz MSI oluyor. Oyun oynamayacaksanız Lenovo dışında bir yere bakmanıza gerek yok.",
   "metin": [
-   "Lenovo 45, MSI 35 modelle kataloğumuzda; iki marka da geniş fiyat aralıklarına sahip. Oyun tarafında Lenovo LOQ/Legion ile MSI Cyborg/Katana/Raider rakip.",
-   "Lenovo, ThinkPad ve IdeaPad ile oyun dışı kullanımda çok daha geniş bir seçki sunuyor. MSI ise oyun bilgisayarlarında daha uzmanlaşmış; ince Stealth serisi ve üst segment Titan modelleri Lenovo'da karşılığı az olan seçenekler."
+   "Ekran kartının adını okumak MSI'da yetmiyor, watt değerini de okumanız gerekiyor. Cyborg 17'de RTX 5060 55 W ile, Katana 17 HX'te 115 W ile çalışıyor. İlki 76.700 TL, ikincisi 97.100 TL ve QHD 240 Hz ekranlı. İsim aynı, oyundaki sonuç aynı olmaz.",
+   "Lenovo'nun bu sınıftaki modeli LOQ 17IRX10 83JE012MTR 73.500 TL. Windows 11 yüklü ve 1 TB diskli. Cyborg 17'nin üstünlüğü 32 GB RAM ile 400 gram hafiflik, zayıflığı FreeDOS ve kısık kart. LOQ'nun watt değeri kaydımızda yok, satıcıdan isteyin. 15 inçlik LOQ'larda 100 W yazıyor.",
+   "RTX 5070'te MSI'ı seçerdik. Crosshair A16 HX E8WGK-011XTR, Ryzen 9 8940HX ve 240 Hz ekranla 118.000 TL. Lenovo Legion Pro 5 16ADR10 aynı işlemci ve kartla 133.400 TL. Legion'da RAM 32 GB, MSI'da 16 GB. Bellek eklemek 15.000 TL tutmuyorsa MSI kazandırır.",
+   "MSI'da uzak duracağınız iki kayıt var. Cyborg 15 A13VE-1479XTR, RTX 4050 ile 93.000 TL istiyor. Katana 17 HX'in B14WFK-216XTR kodlusu ise 104.700 TL, neredeyse aynı donanımlı 248XTR 97.100 TL.",
+   "Ofis ve okulda Lenovo'nun önü açık. IdeaPad Slim 3 16IRH10 37.800 TL, Windows'lu ve ekranı katlanan Yoga 7 66.600 TL. MSI'ın güncel fiyatlı tek ince modeli Prestige 16, o da 127.000 TL. Ders ve belge için bu ikisinden biri yeterli."
   ],
-  "sonuc": "Oyun dışı ve iş kullanımı için Lenovo; oyun odaklı çeşitlilik için MSI."
+  "sonuc": "RTX 5060 ve günlük kullanım için Lenovo, RTX 5070 için MSI Crosshair A16 HX.",
+  "sss": [
+   {
+    "q": "60.000 TL civarında oyun için hangisi?",
+    "a": "MSI Cyborg 15 A13VE-2055TR, RTX 4050 ve Windows ile 64.000 TL, kartı 45 W. Lenovo'nun RTX 4050'li LOQ 15ARP10E'si 70.200 TL ve 65 W. Bu bütçede HP Victus 15'i de listeye alın, RTX 4050'li sürümü 52.000 TL."
+   },
+   {
+    "q": "RTX 5050'de LOQ Essential mı Cyborg 15 mi?",
+    "a": "Fiyatları 700 TL farkla aynı, 68.000 TL civarı. Cyborg 15 B13WEKG'nin diski 1 TB, LOQ Essential'ınki 512 GB. Birkaç bin lira ekleyip RTX 5060'lı LOQ 17IRX10'a çıkmak ikisinden de iyi."
+   }
+  ]
  },
  "monster-vs-msi-dizustu": {
   "tarih": "2026-11-25",

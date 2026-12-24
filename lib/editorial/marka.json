@@ -1031,5 +1031,32 @@
     "a": "13.000 TL, GPS'li ve pili 1 gün, ağırlığı 70 gram. Her gece şarj etmeyi ve bu ağırlığı çocuğunuzun kabul edip etmeyeceğini düşünün. Hat ve arama desteğini operatörünüzden sormadan almayın."
    }
   ]
+ },
+ "lenovo-dizustu": {
+  "tarih": "2026-12-24",
+  "seoTitle": "Lenovo Laptop Önerisi: IdeaPad, LOQ, Legion Hangisi?",
+  "seoDescription": "IdeaPad Slim 3 24.800 TL'den, RTX 5060'lı LOQ 73.500 TL'den başlıyor. Bütçeye göre alınacak ve uzak durulacak Lenovo dizüstü modelleri.",
+  "kisa": "Ders ve ofis için 35.300 TL'lik IdeaPad Slim 3 15ABR8, oyun için RTX 5060'lı LOQ 17IRX10, taşınabilir iş bilgisayarı olarak Yoga 7 2-in-1 alın. Sipariş verirken seri adına güvenmeyin, uzun model kodunu karşılaştırın.",
+  "metin": [
+   "Lenovo, tek markayla hem öğrenci hem oyuncu hem ofis bilgisayarı bakmak isteyenlere uyuyor. Karşılığında biraz dikkat istiyor. 24 Aralık 2026'da LOQ 15IRX10'un RTX 5060'lı 83JE00ENTR sürümü 105.000 TL iken, daha iyi işlemcili 83JE01BETR 89.000 TL'ye satılıyor. Kod okumayan 16.000 TL kaybediyor.",
+   "25.000 TL bütçeyle IdeaPad Slim 3 82XQ00JKTX alın. Ryzen 5 7520U, 8 GB RAM, Windows 11 ve 24.800 TL. Bilgisayarı uzun süre kullanacaksanız 35.300 TL'lik 15ABR8'e çıkın, onda Ryzen 7 5825U ve 16 GB bellek var. Ekranı daha uzun ve 16 inç olsun derseniz 16IRH10 37.800 TL.",
+   "Oyunda ilk bakılacak model LOQ 17IRX10 83JE012MTR. RTX 5060, 1 TB disk ve Windows 11 ile 73.500 TL, ağırlığı 2,9 kiloya yakın. Daha küçüğü LOQ 15AHP10, 78.200 TL ve FreeDOS'lu. RTX 5070 isteyenler Legion Pro 5 16ADR10'u 133.400 TL'ye bulabilir, 32 GB RAM ve 240 Hz ekran bu fiyata dahil.",
+   "Her gün taşınacak bilgisayar için Yoga 7 2-in-1'i seviyoruz. 1,38 kilo, 1 TB disk, katlanan dokunmatik ekran ve Windows ile 66.600 TL. ThinkBook 14 G7 biraz daha hafif ve 59.900 TL, fakat Windows'u ve diskin yarısı eksik.",
+   "Uzak durulacaklar da belli. ThinkPad E14 Gen 5, 64.500 TL'ye 8 GB RAM veriyor. RTX 3050'li LOQ 15ARP10E 49.200 TL ve kartı 65 W, ağır oyunlarda ayarları kısarsınız. RTX 50 serisinde fiyatlar kasımdan beri yükseldiği için eski ilanlarda gördüğünüz rakamları da ölçü almayın. Beğendiğiniz modelin kodunu aynı gün birkaç satıcıda aratın."
+  ],
+  "sss": [
+   {
+    "q": "FreeDOS'lu Lenovo alırsam ne yapmam gerekir?",
+    "a": "Bilgisayar Windows yüklü gelmez, kurulumu kendiniz yapar ya da yaptırırsınız. Lisans da ayrı masraf. Bununla uğraşmak istemiyorsanız ilanda Windows 11 Home yazan IdeaPad Slim 3 82XQ00JKTX, LOQ 17IRX10 ya da Yoga 7'ye bakın."
+   },
+   {
+    "q": "Lenovo LOQ ile Legion arasında ne fark var?",
+    "a": "LOQ daha hesaplı oyun serisi, 15 inçlik modellerinde ekran Full HD ve 144 Hz. Legion'da 2560 x 1600 çözünürlük ve 32 GB RAM var. Güncel fiyatlı LOQ'larda en üst kart RTX 5060, Legion'lar RTX 5070 ile 133.400 TL'den başlıyor."
+   },
+   {
+    "q": "Lenovo laptopta 8 GB RAM yeterli mi?",
+    "a": "Tarayıcı, Word ve video için idare eder. Çok sekme açıyor ya da bilgisayarı dört beş yıl tutmayı planlıyorsanız 16 GB alın. Slim 3'te bu geçiş yaklaşık 10.000 TL tutuyor, sıkışık bütçede 8 GB ile başlamak ayıp değil."
+   }
+  ]
  }
 }

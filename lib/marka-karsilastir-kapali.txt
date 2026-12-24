@@ -2,8 +2,6 @@
 # Sayfa zengin metinle yeniden yazılınca satırı silinir ve sayfa tekrar açılır.
 acer-vs-dell-dizustu
 acer-vs-msi-dizustu
-apple-vs-asus-dizustu
-apple-vs-dell-dizustu
 apple-vs-msi-dizustu
 apple-vs-oppo-telefon
 asus-vs-dell-dizustu
@@ -12,7 +10,6 @@ casper-vs-hp-dizustu
 casper-vs-monster-dizustu
 casper-vs-msi-dizustu
 dell-vs-hp-dizustu
-dell-vs-lenovo-dizustu
 dell-vs-msi-dizustu
 huawei-vs-realme-telefon
 huawei-vs-tecno-telefon

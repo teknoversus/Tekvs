@@ -47,10 +47,10 @@
   "tarih": "2026-12-24",
   "seoTitle": "Hangi MacBook Alınır? Air mi Pro mu, M4 mü M5 mi?",
   "seoDesc": "8 GB bellekli MacBook neden alınmaz, MacBook Neo kime yeter, Pro'ya kim ihtiyaç duyar? Güncel fiyatlarla seçim rehberi.",
-  "kisa": "Çoğu kişi için en iyi alışveriş 16 GB bellekli MacBook Air M4. 24 Aralık 2026'da kataloğumuzda 49.999 TL. 8 GB bellekli M2 ve M3 modelleri biraz ucuz olsa da almayın.",
+  "kisa": "Çoğu kişi için en iyi alışveriş 16 GB bellekli, 512 GB diskli MacBook Air M5. 24 Aralık 2026'da en düşük fiyatı 72.520 TL, yani M4'ten bile ucuz. 8 GB bellekli eski Air modellerini almayın.",
   "metin": [
-   "MacBook'ta bellek sonradan artırılamıyor, bu yüzden ilk bakılacak rakam 16 GB. Kataloğumuzda 8 GB'lık Air M3 42.899 TL, 8 GB'lık Air M2 47.599 TL. 16 GB'lık Air M4 ise 49.999 TL. Yedi bin TL'lik fark, bilgisayarın üç yıl sonra hâlâ rahat çalışmasını satın alıyor.",
-   "MacBook Neo, telefon işlemcisi A18 Pro ile çalışan giriş modeli. Tarayıcı, ofis ve çevrimiçi ders için yeterli. 8 GB bellekle geldiği ve fiyatı 43.800 TL olduğu için M4 Air kampanyada 50 bin TL'nin altındayken savunması zor.",
+   "MacBook'ta bellek sonradan artırılamıyor, bu yüzden ilk bakılacak rakam 16 GB. Eski modellerin fiyatı da düşmüyor: 8 GB'lık Air M1 hâlâ 49.400 TL, 8 GB'lık 15 inç Air M2 61.740 TL. 16 GB'lık Air M4 79.969 TL iken aynı bellekle iki kat diskli Air M5 72.520 TL. Stoku azalan nesle fazla para vermeyin.",
+   "MacBook Neo, telefon işlemcisi A18 Pro ile çalışan giriş modeli. Tarayıcı, ofis ve çevrimiçi ders için yeterli. 8 GB bellekle geliyor ve 256 GB'lık sürümü 39.499 TL. Air M5 ile arasında 33 bin TL olduğu için macOS isteyen ama işi hafif olan öğrenciye mantıklı.",
    "MacBook Pro'yu uzun video kurgusu, 120 Hz ekran ya da daha çok bağlantı girişi gerekenler almalı. Air'de fan yok, dakikalarca süren ağır işlerde yavaşlar. Word, Excel ve fotoğraf için bunu hiç görmezsiniz."
   ],
   "sss": [
@@ -68,9 +68,9 @@
   "tarih": "2026-12-24",
   "seoTitle": "Oyun Laptopu Alırken Neye Bakılır? Bütçeye Göre Modeller",
   "seoDesc": "Aynı RTX 5060 neden bir bilgisayarda hızlı, diğerinde yavaş? TGP, ekran ve Windows masrafıyla oyun laptopu seçimi.",
-  "kisa": "50 bin TL civarında RTX 5050, 70-80 bin TL'de 115 W çalışan RTX 5060, 125 bin TL ve üstünde 12 GB bellekli RTX 5070 Ti hedefleyin. Ekran kartının adından önce güç sınırına (TGP) bakın.",
+  "kisa": "52 bin TL'ye RTX 4050, 64 bin TL'ye RTX 5050, 87-97 bin TL'de 115 W çalışan RTX 5060, 150 bin TL ve üstünde 12 GB bellekli RTX 5070 Ti hedefleyin. Ekran kartının adından önce güç sınırına (TGP) bakın.",
   "metin": [
-   "Oyun laptopunda en sık yapılan hata, yalnızca kartın adına bakmak. Kataloğumuzda 74.950 TL'lik MSI Cyborg 15'in RTX 5060'ı 55 W ile çalışıyor. Neredeyse aynı fiyattaki MSI Katana 17 HX'te aynı kart 115 W alıyor. İkincisi oyunlarda belirgin daha hızlı. İlanda TGP yazmıyorsa satıcıya sorun.",
+   "Oyun laptopunda en sık yapılan hata, yalnızca kartın adına bakmak. Kataloğumuzda 77.629 TL'lik MSI Cyborg 15'in RTX 5060'ı 55 W ile çalışıyor. 91.999 TL'lik ASUS TUF F16'da aynı kart 115 W alıyor. İkincisi oyunlarda belirgin daha hızlı. İlanda TGP yazmıyorsa satıcıya sorun.",
    "RTX 5070 ile RTX 5070 Ti arasındaki tek harf farkı da pahalıya patlayabilir. RTX 5070'lerin çoğu 8 GB, Ti ise 12 GB bellekli. 2560x1600 ekranda yeni oyunları yüksek ayarda oynayacaksanız 8 GB dar geliyor.",
    "Fiyatları karşılaştırırken FreeDOS yazanlara Windows lisansını ekleyin. 512 GB disk iki üç büyük oyunla dolar, boş ikinci SSD yuvası olup olmadığını sorun. 1920x1200 ekran RTX 5060'a kadar uygun, daha güçlü kartta 2560x1600 arayın."
   ],
@@ -87,11 +87,11 @@
  },
  "ogrenci-laptoplari": {
   "tarih": "2026-12-24",
-  "seoTitle": "Öğrenci İçin Laptop Önerileri: 15-40 Bin TL Arası Seçim",
+  "seoTitle": "Öğrenci İçin Laptop Önerileri: 25-40 Bin TL Arası Seçim",
   "seoDesc": "Ödev için ne kadar RAM gerekir, N150 işlemci yeter mi, Windows'suz modele ne kadar eklenir? Öğrenciye uygun laptoplar.",
-  "kisa": "Üniversite için en az 16 GB bellek ve i5 ya da Ryzen 5 işlemci alın. 24 Aralık 2026'da kataloğumuzda bu ikisini en ucuza veren modellerden biri 22.582 TL'lik ASUS Vivobook Go 15.",
+  "kisa": "Üniversite için en az 16 GB bellek ve i5 ya da Ryzen 5 işlemci alın. 24 Aralık 2026'da kataloğumuzda bu ikisini en ucuza veren modellerden biri 24.699 TL'lik ASUS Vivobook Go 15.",
   "metin": [
-   "Öğrencinin bilgisayarı dört yıl dayanmalı. Bugün 8 GB bellekle rahat açılan tarayıcı, üçüncü sınıfta yirmi sekme ve bir PDF okuyucuyla zorlanır. 16 GB'lık modeller 22-24 bin TL'den başlıyor, 8 GB'lık Inspiron 15 3520 ise 15.449 TL. Aradaki fark ilk yıl gereksiz, üçüncü yıl değerli görünür.",
+   "Öğrencinin bilgisayarı dört yıl dayanmalı. Bugün 8 GB bellekle rahat açılan tarayıcı, üçüncü sınıfta yirmi sekme ve bir PDF okuyucuyla zorlanır. 16 GB'lık Vivobook Go 15 24.699 TL, 8 GB'lık IdeaPad Slim 3 ise 24.798 TL. Aynı paraya iki kat bellek varken 8 GB'lık olanı seçmeyin.",
    "Intel N150 işlemcili modeller yalnızca yazı yazmak ve video izlemek için. Mühendislik, mimarlık ya da istatistik programı kullanacaksanız uzak durun. Bilgisayar destekli tasarım dersi varsa ekran kartlı bir oyun laptopu daha doğru.",
    "Fiyatı düşük görünen modellerin bir kısmı Linux ya da FreeDOS ile geliyor. Okulunuz öğrencilere ücretsiz Windows ve Office veriyorsa bu avantaj, vermiyorsa ek masraf. Kayıt olduktan sonra okul e-postanızla kontrol edin."
   ],
@@ -110,7 +110,7 @@
   "tarih": "2026-12-24",
   "seoTitle": "İnce ve Hafif Laptoplar: 1,4 Kilonun Altında Ne Alınır?",
   "seoDesc": "1 kilonun altındaki Zenbook'tan MacBook Air'e, hafif laptoplarda ağırlık, pil ve ekran karşılaştırması.",
-  "kisa": "Her gün taşınacak bilgisayar için 1,4 kilogram üst sınır olsun. Windows'ta ASUS Zenbook ve Vivobook S14, macOS'ta MacBook Air M4 en dengeli seçenekler.",
+  "kisa": "Her gün taşınacak bilgisayar için 1,4 kilogram üst sınır olsun. Windows'ta ASUS Zenbook ve Vivobook S14, macOS'ta MacBook Air M5 en dengeli seçenekler.",
   "metin": [
    "Kâğıt üzerinde 300 gram az görünür, sırt çantasında şarj aletiyle birlikte her gün hissedilir. Kataloğumuzun en hafifi 990 gramlık Zenbook A14. LG Gram 16 ise büyük ekranına rağmen 1.199 gram.",
    "Zenbook A14'te Qualcomm işlemci var. Office, tarayıcı ve toplantı programları sorunsuz çalışıyor. Eski yazıcı sürücüleri, bazı muhasebe ve bankacılık eklentileri çalışmayabilir. İşyeri programınız özel yazılımsa Intel ya da AMD işlemcili bir model alın.",

@@ -1996,5 +1996,1522 @@
   "kimlerAlmali": "Büyük salonda film, maç ve oyunu tek ekranda çözmek isteyenler.",
   "kimlerAlmamali": "Bütçesini kısmak isteyenler ve küçük salonu olanlar.",
   "sonKarar": "Parası olan için eksiği az bir ekran. Tasarruf etmek istiyorsanız önce 75U95A'yı görün."
+ },
+ "n6": {
+  "tarih": "2026-12-24",
+  "kisa": "iPhone 17, 120 Hz ekranı, 256 GB depolaması ve 30 saate varan video süresiyle bugün çoğu iPhone alıcısı için doğru başlangıç noktası. Uzak çekim yapıyorsanız Pro modele bakın.",
+  "bolumler": [
+   {
+    "h": "Ekran: yıllardır beklenen fark burada",
+    "p": [
+     "Standart iPhone uzun süre 60 Hz ekranda kaldı. iPhone 17 bunu bitiriyor: 6,3 inç OLED panel 120 Hz'e çıkıyor, sabit görüntüde ise hızını düşürüp pili koruyor. Kaydırırken fark ilk dakikada görülüyor.",
+     "Apple'ın verisine göre ekran açık havada 3.000 nite ulaşıyor, karanlıkta 1 nite kadar iniyor. Güneş altında harita okumak da gece yatakta mesaj yazmak da önceki standart modellerden rahat."
+    ]
+   },
+   {
+    "h": "Performans ve depolama",
+    "p": [
+     "A19 işlemci ve 8 GB RAM günlük işlerin tamamını rahat karşılıyor. Pro modellerdeki buhar odalı soğutma burada yok. Uzun oyun ve uzun 4K çekimde Pro'nun üstünlüğü bu noktada ortaya çıkıyor, mesajlaşma ve sosyal medyada değil.",
+     "Başlangıç depolaması 256 GB. Önceki nesilde aynı alan için ek ücret ödemek gerekiyordu. iPhone'a hafıza kartı takılamadığı için bu değişiklik telefonun ömrünü doğrudan uzatıyor."
+    ]
+   },
+   {
+    "h": "Kamera: güçlü yanı ve sınırı",
+    "p": [
+     "Arkada 48 MP ana ve 48 MP ultra geniş kamera var. Ana kamera 2x yakınlaştırmayı optik kalitede veriyor, portre ve masa üstü çekimlerde bu yetiyor. Konser, maç ya da çocuğun sahne gösterisi gibi uzak çekimlerde telefoto lensin eksikliği hissediliyor.",
+     "Ön kamera 18 MP ve kadrajı kendisi genişletebiliyor. Telefonu dik tutarken yatay özçekim yapılabilmesi grup fotoğraflarında gerçekten işe yarıyor."
+    ]
+   },
+   {
+    "h": "Pil ve şarj",
+    "p": [
+     "Apple 30 saate kadar video oynatma süresi veriyor. 40 W ya da daha güçlü bir adaptörle 20 dakikada yüzde 50'ye ulaşıyor, MagSafe ile 25 W kablosuz şarj da var. Adaptör kutudan çıkmıyor, bütçenize ekleyin.",
+     "USB-C girişi USB 2 hızında. Fotoğrafları kabloyla bilgisayara aktarıyorsanız büyük videolarda beklemeniz gerekir. Kablosuz aktarım kullanan biri bunu fark etmez."
+    ]
+   }
+  ],
+  "kimlerAlmali": "iPhone 13, 14 ya da daha eski bir modelden geçecekler, telefonunu dört beş yıl kullanmayı planlayanlar ve küçük sayılabilecek boyutta iyi bir ekran isteyenler.",
+  "kimlerAlmamali": "Uzak çekim yapanlar, büyük video dosyalarını kabloyla aktaranlar ve iPhone 16'sından memnun olanlar. 16'dan geçişte tek belirgin kazanç ekran.",
+  "sonKarar": "iPhone 17, Pro'ya para vermek için sayılan sebeplerin çoğunu ortadan kaldırıyor. Telefoto kamera şart değilse iPhone almak isteyen birine ilk önereceğimiz model bu.",
+  "artilar": [
+   "120 Hz ekran ve 3.000 nit açık hava parlaklığı",
+   "256 GB başlangıç depolaması",
+   "30 saate varan video oynatma süresi",
+   "48 MP ultra geniş kamera ve kadrajı genişleyen ön kamera"
+  ],
+  "eksiler": [
+   "Telefoto kamera yok",
+   "USB-C bağlantısı USB 2 hızında",
+   "Şarj adaptörü ayrı satılıyor"
+  ],
+  "rakipler": [
+   "n5",
+   "apple-iphone-17-pro",
+   "samsung-galaxy-s26"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Yenileme Hızı (Hz)",
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Arkaya Bakan Kamera Sayısı",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "iPhone 17 mi, iPhone 16 mı?",
+    "a": "Fiyat farkı küçükse iPhone 17. 120 Hz ekran ve iki katı depolama farkı karşılıyor. Fark açılırsa iPhone 16 hâlâ hızlı ve uzun süre güncelleme alacak bir telefon."
+   },
+   {
+    "q": "iPhone 17 oyun için yeterli mi?",
+    "a": "Evet, A19 güncel oyunları rahat açar. Saatlerce aralıksız oynayanlar için Pro modellerin soğutması daha uygun."
+   },
+   {
+    "q": "iPhone 18 beklenmeli mi?",
+    "a": "Standart iPhone 18 için Apple tarih vermedi, ilkbahar iddiası söylenti aşamasında. Telefona bugün ihtiyacınız varsa beklemeniz gerekmez."
+   },
+   {
+    "q": "Kutudan şarj aleti çıkıyor mu?",
+    "a": "Hayır, yalnızca USB-C kablo çıkıyor. Hızlı şarj için 40 W ya da üzeri bir adaptör almanız gerekir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple: iPhone 17 teknik özellikler",
+    "url": "https://support.apple.com/tr-tr/125089"
+   }
+  ]
+ },
+ "s4": {
+  "tarih": "2026-12-24",
+  "kisa": "iPhone 17 Pro Max, 6,9 inç ekranı, 37 saate varan video süresi ve uzağa uzanan kamerasıyla büyük telefon sevenlere göre. 231 gram ağırlığını elinize almadan karar vermeyin.",
+  "bolumler": [
+   {
+    "h": "Boyut her şeyi belirliyor",
+    "p": [
+     "Bu telefonu 17 Pro'dan ayıran iki şey var: ekran ve pil. Kamera sistemi ve işlemci aynı. Yani Pro Max'e verilen fark daha iyi fotoğraf için değil, daha büyük görüntü ve daha uzun kullanım için ödeniyor.",
+     "231 gram, kılıfla birlikte 260 gramı geçebiliyor. Yatakta tek elle okurken ya da ince kumaşlı cepte taşırken hissediliyor. Mağazada birkaç dakika elinizde tutmak, sayfalarca özellik okumaktan daha öğretici olur."
+    ]
+   },
+   {
+    "h": "Kamera: 4x ve 8x",
+    "p": [
+     "Üç arka kameranın üçü de 48 MP. Telefoto lens 4x optik yakınlaştırma yapıyor, sensörün ortasını kullanarak 200 mm karşılığı 8x'i de optik kalitede veriyor. Tribünden oyuncu ya da sahneden yüz çekmek bu mesafede mümkün oluyor.",
+     "Video tarafı amatör kullanımın epey üstünde: ProRes RAW, Apple Log 2 ve saniyede 120 kare 4K destekleniyor. Bunları kullanmayacaksanız ödediğiniz ücretin bir bölümü size çalışmıyor demektir."
+    ]
+   },
+   {
+    "h": "Performans ve ısı",
+    "p": [
+     "A19 Pro işlemci ve 12 GB RAM, buhar odalı soğutmayla birlikte geliyor. Bu düzen telefonun uzun yük altında yavaşlamasını geciktirmek için var. Uzun oyun oturumlarında ve yazın uzun video çekiminde değerini gösterir."
+    ]
+   },
+   {
+    "h": "Pil ve bağlantı",
+    "p": [
+     "Apple'ın verdiği süre 37 saate kadar video oynatma. Yoğun kullanan biri için gün sonunda şarj aramamak anlamına geliyor. 40 W ve üzeri adaptörle 20 dakikada yüzde 50 doluyor.",
+     "USB-C burada USB 3 hızında, saniyede 10 Gbit'e kadar çıkıyor. Harici diske doğrudan video kaydetmek mümkün. Hızlı kablo kutudan çıkmıyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Gün içinde çok video izleyen, uzun yolculuk yapan, uzak çekim yapan ve telefonuyla ciddi video üretenler.",
+  "kimlerAlmamali": "Tek elle kullanmayı sevenler, hafif telefon arayanlar ve kamerayı yalnızca günlük fotoğraf için kullananlar. Aynı kamerayı isteyen ama boyutu fazla bulanlar 17 Pro'ya bakmalı.",
+  "sonKarar": "iPhone 17 Pro Max, ekran ve pil için alınır. Kamera için alınacaksa 17 Pro aynı işi daha hafif gövdede yapıyor. iPhone 18 Pro Max piyasada olduğu için iyi bir indirim beklemek de mantıklı.",
+  "artilar": [
+   "37 saate varan video oynatma süresi",
+   "4x optik, 8x optik kalitede yakınlaştırma",
+   "Buhar odalı soğutma",
+   "USB 3 hızında bağlantı ve ProRes RAW kaydı"
+  ],
+  "eksiler": [
+   "231 gram ağırlık",
+   "Kamerası 17 Pro ile aynı, fark boyutta",
+   "Şarj adaptörü ve hızlı kablo ayrı satılıyor"
+  ],
+  "rakipler": [
+   "apple-iphone-17-pro",
+   "apple-iphone-18-pro-max",
+   "s2"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Kalınlık (mm)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "iPhone 17 Pro mu, Pro Max mı?",
+    "a": "Kamera ve işlemci aynı. Büyük ekran ve uzun pil istiyorsanız Pro Max, cebe daha rahat sığan bir telefon istiyorsanız Pro."
+   },
+   {
+    "q": "iPhone 18 Pro Max çıktıktan sonra alınır mı?",
+    "a": "Fiyat farkı belirginse alınır. Bu modelin kamerası, ekranı ve hızı birkaç yıl yetecek düzeyde."
+   },
+   {
+    "q": "8x yakınlaştırma gerçek optik mi?",
+    "a": "Lens 4x optik. 8x, 48 MP sensörün orta bölümü kullanılarak 12 MP çözünürlükte elde ediliyor. Apple bunu optik kalitede diye tanımlıyor."
+   },
+   {
+    "q": "Suya dayanıklı mı?",
+    "a": "IP68 sertifikası var: 6 metreye kadar derinlikte 30 dakika. Dayanıklılık zamanla azalabilir, bilerek suya sokmamak gerekir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple: iPhone 17 Pro Max teknik özellikler",
+    "url": "https://support.apple.com/tr-tr/125091"
+   }
+  ]
+ },
+ "h4": {
+  "tarih": "2026-12-24",
+  "kisa": "iPhone 15 Pro hâlâ güçlü, 187 gramlık kompakt bir telefon. Ancak sıfır ürünün fiyatı yeni modellere çok yaklaştığı için ancak belirgin indirimde ya da güvenilir ikinci elde mantıklı.",
+  "bolumler": [
+   {
+    "h": "Asıl mesele fiyat",
+    "p": [
+     "iPhone 15 Pro 2023 modeli. Aşağıdaki tabloda göreceğiniz gibi katalogdaki sıfır fiyatı iPhone 17'nin üstünde, 17 Pro'nun ise hemen altında. Aynı para daha yeni işlemci, daha uzun pil ve daha uzun güncelleme ömrü alabiliyorken bu fiyattan sıfırını önermek zor.",
+     "Bu telefon ikinci elde ya da mağaza stok eritirken anlam kazanıyor. Karşılaştırmayı iPhone 17 ile yapın: 17'den belirgin şekilde ucuz değilse geçin."
+    ]
+   },
+   {
+    "h": "Bugün hâlâ iyi olan yanları",
+    "p": [
+     "Titanyum çerçeve sayesinde 187 gram ve 6,1 inç. Pro özellikleri isteyip büyük telefon istemeyenler için bu ölçü artık zor bulunuyor. 120 Hz ekran da yeni modellerin gerisinde değil, yalnızca açık hava parlaklığı 2.000 nitte kalıyor.",
+     "A17 Pro işlemci ve 8 GB RAM, Apple Intelligence özelliklerini çalıştırabilen en eski donanım. USB-C girişi USB 3 hızında, yani kabloyla aktarımda standart iPhone 17'den bile hızlı."
+    ]
+   },
+   {
+    "h": "Kamera",
+    "p": [
+     "48 MP ana kameranın yanında 3x optik yakınlaştırmalı 12 MP telefoto var. Portre için 77 mm karşılığı çok kullanışlı bir açı. Uzak mesafede 17 Pro'nun 4x ve 8x seçenekleri belirgin şekilde ileride.",
+     "iPhone 17'de telefoto lens hiç yok. İki model arasında kalan ve portre çeken biri için 15 Pro'nun tek gerçek üstünlüğü bu."
+    ]
+   },
+   {
+    "h": "İkinci el alırken",
+    "p": [
+     "Ayarlar bölümünden pil sağlığına bakın, yüzde 85'in altındaysa pil değişimini fiyata ekleyin. Apple bu model için 23 saate kadar video süresi veriyordu, yıpranmış pilde bu süre ciddi biçimde düşer. IMEI kaydını ve ekranın orijinal olup olmadığını da satıcıyla birlikte kontrol edin."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Kompakt bir Pro iPhone isteyen, telefoto kamerayla portre çeken ve ikinci elde ya da indirimde uygun fiyat bulanlar.",
+  "kimlerAlmamali": "Sıfır ürüne tam fiyat ödeyecekler, uzun pil ömrü isteyenler ve telefonu beş yıl kullanmayı planlayanlar.",
+  "sonKarar": "Telefon iyi, fiyatı değil. Sıfır alacaksanız iPhone 17 daha doğru seçim. Temiz bir ikinci el ya da ciddi bir indirim bulursanız 15 Pro kompakt gövdesiyle hâlâ keyifli bir telefon.",
+  "artilar": [
+   "187 gram, titanyum çerçeveli kompakt gövde",
+   "3x telefoto kamera",
+   "USB 3 hızında USB-C",
+   "Apple Intelligence desteği"
+  ],
+  "eksiler": [
+   "Sıfır fiyatı yeni modellere çok yakın",
+   "Pil süresi güncel iPhone'ların gerisinde",
+   "Güncelleme ömrünün bir bölümü geride kaldı"
+  ],
+  "rakipler": [
+   "n6",
+   "apple-iphone-17-pro",
+   "h1"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Arkaya Bakan Kamera Sayısı",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "iPhone 15 Pro mu, iPhone 17 mi?",
+    "a": "Sıfır alıyorsanız iPhone 17: daha yeni işlemci, daha uzun pil ve daha parlak ekran. 15 Pro'yu öne çıkaran tek konu 3x telefoto kamera."
+   },
+   {
+    "q": "iPhone 15 Pro kaç yıl daha güncelleme alır?",
+    "a": "Apple kesin süre açıklamıyor. Önceki modellerdeki uygulamaya bakınca birkaç ana sürüm daha beklenebilir ama yeni modeller her zaman daha uzun süre destek alır."
+   },
+   {
+    "q": "Apple Intelligence çalışıyor mu?",
+    "a": "Evet, bu özelliği destekleyen en eski modellerden biri. Türkçe desteği ve bölgeye göre sunulan özellikler değişebiliyor."
+   },
+   {
+    "q": "Pili zayıf mı?",
+    "a": "Apple 23 saate kadar video süresi veriyor, iPhone 17'de bu 30 saat. Yoğun kullanan biri akşam şarja ihtiyaç duyabilir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple: iPhone 15 Pro teknik özellikler",
+    "url": "https://support.apple.com/tr-tr/111829"
+   }
+  ]
+ },
+ "s5": {
+  "tarih": "2026-12-24",
+  "kisa": "AirPods Pro 3, iPhone kullanan ve gürültü engelleme arayanlar için en sorunsuz seçenek. Kulaklıklar tek şarjla 8 saat dayanıyor ve antrenmanda kalp atışını ölçüyor. Android kullanıyorsanız paranızın karşılığını tam alamazsınız.",
+  "bolumler": [
+   {
+    "h": "Neyi değiştirdi?",
+    "p": [
+     "Apple, gürültü engelleme açıkken tek şarjla 8 saate kadar dinleme süresi veriyor. Uzun bir uçuşu ya da iş gününün büyük bölümünü kutuya dönmeden geçirmek mümkün. Kutuyla birlikte toplam süre 24 saat, yani asıl kazanç kulaklığın kendisinde.",
+     "Kutudan beş boy silikon uç çıkıyor, en küçüğü XXS. Gürültü engelleme ancak uç kulağı iyi kapatırsa çalışır. Önceki AirPods Pro'yu kulağında tutamayanların bu modeli denemesi için iyi bir sebep."
+    ]
+   },
+   {
+    "h": "Kalp atışı sensörü kime yarar?",
+    "p": [
+     "Antrenman sırasında kalp atış hızını ölçüyor ve iPhone'daki Fitness uygulamasıyla çalışıyor. Bu özellik açıkken dinleme süresi 6,5 saate iniyor.",
+     "Apple Watch'unuz varsa zaten bu veriyi alıyorsunuz. Saat takmayı sevmeyen ama koşarken nabzını görmek isteyenler için anlamlı. Tıbbi bir ölçüm cihazı olarak görmeyin."
+    ]
+   },
+   {
+    "h": "Ter, toz ve su",
+    "p": [
+     "Hem kulaklıklar hem kutu IP57 sertifikalı. Toza karşı koruma seviyesi yüksek, su tarafında da ter ve yağmurun ötesinde güvence veriyor. Yine de yüzme kulaklığı değil."
+    ]
+   },
+   {
+    "h": "iPhone dışında kullanmak",
+    "p": [
+     "Bluetooth 5.3 ile Android telefona ya da bilgisayara bağlanıyor ve ses çalıyor. Otomatik cihaz geçişi, uzamsal ses ayarı, kalp atışı takibi ve yazılım güncellemesi için Apple cihazı gerekiyor. Android kullanıcısı aynı bütçeyle tabloda yer alan Sony ya da Samsung modellerinden daha çok yararlanır."
+    ]
+   }
+  ],
+  "kimlerAlmali": "iPhone, iPad ve Mac arasında geçiş yapanlar, toplu taşımada ve uçakta sessizlik isteyenler, saat takmadan nabzını izlemek isteyen sporcular.",
+  "kimlerAlmamali": "Android kullananlar, bütçesi sınırlı olanlar ve silikon uçlu kulak içi kulaklıktan rahatsız olanlar. Sonuncular için açık tasarımlı AirPods 5 daha uygun.",
+  "sonKarar": "iPhone kullanıyorsanız ve gürültü engelleme önemliyse AirPods Pro 3 alınır. Android tarafında aynı parayı bu kulaklığa vermenin mantığı yok.",
+  "artilar": [
+   "Gürültü engelleme açıkken 8 saate varan dinleme",
+   "Kulaklık ve kutuda IP57 koruma",
+   "Beş boy silikon uç",
+   "Apple cihazları arasında otomatik geçiş"
+  ],
+  "eksiler": [
+   "Android'de özelliklerin önemli bölümü kullanılamıyor",
+   "Kutuyla toplam süre 24 saatte kalıyor",
+   "USB-C şarj kablosu kutudan çıkmıyor"
+  ],
+  "rakipler": [
+   "p14",
+   "n36",
+   "n01"
+  ],
+  "tabloAlanlari": [
+   "Aktif Gürültü Engelleme (ANC)",
+   "Pil Ömrü (Kulaklık)",
+   "Pil Ömrü (Kutu ile Toplam)",
+   "Su/Ter Direnci",
+   "Ağırlık (g)"
+  ],
+  "sss": [
+   {
+    "q": "AirPods Pro 3 Android ile çalışır mı?",
+    "a": "Çalışır, müzik ve görüşme için kullanılır. Kalp atışı, otomatik geçiş ve ayrıntılı ayarlar Apple cihazı ister."
+   },
+   {
+    "q": "AirPods Pro 2 sahibi geçmeli mi?",
+    "a": "Pil süresi ya da kulağa oturma sorunu yaşıyorsanız evet. Memnunsanız geçişi ertelemek için iyi bir gerekçeniz var."
+   },
+   {
+    "q": "Spor yaparken kulaktan düşer mi?",
+    "a": "Beş farklı uç boyu var, doğru boy seçildiğinde tutunma belirgin şekilde iyileşir. Kulak yapısı kişiden kişiye değiştiği için mümkünse deneyerek alın."
+   },
+   {
+    "q": "Kutudan kablo çıkıyor mu?",
+    "a": "Hayır, USB-C kablo ayrı satılıyor. Kutu MagSafe, Qi ve Apple Watch şarj aletiyle de doluyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple: AirPods Pro 3 teknik özellikler",
+    "url": "https://www.apple.com/tr/airpods-pro/specs/"
+   }
+  ]
+ },
+ "rz01": {
+  "tarih": "2026-12-24",
+  "kisa": "Razer BlackShark V3 X HyperSpeed, 70 saatlik pili ve hafif gövdesiyle uzun oyun seansları için iyi bir kablosuz kulaklık. Gürültü engelleme ve üst düzey mikrofon istiyorsanız serinin pahalı modellerine bakmanız gerekir.",
+  "bolumler": [
+   {
+    "h": "Serideki yeri",
+    "p": [
+     "BlackShark V3 ailesinde üç model var. V3 Pro gürültü engellemeyle geliyor, V3 daha iyi sürücü ve geniş bantlı mikrofon taşıyor, V3 X ise aynı tasarımı en düşük fiyata sunuyor.",
+     "V3 ile aradaki fiyat farkı Türkiye'de zaman zaman çok küçülüyor. Sepete eklemeden önce tablodaki iki fiyatı karşılaştırın. Fark birkaç yüz lirada kalıyorsa V3 daha mantıklı."
+    ]
+   },
+   {
+    "h": "Ses ve mikrofon",
+    "p": [
+     "50 mm'lik ikinci nesil TriForce sürücüler kullanılıyor, bilgisayarda 7.1 sanal çevresel ses açılabiliyor. Kapalı yapı ve kulağı saran yastıklar odadaki sesin bir bölümünü kesiyor. Bu, etkin gürültü engelleme değil, yalnızca fiziksel yalıtım.",
+     "HyperClear mikrofon çıkarılabiliyor. Takım içi konuşma için yeterli, yayın ya da kayıt yapacaksanız ayrı bir mikrofon düşünün."
+    ]
+   },
+   {
+    "h": "Pil",
+    "p": [
+     "Razer 70 saate kadar kullanım süresi veriyor. Günde üç saat oynayan biri üç hafta şarj aletini aramayabilir. Tam dolum 4,5 saat kadar sürüyor, 15 dakikalık şarj ise yaklaşık 6 saat kazandırıyor."
+    ]
+   },
+   {
+    "h": "Hangi sürümü almalı?",
+    "p": [
+     "Bilgisayar sürümü 2.4 GHz alıcı, Bluetooth 5.3 ve USB ile çalışıyor. Aynı adın PlayStation ve Xbox sürümleri de var. Xbox kullanıyorsanız mutlaka Xbox yazan kutuyu alın, bilgisayar sürümünün alıcısı o konsolda çalışmaz.",
+     "PlayStation sürümünde konsoldaki pil süresi 48 saate iniyor. 2.4 GHz ile Bluetooth aynı anda ses vermiyor, oyun oynarken telefondan müzik dinleme planınız varsa bunu bilin."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Bilgisayarda rekabetçi oyun oynayan, hafif kulaklık isteyen ve şarjla uğraşmayı sevmeyenler.",
+  "kimlerAlmamali": "Gürültülü ortamda etkin gürültü engelleme isteyenler, yayıncılar ve oyun sırasında telefon sesini aynı anda duymak isteyenler.",
+  "sonKarar": "V3 X HyperSpeed, V3 ile arasında anlamlı bir fiyat farkı olduğunda alınır. Fark kapanmışsa bir üst modele geçin.",
+  "artilar": [
+   "70 saate varan pil, 15 dakikada yaklaşık 6 saat şarj",
+   "Yaklaşık 270 gramlık hafif gövde",
+   "Çıkarılabilir mikrofon",
+   "2.4 GHz, Bluetooth ve USB bağlantısı"
+  ],
+  "eksiler": [
+   "Etkin gürültü engelleme yok",
+   "2.4 GHz ve Bluetooth aynı anda çalışmıyor",
+   "Xbox için ayrı sürüm gerekiyor"
+  ],
+  "rakipler": [
+   "g06",
+   "g03",
+   "g11"
+  ],
+  "tabloAlanlari": [
+   "Pil (saat)",
+   "Bağlantı Teknolojisi",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Ürünün Ağırlığı (g)",
+   "Hızlı Şarj"
+  ],
+  "sss": [
+   {
+    "q": "BlackShark V3 X PS5 ile çalışır mı?",
+    "a": "PlayStation sürümü PS5 için hazırlandı. Bilgisayar sürümünü alacaksanız konsol uyumluluğunu satıcıdan teyit edin."
+   },
+   {
+    "q": "Telefona bağlanıyor mu?",
+    "a": "Evet, Bluetooth 5.3 ile bağlanıyor."
+   },
+   {
+    "q": "V3 X ile V3 arasındaki fark ne?",
+    "a": "V3'te titanyum kaplı sürücüler, geniş bantlı mikrofon ve THX uzamsal ses var. V3 X daha sade ama aynı gövde anlayışını koruyor."
+   },
+   {
+    "q": "Şarj ederken kullanılır mı?",
+    "a": "USB bağlantısını destekliyor, yani kabloyla bağlıyken de kullanabilirsiniz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Razer: BlackShark V3 X HyperSpeed",
+    "url": "https://www.razer.com/mena-en/gaming-headsets/razer-blackshark-v3-x-hyperspeed"
+   }
+  ]
+ },
+ "g33": {
+  "tarih": "2026-12-24",
+  "kisa": "JBL Quantum 360 Wireless, düşük bütçeyle kablosuz oyun kulaklığı isteyenler için iyi bir seçenek. Gecikmesiz 2.4 GHz bağlantı ve çıkarılabilir mikrofon sunuyor, pil süresi ise rakiplerinin gerisinde.",
+  "bolumler": [
+   {
+    "h": "Bu fiyata ne veriyor?",
+    "p": [
+     "Ucuz kablosuz kulaklıkların çoğu yalnızca Bluetooth ile çalışır ve oyunda ses görüntünün gerisinde kalır. Quantum 360 kutudan USB alıcıyla geliyor. Nişancı oyunlarında adım sesini zamanında duymak için bu bağlantı şart.",
+     "Telefon için Bluetooth 5.2 de var. Oyun kulaklığını aynı zamanda günlük kulaklık olarak kullanmak isteyenlerin işini görüyor."
+    ]
+   },
+   {
+    "h": "Ses ve mikrofon",
+    "p": [
+     "JBL'in QuantumSURROUND sesi bilgisayardaki QuantumENGINE yazılımıyla ayarlanıyor. Ekolayzır, kendi sesini duyma seviyesi ve mikrofon ayarları da aynı yerden yapılıyor. Konsol ve telefonda bu yazılım olmadığı için ayar seçenekleri daralıyor.",
+     "Mikrofon çıkarılabiliyor ve sessize alınabiliyor. Dışarıda takarken mikrofonun yerinde durmaması küçük ama hoş bir ayrıntı."
+    ]
+   },
+   {
+    "h": "Rahatlık",
+    "p": [
+     "252 gram ağırlığında, kulak yastıkları kumaş kaplı ve hafızalı sünger. Kumaş yazın deri kaplamaya göre daha az terletir ama dış sesi biraz daha fazla içeri alır."
+    ]
+   },
+   {
+    "h": "Pil: zayıf halka",
+    "p": [
+     "USB alıcıyla 22 saat, Bluetooth ile 26 saate kadar çalışıyor. Akşamları birkaç saat oynayan biri haftada bir iki kez şarj eder. Biraz üst fiyattaki modellerde bu süre iki katına çıktığı için rakam artık parlak değil.",
+     "Tam şarj 2 saat kadar sürüyor. Beş dakikalık şarj yaklaşık bir saat kazandırıyor, şarj olurken oynamaya da devam edilebiliyor."
+    ]
+   }
+  ],
+  "kimlerAlmali": "İlk kablosuz oyun kulaklığını alacaklar, bilgisayar ve PlayStation kullananlar, kulaklığı hem oyunda hem telefonda kullanmak isteyenler.",
+  "kimlerAlmamali": "Şarjı sık unutanlar, gürültü engelleme bekleyenler ve Xbox kullananlar. Xbox için JBL'in 360X adlı ayrı bir sürümü var.",
+  "sonKarar": "Fiyatı 2.000 TL civarındayken Quantum 360 Wireless alınır. Bütçeyi biraz artırabiliyorsanız pili çok daha uzun modeller var, karar burada bitiyor.",
+  "artilar": [
+   "USB alıcıyla gecikmesiz oyun sesi",
+   "Çıkarılabilir ve sessize alınabilir mikrofon",
+   "Terletmeyen kumaş yastıklar",
+   "Şarj olurken kullanılabiliyor"
+  ],
+  "eksiler": [
+   "22 saatlik pil rakiplerinin gerisinde",
+   "Gürültü engelleme yok",
+   "Ayarların çoğu yalnızca bilgisayardan yapılıyor"
+  ],
+  "rakipler": [
+   "g27",
+   "g28",
+   "g31"
+  ],
+  "tabloAlanlari": [
+   "Pil (saat)",
+   "Bağlantı Teknolojisi",
+   "Ürünün Ağırlığı (g)",
+   "Aktif Gürültü Engelleme (ANC)"
+  ],
+  "sss": [
+   {
+    "q": "JBL Quantum 360 PS5 ile çalışır mı?",
+    "a": "USB alıcısıyla PlayStation'da kullanılabiliyor. JBL ayrıca konsol için ayarlanmış 360P sürümünü de satıyor."
+   },
+   {
+    "q": "Xbox ile çalışır mı?",
+    "a": "Xbox için 360X sürümünü almanız gerekir."
+   },
+   {
+    "q": "Müzik dinlemek için uygun mu?",
+    "a": "Evet, Bluetooth ile telefona bağlanıyor ve bu modda 26 saate kadar çalışıyor. Ses karakteri oyuna göre ayarlandığı için müzikte tarafsız bir ses beklemeyin."
+   },
+   {
+    "q": "Mikrofonu çıkıyor mu?",
+    "a": "Evet, takılıp çıkarılıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "JBL: Quantum 360 Wireless destek sayfası",
+    "url": "https://support.jbl.com/product-registration/QUANTUM360.html"
+   }
+  ]
+ },
+ "tv35": {
+  "tarih": "2026-12-24",
+  "kisa": "TCL 55Q6C, Mini LED aydınlatmayı 55 inçte ulaşılabilir fiyata getiren dengeli bir televizyon. Film, maç ve oyun konsolu için güçlü. Yandan izleme ve en karanlık sahneler zayıf kaldığı yerler.",
+  "bolumler": [
+   {
+    "h": "Mini LED burada ne işe yarıyor?",
+    "p": [
+     "Sıradan LED televizyonda arka ışık ekranın büyük bölümünü birlikte aydınlatır, siyah gökyüzü griye döner. Q6C'de ışık küçük bölgelere ayrılıyor ve karanlık bölgeler kısılabiliyor. Sonuç, aynı fiyattaki düz LED modellere göre daha derin siyah ve daha parlak vurgu.",
+     "Bölgeler piksel boyutunda değil. Siyah zemin üzerindeki beyaz altyazının çevresinde hafif bir hale görülebilir. TCL bunu hale kontrolüyle azaltıyor ama OLED'deki gibi yok etmiyor."
+    ]
+   },
+   {
+    "h": "Gündüz izleme ve oturma düzeni",
+    "p": [
+     "Panel mat yapılı, pencereden gelen yansımayı dağıtıyor. Aydınlık salonda bu, parlaklık rakamı kadar önemli.",
+     "HVA panel kontrastı yüksek, izleme açısı dar bir yapı. Koltuğunuz ekranın tam karşısındaysa sorun olmaz. L koltuğun ucundan izleyen biri renklerin biraz solduğunu görür."
+    ]
+   },
+   {
+    "h": "Oyun ve bağlantı",
+    "p": [
+     "Yenileme hızı 144 Hz'e kadar çıkıyor, değişken yenileme hızı ve otomatik düşük gecikme modu destekleniyor. PS5 ve Xbox Series X 4K'da en fazla 120 Hz verdiği için konsolda sınır televizyon olmaz. 144 Hz bilgisayar bağlayanların işine yarar.",
+     "Dolby Vision, HDR10+, HDR10 ve HLG'nin hepsi var. Hangi platformu izlerseniz izleyin, HDR biçimi uyumsuzluğu yaşamazsınız."
+    ]
+   },
+   {
+    "h": "Günlük kullanım",
+    "p": [
+     "Google TV uygulama konusunda sıkıntısız. Dahili uydu alıcısı sayesinde ek kutuya ihtiyaç kalmıyor. 40 W ses sistemi haber ve dizi için yeterli. Film gecelerinde bas beklentiniz varsa ileride bir soundbar eklemek gerekebilir."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Aydınlık salonda televizyon izleyenler, konsol oyuncuları ve OLED fiyatına çıkmadan iyi siyah isteyenler.",
+  "kimlerAlmamali": "Geniş açıdan kalabalık izleyenler ve filmi tamamen karanlık odada izleyip kusursuz siyah arayanlar. İkinci grup OLED'e bakmalı.",
+  "sonKarar": "55Q6C, düz LED bir televizyondan geçiyorsanız farkı hemen göreceğiniz bir model. TCL 55C6K ile çok benziyorlar, ikisinden hangisi o gün ucuzsa onu alın.",
+  "artilar": [
+   "Bölgesel karartmalı Mini LED aydınlatma",
+   "Dört HDR biçiminin tamamı",
+   "144 Hz'e varan yenileme hızı",
+   "Mat ekran ve dahili uydu alıcısı"
+  ],
+  "eksiler": [
+   "Yandan bakınca renkler soluyor",
+   "Karanlık sahnede parlak nesne çevresinde hafif hale",
+   "Ses, film için sınırlı"
+  ],
+  "rakipler": [
+   "tv50",
+   "tv5",
+   "tv2"
+  ],
+  "tabloAlanlari": [
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "Ses Çıkış Gücü (W)",
+   "İşletim Sistemi"
+  ],
+  "sss": [
+   {
+    "q": "TCL 55Q6C ile 55C6K arasındaki fark ne?",
+    "a": "İkisi de QD-Mini LED, 4K ve 144 Hz. Özellikleri büyük ölçüde örtüşüyor, bu yüzden kararı fiyat ve garanti koşulu versin."
+   },
+   {
+    "q": "PS5 için uygun mu?",
+    "a": "Evet. 4K 120 Hz, değişken yenileme hızı ve düşük gecikme modunu destekliyor."
+   },
+   {
+    "q": "55 inç kaç metreden izlenmeli?",
+    "a": "4K içerikte yaklaşık 1,7 ile 2,3 metre arası rahat bir mesafe. Daha uzaktan izliyorsanız 65 inç düşünün."
+   },
+   {
+    "q": "OLED yerine alınır mı?",
+    "a": "Aydınlık odada ve gün boyu açık kalan televizyonda mantıklı. Karanlık odada film önceliğinizse OLED daha iyi."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "TCL Türkiye: 55Q6C",
+    "url": "https://www.tcl.com/tr/tr/tvs/55q6c"
+   }
+  ]
+ },
+ "tv124": {
+  "tarih": "2026-12-24",
+  "kisa": "Samsung 85R95H, renk konusunda alışılmışın üzerine çıkan 85 inçlik bir üst sınıf televizyon. Büyük ve aydınlık salonlar için tasarlanmış. Fiyatı, aynı boydaki iyi bir Mini LED'in üç katını geçebiliyor.",
+  "bolumler": [
+   {
+    "h": "Micro RGB nedir?",
+    "p": [
+     "Bilinen Mini LED televizyonlarda arka ışık mavidir, renk sonradan bir katmanla oluşturulur. Micro RGB'de arkadaki minik ışıklar doğrudan kırmızı, yeşil ve mavi yanar. Samsung bu sayede çok geniş BT.2020 renk alanının tamamına ulaştığını söylüyor.",
+     "Adı Micro LED ile karıştırılıyor. Burada hâlâ LCD panel var, yani ışık piksel piksel değil bölge bölge kontrol ediliyor. Kusursuz siyah konusunda OLED'in yeri değişmiyor."
+    ]
+   },
+   {
+    "h": "Hangi evde fark yaratır?",
+    "p": [
+     "85 inç, yaklaşık 2,5 ile 3,5 metre arası oturma mesafesi ister. Yansıma önleyici ekran kaplaması büyük pencereli salonda en az renk kadar değerli, çünkü bu boyda ekran odadaki her lambayı aynalar.",
+     "Geniş renk alanı ancak onu taşıyan yayında görünür. İyi hazırlanmış HDR filmlerde ve oyunlarda fark belli olur. Sıradan uydu yayınında 300 bin liralık televizyonla bunun üçte biri fiyatındaki arasındaki uçurum daralır."
+    ]
+   },
+   {
+    "h": "Oyun ve ses",
+    "p": [
+     "Samsung'un belgelerinde yenileme hızı 165 Hz'e kadar değişken olarak geçiyor. Bilgisayar oyuncusu için anlamlı, konsolda 120 Hz sınırı geçerli. HDR10+ var, Dolby Vision yok. Dolby Vision ile sunulan içerikler HDR10 olarak oynatılıyor.",
+     "70 W ses gücü televizyon hoparlörü için yüksek. Bu fiyat sınıfında ve bu boyda bir ekranın yanına yine de ayrı bir ses sistemi yakışır."
+    ]
+   },
+   {
+    "h": "Almadan önce ölçün",
+    "p": [
+     "85 inçlik televizyon yaklaşık 190 cm genişliğindedir. Asansör, merdiven dönüşü ve kapı genişliğini teslimattan önce ölçün. Duvara asacaksanız duvarın taşıma gücünü ve askı ölçüsünü montaj ekibine sorun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Büyük ve aydınlık salonu olan, HDR film ve oyuna önem veren, en yeni ekran teknolojisini isteyip bütçesi buna yetenler.",
+  "kimlerAlmamali": "Karanlık sinema odası kuranlar, Dolby Vision arayanlar ve ağırlıklı olarak uydu yayını izleyenler.",
+  "sonKarar": "85R95H iyi bir vitrin ürünü ama çoğu ev için gereğinden pahalı. Aynı paraya 83 inç OLED ya da çok daha az paraya 85 inç Mini LED alınabiliyor. Renk ve parlaklık sizin için birinci sıradaysa düşünün.",
+  "artilar": [
+   "Kırmızı, yeşil ve mavi arka ışıkla çok geniş renk alanı",
+   "Yansıma önleyici ekran",
+   "165 Hz'e varan değişken yenileme hızı",
+   "70 W ses ve dahili uydu alıcısı"
+  ],
+  "eksiler": [
+   "Dolby Vision desteği yok",
+   "Siyah seviyesi OLED kadar derin değil",
+   "Fiyatı aynı boydaki Mini LED'lerin çok üstünde"
+  ],
+  "rakipler": [
+   "tvpop011",
+   "tv110",
+   "tv130"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "Micro RGB ile Micro LED aynı şey mi?",
+    "a": "Hayır. Micro LED'de her piksel kendi ışığını üretir. Micro RGB'de renkli minik ışıklar LCD panelin arkasında durur."
+   },
+   {
+    "q": "OLED mi, Micro RGB mi?",
+    "a": "Karanlık odada film için OLED, aydınlık salonda yüksek parlaklık ve canlı renk için Micro RGB."
+   },
+   {
+    "q": "85 inç için kaç metre mesafe gerekir?",
+    "a": "4K içerikte yaklaşık 2,5 metreden başlayan bir mesafe uygun. Uydu yayını izliyorsanız biraz daha geriden oturmak iyi olur."
+   },
+   {
+    "q": "Dolby Vision destekliyor mu?",
+    "a": "Hayır. Samsung televizyonlarında HDR10+ kullanılıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Samsung: 85 inç Micro RGB R95H",
+    "url": "https://www.samsung.com/levant/business/tvs/micro-rgb/r95h-mra85r95hauxtw"
+   },
+   {
+    "ad": "Samsung: R95H teknik belge",
+    "url": "https://images.samsung.com/is/content/samsung/assets/au/offer/tnc/R95H_2026_Retailer-Spec-Sheet_10032026.pdf"
+   }
+  ]
+ },
+ "z5": {
+  "tarih": "2026-12-24",
+  "kisa": "GM Fenix II Pro 5G, 512 GB depolama ve güçlü bir işlemci sunan yerli marka telefonu. Donanımı iyi, fakat aynı paraya çok daha uzun güncelleme veren rakipler var. Fiyatı düştüğünde anlam kazanır.",
+  "bolumler": [
+   {
+    "h": "Donanım tarafı güçlü",
+    "p": [
+     "Dimensity 8350 işlemci, 12 GB RAM ve 512 GB depolama var. Bu üçlü günlük kullanımda ve popüler oyunlarda rahatlık sağlıyor. Depolama tek seçenek olarak 512 GB geliyor, hafıza kartı takılamadığı için bu miktar önemli.",
+     "6,67 inç AMOLED ekran 120 Hz ve 2.400 nit tepe parlaklığa sahip. 1220 x 2712 çözünürlük, bu boyda yazıları keskin göstermeye yetiyor. 8,6 mm kalınlık ve 204 gram ağırlıkla ince bir telefon değil."
+    ]
+   },
+   {
+    "h": "Kamera",
+    "p": [
+     "Arkada optik sabitlemeli 50 MP ana kamera ve 112 derece görüş açılı 8 MP ultra geniş kamera bulunuyor. Telefoto lens yok. Ön kamera da 50 MP, görüntülü görüşme ve özçekimi çok kullananlar için iyi haber.",
+     "Yüksek rakam tek başına iyi fotoğraf demek değil. Bu sınıfta sonucu büyük ölçüde yazılım belirliyor ve Samsung, Google, Xiaomi gibi markaların burada yıllara dayanan üstünlüğü var."
+    ]
+   },
+   {
+    "h": "Pil ve şarj",
+    "p": [
+     "5.000 mAh pil 66 W ile doluyor. Şirketin verdiği süre 19 dakikada yüzde 50. Kablosuz şarj yok. Rakiplerde 6.000 mAh ve üzeri piller yaygınlaştığı için kapasite artık ortalama sayılır."
+    ]
+   },
+   {
+    "h": "Asıl soru: güncelleme ve ikinci el",
+    "p": [
+     "Telefon Android 15 ile çıktı. Kaç yıl Android sürümü ve güvenlik yaması alacağını satın almadan önce General Mobile'a sorun ve yazılı yanıt isteyin. Samsung bu fiyat aralığında altı yedi yıl taahhüt ediyor.",
+     "İkinci el değeri de hesaba katılmalı. Yaygın markaların modelleri iki yıl sonra daha kolay ve daha yüksek fiyata satılıyor. Türkiye'de servis ve yedek parçaya erişimin kolay olması ise bu telefonun artısı."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Yerli marka tercih eden, bol depolama isteyen, ön kamerayı çok kullanan ve indirimli fiyat yakalayanlar.",
+  "kimlerAlmamali": "Telefonu dört yıldan uzun kullanacaklar, yakınlaştırmalı kamera isteyenler ve ikinci el değerini önemseyenler.",
+  "sonKarar": "Liste fiyatından almak zor savunulur. Aynı bütçede Galaxy S25 daha uzun güncelleme ve daha oturmuş kamera sunuyor. Belirgin bir indirimde ise donanımı parasını hak eder.",
+  "artilar": [
+   "512 GB depolama ve 12 GB RAM",
+   "2.400 nit tepe parlaklığa sahip AMOLED ekran",
+   "66 W hızlı şarj",
+   "50 MP ön kamera"
+  ],
+  "eksiler": [
+   "Güncelleme süresi büyük markalar kadar net değil",
+   "Telefoto kamera ve kablosuz şarj yok",
+   "Fiyatı güçlü rakiplerle aynı bölgede"
+  ],
+  "rakipler": [
+   "samsung-galaxy-s25",
+   "x_17t",
+   "p_1787255318000"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Su Geçirmezlik",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "GM Fenix II Pro 5G oyun oynatır mı?",
+    "a": "Evet. Dimensity 8350 ve 12 GB RAM popüler oyunları rahat açar, telefonda buhar odalı soğutma da var."
+   },
+   {
+    "q": "Suya dayanıklı mı?",
+    "a": "IP64 sertifikalı. Sıçrayan suya ve toza karşı korumalı, suya batırılmaya uygun değil."
+   },
+   {
+    "q": "Hafıza kartı takılıyor mu?",
+    "a": "Hayır, 512 GB dahili depolama sunuyor ve genişletilemiyor."
+   },
+   {
+    "q": "Ana kamerası 200 MP mi?",
+    "a": "Hayır, ana kamera 50 MP. İkinci kamera 8 MP ultra geniş açı."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "General Mobile ürünler",
+    "url": "https://www.generalmobile.com/products/"
+   }
+  ]
+ },
+ "p_child_024": {
+  "tarih": "2026-12-24",
+  "kisa": "Mibro Watch Phone S1, çocuğuna telefon almadan ulaşmak isteyen aileler için 4G'li bir saat. Görüntülü arama, konum ve SOS tuşu var. Hat ücreti ve iki üç günde bir şarj bu işin parçası.",
+  "bolumler": [
+   {
+    "h": "Telefon yerine saat almak",
+    "p": [
+     "Mibro bu modeli 6 ile 12 yaş arası çocuklar için tanıtıyor. Çocuk internete ve oyuna açılmadan aranabiliyor, siz de konumunu görebiliyorsunuz. Okula tek başına gidip gelmeye başlayan yaş için iyi bir ara çözüm.",
+     "Saat, çocuğun telefonuna bağlanmıyor. İçine kendi SIM kartı takılıyor ve arama doğrudan saatten yapılıyor. Bu yüzden saatin fiyatına aylık hat ücretini ekleyerek düşünün."
+    ]
+   },
+   {
+    "h": "Güvenlik özellikleri",
+    "p": [
+     "Ebeveyn uygulamasından anlık konum görülüyor ve güvenli bölge belirlenebiliyor. Çocuk belirlenen alanın dışına çıktığında bildirim geliyor. Arayabilecek kişiler listeyle sınırlandırılabiliyor, bilinmeyen numaralar engelleniyor.",
+     "Konum açık havada GPS ile, bina içinde Wi-Fi ve baz istasyonuyla bulunuyor. Alışveriş merkezinde ya da okul binasında birkaç yüz metrelik sapma normaldir. Uygulamayı yakın takip aracı değil, ulaşım güvencesi olarak görün."
+    ]
+   },
+   {
+    "h": "Ekran, kamera ve dayanıklılık",
+    "p": [
+     "1,68 inç renkli dokunmatik ekranı ve biri 8, diğeri 5 MP iki kamerası var. Görüntülü arama bu sayede yapılıyor. 2 ATM su dayanımı el yıkama ve yağmur için yeterli, yüzme için uygun değil.",
+     "Yaklaşık 50 gram ve 16 mm kalınlıkta. Bilek ince ise saat iri duruyor. Altı yedi yaşındaki çocukta mümkünse deneyerek alın."
+    ]
+   },
+   {
+    "h": "Pil ve hat",
+    "p": [
+     "900 mAh pil, üreticiye göre üç günü aşan kullanım veriyor. Görüntülü arama ve sık konum sorgusu bu süreyi kısaltır. Her gece telefonla birlikte şarja takmak en pratik düzen.",
+     "Turkcell'in çocuk saati tarifesinde bu model destekleniyor. Başka bir operatör kullanıyorsanız uyumluluğu mağazaya sorun ve saatin Türkiye'de kayıtlı IMEI ile satıldığından emin olun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "İlkokul çağındaki çocuğuna ulaşmak ve konumunu görmek isteyen, telefona geçişi ertelemek isteyen aileler.",
+  "kimlerAlmamali": "Ayrıca hat ücreti ödemek istemeyenler, saati yüzmede kullanacaklar ve çok ince bilekli küçük çocuklar için küçük bir saat arayanlar.",
+  "sonKarar": "Görüntülü arama ve konum bir arada isteniyorsa alınır. Yalnızca sesli arama ve konum yetiyorsa Mibro'nun P5 ve Z5 modelleri daha uygun fiyatlı.",
+  "artilar": [
+   "Telefonsuz sesli ve görüntülü arama",
+   "Güvenli bölge ve SOS tuşu",
+   "İki kamera",
+   "Turkcell çocuk saati tarifesinde yer alıyor"
+  ],
+  "eksiler": [
+   "Ayrı hat ve aylık ücret gerekiyor",
+   "Bina içinde konum sapabiliyor",
+   "İnce bilekte iri duruyor"
+  ],
+  "rakipler": [
+   "p_child_022",
+   "p_child_002",
+   "p_recent_2026_021"
+  ],
+  "tabloAlanlari": [
+   "LTE/eSIM",
+   "GPS",
+   "SIM Kart Desteği",
+   "Telefon Olmadan Kullanım",
+   "Bağlantı Teknolojisi"
+  ],
+  "sss": [
+   {
+    "q": "Mibro S1 telefonsuz çalışır mı?",
+    "a": "Evet, SIM kart takıldığında kendi başına arama yapar ve internete bağlanır. Kurulum ve takip için ebeveynin telefonuna uygulama yüklenir."
+   },
+   {
+    "q": "Hangi SIM kart takılıyor?",
+    "a": "Satıcı bilgilerinde Nano SIM geçiyor. Hattı almadan önce kutudan ya da satıcıdan teyit edin."
+   },
+   {
+    "q": "Denize ya da havuza girilir mi?",
+    "a": "Önerilmez. 2 ATM, sıçrama ve kısa süreli temas içindir."
+   },
+   {
+    "q": "Okulda kapatılabiliyor mu?",
+    "a": "Çocuk saatlerinde ders saatinde kullanımı kısıtlayan bir mod bulunuyor. Saatleri ebeveyn uygulamasından ayarlayın, okulun kuralını da ayrıca sorun."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Mibro: Kids S1",
+    "url": "https://www.mibrofit.com/products/mibro-kids-s1"
+   },
+   {
+    "ad": "Turkcell çocuk saati tarifesi",
+    "url": "https://www.turkcell.com.tr/paket-ve-tarifeler/konusma/akilli-cocuk-saati-tarifesi-2-gb"
+   }
+  ]
+ },
+ "g47": {
+  "tarih": "2026-12-24",
+  "kisa": "SteelSeries TusQ, telefonda ya da konsol kolunda sesli sohbet yapan oyuncular için kablolu bir kulak içi kulaklık. Çıkarılabilir mikrofonu asıl farkı. Telefonunuzda 3,5 mm giriş yoksa dönüştürücü almanız gerekir.",
+  "bolumler": [
+   {
+    "h": "Neden sıradan bir kulaklık değil?",
+    "p": [
+     "Kulak içi kulaklıkların mikrofonu genelde kablonun üstündedir ve kıyafete sürtündükçe hışırdar. TusQ'da ağza doğru uzanan bir mikrofon var. Oyunda takılıyor, müzik dinlerken çıkarılıyor. Çıkarıldığında kablodaki ikinci mikrofon devreye giriyor.",
+     "Kablolu olduğu için ses gecikmesi yok, şarj derdi de yok. Bluetooth kulaklıkla mobil oyunda ateş sesini geç duyanlar bu farkı hemen anlar."
+    ]
+   },
+   {
+    "h": "Kulakta duruş",
+    "p": [
+     "Kablo kulağın arkasından dolanıyor ve ayarlanabilir bir askıyla sabitleniyor. 20 gram ağırlığıyla saatlerce takılsa da baş üstü kulaklık gibi ısıtmıyor. Kutudan üç boy silikon uç ve bez taşıma kesesi çıkıyor.",
+     "Kulak içi modellerden rahatsız olan biri için bu da aynı hissi verir. Gözlük takanlar kulak arkası kabloyu ilk günlerde yadırgayabilir."
+    ]
+   },
+   {
+    "h": "Hangi cihazda çalışır?",
+    "p": [
+     "3,5 mm girişi olan her cihazda: PlayStation ve Switch, girişi bulunan Xbox kolları, bilgisayar, Steam Deck ve kulaklık girişli telefonlar. Yazılım ya da kurulum istemiyor.",
+     "Yeni telefonların çoğunda bu giriş yok. USB-C dönüştürücü kullanacaksanız mikrofonu da destekleyen bir model alın, ucuz dönüştürücülerin bir bölümü yalnızca ses verir. Kablo 1,2 metre, masaüstü bilgisayarda kasa yerdeyse kısa kalabilir."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Telefonda, Switch'te ya da konsol kolunda arkadaşlarıyla konuşarak oynayanlar, yazın baş üstü kulaklıktan bunalanlar ve hafif bir seyahat kulaklığı isteyenler.",
+  "kimlerAlmamali": "Kablosuz isteyenler, kulaklık girişi olmayan telefon kullananlar ve evde bilgisayar başında uzun süre oynayanlar.",
+  "sonKarar": "TusQ dar ama net bir ihtiyaca cevap veriyor. Taşınabilir oyunda temiz konuşma istiyorsanız alın. Asıl oyun yeriniz masaüstü ise aynı bütçeyle baş üstü bir kulaklık daha rahat olur.",
+  "artilar": [
+   "Çıkarılabilir mikrofon ve yedek kablo mikrofonu",
+   "Gecikmesiz kablolu ses",
+   "20 gram ve kulak arkası askı",
+   "Kurulum gerektirmiyor"
+  ],
+  "eksiler": [
+   "Yeni telefonlarda dönüştürücü istiyor",
+   "1,2 metrelik kablo masaüstünde kısa kalabiliyor",
+   "Gürültü engelleme yok"
+  ],
+  "rakipler": [
+   "g48",
+   "g32",
+   "g46"
+  ],
+  "tabloAlanlari": [
+   "Bağlantı Teknolojisi",
+   "Ürünün Ağırlığı (g)",
+   "Pil (saat)",
+   "Aktif Gürültü Engelleme (ANC)"
+  ],
+  "sss": [
+   {
+    "q": "SteelSeries TusQ PS5 ile çalışır mı?",
+    "a": "Evet, DualSense kolundaki 3,5 mm girişe takılıyor."
+   },
+   {
+    "q": "iPhone ile kullanılır mı?",
+    "a": "Yalnızca dönüştürücüyle. iPhone 15 ve sonrası için USB-C, daha eskiler için Lightning dönüştürücü gerekir ve mikrofon desteğine bakılmalı."
+   },
+   {
+    "q": "Mikrofon çıkarılınca konuşma yapılır mı?",
+    "a": "Evet, kablo üzerindeki dahili mikrofon kullanılır."
+   },
+   {
+    "q": "Müzik için uygun mu?",
+    "a": "Günlük müzik için yeterli. Tasarım önceliği oyun ve konuşma olduğu için yalnızca müzik dinleyecekseniz daha iyi seçenekler var."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "SteelSeries: Tusq",
+    "url": "https://steelseries.com/gaming-headsets/tusq"
+   }
+  ]
+ },
+ "trend_2026090517": {
+  "tarih": "2026-12-24",
+  "kisa": "HP Victus 15-fa2021nt, RTX 5050 ekran kartıyla Full HD oyun için hazırlanmış sade bir dizüstü. 70 Wh pili ve yükseltilebilir belleği artı. Soluk ekranı ve orta sınıf işlemcisi ise zayıf tarafı.",
+  "bolumler": [
+   {
+    "h": "Hangi oyunlara yeter?",
+    "p": [
+     "RTX 5050, 8 GB GDDR7 bellekle geliyor ve DLSS 4'ü destekliyor. Hedefi 1080p. Rekabetçi oyunlarda yüksek kare hızı, ağır hikâye oyunlarında orta ya da yüksek ayar beklemek gerçekçi. 1440p ekrana bağlayıp en yüksek ayarda oynamak isteyenler için uygun değil.",
+     "Core 5 210H, 8 çekirdek ve 12 iş parçacığına sahip. Adı yeni olsa da performans sınıfı i5-13420H seviyesinde. Oyunda yeterli, uzun video dışa aktarma gibi işlerde i7 ve Ryzen 7 modellerin gerisinde kalır."
+    ]
+   },
+   {
+    "h": "Ekran: tasarruf edilen yer",
+    "p": [
+     "15,6 inç IPS panel 144 Hz'e çıkıyor, bu oyun için iyi. Ancak 300 nit parlaklık ve yüzde 62,5 sRGB renk kapsamı düşük. Renkler soluk görünür, fotoğraf düzenleme ve grafik işi için harici monitör gerekir.",
+     "Aydınlık kafede ya da cam kenarında çalışırken de parlaklığın sınırına çabuk ulaşırsınız."
+    ]
+   },
+   {
+    "h": "Yükseltme ve pil",
+    "p": [
+     "16 GB DDR5 bellek artırılabiliyor, ikinci bir M.2 yuvası da var. 512 GB disk iki üç büyük oyunla dolacağı için bu yuva önemli. Yükseltmeyi garantiyi bozmadan nasıl yapacağınızı HP servisine sorun.",
+     "70 Wh pil bu sınıfta sık görülen 50 ile 60 Wh arasındaki pillerden büyük. Derste ya da toplantıda prize daha az bağımlı kalırsınız. Oyun ise her oyun dizüstünde olduğu gibi adaptör takılıyken oynanmalı."
+    ]
+   },
+   {
+    "h": "Taşıma ve yazılım",
+    "p": [
+     "2,29 kg ağırlığında ve 23,5 mm kalınlığında. Her gün sırt çantasında taşınabilir ama adaptörüyle birlikte 2,5 kiloyu geçer. Windows 11 yüklü geliyor, HP'nin aynı kasada FreeDOS ile satılan ve daha ucuz görünen modelleri de var. Fiyat karşılaştırırken model koduna bakın."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Full HD oyun oynayan öğrenciler, belleği ve diski sonradan artırmak isteyenler ve Windows yüklü hazır bir bilgisayar arayanlar.",
+  "kimlerAlmamali": "Renk doğruluğu gereken işler yapanlar, 1440p oynamak isteyenler ve hafif bilgisayar arayanlar.",
+  "sonKarar": "Bu yazıyı hazırlarken neredeyse aynı fiyata RTX 5060'lı Acer Nitro V 15 bulunabiliyordu. Böyle bir seçenek varsa onu alın, ekran kartı farkı yıllar içinde daha çok hissedilir. Fiyatı belirgin şekilde düştüğünde Victus mantıklı bir başlangıç bilgisayarı.",
+  "artilar": [
+   "Güncel RTX 5050 ve DLSS 4",
+   "70 Wh pil",
+   "Artırılabilir bellek ve ikinci M.2 yuvası",
+   "Windows 11 yüklü geliyor"
+  ],
+  "eksiler": [
+   "Ekran renkleri soluk, parlaklık 300 nit",
+   "İşlemci orta sınıf",
+   "512 GB disk oyunlara kısa sürede yetmiyor",
+   "720p web kamerası"
+  ],
+  "rakipler": [
+   "trend_2026090505",
+   "trend_2026090532",
+   "trend_2026090531"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Yenileme Hızı (Hz)",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "RTX 5050 günümüz oyunlarını açar mı?",
+    "a": "Evet, 1080p çözünürlükte. Ağır oyunlarda DLSS kullanmak ve bazı ayarları kısmak gerekebilir."
+   },
+   {
+    "q": "RAM yükseltilebilir mi?",
+    "a": "Evet, bellek artırılabiliyor. İki modül kullanmak ekran kartı dışındaki işlerde ve bazı oyunlarda performansı da iyileştirir."
+   },
+   {
+    "q": "Üniversite için uygun mu?",
+    "a": "Oyun da oynanacaksa evet. Yalnızca ders ve ofis işi yapılacaksa daha hafif ve ucuz bir model daha rahat olur."
+   },
+   {
+    "q": "FreeDOS modeliyle farkı ne?",
+    "a": "FreeDOS modelde Windows lisansı yok, kurulum ve lisans size kalıyor. Bu modelde Windows 11 Home hazır."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "HP Türkiye: Victus 15-fa2021nt",
+    "url": "https://www.hp.com/tr-tr/products/laptops/product-details/2103144443"
+   }
+  ]
+ },
+ "t30": {
+  "tarih": "2026-12-24",
+  "kisa": "Xiaomi Pad 8 Pro, 11,2 inçlik ince gövdede amiral gemisi hızı isteyenler için güçlü bir tablet. Pad 8 ile aynı ekranı paylaştığından, farkı ancak ağır oyun ve iş uygulamalarında hissedersiniz.",
+  "bolumler": [
+   {
+    "h": "Pad 8 yerine neden Pro?",
+    "p": [
+     "İki tablet aynı ekranı, aynı kalınlığı ve aynı 9.200 mAh pili kullanıyor. Pro'da değişen işlemci, kameralar ve bağlantı hızı. Snapdragon 8 Elite, Pad 8'deki Snapdragon 8s Gen 4'ten bir sınıf yukarıda.",
+     "Video izleyen, not alan ve internette gezen biri bu farkı görmez. Uzun oyun oynayan, büyük tuvalde çizim yapan ya da videoyu tablette kurgulayan biri görür. Karar bu kadar basit."
+    ]
+   },
+   {
+    "h": "Ekran ve ses",
+    "p": [
+     "3200 x 2136 çözünürlüklü panel 144 Hz'e çıkıyor, tepe parlaklığı 800 nit. 3:2 oran belge okurken ve iki uygulama açıkken geniş ekranlı tabletlerden kullanışlı. Filmlerde ise altta ve üstte siyah bant bırakıyor.",
+     "Panel IPS LCD. Karanlık odada film izlerken OLED tabletlerdeki siyahı beklemeyin. Dört hoparlör ve Dolby Atmos bu boyda bir tablet için iyi ses veriyor."
+    ]
+   },
+   {
+    "h": "Taşıma, pil ve şarj",
+    "p": [
+     "5,75 mm kalınlık ve 485 gram. Tek elle kitap okurken yorucu olmuyor, çantada yer kaplamıyor. Xiaomi kesintisiz videoda 18 saati aşan süre veriyor.",
+     "67 W şarj destekleniyor ama adaptör kutudan çıkmıyor. Elinizde Xiaomi'nin hızlı adaptörü yoksa bütçeye ekleyin. USB-C girişi 5 Gbit hızında, harici diskten dosya almak rahat."
+    ]
+   },
+   {
+    "h": "Çalışma aracı olur mu?",
+    "p": [
+     "Klavye kılıfı ve Focus Pen Pro ayrı satılıyor. İkisi eklenince toplam fiyat orta sınıf bir dizüstüne yaklaşıyor. HyperOS 3'teki masaüstü modu pencereyle çalışmayı kolaylaştırsa da Excel makrosu, muhasebe programı ya da okulun istediği Windows yazılımı varsa tablet onun yerini tutmaz.",
+     "Yalnızca Wi-Fi sürümü var. Dışarıda internet için telefondan paylaşım yapmanız gerekir."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Tablette uzun oyun oynayanlar, çizim ve video kurgusu yapanlar, ince ve hafif bir Android tablet isteyenler.",
+  "kimlerAlmamali": "Tableti dizi ve internet için alanlar, OLED ekran isteyenler ve SIM kartlı tablet arayanlar. İlk grup için standart Pad 8 yeterli.",
+  "sonKarar": "Güçlü işlemciye gerçekten iş verecekseniz Pad 8 Pro alınır. Emin değilseniz Pad 8 alın ve farkı kaleme ya da klavyeye ayırın.",
+  "artilar": [
+   "Snapdragon 8 Elite işlemci",
+   "485 gram ağırlık, 5,75 mm kalınlık",
+   "144 Hz, 3:2 oranlı keskin ekran",
+   "67 W şarj desteği"
+  ],
+  "eksiler": [
+   "Ekran OLED değil",
+   "Kalem, klavye ve hızlı adaptör ayrı satılıyor",
+   "SIM kartlı sürümü yok"
+  ],
+  "rakipler": [
+   "t29",
+   "t28",
+   "t25"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Xiaomi Pad 8 mi, Pad 8 Pro mu?",
+    "a": "Dizi, ders ve internet için Pad 8. Ağır oyun, çizim ve video kurgusu için Pro."
+   },
+   {
+    "q": "SIM kart takılıyor mu?",
+    "a": "Hayır, yalnızca Wi-Fi destekliyor."
+   },
+   {
+    "q": "Kutudan kalem çıkıyor mu?",
+    "a": "Standart kutuda tablet, USB-C kablo ve belgeler var. Kalem ve klavye ayrı satılıyor, kampanyalı paketleri ayrıca kontrol edin."
+   },
+   {
+    "q": "Google uygulamaları çalışıyor mu?",
+    "a": "Evet, küresel sürüm Google servisleriyle geliyor. Çin'den gelen ürünlerde bunu mutlaka sorun."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Xiaomi: Pad 8 Pro teknik özellikler",
+    "url": "https://www.mi.com/global/product/xiaomi-pad-8-pro/specs/"
+   }
+  ]
+ },
+ "p04": {
+  "tarih": "2026-12-24",
+  "kisa": "JBL Tune 530BT, 76 saatlik piliyle şarjı unutturan uygun fiyatlı bir kulak üstü kulaklık. Bası güçlü, gövdesi hafif. Gürültü engelleme yok ve uzun kullanımda kulağa bastırabilir.",
+  "bolumler": [
+   {
+    "h": "Pil bu kulaklığın asıl hikâyesi",
+    "p": [
+     "JBL tek şarjla 76 saate kadar müzik süresi veriyor. Günde iki saat dinleyen biri kabloyu ayda bir arar. Pil bittiyse beş dakikalık şarj beş saat kazandırıyor, evden çıkmadan önce telefonunuzu ararken bile yeterli doluyor."
+    ]
+   },
+   {
+    "h": "Ses ve görüşme",
+    "p": [
+     "33 mm sürücüler ve JBL Pure Bass ayarı pop, hip hop ve elektronik müzikte eğlenceli bir ses veriyor. Akustik ve klasik müzikte bas biraz öne çıkıyor. JBL Headphones uygulamasındaki ekolayzırla bunu yumuşatabilirsiniz.",
+     "Görüşmede iki kulaktaki mikrofonlar sesi arka plandan ayırmaya çalışıyor. Ofiste ve evde iyi, rüzgârlı sokakta karşı taraf sizi yine zorlanarak duyar. İki cihaza aynı anda bağlanabildiği için bilgisayarda çalışırken telefona gelen çağrıyı kaçırmazsınız."
+    ]
+   },
+   {
+    "h": "Kulak üstü ne demek?",
+    "p": [
+     "Bu model kulağı içine almıyor, üstüne oturuyor. Avantajı küçük ve 157 gram olması, katlanıp çantaya girmesi. Bedeli ise baskı: iki üç saat sonra kulak kepçesinde yorgunluk hissedebilirsiniz, gözlük takanlarda bu daha erken başlar.",
+     "Dış sesi de sınırlı keser. Metroda ses açma isteği doğar. Toplu taşımada çok dinliyorsanız gürültü engellemeli bir modele biraz daha ödemek kulak sağlığı açısından da doğru olur."
+    ]
+   },
+   {
+    "h": "Tune ailesinde hangisi?",
+    "p": [
+     "520BT ve 525BT benzer kulak üstü modeller, pil süreleri daha kısa. 730BT kulağı tamamen saran yapıda ve zaman zaman 530BT ile aynı fiyata satılıyor. Evde uzun dinleyecekseniz 730BT, yolda taşıyacaksanız 530BT daha uygun."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Şarjla uğraşmak istemeyenler, hafif ve katlanan kulaklık arayanlar, iş ve telefon arasında geçiş yapanlar.",
+  "kimlerAlmamali": "Gürültülü ortamda sessizlik isteyenler, saatlerce aralıksız kulaklık takanlar ve sporda ter dayanımı arayanlar.",
+  "sonKarar": "Bu fiyata bu pil süresi zor bulunuyor. Kulak üstü yapıyı sevdiğinizden eminseniz alınır. Emin değilseniz önce 730BT'yi deneyin.",
+  "artilar": [
+   "76 saate varan pil",
+   "5 dakikada 5 saatlik şarj",
+   "157 gram ve katlanabilir gövde",
+   "Aynı anda iki cihaza bağlanma"
+  ],
+  "eksiler": [
+   "Gürültü engelleme yok",
+   "Uzun kullanımda kulağa baskı yapabiliyor",
+   "Su ve ter dayanımı yok"
+  ],
+  "rakipler": [
+   "p06",
+   "n71",
+   "p13"
+  ],
+  "tabloAlanlari": [
+   "Pil (saat)",
+   "Bluetooth Versiyonu",
+   "Ürünün Ağırlığı (g)",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Hızlı Şarj"
+  ],
+  "sss": [
+   {
+    "q": "JBL Tune 530BT ile 520BT farkı ne?",
+    "a": "En belirgin fark pil süresi ve görüşme mikrofonu. Ses karakteri birbirine yakın."
+   },
+   {
+    "q": "Gürültü engelliyor mu?",
+    "a": "Hayır, etkin gürültü engelleme yok. JBL'de bunun için NC adını taşıyan modellere bakın."
+   },
+   {
+    "q": "Bilgisayara bağlanıyor mu?",
+    "a": "Bluetooth olan bilgisayara bağlanır. Aynı anda telefonunuza da bağlı kalabilir."
+   },
+   {
+    "q": "Oyun için uygun mu?",
+    "a": "Hikâye oyunlarında olur. Bluetooth gecikmesi yüzünden rekabetçi oyunlarda 2.4 GHz alıcılı bir oyun kulaklığı daha iyi."
+   }
+  ],
+  "kaynaklar": []
+ },
+ "g03": {
+  "tarih": "2026-12-24",
+  "kisa": "SteelSeries Arctis Nova 5 Wireless, tek kulaklıkla hem oyun hem telefon isteyenler için dengeli bir seçim. 60 saatlik pil ve oyuna göre hazır ses ayarları güçlü yanları. İki bağlantıdan aynı anda ses vermiyor.",
+  "bolumler": [
+   {
+    "h": "Günlük kullanımda fark yaratan düğme",
+    "p": [
+     "Kulaklıkta 2.4 GHz ve Bluetooth arasında geçiş yapan tek bir düğme var. Oyun oynarken telefon çalarsa düğmeye basıp konuşuyor, bitince tekrar basıp oyuna dönüyorsunuz. Menü aramak ya da kulaklığı yeniden eşleştirmek gerekmiyor.",
+     "Bu bir geçiş, karıştırma değil. Oyun sesini duyarken telefondan müzik dinlemek istiyorsanız Nova 7 serisine çıkmanız gerekir."
+    ]
+   },
+   {
+    "h": "Hazır oyun ayarları",
+    "p": [
+     "Telefondaki uygulamada yüzden fazla oyun için hazırlanmış ses ayarı bulunuyor. Oyunu seçiyorsunuz, adım sesi ya da silah sesi gibi ayrıntılar öne çıkıyor. Ayar kulaklığa kaydedildiği için konsolda da geçerli. Ekolayzırla uğraşmayı sevmeyen biri için gerçekten kullanışlı."
+    ]
+   },
+   {
+    "h": "Pil ve şarj",
+    "p": [
+     "SteelSeries 60 saate kadar süre veriyor. 2.4 GHz kullanımda 50 saate yakın bir değer beklemek daha doğru. 15 dakikalık USB-C şarj 6 saat kazandırıyor, yani oyun gecesine boş pille yakalanmak büyük sorun değil."
+    ]
+   },
+   {
+    "h": "Rahatlık ve mikrofon",
+    "p": [
+     "265 gram ağırlığında ve tamamen plastik. Hafif, ama elde pahalı hissi vermiyor. Baş üstündeki esnek bant ağırlığı dağıtıyor.",
+     "Mikrofon gövdenin içine giriyor. Dışarıda takarken oyun kulaklığı gibi görünmüyor ve ayrı bir parça kaybetme riski yok."
+    ]
+   },
+   {
+    "h": "Doğru sürümü seçin",
+    "p": [
+     "Nova 5 bilgisayar, PlayStation, Switch ve telefonla çalışıyor. Xbox için 5X sürümü gerekiyor, 5X diğer platformları da destekliyor. İleride Xbox alma ihtimaliniz varsa ve fiyat farkı küçükse 5X daha güvenli tercih."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Bilgisayar ve PlayStation arasında gidip gelenler, kulaklığı telefonla da kullananlar ve hazır ses ayarı isteyenler.",
+  "kimlerAlmamali": "Oyun ve telefon sesini aynı anda duymak isteyenler, gürültü engelleme arayanlar ve Xbox kullananlar.",
+  "sonKarar": "Nova 5 Wireless, fiyatına göre eksiği az bir oyun kulaklığı. İki sesi birleştirme ihtiyacınız yoksa Nova 7'ye fazla ödemenin anlamı kalmıyor.",
+  "artilar": [
+   "60 saate varan pil",
+   "Tek düğmeyle 2.4 GHz ve Bluetooth geçişi",
+   "Yüzden fazla hazır oyun ses ayarı",
+   "Gövdeye giren mikrofon"
+  ],
+  "eksiler": [
+   "Aynı anda iki kaynaktan ses vermiyor",
+   "Xbox için ayrı sürüm gerekiyor",
+   "Etkin gürültü engelleme yok"
+  ],
+  "rakipler": [
+   "g28",
+   "g02",
+   "rz01"
+  ],
+  "tabloAlanlari": [
+   "Pil (saat)",
+   "Bağlantı Teknolojisi",
+   "Ürünün Ağırlığı (g)",
+   "Aktif Gürültü Engelleme (ANC)",
+   "Hızlı Şarj"
+  ],
+  "sss": [
+   {
+    "q": "Arctis Nova 5 ile Nova 7 arasındaki fark ne?",
+    "a": "Nova 7, 2.4 GHz ve Bluetooth sesini aynı anda verebiliyor. Nova 5'te ikisi arasında düğmeyle geçiliyor."
+   },
+   {
+    "q": "PS5 ile çalışır mı?",
+    "a": "Evet, USB-C alıcısı PS5'e takılıyor."
+   },
+   {
+    "q": "Xbox ile çalışır mı?",
+    "a": "Standart Nova 5 çalışmaz, Nova 5X almanız gerekir."
+   },
+   {
+    "q": "Hızlı şarj var mı?",
+    "a": "Evet, 15 dakikalık şarj yaklaşık 6 saat kullanım sağlıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "SteelSeries: Arctis Nova 5",
+    "url": "https://steelseries.com/gg/arctis-nova-5"
+   }
+  ]
+ },
+ "x1": {
+  "tarih": "2026-12-24",
+  "kisa": "Redmi Note 13 Pro 4G, sabitlemeli 200 MP kamerası ve hızlı şarjıyla günlük kullanımda hâlâ iş görüyor. Ancak 2024 modeli ve 5G'siz. Yeni Redmi modelleri aynı fiyata daha uzun ömür sunuyor.",
+  "bolumler": [
+   {
+    "h": "Önce hangi sürüm olduğuna bakın",
+    "p": [
+     "Aynı isimle iki farklı telefon satılıyor. Bu sayfadaki 4G sürümde Helio G99 Ultra işlemci var. 5G sürüm ise Snapdragon 7s Gen 2 kullanıyor ve daha hızlı. İlanda işlemci yazmıyorsa satıcıya sorun, fiyat farkını yalnızca renk ya da depolama sanmayın."
+    ]
+   },
+   {
+    "h": "Kamera: bu telefonun sebebi",
+    "p": [
+     "Ana kamera 200 MP ve optik sabitlemeli. Bu fiyat aralığında sabitleme az bulunur, akşam çekimlerinde titremeyi azaltır. Telefon fotoğrafları normalde pikselleri birleştirerek kaydeder, 200 MP modunu kırpma yapacağınız manzara dışında kullanmanız gerekmez.",
+     "Yanındaki 8 MP ultra geniş ve 2 MP makro kameralar göstermelik düzeyde. Video da en fazla 1080p, 4K kayıt yok. Çocuğunun videolarını uzun yıllar saklamak isteyenler için bu önemli bir eksik."
+    ]
+   },
+   {
+    "h": "Ekran, pil ve şarj",
+    "p": [
+     "6,67 inç AMOLED ekran 120 Hz ve 1.300 nit tepe parlaklığa çıkıyor. 5.000 mAh pil bir günü rahat bitiriyor. 67 W şarjla Xiaomi'nin verdiği süre 16 dakikada yüzde 50, 46 dakikada tam dolum.",
+     "3,5 mm kulaklık girişi ve 1 TB'a kadar hafıza kartı desteği var. Yeni modellerde bu ikisini bulmak giderek zorlaşıyor."
+    ]
+   },
+   {
+    "h": "Zaman onu nerede yakalıyor?",
+    "p": [
+     "Helio G99 Ultra mesajlaşma, video ve sosyal medya için yeterli. Ağır oyunlarda ayarları düşürmek gerekiyor. Telefon Android 13 ile çıktı, güncelleme süresinin önemli bir kısmını kullandı.",
+     "Türkiye'de 5G hizmeti genişledikçe 4G telefonun ikinci el değeri de daha hızlı düşecek. Üç yıl kullanmayı düşünüyorsanız hesabı buna göre yapın."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Bütçesi sınırlı, fotoğrafı önemseyen, kulaklık girişi ve hafıza kartı isteyenler ile telefonu bir iki yıl kullanacaklar.",
+  "kimlerAlmamali": "Oyun oynayanlar, 4K video çekenler ve telefonu üç yıldan uzun kullanmak isteyenler.",
+  "sonKarar": "Belirgin bir indirimde ya da temiz ikinci elde alınır. Fiyatı güncel Redmi Note modellerine yaklaşmışsa yeni olanı seçin.",
+  "artilar": [
+   "Optik sabitlemeli 200 MP ana kamera",
+   "67 W şarj",
+   "120 Hz AMOLED ekran",
+   "Kulaklık girişi ve hafıza kartı desteği"
+  ],
+  "eksiler": [
+   "5G desteği yok",
+   "4K video kaydı yok",
+   "Güncelleme ömrünün bir bölümü geride kaldı"
+  ],
+  "rakipler": [
+   "p_1787680633621_71",
+   "redmi-note-17-4g",
+   "redmi-note-17-5g"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Pil (mAh)",
+   "Kamera (MP)",
+   "Hücresel Teknoloji",
+   "İşletim Sistemi"
+  ],
+  "sss": [
+   {
+    "q": "Redmi Note 13 Pro 5G destekliyor mu?",
+    "a": "Bu sayfadaki model desteklemiyor. 5G için adında açıkça 5G yazan sürümü almanız gerekir."
+   },
+   {
+    "q": "PUBG Mobile oynatır mı?",
+    "a": "Oynatır, ancak yüksek grafik ve yüksek kare hızı beklemeyin."
+   },
+   {
+    "q": "Suya dayanıklı mı?",
+    "a": "IP54 sertifikalı. Yağmur ve sıçramaya karşı korumalı, suya sokulmaz."
+   },
+   {
+    "q": "4K video çekiyor mu?",
+    "a": "Hayır, en fazla 1080p 60 kare kayıt yapıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Xiaomi: Redmi Note 13 Pro teknik özellikler",
+    "url": "https://www.mi.com/global/redmi-note-13-pro/specs/"
+   }
+  ]
+ },
+ "x37": {
+  "tarih": "2026-12-24",
+  "kisa": "Lenovo IdeaPad Slim 3, ödev, ofis ve internet için düşük bütçeli bir dizüstü. 8 GB belleği anakarta lehimli olduğu için sonradan artırılamıyor. Alacaksanız 16 GB sürümünü arayın.",
+  "bolumler": [
+   {
+    "h": "En önemli uyarı: bellek",
+    "p": [
+     "Lenovo'nun teknik belgesine göre i5-1335U işlemcili 15 inç modelde RAM anakarta lehimli ve yükseltilemiyor. 8 GB bugün Word, tarayıcı ve video için yeter. Yirmi sekme, görüntülü toplantı ve Excel aynı anda açıkken bilgisayar yavaşlar.",
+     "Bilgisayarı dört yıl kullanacaksanız 16 GB sürüme verilecek fark, sonradan yapılamayacak tek yükseltmenin bedelidir. Disk tarafı daha rahat, SSD değiştirilebiliyor."
+    ]
+   },
+   {
+    "h": "Performans",
+    "p": [
+     "Core i5-1335U'nun 10 çekirdeği var, ikisi hızlı, sekizi verimlilik çekirdeği. Ofis işleri, çevrimiçi ders ve hafif fotoğraf düzenleme için yeterli. Ayrı ekran kartı yok, dahili Iris Xe eski ve hafif oyunları düşük ayarda açar.",
+     "512 GB SSD bu fiyatta iyi. Windows ve programlardan sonra birkaç yıllık belge ve fotoğraf için yer kalıyor."
+    ]
+   },
+   {
+    "h": "Ekran panelini sorun",
+    "p": [
+     "Aynı model adıyla iki farklı panel satılıyor. Biri 250 nitlik TN, diğeri 300 nitlik IPS. TN panelde ekrana yukarıdan ya da yandan bakınca renkler bozulur. İki sürümün de renk kapsamı yüzde 45 NTSC, yani renkler soluk.",
+     "Satış sayfasında IPS yazdığından emin olun. Kutunun üstündeki 82X7 ile başlayan parça numarasını Lenovo'nun sitesinde aratarak kesin bilgiyi görebilirsiniz."
+    ]
+   },
+   {
+    "h": "Pil, taşıma ve bağlantı",
+    "p": [
+     "47 Wh pil ve 1,63 kg ağırlık, gün içinde birkaç ders arası kullanım için uygun. USB-C girişinden şarj olabiliyor ve harici monitör bağlanabiliyor. Bu, evde tek kabloyla çalışmak isteyenlere büyük kolaylık. SD kart okuyucu da var."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Ödev, ofis ve internet için ucuz bir bilgisayar arayanlar, evde ortak kullanılacak ikinci bilgisayar isteyenler.",
+  "kimlerAlmamali": "Oyun oynayanlar, video kurgulayanlar, çok sekmeyle çalışanlar ve renk doğruluğuna ihtiyaç duyanlar.",
+  "sonKarar": "Bütçe kesinlikle bu seviyedeyse ve kullanım basitse alınır. Biraz daha ödeyebiliyorsanız 16 GB bellekli bir sürüm uzun vadede daha ucuza gelir.",
+  "artilar": [
+   "Günlük işler için yeterli i5 işlemci",
+   "512 GB değiştirilebilir SSD",
+   "USB-C ile şarj ve görüntü çıkışı",
+   "Uygun başlangıç fiyatı"
+  ],
+  "eksiler": [
+   "8 GB RAM lehimli, artırılamıyor",
+   "Bazı sürümlerde TN ekran var",
+   "Renkler soluk, klavye aydınlatması yok"
+  ],
+  "rakipler": [
+   "amazon_20260924_latest_025",
+   "amazon_20260924_001",
+   "amazon_20260924_028"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Ekran Türü",
+   "Pil Kapasitesi (Wh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "IdeaPad Slim 3 RAM artırılır mı?",
+    "a": "i5-1335U işlemcili 15 inç sürümde artırılamıyor, bellek lehimli. Farklı işlemcili Slim 3 modellerinde durum değişebilir."
+   },
+   {
+    "q": "Oyun oynanır mı?",
+    "a": "Eski ve hafif oyunlar düşük ayarda açılır. Güncel oyunlar için ayrı ekran kartlı bir model gerekir."
+   },
+   {
+    "q": "Öğrenci için yeterli mi?",
+    "a": "Ödev, araştırma ve çevrimiçi ders için evet. Mimarlık, mühendislik ya da tasarım programları için yetersiz kalır."
+   },
+   {
+    "q": "SSD değiştirilebilir mi?",
+    "a": "Evet, M.2 2242 boyutunda SSD kullanıyor. Yaygın 2280 boyutu bu yuvaya uymaz, alırken ölçüye dikkat edin."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Lenovo PSREF: IdeaPad Slim 3 15IRU8",
+    "url": "https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Slim_3_15IRU8/IdeaPad_Slim_3_15IRU8_Spec.html"
+   }
+  ]
+ },
+ "add25": {
+  "tarih": "2026-12-24",
+  "kisa": "Panasonic Lumix TX3, 24-360 mm yakınlaştırmayı 337 gramlık cep gövdesine sığdıran bir seyahat kamerası. Avrupa'da TZ300 adıyla satılıyor. Vizörü yok, ekranı sabit ve otomatik netlemesi eski kuşak.",
+  "bolumler": [
+   {
+    "h": "Telefon varken neden alınır?",
+    "p": [
+     "Cevap uzak çekim. 360 mm karşılığı yakınlaştırma safaride kuşu, statta oyuncuyu, gezide kule saatini kadraja doldurur. 1 inçlik sensör telefon telefotolarının sensöründen büyük olduğu için gündüz ışığında ayrıntı daha doğal kalır.",
+     "Geniş açıda portre ve gece fotoğrafı çekiyorsanız iyi bir telefon bu kamerayı yakalar, hatta geçer. TX3'ü geniş açı için değil, lens için alın."
+    ]
+   },
+   {
+    "h": "Lens ve sensör",
+    "p": [
+     "Leica onaylı lens 24 mm'de f/3.3, 360 mm'de f/6.4 açıklığa sahip. İkinci rakam önemli: en uzak uçta ışık az girer. Kapalı spor salonunda ya da gün batımından sonra uzun uç çekimlerinde ISO yükselir ve ayrıntı kaybı görülür.",
+     "20,1 MP sensör arkadan aydınlatmalı yapıya geçti, önceki TX2'ye göre düşük ışıkta daha temiz. RAW kayıt ve 3 cm'den makro çekim de var."
+    ]
+   },
+   {
+    "h": "Eksilen vizör",
+    "p": [
+     "TX2'de küçük bir elektronik vizör vardı, TX3'te kaldırıldı. Güneşli havada kareyi 3 inçlik ekrandan ayarlıyorsunuz ve ekran yukarı ya da aşağı eğilmiyor. 360 mm'de kamerayı kollarınızı uzatarak sabit tutmak, vizöre dayayarak tutmaktan zor.",
+     "Bu model hakkındaki bağımsız incelemelerin ortak şikâyeti de bu. TX2 kullanıyorsanız geçmeden önce mutlaka elinize alın."
+    ]
+   },
+   {
+    "h": "Video ve pil",
+    "p": [
+     "4K 30 kare kayıt yapıyor ancak 4K'da görüntü belirgin kırpılıyor, geniş açı 24 mm yerine 36 mm'den başlıyor. Beş eksenli sabitleme de 4K'da çalışmıyor. Vlog için uygun bir kamera değil.",
+     "Pil tek şarjla yaklaşık 360 kare çekiyor ve USB-C ile doluyor. Uzun gezi günlerinde yedek pil ya da taşınabilir şarj aleti alın."
+    ]
+   }
+  ],
+  "kimlerAlmali": "Tek kamerayla hem manzara hem uzak konu çekmek isteyen gezginler, cebe giren bir yakınlaştırma arayanlar.",
+  "kimlerAlmamali": "Vizör kullanmaya alışkın olanlar, video ağırlıklı çalışanlar ve gece çekimi yapanlar.",
+  "sonKarar": "Cebe giren gövdede 1 inç sensör ve 15x yakınlaştırmayı birlikte veren çok az kamera var, TX3 onlardan biri. Uzak çekim önceliğinizse alınır. Değilse yeni bir telefon daha iyi yatırım.",
+  "artilar": [
+   "24-360 mm Leica yakınlaştırma",
+   "1 inç arkadan aydınlatmalı sensör",
+   "337 gram ve cep boyutunda",
+   "USB-C ile şarj, RAW kayıt"
+  ],
+  "eksiler": [
+   "Vizör yok, ekran eğilmiyor",
+   "4K videoda görüntü kırpılıyor",
+   "Uzun uçta f/6.4, düşük ışıkta zorlanıyor"
+  ],
+  "rakipler": [
+   "add24",
+   "finaladd05",
+   "retro02"
+  ],
+  "tabloAlanlari": [
+   "Sensör Boyutu",
+   "Çözünürlük (MP)",
+   "Video",
+   "Ekran Türü",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Lumix TX3 ile TZ300 aynı kamera mı?",
+    "a": "Evet. Panasonic aynı modeli Japonya'da TX3, Avrupa'da TZ300, Amerika'da ZS300 adıyla satıyor."
+   },
+   {
+    "q": "Türkiye fiyatı ne kadar?",
+    "a": "Kataloğumuzda doğrulanmış bir Türkiye fiyatı yok. Yurt dışı çıkış fiyatı 899 dolar olarak açıklandı."
+   },
+   {
+    "q": "TX3 mü, Sony RX100 VII mi?",
+    "a": "Sony'nin otomatik netlemesi ve videosu daha iyi, vizörü var, yakınlaştırması 200 mm'de bitiyor. Uzak çekim için Panasonic, hareketli konu ve video için Sony."
+   },
+   {
+    "q": "Gece çekiminde iyi mi?",
+    "a": "Geniş açıda idare eder. Uzun uçta diyafram f/6.4 olduğu için ışık azaldıkça kalite düşer."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Panasonic: LUMIX TX3",
+    "url": "https://panasonic.jp/dc/products/DC-TX3.html"
+   },
+   {
+    "ad": "Panasonic: TZ300 teknik özellikler",
+    "url": "https://www.panasonic.com/uk/consumer/cameras-camcorders/lumix-digital-cameras/superzoom-cameras/dc-tz300.specs.html"
+   }
+  ]
  }
 }

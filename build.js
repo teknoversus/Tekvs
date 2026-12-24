@@ -296,7 +296,7 @@ async function main(){
 
 
   console.log('→ İnceleme sayfaları üretiliyor...');
-  generateReviews({ products, prosConsFor: helpers.prosConsFor, computeScores: helpers.computeScores, targetIds: FAZ3_TARGET_IDS, rootDir });
+  generateReviews({ products, prosConsFor: helpers.prosConsFor, computeScores: helpers.computeScores, targetIds: FAZ3_TARGET_IDS, rootDir, productImageFor, productPhotoFor });
 
   console.log('→ Marka sayfaları üretiliyor...');
   generateBrandPages({ products, computeScores: helpers.computeScores, rootDir });

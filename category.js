@@ -38,6 +38,12 @@ let activeBrands = new Set();
 // ayrı bir sıralama/filtre motoru YOK, tek kaynak (`render()`daki `base`)
 // korunuyor.
 let viewMode = 'grid';
+// 26 Aralık 2026: bütçe düğmeleri + hızlı süzgeçler (kategori-kart.js). Eski HTML'de öğeler yoksa sessizce atlanır.
+let aktifButce = null;
+let hizli = new Set();
+let butunMarkalar = false;
+const KK_VAR = typeof kategoriKartHTML === 'function';
+function puanDetay(p){ return (SCORE_DETAILS_CACHE && SCORE_DETAILS_CACHE.out[p.id]) || {}; }
 
 async function init(){
   // 2 Ekim 2026: HER adım kendi try/catch'inde, veri yükleme adımları da
@@ -51,6 +57,9 @@ async function init(){
   try{ scores = computeScores(products); }catch(e){ console.error('computeScores() başarısız:', e); scores = scores || {}; }
   try{ favorites = await getFavorites(); }catch(e){ console.error('getFavorites() başarısız:', e); favorites = favorites || []; }
   try{ handleShareLinkFromURL(); }catch(e){ console.error('handleShareLinkFromURL() başarısız:', e); }
+  // Varsayılan sıralama HTML'deki seçimden gelir; tarayıcının hatırladığı eski seçim de geçerlidir.
+  try{ const ss = document.getElementById('sortSelect'); if(ss && ss.value) sortMode = ss.value; }catch(e){}
+  try{ renderButce(); renderHizli(); }catch(e){ console.error('bütçe/süzgeç başarısız:', e); }
   try{ renderCatNav(); }catch(e){ console.error('renderCatNav() başarısız:', e); }
   try{ renderBrandChips(); }catch(e){ console.error('renderBrandChips() başarısız:', e); }
   try{ injectViewToggle(); }catch(e){ console.error('injectViewToggle() başarısız:', e); }
@@ -288,8 +297,49 @@ function categoryProducts(){
 function renderBrandChips(){
   const el = document.getElementById('brandFilterChips');
   if(!el) return;
-  const brands = [...new Set(categoryProducts().map(brandFor))].sort((a,b)=>a.localeCompare(b,'tr'));
-  el.innerHTML = brands.map(b => `<button type="button" class="chip-filter${activeBrands.has(b)?' active':''}" onclick="toggleBrand('${b.replace(/'/g,"\\'")}')">${b}</button>`).join('') || '<span style="font-size:12.5px;color:var(--ink-soft);">Marka bilgisi yok</span>';
+  const say = {};
+  categoryProducts().forEach(p => { const b = brandFor(p); say[b] = (say[b] || 0) + 1; });
+  if(el.dataset.liste){
+    // Çok modelli markalar üstte; seçili markalar her zaman görünür.
+    const hepsi = Object.keys(say).sort((a,b) => say[b] - say[a] || a.localeCompare(b,'tr'));
+    const gor = butunMarkalar ? hepsi : hepsi.filter((b,i) => i < 8 || activeBrands.has(b));
+    el.innerHTML = gor.map(b => `<label class="s"><input type="checkbox" value="${tvEsc(b)}"${activeBrands.has(b)?' checked':''} onchange="toggleBrand(this.value)"/>${tvEsc(b)}<span>${say[b]}</span></label>`).join('')
+      + (hepsi.length > 8 ? `<button type="button" class="hep" aria-expanded="${butunMarkalar}" onclick="butunMarkalar=!butunMarkalar;renderBrandChips()">${butunMarkalar ? 'Daha az göster' : `Bütün markalar (${hepsi.length})`}</button>` : '');
+    return;
+  }
+  const brands = Object.keys(say).sort((a,b)=>a.localeCompare(b,'tr'));
+  el.innerHTML = brands.map(b => `<button type="button" class="chip-filter${activeBrands.has(b)?' active':''}" onclick="toggleBrand('${b.replace(/'/g,"\\'")}')">${b}</button>`).join('');
+}
+
+function renderButce(){
+  const el = document.getElementById('butceSecim');
+  if(el && KK_VAR) el.innerHTML = kkButceHTML(CATEGORY_FIXED, categoryProducts(), aktifButce);
+}
+// Aynı düğmeye ikinci kez basmak seçimi kaldırır.
+function butceSec(i){
+  const b = KK_VAR ? kkBantlar(CATEGORY_FIXED, categoryProducts())[i] : null;
+  if(!b) return;
+  aktifButce = aktifButce === i ? null : i;
+  priceMin = aktifButce == null || !b.min ? null : b.min + 0.01;
+  priceMax = aktifButce == null ? null : b.max;
+  const mn = document.getElementById('priceMinInput'), mx = document.getElementById('priceMaxInput');
+  if(mn) mn.value = aktifButce == null || !b.min ? '' : b.min;
+  if(mx) mx.value = aktifButce == null || b.max == null ? '' : b.max;
+  currentPage = 1;
+  renderButce();
+  const d = document.querySelectorAll('#butceSecim button')[i]; if(d) d.focus();
+  render();
+}
+function renderHizli(){
+  const el = document.getElementById('hizliSuzgec');
+  if(!el || !KK_VAR) return;
+  const l = categoryProducts();
+  el.innerHTML = '<legend>Ne önemli?</legend>' + (KK_HIZLI[CATEGORY_FIXED] || []).map(([ad, sina], i) => `<label class="s"><input type="checkbox"${hizli.has(i)?' checked':''} onchange="hizliSec(${i})"/>${tvEsc(ad)}<span>${l.filter(sina).length}</span></label>`).join('');
+}
+function hizliSec(i){ if(hizli.has(i)) hizli.delete(i); else hizli.add(i); currentPage = 1; render(); }
+function suzgecAc(btn){
+  const el = document.getElementById('suzgecler'); if(!el) return;
+  const acik = el.classList.toggle('acik'); btn.setAttribute('aria-expanded', acik); btn.textContent = acik ? 'Filtreleri kapat' : 'Filtrele';
 }
 
 function toggleBrand(brand){
@@ -304,12 +354,13 @@ function applyPriceFilter(){
   const maxV = parseFloat(document.getElementById('priceMaxInput').value);
   priceMin = isNaN(minV) ? null : minV;
   priceMax = isNaN(maxV) ? null : maxV;
+  aktifButce = null; renderButce();
   currentPage = 1;
   render();
 }
 
 function clearAllFilters(){
-  priceMin = null; priceMax = null;
+  priceMin = null; priceMax = null; aktifButce = null; hizli.clear();
   activeBrands.clear();
   favOnly = false;
   searchIds = null;
@@ -317,9 +368,10 @@ function clearAllFilters(){
   currentPage = 1;
   const minEl = document.getElementById('priceMinInput'); if(minEl) minEl.value = '';
   const maxEl = document.getElementById('priceMaxInput'); if(maxEl) maxEl.value = '';
-  const favBtn = document.getElementById('favToggle'); if(favBtn) favBtn.classList.remove('active');
+  const favBtn = document.getElementById('favToggle'); if(favBtn){ favBtn.classList.remove('active'); if('checked' in favBtn) favBtn.checked = false; }
   const searchInput = document.getElementById('searchInput'); if(searchInput) searchInput.value = '';
   const statusEl = document.getElementById('searchStatus'); if(statusEl) statusEl.innerHTML = '';
+  renderButce(); renderHizli();
   renderBrandChips();
   render();
 }
@@ -350,6 +402,8 @@ function setViewMode(mode){
   viewMode = mode;
   document.getElementById('viewToggleGrid').classList.toggle('active', mode==='grid');
   document.getElementById('viewToggleTable').classList.toggle('active', mode==='table');
+  document.getElementById('viewToggleGrid').setAttribute('aria-pressed', mode==='grid');
+  document.getElementById('viewToggleTable').setAttribute('aria-pressed', mode==='table');
   document.getElementById('mainGrid').style.display = mode==='grid' ? '' : 'none';
   document.getElementById('tableView').style.display = mode==='table' ? '' : 'none';
   render();
@@ -367,10 +421,25 @@ function topSpecKeys(list, n){
   return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>x[0]);
 }
 
+// Liste görünümü: sütun başlığı sıralama seçimini değiştirir (ayrı bir sıralama motoru yok).
+function kkTablo(list){
+  const bas = (ad, mod, ters) => { const a = sortMode === mod || sortMode === ters; return `<th scope="col"${a ? ` aria-sort="${sortMode === 'price_asc' ? 'ascending' : 'descending'}"` : ''}><button type="button" onclick="siralaBaslik('${mod}','${ters || ''}')">${ad}${a ? (sortMode === 'price_asc' ? ' ↑' : ' ↓') : ''}</button></th>`; };
+  const sut = KK_SUTUN[CATEGORY_FIXED] || [], hucre = (n, t) => `<td class="pu"><strong>${n == null ? 'yok' : Math.round(n)}</strong><span class="kk-cubuk" aria-hidden="true"><b class="${t}" style="width:${n == null ? 0 : Math.round(n)}%"></b></span></td>`;
+  return `<table class="kk-tablo"><thead><tr><th scope="col">Model</th>${bas('Fiyat', 'price_asc', 'price_desc')}${sut.map(([ad]) => `<th scope="col">${ad}</th>`).join('')}${bas('Performans', 'perf_desc')}${bas('Fiyat/performans', 'score_desc')}</tr></thead><tbody>${list.map(p => {
+    const f = parsePrice(p);
+    return `<tr><th scope="row"><div class="m"><input type="checkbox" aria-label="${tvEsc(p.name)} ürününü karşılaştırmaya ekle"${selected.has(p.id) ? ' checked' : ''} onchange="toggleSelect('${p.id}')"/><span class="kk-kucuk">${kkGorsel(p, false, true)}</span><span><a href="${productUrl(p)}">${tvEsc(p.name)}</a><small>${tvEsc(kkOzet(p))}</small></span></div></th><td class="fiy">${f != null ? kkBin(f) + ' TL' : 'Yok'}</td>${sut.map(([, al]) => `<td>${tvEsc(al(p)) || 'Bilinmiyor'}</td>`).join('')}${hucre(puanDetay(p).perf, 'p')}${hucre(scores[p.id], 'f')}</tr>`; }).join('')}</tbody></table>`;
+}
+function siralaBaslik(mod, ters){
+  sortMode = sortMode === mod && ters ? ters : mod;
+  const s = document.getElementById('sortSelect'); if(s) s.value = sortMode;
+  currentPage = 1; render();
+}
+
 function renderTable(list){
   const el = document.getElementById('tableView');
   if(!el) return;
   if(!list.length){ el.innerHTML = ''; return; }
+  if(KK_VAR){ el.innerHTML = kkTablo(list); return; }
   const specKeys = topSpecKeys(list, 3);
   const rows = list.map(p => {
     const price = parsePrice(p);
@@ -481,6 +550,8 @@ function render(){
   if(priceMin != null) base = base.filter(p => { const v = parsePrice(p); return v != null && v >= priceMin; });
   if(priceMax != null) base = base.filter(p => { const v = parsePrice(p); return v != null && v <= priceMax; });
   if(activeBrands.size) base = base.filter(p => activeBrands.has(brandFor(p)));
+  if(hizli.size && KK_VAR) hizli.forEach(i => { base = base.filter(KK_HIZLI[CATEGORY_FIXED][i][1]); });
+  const sayiEl = document.getElementById('sonucSayisi'); if(sayiEl) sayiEl.textContent = `${base.length} model`;
 
   // Faz 11C: filtrele/sırala TAMAMLANDIKTAN sonra sayfala, DOM'a hiçbir
   // zaman tüm kategori değil, sadece aktif sayfanın PAGE_SIZE kadar
@@ -491,7 +562,7 @@ function render(){
   const pageItems = base.slice((currentPage-1)*PAGE_SIZE, currentPage*PAGE_SIZE);
 
   document.getElementById('mainGrid').innerHTML = pageItems.length
-    ? pageItems.map(p => cardHTML(
+    ? pageItems.map((p, i) => KK_VAR ? kategoriKartHTML(p, { perf: puanDetay(p).perf, fp: scores[p.id], fav: favorites.includes(p.id), secili: selected.has(p.id), onde: i < 3, reasons: searchIds ? generateRecommendationReasons(p, lastSearchCriteria, scores[p.id]) : null }) : cardHTML(
         p,
         // Faz 6B: gerekçeler SADECE akıllı arama sonuçlarında (index.html
         // ile birebir aynı mantık), normal kategori gezinmesinde hiç

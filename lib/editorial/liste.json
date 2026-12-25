@@ -1,9 +1,27 @@
 {
  "10000-alti-telefon": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-25",
+  "seoTitle": "10.000 TL Altı Telefonlar: Geriye Hangi Modeller Kaldı?",
+  "seoDesc": "10 bin TL altında sıfır telefon az kaldı. POCO C81 Pro, TCL 30 SE ve Reeder karşılaştırması, 500 TL fazlasına alınacak model.",
+  "kisa": "10.000 TL'nin altında alınacak telefon 9.033 TL'lik POCO C81 Pro. Bütçeniz 10.500 TL'ye esniyorsa hiç düşünmeden Casper VIA X40'a geçin, 8 GB bellek ve AMOLED ekran veriyor.",
   "metin": [
-   "10.000 TL altı telefon aramak, bugün çoğunlukla eski nesil bir modele ya da çok sade bir giriş seviyesi cihaza razı olmak demek. Kataloğumuzdaki modellerin ortası 4.000 TL civarında, üst sınır ise 10.000 TL'nin hemen altında; Samsung'un eski A serisi, Redmi ve eski Xiaomi modelleri listeyi dolduruyor. Burada yeni bir telefon değil, birkaç yıl önceki bir telefonun ikinci elden benzeri bir fiyat arıyorsunuz, o yüzden bütçeyi harcamadan önce modelin çıkış yılına bakın.",
-   "Bu fiyat bandında en büyük risk yazılım desteği. Listedeki telefonların çoğu artık güvenlik güncellemesi almıyor ve bankacılık uygulamaları gibi güncel yazılım isteyen uygulamalarda sorun çıkabilir. Telefonu çocuğa, yedek cihaza ya da yalnızca arama ve mesajlaşma için alacaksanız mantıklı. Günlük ana telefonunuz olacaksa bütçeyi 10.000-30.000 TL aralığına yükseltmek, aynı parayla çok daha yeni bir model almanızı sağlar."
+   "Bir iki yıl önce bu paraya onlarca telefon vardı. 25 Aralık 2026'da kataloğumuzda sıfır olarak bulabildiğimiz model sayısı bir elin parmaklarını geçmiyor. Fiyatı düşük görünen eski Samsung ve iPhone ilanlarının çoğu ise yenilenmiş ya da ikinci el ürün.",
+   "POCO C81 Pro 9.033 TL ve 120 Hz ekranıyla bu grubun en akıcı telefonu. TCL 30 SE 9.400 TL istiyor, eski bir model olduğu için onu ancak POCO bulunmazsa düşünün. Reeder S19 Max Pro S 7.680 TL ile en ucuzu. Yedek hat, yaşlı bir yakın ya da çocuk için iş görür, ana telefon olarak zorlar.",
+   "Kasada küçük bir fark çok şey değiştiriyor. Casper VIA X40 10.499 TL, yani sınırın 499 TL üstünde. 256 GB depolama, 8 GB bellek ve 120 Hz AMOLED ekranla bu listedeki her telefonu geride bırakıyor. 4G olması dışında bu fiyata bir eksiğini bulmak zor."
+  ],
+  "sss": [
+   {
+    "q": "10.000 TL altı telefonda bankacılık uygulamaları çalışır mı?",
+    "a": "Güncel Android sürümü olan modellerde çalışır. Çıkış yılı eski bir telefonda uygulama bir süre sonra güncelleme istemeyi bırakıp açılmayabilir. Almadan önce Android sürümüne bakın."
+   },
+   {
+    "q": "Bu bütçeye ikinci el üst model almak daha mı iyi?",
+    "a": "Ekran ve kamera için olabilir ama pili yıpranmış olur. Yenilenmiş üründe satıcının garanti süresini ve pil sağlığını yazılı isteyin."
+   },
+   {
+    "q": "10.000 TL'nin altında 5G telefon var mı?",
+    "a": "Kataloğumuzda yok. En ucuz 5G seçeneği 12.799 TL'lik Samsung Galaxy A07 5G."
+   }
   ]
  },
  "10000-30000-telefon": {
@@ -16,7 +34,7 @@
  "30000-60000-telefon": {
   "tarih": "2026-11-25",
   "metin": [
-   "30.000-60.000 TL bandı, telefonlarda 'artık iyi bir telefon alabilirim' denilen yer. Kataloğumuzdaki modeller 32.000 TL ile 60.000 TL arasında, ortanca fiyat yaklaşık 43.000 TL. Samsung açık ara en kalabalık marka; iPhone'lar, Xiaomi, POCO ve Google da listede. Üst uçta Xiaomi 15 Pro, Pixel 9 Pro ve Galaxy Z Flip7 gibi daha önceki amiral gemileri, alt uçta ise POCO X8 ve Redmi Note 15 Pro+ gibi yeni nesil güçlü orta sınıf modeller var.",
+   "30.000-60.000 TL bandı, telefonlarda 'artık iyi bir telefon alabilirim' denilen yer. Kataloğumuzdaki modeller 32.000 TL ile 60.000 TL arasında, ortanca fiyat yaklaşık 43.000 TL. Samsung açık ara en kalabalık marka; iPhone'lar, Xiaomi, POCO ve Google da listede. Üst uçta Pixel 9 Pro, Xiaomi 17T Pro ve Galaxy S25 gibi daha önceki amiral gemileri, alt uçta ise POCO X8 ve Redmi Note 15 Pro+ gibi yeni nesil güçlü orta sınıf modeller var.",
    "Bu bantta iki farklı alışveriş mantığı yan yana duruyor. Biri geçen yılın üst düzey telefonunu indirimli fiyata almak, diğeri bu yılın en güçlü orta sınıf modelini seçmek. İlk grup genelde daha iyi kamera ve malzeme kalitesi verir, ikincisi daha büyük pil ve daha uzun güncelleme süresi. iPhone 12 gibi eski modeller bu fiyata düştüğünde de listeye giriyor; yazılım güncellemesi Android'e göre daha uzun sürdüğü için eski iPhone'lar tarafı tartılmaya değer."
   ]
  },
@@ -65,8 +83,8 @@
  "10000-30000-tablet": {
   "tarih": "2026-11-25",
   "metin": [
-   "10.000-30.000 TL aralığı tablet kataloğumuzun en kalabalık bölümü: yaklaşık 50 model, ortanca fiyat 19.000 TL. Samsung, Xiaomi, Huawei, Apple ve HONOR bu bantta yarışıyor. Üst uçta Apple iPad Pro (M1, 11\"), Galaxy Tab S9 ve iPad Air 11 (M2) gibi bir önceki nesil üst düzey modeller, alt uçta ise Redmi Pad 2 ve Galaxy Tab A9+ gibi yeni nesil giriş modelleri var.",
-   "Bu bandın ilginç tarafı, eski bir üst düzey tableti yeni bir orta sınıf tabletle aynı fiyata bulabilmeniz. Eski iPad Pro ve Galaxy Tab S9 daha iyi ekran ve işlemci sunar; yeni Xiaomi veya HONOR modelleri ise daha taze yazılım ve genelde daha büyük pil verir. Kalem veya klavye kullanacaksanız bunların kutudan çıkıp çıkmadığına, ya da ayrıca satın alınıp alınmadığına bakın; ek maliyet bütçeyi hızla yukarı çekebilir."
+   "10.000-30.000 TL aralığı tablet kataloğumuzun en kalabalık bölümü: yaklaşık 50 model, ortanca fiyat 19.000 TL. Samsung, Xiaomi, Huawei, Apple ve HONOR bu bantta yarışıyor. Üst uçta Galaxy Tab S10 FE+, Xiaomi Pad 8 ve iPad 11 (A16) gibi modeller, alt uçta ise Redmi Pad 2 ve Galaxy Tab A9+ gibi yeni nesil giriş modelleri var.",
+   "Bu bandın ilginç tarafı, eski bir üst düzey tableti yeni bir orta sınıf tabletle aynı fiyata bulabilmeniz. Eski bir üst model daha iyi ekran sunabilir ama çoğunun satıcısı kalmadı; yeni Xiaomi veya HONOR modelleri ise daha taze yazılım ve genelde daha büyük pil verir. Kalem veya klavye kullanacaksanız bunların kutudan çıkıp çıkmadığına, ya da ayrıca satın alınıp alınmadığına bakın; ek maliyet bütçeyi hızla yukarı çekebilir."
   ]
  },
  "30000-60000-tablet": {
@@ -177,15 +195,15 @@
  "60000-ustu-tablet": {
   "tarih": "2026-11-25",
   "metin": [
-   "60.000 TL üzeri tablet, kataloğumuzdaki 103 fiyatlı tabletin yalnızca sekizi; bu bantta seçenek sayısı bilerek az. Liste Samsung Galaxy Tab S12 Ultra (78.999 TL), Huawei MatePad Pro Max 13.2 (74.999 TL) ile iPad Pro 13 M5 (73.821 TL) arasında dağılıyor ve alt sınıra 60.000 TL'lik Huawei MatePad Pro 13.2 (2025) yaklaşıyor. İki farklı iPad Pro nesli birlikte listelendiği için M4 ve M5 modelleri arasındaki fark çoğunlukla çip ve ekran teknolojisi etrafında dönüyor.",
+   "60.000 TL üzeri tablet, kataloğumuzdaki 103 fiyatlı tabletin yalnızca sekizi; bu bantta seçenek sayısı bilerek az. Listede Samsung Galaxy Tab S12 Ultra 63.499 TL, Huawei MatePad Pro Max 13.2 66.999 TL, iPad Pro 13 M5 ise 84.450 TL. Alt sınırda 60.000 TL'lik Huawei MatePad Pro 13.2 (2025) duruyor. İki farklı iPad Pro nesli birlikte listelendiği için M4 ve M5 modelleri arasındaki fark çoğunlukla çip ve ekran teknolojisi etrafında dönüyor.",
    "Bu fiyatta tablet almak, tabletin yerine bir dizüstüyü ikame etmek istemek demek; bu yüzden klavye kılıfı, kalem ve yazılım desteği fiyata eklenince toplam maliyet kolayca 90.000 TL'yi geçebiliyor. Ekran boyutu 11 inç ile 13 inç arasında değişiyor; evde kullanım ve çizim için büyük ekran işe yarıyor, taşıma önceliğiyse 11 inç mantıklı. Ödeme yapmadan önce kullandığınız uygulamaların (video düzenleme, çizim, ofis) hangi platformda daha iyi çalıştığına bakın."
   ]
  },
  "60000-ustu-telefon": {
   "tarih": "2026-11-25",
   "metin": [
-   "60.000 TL üzeri telefonlar, kataloğumuzdaki 280 fiyatlı telefonun 40'ı. Bant geniş: alt uçta Samsung Galaxy S24 Ultra, HONOR Magic7 Pro ve HONOR 600 Pro 64.999 TL civarında dururken üst uçta iPhone Duo 229.999 TL, Samsung Galaxy Z Fold8 Ultra 151.999 TL ve iPhone 18 Pro Max 149.999 TL ile ayrışıyor. Yani aynı liste hem bir yıllık fiyatı düşmüş amiral gemilerini hem de yeni nesil katlanabilir modelleri içeriyor.",
-   "Bu aralıkta karar verirken iki ayrı soru sormak gerekiyor. Birincisi, telefon geleneksel mi olacak yoksa katlanabilir mi; Z Fold8, Z Fold8 Ultra ve HONOR Magic V6 gibi modeller tablet boyutunda ekran sunuyor ama ağır ve pahalı. İkincisi, yeni model mi eski nesil mi: 65.000 TL civarındaki bir S24 Ultra ile iki katı fiyatlı bir model arasındaki farkın günlük kullanımda ne kadarını fark edeceğinizi düşünün. Fiyat/performans skoru çoğu zaman alt banttaki modelleri öne çıkarıyor."
+   "60.000 TL üzeri telefonlar, kataloğumuzdaki 280 fiyatlı telefonun 40'ı. Bant geniş: alt uçta Samsung Galaxy S26, HONOR Magic7 Pro ve HONOR 600 Pro 64.000 TL civarında dururken üst uçta iPhone Duo 196.999 TL, iPhone 18 Pro Max 134.999 TL ve Samsung Galaxy Z Fold8 Ultra 116.999 TL ile ayrışıyor. Yani aynı liste hem bir yıllık fiyatı düşmüş amiral gemilerini hem de yeni nesil katlanabilir modelleri içeriyor.",
+   "Bu aralıkta karar verirken iki ayrı soru sormak gerekiyor. Birincisi, telefon geleneksel mi olacak yoksa katlanabilir mi; Z Fold8, Z Fold8 Ultra ve HONOR Magic V6 gibi modeller tablet boyutunda ekran sunuyor ama ağır ve pahalı. İkincisi, yeni model mi eski nesil mi: 72.000 TL civarındaki bir S24 Ultra ile iki katı fiyatlı bir model arasındaki farkın günlük kullanımda ne kadarını fark edeceğinizi düşünün. Fiyat/performans skoru çoğu zaman alt banttaki modelleri öne çıkarıyor."
   ]
  },
  "60000-ustu-kamera": {
@@ -207,9 +225,9 @@
   "tarih": "2026-12-24",
   "seoTitle": "120 Hz Telefonlar: En Ucuz AMOLED Seçenekler ve Öneriler",
   "seoDesc": "120 Hz ekranlı telefonlar 9 bin TL'den başlıyor. LCD ile AMOLED farkı, pil etkisi ve alınacak modeller.",
-  "kisa": "120 Hz artık lüks değil, 13 bin TL'lik Redmi Note 14'te bile var. Ucuz modelde Hz'den önce panele bakın: AMOLED 120 Hz, LCD 144 Hz'den daha iyi görünür.",
+  "kisa": "120 Hz artık lüks değil, 10.500 TL'lik Casper VIA X40'ta bile var. Ucuz modelde Hz'den önce panele bakın: AMOLED 120 Hz, LCD 144 Hz'den daha iyi görünür.",
   "metin": [
-   "Kataloğumuzdaki en ucuz 120 Hz telefon 9.299 TL'lik POCO C81 Pro. İşlemcisi bu hızı her uygulamada besleyemiyor, kaydırırken yine takılıyor. Yenileme hızının hakkını veren ilk basamak 13 bin TL civarındaki Redmi Note 14 ve Casper VIA X40, ikisi de AMOLED ve 8 GB bellekli.",
+   "Kataloğumuzdaki en ucuz 120 Hz telefon 9.033 TL'lik POCO C81 Pro. İşlemcisi bu hızı her uygulamada besleyemiyor, kaydırırken yine takılıyor. Yenileme hızının hakkını veren ilk basamak 10.499 TL'lik Casper VIA X40. Biraz daha güçlüsünü isteyene 18.231 TL'lik Redmi Note 14 var. İkisi de AMOLED ve 8 GB bellekli.",
    "Redmi 15'in 144 Hz yazan ekranı LCD. Siyahlar gri görünür, güneşte sönükleşir. Günlük kullanımda 120 Hz AMOLED'li bir telefon daha iyi bir ekrandır.",
    "Pil kaygınız varsa ayarlarda uyarlanabilir yenileme hızını açık bırakın. Telefon durağan sayfada hızı düşürür. Üst sınıftaki LTPO ekranlar 1 Hz'e kadar inebildiği için fark orada daha az."
   ],
@@ -227,12 +245,12 @@
  "120hz-tablet": {
   "tarih": "2026-12-24",
   "seoTitle": "120 Hz Tabletler: Kalemle Yazanlar İçin En İyi Seçenekler",
-  "seoDesc": "120 Hz tabletler 10 bin TL'den başlıyor. iPad'de neden yok, kalemde ne fark ediyor, hangisi alınır?",
-  "kisa": "15-20 bin TL'de Redmi Pad 2 Pro ve POCO Pad M1 en dengeli 120 Hz tabletler. iPad'de 120 Hz yalnızca Pro modellerde var.",
+  "seoDesc": "120 Hz tabletler 15 bin TL civarında başlıyor. iPad'de neden yok, kalemde ne fark ediyor, hangisi alınır?",
+  "kisa": "18-19 bin TL'de Redmi Pad 2 Pro ve HONOR Pad 10 en dengeli 120 Hz tabletler. iPad'de 120 Hz yalnızca Pro modellerde var.",
   "metin": [
    "Tablette 120 Hz'in asıl faydası kalemde. 60 Hz ekranda çizgi kalem ucunu gözle görülür geriden izler, 120 Hz'de bu aralık daralır. Yalnızca film izliyorsanız fark etmezsiniz, filmler saniyede 24 kare.",
-   "24 Aralık 2026'da kataloğumuzda Xiaomi Pad 6 14.999 TL'ye 144 Hz veriyor. 12,1 inç ve 12.000 mAh isteyen için POCO Pad M1 17.568, Redmi Pad 2 Pro 17.687 TL. İkisi neredeyse aynı tablet, ucuz olanı alın.",
-   "iPad ve iPad Air 60 Hz'de kaldı. Apple tarafında 120 Hz için iPad Pro'ya, yani 69 bin TL ve üstüne çıkmak gerekiyor. Çizim için bütçeniz 30 bin TL ise Xiaomi Pad 8 Pro ve HONOR MagicPad 2 daha akıcı ekran sunuyor."
+   "25 Aralık 2026'da en ucuz 120 Hz seçeneği 14.650 TL'lik Huawei MatePad 11.5 PaperMatte, ama Google uygulamaları yok. 12,1 inç ve 12.000 mAh isteyen için Redmi Pad 2 Pro 18.143 TL. 21.199 TL'lik Lenovo Idea Tab Pro ise 12,7 inçte 144 Hz veriyor.",
+   "iPad ve iPad Air 60 Hz'de kaldı. Apple tarafında 120 Hz için iPad Pro'ya, yani 68.500 TL ve üstüne çıkmak gerekiyor. Çizim için bütçeniz 30 bin TL ise 27.839 TL'lik Xiaomi Pad 8 daha akıcı ekran sunuyor."
   ],
   "sss": [
    {
@@ -291,10 +309,10 @@
   "tarih": "2026-12-24",
   "seoTitle": "12 GB RAM'li Tabletler: Kimin İşine Yarar?",
   "seoDesc": "12 GB bellekli tabletler 20 bin TL'den başlıyor. Çoklu pencere, oyun ve çizim için hangi model alınır?",
-  "kisa": "Tableti bilgisayar gibi kullanıyorsanız 12 GB alın. Film ve internet için 8 GB yeter. En uygun seçenek 19.698 TL'lik Huawei MatePad 11.5 S 2026, Google uygulamaları isteyenler için Xiaomi Pad 6S Pro.",
+  "kisa": "Tableti bilgisayar gibi kullanıyorsanız 12 GB alın. Film ve internet için 8 GB yeter. En uygun seçenek 19.698 TL'lik Huawei MatePad 11.5 S 2026, Google uygulamaları isteyenler için 22.044 TL'lik Galaxy Tab S10 FE.",
   "metin": [
    "Tablette 12 GB'ın farkını iki yerde görürsünüz. Birincisi yan yana üç uygulama açıkken hiçbirinin baştan yüklenmemesi. İkincisi çizim programında katman sayısı. Procreate ve benzeri programlar belleği arttıkça daha çok katman veriyor.",
-   "30 bin TL civarında güçlü bir rekabet var. Xiaomi Pad 8 Pro, 32.849 TL'ye Snapdragon 8 Elite taşıyor. HONOR MagicPad 2 ise 29.999 TL'ye 12,3 inç OLED ekran veriyor. Oyun için ilkini, film ve okuma için ikincisini seçin.",
+   "30 bin TL civarında iki seçenek öne çıkıyor. 13,1 inçlik Galaxy Tab S10 FE+ 28.750 TL ve kalemi kutudan çıkıyor. 144 Hz ekranlı Huawei MatePad 12 X PaperMatte 33.999 TL, mat yüzeyi yazı yazana hitap ediyor ama Google uygulamaları yok. Not ve ders için ilki daha az uğraştırır.",
    "Android'de 12 GB, uygulamalar tablete uygun değilse boşa gider. Kullanacağınız programın tablet sürümü var mı, önce mağazadan bakın. iPad'lerde aynı iş daha az bellekle yapılabiliyor, rakamları Android ile bire bir karşılaştırmayın."
   ],
   "sss": [
@@ -311,8 +329,8 @@
  "oled-telefon": {
   "tarih": "2026-12-24",
   "seoTitle": "AMOLED Ekranlı Telefonlar: En Uygun Fiyatlı Modeller",
-  "seoDesc": "AMOLED telefonlar 13 bin TL'den başlıyor. LCD'den farkı, göz yorgunluğu ve ekran yanması hakkında bilmeniz gerekenler.",
-  "kisa": "13 bin TL'nin üzerinde LCD ekranlı telefon almak için neden kalmadı. Redmi Note 14 ve Casper VIA X40 bu fiyata 120 Hz AMOLED veriyor.",
+  "seoDesc": "AMOLED telefonlar 10.500 TL'den başlıyor. LCD'den farkı, göz yorgunluğu ve ekran yanması hakkında bilmeniz gerekenler.",
+  "kisa": "LCD ekranlı telefon almak için neden kalmadı. Casper VIA X40 10.499 TL'ye, Redmi Note 14 18.231 TL'ye 120 Hz AMOLED veriyor.",
   "metin": [
    "AMOLED'i güneşte ve karanlıkta fark edersiniz. Siyah pikseller tamamen kapandığı için gece video izlerken ekranın kenarları parlamaz. Karanlık tema da pil tasarrufu sağlar, LCD'de bu tasarruf yoktur.",
    "Bazı kullanıcılar düşük parlaklıkta göz yorgunluğu yaşıyor. Sebebi ekranın hızla yanıp sönerek kısılması. Hassassanız PWM değeri 2.000 Hz'in üzerinde olan ya da DC karartma seçeneği sunan bir model arayın ve mağazada karanlıkta deneyin.",
@@ -331,13 +349,13 @@
  },
  "oled-tablet": {
   "tarih": "2026-12-24",
-  "seoTitle": "OLED Ekranlı Tabletler: 30 Bin TL'den Başlayan Modeller",
-  "seoDesc": "OLED tabletler kime gerekli? HONOR MagicPad 2, Galaxy Tab S9, iPad Pro ve Huawei modelleri fiyatlarıyla.",
-  "kisa": "En uygun OLED tabletler 29.999 TL ile HONOR MagicPad 2 ve Samsung Galaxy Tab S9. Film ve gece okuması için parasını hak ediyor, ders notu için şart değil.",
+  "seoTitle": "OLED Ekranlı Tabletler: Fiyatlar ve Kime Göre Olduğu",
+  "seoDesc": "OLED tabletler kime gerekli? Huawei MatePad Pro, Galaxy Tab S11, S12+ ve iPad Pro modelleri güncel fiyatlarıyla.",
+  "kisa": "Güncel satıcısı olan en uygun OLED tabletler 47.499 TL'lik Huawei MatePad Pro 12.2 ve 51.749 TL'lik Samsung Galaxy Tab S11. Film ve gece okuması için parasını hak ediyor, ders notu için şart değil.",
   "metin": [
    "Tableti yatakta film izlemek için alıyorsanız OLED'in farkı ilk gece görülür. Sinema bantları gerçekten siyah kalır. Gündüz ofiste belge okuyan biri aynı parayla daha büyük ya da daha hızlı bir LCD tablet alabilir.",
-   "30 bin TL'de iki farklı yol var. MagicPad 2 12,3 inç ve 144 Hz, evde kullanım için büyük. Tab S9 11 inç, suya dayanıklı ve kalemi kutudan çıkıyor. Yanında taşıyacak öğrenciye Tab S9 daha uygun.",
-   "14,6 inçlik Tab S10 Ultra kataloğumuzda 44.999 TL ile daha küçük Tab S10+'tan ucuz. Boyutu kucakta kullanmaya elverişli değil, masada klavyeyle bir dizüstü gibi düşünün. Apple'da OLED yalnızca M4 ve M5 iPad Pro'da var."
+   "Bir yıl önce 30 bin TL'ye bulunan HONOR MagicPad 2 ve Galaxy Tab S9'un 25 Aralık 2026'da satıcısı kalmamış. Bugün 50 bin TL civarında iki yol var. MatePad Pro 12.2 144 Hz ve mat kaplamalı, Google uygulamalarına ihtiyacı olmayan için. Tab S11 11 inç, kalemi kutudan çıkıyor, taşıyacak kişiye daha uygun. Üzerine 2.200 TL ekleyince 12,6 inçlik Tab S12+ geliyor.",
+   "14,6 inçlik Tab S10 Ultra kataloğumuzda 59.999 TL, yani yeni nesil Tab S11 Ultra ile aynı fiyatta. Bu durumda yenisini alın. Boyutu kucakta kullanmaya elverişli değil, masada klavyeyle bir dizüstü gibi düşünün. Apple'da OLED yalnızca M4 ve M5 iPad Pro'da var."
   ],
   "sss": [
    {
@@ -396,7 +414,7 @@
   "tarih": "2026-12-24",
   "seoTitle": "5G Telefonlar: En Ucuz Modeller ve Alırken Bakılacaklar",
   "seoDesc": "5G telefonlar 12 bin TL'den başlıyor. Hangi model uzun süre yeter, 5G pili bitirir mi, neye dikkat etmeli?",
-  "kisa": "En ucuz 5G telefon 12.364 TL'lik Galaxy A07 5G, ama 4 GB bellekli. Ana telefon olacaksa 17.663 TL'lik Galaxy A17 5G ya da 21.999 TL'lik A26 5G daha doğru.",
+  "kisa": "En ucuz 5G telefon 12.799 TL'lik Galaxy A07 5G, ama 4 GB bellekli. Ana telefon olacaksa 19.799 TL'lik Galaxy A17 5G ya da 21.999 TL'lik A26 5G daha doğru.",
   "metin": [
    "5G yazısı tek başına hızlı telefon demek değil. En ucuz modellerin işlemcisi ve belleği, 5G'nin getirdiği hızı kullanamadan tıkanıyor. 8 GB bellekli ve AMOLED ekranlı bir 4G telefon, 4 GB bellekli 5G telefondan günlük hayatta daha rahat.",
    "Öte yandan telefonu dört beş yıl kullanacaksanız 5G mantıklı bir yatırım. Türkiye'de kapsama il il genişliyor, operatörünüzün haritasından evinizi ve işyerinizi kontrol edin. Tarifenizin 5G'yi kapsayıp kapsamadığını da sorun.",
@@ -459,9 +477,9 @@
   "tarih": "2026-12-24",
   "seoTitle": "Pili Uzun Giden Telefonlar: 7.000 mAh ve Üzeri Modeller",
   "seoDesc": "7.000 mAh pilli telefonlar 16 bin TL'den başlıyor. mAh tek başına yeter mi, hızlı şarj ve ters şarj ne işe yarar?",
-  "kisa": "16-18 bin TL'de Redmi 15 ve Redmi 17 serisi 7.000 mAh üzerinde pil veriyor. Güçlü işlemci de istiyorsanız 8.340 mAh'lik POCO X8 27.260 TL.",
+  "kisa": "16-18 bin TL'de Redmi 15 ve Redmi 17 serisi 7.000 mAh üzerinde pil veriyor. Güçlü işlemci de istiyorsanız 8.340 mAh'lik POCO X8 26.245 TL.",
   "metin": [
-   "Beş yıl önce 5.000 mAh büyük pildi, bugün orta sınıfın standardı. Gerçekten uzun ömür arıyorsanız eşiği 6.500 mAh'e çekin. Kataloğumuzda bu eşiği geçen 29 telefon var. En ucuzu 15.699 TL'lik Redmi 15, en büyüğü 10.000 mAh ile Redmi Note 17 Pro Max.",
+   "Beş yıl önce 5.000 mAh büyük pildi, bugün orta sınıfın standardı. Gerçekten uzun ömür arıyorsanız eşiği 6.500 mAh'e çekin. Kataloğumuzda bu eşiği geçen 29 telefon var. En ucuzları 15.500 TL civarındaki Redmi 17 ve Redmi 15, en büyüğü 10.000 mAh ile Redmi Note 17 Pro Max.",
    "Bu artış silikon karbon piller sayesinde oldu, telefonlar eskisi kadar kalınlaşmadı. Yine de ağırlığa bakın, 210 gramın üstü tek elle uzun kullanımda yoruyor.",
    "Büyük pil yavaş dolar. Redmi 15 33 W ile saatlerce prizde kalır, POCO M8 Pro ise 100 W ile kısa sürede toparlar. Uzun yola çıkanlar için ters şarj da pratik, telefonunuz kulaklığa ya da arkadaşınızın telefonuna enerji verebiliyor. Amiral gemilerinin pili küçük olsa da yeni işlemcileri daha tutumlu, farkı mAh kadar açılmıyor."
   ],
@@ -480,7 +498,7 @@
   "tarih": "2026-12-24",
   "seoTitle": "Pili Uzun Giden Tabletler: 10.000 mAh ve Üzeri Modeller",
   "seoDesc": "10.000 mAh tabletler 12 bin TL'den başlıyor. Ekran boyu pili nasıl etkiliyor, yolculuk ve okul için hangisi?",
-  "kisa": "10.000 mAh'i en uygun fiyata veren model 11.999 TL'lik Huawei MatePad 11.5 (2025). 12.000 mAh için POCO Pad M1 ve Redmi Pad 2 Pro'ya bakın.",
+  "kisa": "10.000 mAh'i en uygun fiyata veren model 14.650 TL'lik Huawei MatePad 11.5 PaperMatte. 12.000 mAh için 18.143 TL'lik Redmi Pad 2 Pro'ya bakın.",
   "metin": [
    "Tablette 5.000 mAh artık küçük sayılır, 10 inç ekranı bir gün zor çıkarır. Okulda bütün gün kullanılacak bir tablet için 8.000 mAh'in altına inmeyin. 10.000 mAh olan modeller 12 bin TL'den başlıyor.",
    "Aynı kapasite büyük ekranda daha çabuk biter. 10.100 mAh'lik 11,5 inç MatePad, aynı pili taşıyan 13 inçlik HONOR Pad X9b Max'ten daha uzun gider. Pili ekran boyuyla birlikte değerlendirin.",
@@ -652,7 +670,7 @@
   "kisa": "Karanlık odada film için OLED, aydınlık salon ve büyük boy için Mini LED. 60 bin TL'ye 55 inç LG B4 OLED de alınır, 75 inç iFFALCON U95A Mini LED de.",
   "metin": [
    "Bu bütçede asıl soru markadan önce oda. Akşam ışığı kısıp film izliyorsanız OLED'in siyahına alışınca geri dönemezsiniz. Salonunuz gün boyu güneş alıyorsa parlak bir Mini LED daha rahat izlenir. İkisini de mağaza ışığında değil, mümkünse loş köşede karşılaştırın.",
-   "24 Aralık 2026'da 65 inç OLED kataloğumuzda 78 bin TL'den başlıyor: Philips 65OLED760, LG B6 ve Beko B65 OLED. Son ikisi 85-88 bin TL. Aynı parayla 85 inç TCL C6K Mini LED'e yaklaşıyorsunuz. Boyut mu kontrast mı, kararı koltuk mesafeniz versin.",
+   "24 Aralık 2026'da 65 inç OLED kataloğumuzda 75 bin TL'den başlıyor: Philips 65OLED760, LG B6 ve Beko B65 OLED. Son ikisi 85-88 bin TL. Aynı parayla 85 inç TCL C6K Mini LED'e yaklaşıyorsunuz. Boyut mu kontrast mı, kararı koltuk mesafeniz versin.",
    "100 bin TL'nin üzerinde artışın çoğu tepe parlaklığına ve oyun özelliklerine gidiyor. Konsol kullanmıyorsanız 144 Hz ve dört HDMI 2.1 girişi için para vermeyin. Ayırdığınız bütçenin bir kısmını soundbar'a koyarsanız film keyfi televizyonu bir üst seriye çıkarmaktan daha çok artar."
   ],
   "sss": [

@@ -1,0 +1,47 @@
+{
+ "calisma": "2026-12-25T20:07:27.790Z",
+ "urun": 1530,
+ "sayfa": 17329,
+ "indeksli": 1520,
+ "yonlendirme": 12411,
+ "sitemap": 1519,
+ "kritik": 0,
+ "kurallar": {
+  "fiyat-tarihsiz": {
+   "onem": "uyari",
+   "adet": 425
+  },
+  "resmi-kaynak-yok": {
+   "onem": "bilgi",
+   "adet": 1424
+  },
+  "fiyatsiz-urun": {
+   "onem": "bilgi",
+   "adet": 263
+  },
+  "eksik-ozellik": {
+   "onem": "bilgi",
+   "adet": 250
+  },
+  "metin-fiyati": {
+   "onem": "uyari",
+   "adet": 6
+  },
+  "metin-farki": {
+   "onem": "uyari",
+   "adet": 1
+  },
+  "uzun-aciklama": {
+   "onem": "bilgi",
+   "adet": 12
+  },
+  "uzun-baslik": {
+   "onem": "bilgi",
+   "adet": 37
+  },
+  "canonical": {
+   "onem": "bilgi",
+   "adet": 1
+  }
+ }
+}

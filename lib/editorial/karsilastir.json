@@ -520,19 +520,19 @@
   "metin": [
    "Bu iki telefon, en uygun fiyatlı akıllı telefonu arayanların masasına geliyor. İkisinde de 4 GB RAM, 128 GB depolama, 720p LCD ekran ve 4G var. Asıl farkları ekran boyutu, pil ve marka arkasındaki destek.",
    "Redmi A7 Pro 6,9 inç ekranı ve 6.000 mAh piliyle daha büyük ve daha uzun dayanan telefon. Ekranı 120 Hz olduğu için kaydırmalar da Casper'ın 90 Hz paneline göre daha akıcı. Casper VIA M40'ın arka kamerası kâğıt üzerinde 50 MP. Redmi'de 13 MP var. Ama bu fiyat aralığında megapiksel sayısı fotoğraf kalitesini pek belirlemiyor; gün ışığında iki telefon da benzer sonuç verir, düşük ışıkta ikisi de zorlanır.",
-   "Casper'ın artısı yerli marka olması: servis ağına ulaşmak ve parça bulmak genelde kolay. Fiyatı da Redmi A7 Pro'nun yarısının altında. Redmi ise daha güncel bir yazılımla (HyperOS 3) geliyor. Not: Casper'da suya dayanıklılık sertifikası yok, A7 Pro için de resmi bir IP sınıfı belirtilmemiş."
+   "Casper'ın artısı yerli marka olması: servis ağına ulaşmak ve parça bulmak genelde kolay. Fiyatta ise eski avantajı kalmadı, iki telefon neredeyse aynı paraya satılıyor. Redmi ise daha güncel bir yazılımla (HyperOS 3) geliyor. Not: Casper'da suya dayanıklılık sertifikası yok, A7 Pro için de resmi bir IP sınıfı belirtilmemiş."
   ],
   "secim": [
    {
     "urun": "z9",
-    "metin": "En düşük bütçeyle iş görecek bir telefon arıyorsanız, örneğin çocuk ya da yaşlı bir aile üyesi için. Yerli servis kolaylığı önemliyse."
+    "metin": "Yerli marka ve servis kolaylığı sizin için ekran boyutundan önce geliyorsa."
    },
    {
     "urun": "redmi-a7-pro",
-    "metin": "Daha büyük ekran ve daha uzun pil süresi istiyorsanız. Telefonu video izlemek için kullanacaksanız ve fiyat farkını ödeyebiliyorsanız."
+    "metin": "Daha büyük ekran ve daha uzun pil süresi istiyorsanız. Telefonu video izlemek için kullanacaksanız."
    }
   ],
-  "sonuc": "Pil ve ekranda Redmi A7 Pro daha iyi, ama fiyatı iki buçuk katından fazla. Temel kullanım için Casper VIA M40 parasının karşılığını veriyor."
+  "sonuc": "Fiyatlar başa baş olduğu için pili ve ekranı daha iyi olan Redmi A7 Pro'yu alın. Casper VIA M40 yalnızca belirgin ucuza bulunursa mantıklı."
  },
  "p_a26_5g|redmi-17-5g": {
   "tarih": "2026-11-30",
@@ -1431,7 +1431,7 @@
  "hon_pad20|hua12x8": {
   "tarih": "2026-12-23",
   "metin": [
-   "İki tabletin ekranı ve pili kağıt üstünde birbirine yakın: ikisi de 12 inç civarında ve 10.100 mAh. Aradaki yaklaşık dokuz bin liralık farkı MatePad 12 X tarafında iki kat depolama, 8 GB RAM ve 144 Hz ekran açıklıyor. HONOR Pad 20'nin 6 GB RAM'i ve 128 GB alanı ders ve video için yeter, çok uygulamayla çalışırken dar gelir.",
+   "İki tabletin ekranı ve pili kağıt üstünde birbirine yakın: ikisi de 12 inç civarında ve 10.100 mAh. MatePad 12 X iki kat depolama, 8 GB RAM ve 144 Hz ekran veriyor, ama fiyatı da neredeyse iki katı. HONOR Pad 20'nin 6 GB RAM'i ve 128 GB alanı ders ve video için yeter, çok uygulamayla çalışırken dar gelir.",
    "Asıl ayrım yazılımda. HONOR'da Google Play hazır geliyor, Huawei'de gelmiyor. Gmail, Drive, Classroom gibi uygulamalarla çalışıyorsanız bu madde donanım farkından önemli. MatePad'in güçlü olduğu yer not alma ve kendi ofis uygulamaları."
   ],
   "secim": [
@@ -1521,20 +1521,20 @@
  "p_a26_5g|redmi-note-15-pro-5g-2026": {
   "tarih": "2026-12-23",
   "metin": [
-   "Arada yaklaşık beş bin lira var ve bu fark donanıma net biçimde yansıyor. Redmi Note 15 Pro 5G daha büyük pil, 8 GB RAM, iki kat depolama ve daha güçlü su koruması sunuyor. Galaxy A26 5G'nin 6 GB RAM'i ve 128 GB alanı bugün idare eder, iki yıl sonra zorlar.",
+   "Fiyatları birbirine yakın, donanımları değil. Redmi Note 15 Pro 5G daha büyük pil, 8 GB RAM, iki kat depolama ve daha güçlü su koruması sunuyor. Galaxy A26 5G'nin 6 GB RAM'i ve 128 GB alanı bugün idare eder, iki yıl sonra zorlar.",
    "Samsung'un savunması başka yerde: yaygın servis, uzun güncelleme sözü ve ikinci elde daha kolay satılması. Hafif kullanan ve telefonunu uzun süre değiştirmeyen biri için bunlar gerçek değer. Samsung'un arayüzünde reklam ve öneri bildirimi de daha az çıkıyor."
   ],
   "secim": [
    {
     "urun": "p_a26_5g",
-    "metin": "Sade kullanım, uzun güncelleme ve yakın servis isteyenler, bütçesi 20 bin liranın altında olanlar."
+    "metin": "Sade kullanım, uzun güncelleme ve yakın servis isteyenler."
    },
    {
     "urun": "redmi-note-15-pro-5g-2026",
     "metin": "Pil, depolama ve performansı birlikte isteyenler, telefonu yoğun kullananlar."
    }
   ],
-  "sonuc": "Beş bin liralık farkı verebiliyorsanız Redmi. Bütçe sınırlıysa A26 işini görür."
+  "sonuc": "Fiyatlar bu kadar yakınken Redmi Note 15 Pro 5G daha çok şey veriyor. A26'yı uzun güncelleme ve servis için seçin."
  },
  "poco-x8-pro-2026|samsung-galaxy-s25-fe": {
   "tarih": "2026-12-23",
@@ -1557,8 +1557,8 @@
  "poco-x8-pro-2026|x_17t": {
   "tarih": "2026-12-23",
   "metin": [
-   "Bu iki telefon aynı ailenin parçaları gibi: aynı boyutta ekran, aynı pil kapasitesi, birbirine çok yakın işlemciler. Fark, POCO X8 Pro'nun yaklaşık yedi bin lira ucuz olması ve buna rağmen iki kat depolamayla gelmesi.",
-   "Xiaomi 17T'nin fazladan istediği para kameraya gidiyor. Arkada üç, önde 32 MP kamera var; POCO'da arkada iki, önde 20 MP. Günlük fotoğrafını sosyal medyada paylaşan biri için bu fark her zaman yedi bin lira etmez. Portre ve yakınlaştırma sık kullanıyorsanız eder."
+   "Bu iki telefon aynı ailenin parçaları gibi: aynı boyutta ekran, aynı pil kapasitesi, birbirine çok yakın işlemciler. Fark, POCO X8 Pro'nun belirgin biçimde ucuz olması ve buna rağmen iki kat depolamayla gelmesi.",
+   "Xiaomi 17T'nin fazladan istediği para kameraya gidiyor. Arkada üç, önde 32 MP kamera var; POCO'da arkada iki, önde 20 MP. Günlük fotoğrafını sosyal medyada paylaşan biri için bu fark ödenen paraya her zaman değmez. Portre ve yakınlaştırmayı sık kullanıyorsanız değer."
   ],
   "secim": [
    {
@@ -1575,8 +1575,8 @@
  "tv46|tv50": {
   "tarih": "2026-12-23",
   "metin": [
-   "İkisi de 144 Hz ve ikisi de Dolby Vision ile HDR10+ destekliyor. Yaklaşık yirmi bin liralık farkın sebebi arka aydınlatma: C6K'da QD-Mini LED, P8K'da klasik QLED var.",
-   "Bu fark gündüz haber izlerken neredeyse görünmez. Karanlık odada film açtığınızda ise P8K'da siyah alanlar hafif griye çalar, C6K'da daha koyu kalır ve parlak nesnelerin etrafı daha temiz durur. Konsolu olup akşamları ışıkları açık oynayan biri P8K ile gayet mutlu olur, artan parayla da iyi bir soundbar alabilir."
+   "İkisi de 144 Hz ve ikisi de Dolby Vision ile HDR10+ destekliyor. Asıl fark arka aydınlatmada: C6K'da QD-Mini LED, P8K'da klasik QLED var. Bir zamanlar bu fark çok pahalıydı, bugün iki televizyonun fiyatı birbirine çok yakın.",
+   "Bu fark gündüz haber izlerken neredeyse görünmez. Karanlık odada film açtığınızda ise P8K'da siyah alanlar hafif griye çalar, C6K'da daha koyu kalır ve parlak nesnelerin etrafı daha temiz durur. Konsolu olup akşamları ışıkları açık oynayan biri P8K ile gayet mutlu olur, ama fiyat eşitken onu seçmenin de bir gerekçesi kalmıyor."
   ],
   "secim": [
    {
@@ -1585,15 +1585,15 @@
    },
    {
     "urun": "tv46",
-    "metin": "Maç, genel yayın ve konsol için uygun fiyatlı 144 Hz ekran arayanlar."
+    "metin": "Maç, genel yayın ve konsol için 144 Hz ekran arayanlar, C6K'dan belirgin ucuza bulduysa."
    }
   ],
-  "sonuc": "Film ağırlıklıysa C6K, bütçe ağırlıklıysa P8K. P8K'nın fiyat/performansı şaşırtıcı derecede iyi."
+  "sonuc": "Fiyatlar bu kadar yakınken C6K'yı alın, Mini LED arka aydınlatma neredeyse bedavaya geliyor. P8K ancak indirime girerse öne geçer."
  },
  "act01|act04": {
   "tarih": "2026-12-23",
   "metin": [
-   "Osmo Action 6 daha büyük sensör taşıyor, 20 metreye kadar kılıfsız suya giriyor ve daha hafif. Insta360 Ace Pro 2 ise yaklaşık sekiz bin lira daha ucuz ve yukarı kalkan ekranı var. Video çözünürlükleri aynı: 8K30 ve 4K120.",
+   "Osmo Action 6 daha büyük sensör taşıyor, 20 metreye kadar kılıfsız suya giriyor ve daha hafif. Insta360 Ace Pro 2 ise biraz daha ucuz ve yukarı kalkan ekranı var. Video çözünürlükleri aynı: 8K30 ve 4K120.",
    "Kendini çekenler için ekran konusu göründüğünden önemli. Ace Pro 2'nin 2,5 inç ekranı açılıp öne dönüyor, kadrajı büyük ekrandan görüyorsunuz. Action 6'da önde küçük ikinci bir ekran var. Dalış ve şnorkel yapan, sabah erken ya da akşam çekim yapan biri için ise büyük sensör ve su derinliği DJI'ı öne taşır."
   ],
   "secim": [
@@ -1611,8 +1611,8 @@
  "p_huawei_2025_huawei_watch_gt_7|p_recent_2026_008": {
   "tarih": "2026-12-23",
   "metin": [
-   "Watch GT 7'nin fiyatı Xiaomi Watch S5'in neredeyse iki katı. Karşılığında çift frekanslı GPS, barometre, kablosuz şarj ve daha kapsamlı spor özellikleri geliyor. Haftada birkaç kez koşan ya da doğada yürüyen biri bunları kullanır.",
-   "Saatini bildirim, uyku ve adım için takan biri için bu fark büyük ölçüde boşa gider, Watch S5 aynı işi yarı fiyatına yapar. Watch S5'in ağırlık ve pil gibi bazı değerlerini resmi kaynaktan doğrulayamadığımız için tabloda boş bıraktık. İkisi de hem Android hem iPhone ile çalışıyor. Temassız ödeme özelliği ikisinde de yazsa da Türkiye'de bankanızın desteklediğini baştan kontrol edin."
+   "Watch GT 7, Xiaomi Watch S5'ten daha pahalı. Karşılığında çift frekanslı GPS, barometre, kablosuz şarj ve daha kapsamlı spor özellikleri geliyor. Haftada birkaç kez koşan ya da doğada yürüyen biri bunları kullanır.",
+   "Saatini bildirim, uyku ve adım için takan biri için bu fark büyük ölçüde boşa gider, Watch S5 aynı işi daha ucuza yapar. Watch S5'in ağırlık ve pil gibi bazı değerlerini resmi kaynaktan doğrulayamadığımız için tabloda boş bıraktık. İkisi de hem Android hem iPhone ile çalışıyor. Temassız ödeme özelliği ikisinde de yazsa da Türkiye'de bankanızın desteklediğini baştan kontrol edin."
   ],
   "secim": [
    {
@@ -1702,7 +1702,7 @@
   "tarih": "2026-12-23",
   "metin": [
    "Donanım tablosu Huawei'yi gösteriyor: OLED mat ekran, 144 Hz, 12 GB RAM ve 256 GB depolama. iPad Air 11'de 60 Hz LCD ve 128 GB var. Buna rağmen satışta iPad'in önde olmasının sebebi uygulamalar. Procreate, LumaFusion ve benzeri üretim uygulamalarının en olgun halleri iPadOS'ta.",
-   "M3 işlemci bu tablet için fazlasıyla güçlü ve Apple Pencil Pro desteği çizim yapanlar için önemli. Huawei'de kağıda yakın yazma hissi ve daha büyük ekran var, ama Google hizmetleri hazır gelmiyor. Yaklaşık dokuz bin liralık farkı da eklerseniz MatePad Air daha çok ekran ve okuma deneyimi için alınacak bir tablet."
+   "M3 işlemci bu tablet için fazlasıyla güçlü ve Apple Pencil Pro desteği çizim yapanlar için önemli. Huawei'de kağıda yakın yazma hissi ve daha büyük ekran var, ama Google hizmetleri hazır gelmiyor. Fiyat farkını da eklerseniz MatePad Air daha çok ekran ve okuma deneyimi için alınacak bir tablet."
   ],
   "secim": [
    {
@@ -1750,7 +1750,7 @@
     "metin": "Pil süresini ve büyük yazıyı öne koyanlar, telefonu yalnızca temel işler için kullananlar."
    }
   ],
-  "sonuc": "Üç dört bin liralık fark için Note 13 Pro daha keyifli bir telefon. Temel kullanımda 15C 5G yeter."
+  "sonuc": "Aradaki küçük fark için Note 13 Pro daha keyifli bir telefon. Temel kullanımda 15C 5G yeter."
  },
  "h21|s3": {
   "tarih": "2026-12-23",
@@ -1773,7 +1773,7 @@
  "t32|t54": {
   "tarih": "2026-12-23",
   "metin": [
-   "HONOR Pad 10 yedi bin liradan fazla daha ucuz, ekranı daha büyük ve pili daha yüksek kapasiteli. Google Play da hazır geliyor. MatePad 11.5 S'nin bunlara karşı öne sürdüğü şey mat ekranı: ışık altında yansımıyor ve kalemle yazarken kağıda yakın bir direnç veriyor.",
+   "HONOR Pad 10 belirgin biçimde daha ucuz, ekranı daha büyük ve pili daha yüksek kapasiteli. Google Play da hazır geliyor. MatePad 11.5 S'nin bunlara karşı öne sürdüğü şey mat ekranı: ışık altında yansımıyor ve kalemle yazarken kağıda yakın bir direnç veriyor.",
    "Not tutmayacaksanız bu ekran için fazla para ödemenin anlamı kalmıyor. Gün boyu PDF işaretleyen ya da ders notu yazan biri içinse fark gerçek. Huawei'nin çözünürlüğü de daha yüksek, 11,5 inçte metinler daha keskin duruyor. Kalem iki modelde de ayrı satılıyor."
   ],
   "secim": [
@@ -1809,7 +1809,7 @@
  "redmi-note-15-pro-plus-5g-2026|samsung-galaxy-a37-5g": {
   "tarih": "2026-12-23",
   "metin": [
-   "Redmi Note 15 Pro+ yaklaşık beş altı bin lira daha pahalı ve bunun karşılığını pil, işlemci ve ön kamerada veriyor. Galaxy A37 daha ince, 11 gram daha hafif ve üç arka kamerasıyla ultra geniş çekimde daha esnek.",
+   "Redmi Note 15 Pro+ biraz daha pahalı ve bunun karşılığını pil, işlemci ve ön kamerada veriyor. Galaxy A37 daha ince, 11 gram daha hafif ve üç arka kamerasıyla ultra geniş çekimde daha esnek.",
    "İki telefon da IP68 korumalı ve 256 GB depolamalı, yani temel ihtiyaçlarda birini eksik bırakmıyorsunuz. Samsung'un güncelleme desteği ve servis yaygınlığı uzun vadede işe yarar. Redmi'nin 6.500 mAh pili ise bugünden itibaren her akşam fark edilir. 200 MP ana kamera iyi ışıkta ayrıntı kazandırıyor, gece farkı bu kadar açık olmaz."
   ],
   "secim": [
@@ -1845,7 +1845,7 @@
  "poco-f9-pro-2026|poco_f8_pro": {
   "tarih": "2026-12-23",
   "metin": [
-   "F9 Pro on dokuz bin lira kadar daha pahalı. Karşılığında bir nesil yeni işlemci, 200 MP ana kamera, 32 MP ön kamera ve 185 Hz ekran geliyor. Ekran boyutu, RAM, depolama ve pil ise neredeyse aynı.",
+   "F9 Pro çok daha pahalı. Karşılığında bir nesil yeni işlemci, 200 MP ana kamera, 32 MP ön kamera ve 185 Hz ekran geliyor. Ekran boyutu, RAM, depolama ve pil ise neredeyse aynı.",
    "F8 Pro'nun Snapdragon 8 Elite işlemcisi hâlâ bugünkü oyunların istediğinden fazlasını veriyor. 185 Hz'i destekleyen oyun sayısı da az. Bu yüzden F9 Pro'nun gerçek kazancı kamera tarafında ve bir yıl daha uzun yazılım desteğinde. Fotoğraf çekmeyi sevmiyorsanız aradaki parayı cebinizde tutmak daha mantıklı."
   ],
   "secim": [
@@ -1899,7 +1899,7 @@
  "hon_pad_x9b_max|t29": {
   "tarih": "2026-12-23",
   "metin": [
-   "Pad X9b Max'in 13 inç ekranı, Xiaomi Pad 8'in 11,2 inçinden gözle görülür büyük. Bunun dışında neredeyse her satırda Pad 8 önde: işlemci, RAM, depolama, 144 Hz ve çok daha keskin çözünürlük. Arada yedi bin lira var.",
+   "Pad X9b Max'in 13 inç ekranı, Xiaomi Pad 8'in 11,2 inçinden gözle görülür büyük. Bunun dışında neredeyse her satırda Pad 8 önde: işlemci, RAM, depolama, 144 Hz ve çok daha keskin çözünürlük. Fiyatı da ona göre yüksek.",
    "Tablet evde standda duracak ve film ekranı olarak kullanılacaksa HONOR ucuz ve büyük bir çözüm. Elde tutacak, not alacak, oyun oynayacaksanız 485 gramlık Pad 8 doğru tercih. Ders için alıyorsanız 128 GB depolamanın indirilen videolarla çabuk dolduğunu unutmayın."
   ],
   "secim": [
@@ -1953,7 +1953,7 @@
  "poco_pad_m1|poco_pad_x1": {
   "tarih": "2026-12-23",
   "metin": [
-   "Pad M1 büyük ekran ve 12.000 mAh pille evde kalan bir tablet. Pad X1 daha küçük, 110 gram daha hafif, daha hızlı ve 512 GB depolamalı. Arada üç bin lira var.",
+   "Pad M1 büyük ekran ve 12.000 mAh pille evde kalan bir tablet. Pad X1 daha küçük, 110 gram daha hafif, daha hızlı ve 512 GB depolamalı. Aradaki fiyat farkı ise büyüdü, X1 yaklaşık bir buçuk kat pahalı.",
    "Ekran keskinliğinde X1 açık ara önde: 3200x2136 çözünürlük 11,2 inçte metinleri çok net gösteriyor, yenileme hızı da 144 Hz. M1'in 12,1 inç ekranı film için daha geniş ama daha az keskin. Çocukların video izleyeceği, uzun süre şarjsız kalacak bir tablet için M1; oyun, ders notu ve taşıma için X1 daha doğru."
   ],
   "secim": [
@@ -1966,7 +1966,7 @@
     "metin": "Oyun oynayan, çok okuyan, tabletini çantada taşıyanlar."
    }
   ],
-  "sonuc": "Üç bin lira farka değer. Bütçe sıkışık değilse Pad X1."
+  "sonuc": "Oyun, ders notu ve depolama önemliyse Pad X1 farkına değer. Evde video izlenecekse Pad M1 yeter."
  },
  "n11|t30": {
   "tarih": "2026-12-23",
@@ -1990,7 +1990,7 @@
   "tarih": "2026-12-23",
   "metin": [
    "Boyut farkı bu ikiliyi baştan ayırıyor. iPhone 17 Pro 6,3 inç ve tek elle kullanılabiliyor, Galaxy S26 Ultra 6,9 inç ve iki el istiyor. Fiyat tarafında kataloğumuzda S26 Ultra daha ucuz.",
-   "Yakınlaştırma, kalem ve ekran büyüklüğü arayan için S26 Ultra'nın eşi az. Dört arka kamerası ve S Pen'i var. iPhone 17 Pro ise video tarafında ve uygulamaların kamera ile uyumunda güçlü; Instagram gibi uygulamalarda doğrudan çekilen görüntü genelde daha tutarlı çıkıyor. İşletim sistemi değiştirmek de bir maliyet: satın aldığınız uygulamalar ve saatiniz yeni telefona taşınmayabilir."
+   "Yakınlaştırma, kalem ve ekran büyüklüğü arayan için S26 Ultra'nın eşi az. Dört arka kamerası ve S Pen'i var. iPhone 17 Pro ise daha küçük ve hafif bir gövdede üç 48 MP arka kamera veriyor. Uygulama içinden çekilen fotoğraf ve videonun kalitesini test etmediğimiz için bu konuda bir kazanan söylemiyoruz. İşletim sistemi değiştirmek de bir maliyet: satın aldığınız uygulamalar ve saatiniz yeni telefona taşınmayabilir."
   ],
   "secim": [
    {

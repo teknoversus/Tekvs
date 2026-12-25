@@ -60,7 +60,7 @@ async function initProductPage(){
   try{
     const ps = typeof computePerfScores === 'function' ? computePerfScores(products)[PRODUCT_ID] : null;
     const perfEl = document.getElementById('perfPill');
-    if(perfEl && ps != null){ perfEl.textContent = 'Performans: ' + ps + '/100'; perfEl.style.background = pdScoreColor(ps) + '22'; perfEl.style.color = pdScoreColor(ps); }
+    if(perfEl && ps != null){ perfEl.textContent = 'Teknik performans: ' + ps + '/100'; perfEl.style.background = pdScoreColor(ps) + '22'; perfEl.style.color = pdScoreColor(ps); }
   }catch(e){}
   const scoreEl = document.getElementById('scorePill');
   if(scoreEl && s != null){

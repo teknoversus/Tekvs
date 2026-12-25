@@ -79,6 +79,7 @@ function loadHelpers(){
     computeScores: vm.runInContext('computeScores', context),
     scoreFeatures: vm.runInContext('SCORE_FEATURES', context),
     computePerfScores: vm.runInContext('computePerfScores', context),
+    ...vm.runInContext('({ computeScoreDetails, puanSatirlari, veriYeterliligi, kazananOlabilir, fiyatBilgisi, fiyatDurumMetni, markaBilgisi, FIYAT_ESIK, TEMEL_ALANLAR, TV_MARKALAR })', context),
     productSlug: vm.runInContext('productSlug', context),
     // 23 Aralık 2026: megapiksel artı/eksi sayılmaz. Ortalamayı 108-200 MP'lik uygun fiyatlı telefonlar
     // yükselttiği için 50 MP'lik amiral gemilerine "kamera ortalamanın altında" yazılıyordu.
@@ -100,7 +101,8 @@ function rowToProduct(row){
     updatedAt: row.updated_at || null,
     specs: row.specs || {},
     // Kaynak ve son kontrol tarihi: prepareProducts bu iç alanları specs'ten ayıklamadan önce alınır.
-    kontrol: { tarih: (row.specs || {})['Doğrulama Tarihi'] || '', kaynak: (row.specs || {})['Doğrulama Kaynağı'] || '' },
+    kontrol: { tarih: (row.specs || {})['Doğrulama Tarihi'] || '', kaynak: (row.specs || {})['Doğrulama Kaynağı'] || '',
+      link: (row.specs || {})['Resmî Özellik Linki'] || '', alan: String((row.specs || {})['Doğrulanan Alanlar'] || '').split(/\s*;\s*/).filter(Boolean).length },
     // GSC hızlı-kazanç pilotu: bu iki alan Supabase'den select=* ile
     // geliyordu ama burada hiç çıkarılmadığı için generate-site.js'e
     // hiç ulaşmıyordu — title/description hep otomatik şablona düşüyordu.
@@ -240,6 +242,7 @@ async function main(){
   const helpers = loadHelpers();
   // Tüm üreticiler ham veritabanı kaydını değil, gösterime hazırlanmış ürünü alır.
   const products = helpers.prepareProducts(rawProducts);
+  require('./lib/puan').kur(helpers, products);
   // Rehber/inceleme sayfaları artık TÜM (upcoming olmayan) kataloğu kapsıyor —
   // yeni ürün eklendiğinde otomatik dahil olur, elle liste güncellemeye gerek yok.
   const FAZ2_TARGET_IDS = products.filter(p => !p.upcoming).map(p => p.id);
@@ -338,6 +341,9 @@ async function main(){
 
   // ---- Sayfalama + tekrar haber noindex, kırık liste linkleri (lib/site-quality.js) ----
   applySiteQuality({ rootDir, news: news || [] });
+
+  // ---- Araştırmalar + yazar profili (iletisim.html şablonu; noindex kararlarından sonra, yalnız açık yazılar listelensin) ----
+  require('./lib/generate-arastirma').generateArastirma({ rootDir, news: news || [] });
 
   // ---- Link almayan indeksli sayfalar + index.html linkleri (lib/yetim-baglanti.js; tüm noindex kararlarından sonra) ----
   applyOrphanLinks({ rootDir, products, productSlug: helpers.productSlug });

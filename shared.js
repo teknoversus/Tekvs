@@ -660,9 +660,8 @@ function prosConsFor(product, categoryProducts){
 // - İşlemci / ekran kartı için BENCHMARK PUANI UYDURULMAZ; üreticinin KENDİ
 //   segment sınıflandırması kullanılır (ör. Snapdragon 8 = amiral, 7 = üst-orta,
 //   6 = orta, 4 = giriş). Nesil farkını güncellik çarpanı karşılar.
-// - Eksik ("Belirtilmemiş") özellik, kategori ortalamasının %70'i varsayılır;
-//   özelliklerinin ağırlıkça %60'ından azı bilinen ürünün performansı ayrıca
-//   kademeli düşürülür (verisi olmayan ürün ortalama sayılıp öne çıkmasın).
+// - Eksik ("Belirtilmemiş") özellik: 25 Aralık 2026'dan beri bkz. scoreWeightedPerf (bilinen ağırlıklar
+//   yeniden normalize edilir, veri azaldıkça kategori ortalamasına çekilir).
 // - Sayısal özelliklerde %5-%95 dilimleri sınır alınır ve akla yatkın aralık
 //   dışındaki değerler (veri hatası) yok sayılır.
 // - Tabloda olmayan (ileride eklenecek) bir kategori için eski genel yönteme
@@ -691,12 +690,15 @@ function scoreYesNo(v){
 // aynı tam puanı alıyordu, yaş cezası da ürünün çıkış tarihine değil veritabanına
 // eklendiği güne bakıyordu. Artık puan = üreticinin segment sınıfı × nesil indirimi.
 // Nesil = çipin duyurulduğu yıl (üreticinin kendi takvimi; benchmark uydurulmaz).
-// Mobil çip performansı yılda kabaca %15-20 arttığı için her yıl ×0,86 sayılır:
+// Mobil çip performansı yılda kabaca %19-20 arttığı için her yıl ×0,84 sayılır:
 // 2019 amiral gemisi bugün üst-orta segment seviyesine düşer.
 // Referans yıl, katalogdaki en yeni çipin yılıdır (computeScores belirler) —
 // takvim yılı değişince tüm puanlar birden düşmesin diye.
 // ------------------------------------------------------------
-const SCORE_CHIP_DECAY = 0.86;
+// 25 Aralık 2026 kalibrasyonu: yayımlanan Geekbench 6 sonuçlarına göre 2023-2026 arasında yıllık artış
+// Apple'da ~%19 (A17 Pro 2.896/7.192 -> A20 Pro 4.719/12.677), Snapdragon 8 serisinde ~%20
+// (8 Gen 3 -> 8 Elite Gen 6). 1/1,19 = 0,84. Benchmark puanı ürünlere YAZILMAZ, yalnız bu katsayı için kullanıldı.
+const SCORE_CHIP_DECAY = 0.84;
 let SCORE_CHIP_REF_YEAR = 2026;
 const SCORE_SEG = { amiral: 1, ust: 0.78, ustorta: 0.6, orta: 0.42, giris: 0.25 };
 const SD3 = { // Snapdragon 3 haneli: duyuru yılı
@@ -970,7 +972,7 @@ const SCORE_FEATURES = {
   'Telefon': [
     // 15 Aralık 2026: işlemci (nesil dahil) en belirleyici özellik; megapiksel ve mAh gibi
     // kâğıt üstü sayıların ağırlığı düşürüldü (200 MP kamera iPhone'u geçmesin diye MP 64'te kırpılır).
-    { k:/^İşlemci/i, w:4, x:scoreCpuMobile, s:'abs' },
+    { k:/^İşlemci/i, krit:1, w:4, x:scoreCpuMobile, s:'abs' },
     { k:/^RAM \(GB\)/i, w:1, s:'log', ok:[1,32] },
     { k:/^Depolama/i, w:0.75, s:'log', ok:[8,2048] },
     { k:/^Pil \(mAh\)/i, w:1.25, s:'lin', ok:[1000,15000] },
@@ -985,7 +987,7 @@ const SCORE_FEATURES = {
     { k:/^Hücresel Teknoloji/i, w:0.5, x:scoreCellular, s:'abs' }
   ],
   'Dizüstü': [
-    { k:/^İşlemci/i, w:3, x:scoreCpuLaptop, s:'abs' },
+    { k:/^İşlemci/i, krit:1, w:3, x:scoreCpuLaptop, s:'abs' },
     { k:/^Ekran Kartı/i, w:1.5, x:scoreGpuLaptop, s:'abs' },
     { k:/^RAM \(GB\)/i, w:2, s:'log', ok:[2,256] },
     { k:/^Depolama/i, w:1, s:'log', ok:[32,16384] },
@@ -999,7 +1001,7 @@ const SCORE_FEATURES = {
     { k:/Ağırlı[kğ]/i, w:0.75, x:scoreWeightGrams, s:'lin', inv:true, ok:[500,6000] }
   ],
   'Tablet': [
-    { k:/^İşlemci/i, w:2.5, x:scoreCpuTablet, s:'abs' },
+    { k:/^İşlemci/i, krit:1, w:2.5, x:scoreCpuTablet, s:'abs' },
     { k:/^RAM \(GB\)/i, w:1.5, s:'log', ok:[1,32] },
     { k:/^Depolama/i, w:1, s:'log', ok:[8,2048] },
     { k:/^Pil \(mAh\)/i, w:1, s:'lin', ok:[2000,20000] },
@@ -1011,7 +1013,7 @@ const SCORE_FEATURES = {
     { k:/^Kalem Desteği/i, w:0.5, x:scorePen, s:'abs' }
   ],
   'Kulaklık': [
-    { k:/Gürültü Engelleme|ANC/i, w:3, x:scoreYesNo, s:'abs' },
+    { k:/Gürültü Engelleme|ANC/i, krit:1, w:3, x:scoreYesNo, s:'abs' },
     { k:/^Pil \(saat\)/i, w:1.5, s:'log' },
     { k:/^Bluetooth( Versiyonu)?$/i, w:0.75, s:'lin' },
     { k:/^Su\/Ter Direnci|^Su Geçirmezlik/i, w:0.75, x:scoreIp, s:'abs' },
@@ -1020,7 +1022,7 @@ const SCORE_FEATURES = {
   ],
   'Akıllı Saat': [
     { k:/^Pil \(saat\)/i, w:1.5, s:'log' },
-    { k:/^İşletim Sistemi/i, w:1.5, x:scoreWatchOs, s:'abs' },
+    { k:/^İşletim Sistemi/i, krit:1, w:1.5, x:scoreWatchOs, s:'abs' },
     { k:/^GPS/i, w:1.5, x:scoreGps, s:'abs' },
     { k:/^Sensörler/i, w:1.5, x:scoreSensors, s:'abs' },
     { k:/^Su Geçirmezlik/i, w:0.75, x:scoreWaterMeters, s:'lin' },
@@ -1028,14 +1030,14 @@ const SCORE_FEATURES = {
     { k:/^Kasa Malzemesi/i, w:0.5, x:scoreCaseMaterial, s:'abs' }
   ],
   'Televizyon': [
-    { k:/^Ekran Türü/i, w:3, x:scorePanelTv, s:'abs' },
+    { k:/^Ekran Türü/i, krit:1, w:3, x:scorePanelTv, s:'abs' },
     { k:/^Yenileme Hızı/i, w:2, s:'lin' },
     { k:/^Ekran \(inç\)/i, w:1, s:'lin' }, // 15 Aralık 2026: boyut kalite değil, ağırlık 2 → 1
     { k:/^HDR/i, w:1, x:scoreHdr, s:'abs' },
     { k:/^Ses Çıkış Gücü/i, w:0.75, s:'lin' }
   ],
   'Kamera': [
-    { k:/^Sensör Boyutu/i, w:3, x:scoreSensorSize, s:'abs' },
+    { k:/^Sensör Boyutu/i, krit:1, w:3, x:scoreSensorSize, s:'abs' },
     { k:/^Çözünürlük \(MP\)/i, w:1.5, s:'log' },
     { k:/^Video/i, w:1.5, x:scoreVideo, s:'lin' },
     { k:/^ISO/i, w:0.75, x:scoreIsoMax, s:'log' },
@@ -1097,18 +1099,25 @@ function scoreColumn(list, f){
   return norm;
 }
 
-// Bilinmeyen özellik: kategori ortalamasının bu kadarı varsayılır (eksik veri ödül olmasın)
-const SCORE_MISSING_FACTOR = 0.7;
-// Ağırlıkça en az bu oranda özellik biliniyorsa güven tamdır; altı kademeli düşürülür
-const SCORE_FULL_COVERAGE = 0.6;
+// 25 Aralık 2026: EKSİK VERİ KURALI yeniden yazıldı.
+// Eskiden bilinmeyen özellik kategori ortalamasının %70'i sayılıyor, ayrıca güven çarpanı uygulanıyordu;
+// üreticinin açıklamadığı bir değer ürünü haksız yere aşağı çekiyordu. Şimdi:
+//  1) Yalnızca bilinen özellikler ölçülür; ürünün o özelliklerdeki seviyesi, aynı özelliklerin kategori
+//     ortalamasına oranlanır (r) ve eksik ağırlıklar bu oranla doldurulur (ağırlıkların yeniden normalizasyonu).
+//  2) Bilinen ağırlık azaldıkça r, 1'e (kategori ortalamasına) çekilir: üç özelliği bilinen ürün tepeye çıkamaz.
+//  3) Kritik özellik (krit) bilinmiyorsa o kalem en fazla kategori ortalaması sayılır ve ürün hiçbir
+//     karşılaştırmada "kazanan" ilan edilmez (p.__veriYetersiz).
+//  4) Bilinen ağırlık SCORE_MIN_VERI altındaysa puan kategori ortalamasını geçemez; SCORE_PUANSIZ
+//     altındaysa HİÇ puan verilmez ("yetersiz veri").
+// "Yok"/"Hayır" bilinen bir değerdir (0), eksik sayılmaz.
+const SCORE_MIN_VERI = 0.6;
+const SCORE_PUANSIZ = 0.4;
 
-// Kategoriye özel ağırlıklı performans (0-1). Dönüş: { id: perf }
-// Yan etki: p.__scoreCoverage = bilinen özelliklerin ağırlıkça oranı (0-1).
+// Dönüş: { id: perf }. Yan etki: p.__scoreCoverage (0-1), p.__kritikEksik, p.__veriYetersiz.
 function scoreWeightedPerf(list, features){
   const cols = features.map(f => {
     let norm;
     if(f.any){
-      // Aynı şeyin alternatif gösterimleri (ör. pil: saat VEYA Wh) — hangisi varsa o
       const subs = f.any.map(sf => scoreColumn(list, sf)).filter(Boolean);
       if(!subs.length) return null;
       norm = list.map((_, i) => { for(let j = 0; j < subs.length; j++){ if(subs[j][i] != null) return subs[j][i]; } return null; });
@@ -1118,25 +1127,58 @@ function scoreWeightedPerf(list, features){
     if(!norm) return null;
     const have = norm.filter(v => v != null);
     if(!have.length) return null;
-    const mean = have.reduce((a,b) => a+b, 0) / have.length;
-    return { w: f.w, norm, mean };
+    return { w: f.w, krit: !!f.krit, norm, mean: have.reduce((a,b) => a+b, 0) / have.length };
   }).filter(Boolean);
 
   const totalW = cols.reduce((a,c) => a + c.w, 0);
+  const catMean = totalW ? cols.reduce((a,c) => a + c.mean * c.w, 0) / totalW : 0.5;
   const out = {};
   list.forEach((p, i) => {
-    let sum = 0, known = 0;
+    let bilinen = 0, beklenen = 0, w = 0, kritEksik = false;
     cols.forEach(c => {
-      if(c.norm[i] == null) sum += c.mean * SCORE_MISSING_FACTOR * c.w;
-      else { sum += c.norm[i] * c.w; known += c.w; }
+      if(c.norm[i] == null){ if(c.krit) kritEksik = true; return; }
+      bilinen += c.norm[i] * c.w; beklenen += c.mean * c.w; w += c.w;
     });
-    const coverage = totalW ? known / totalW : 0;
-    const confidence = 0.5 + 0.5 * Math.min(1, coverage / SCORE_FULL_COVERAGE);
+    const coverage = totalW ? w / totalW : 0;
+    const r = beklenen > 0 ? 1 + (bilinen / beklenen - 1) * coverage : 1;
+    let toplam = bilinen;
+    cols.forEach(c => { if(c.norm[i] == null) toplam += Math.min(1, c.mean * (c.krit ? Math.min(1, r) : r)) * c.w; });
+    let perf = totalW ? toplam / totalW : 0.5;
     p.__scoreCoverage = coverage;
-    out[p.id] = totalW ? (sum / totalW) * confidence : 0.5;
+    p.__kritikEksik = kritEksik;
+    p.__veriYetersiz = kritEksik || coverage < SCORE_MIN_VERI;
+    if(coverage < SCORE_MIN_VERI) perf = Math.min(perf, catMean);
+    out[p.id] = perf;
   });
   return out;
 }
+
+// ============================================================
+// VERİ YETERLİLİĞİ: kategorinin temel alanlarından kaçı dolu? Puandan bağımsızdır, kartta "Veri: %96" yazar.
+// "Doğrulanan" sayısı ayrı tutulur: yalnız specs["Doğrulanan Alanlar"] ile kaynağı işaretlenmiş alanlar.
+// ============================================================
+const VERI_ESIK = [[90,'yuksek','Yüksek'], [75,'iyi','İyi'], [60,'sinirli','Sınırlı'], [0,'yetersiz','Yetersiz']];
+const TEMEL_ALANLAR = {
+  'Telefon': ['İşlemci','RAM (GB)','Depolama (GB)','Ekran (inç)','Ekran Türü','Çözünürlük','Yenileme Hızı (Hz)','Pil (mAh)','Şarj','Kamera (MP)','Ön Kamera (MP)','Su Geçirmezlik','Hücresel Teknoloji','İşletim Sistemi','Ürünün Ağırlığı (g)','Konektör Türü'],
+  'Dizüstü': ['İşlemci','Ekran Kartı','RAM (GB)','Depolama (GB)','Ekran (inç)','Ekran Türü','Çözünürlük','Yenileme Hızı (Hz)',['Pil Kapasitesi (Wh)','Pil (saat)'],'Ürünün Ağırlığı (g)','İşletim Sistemi','Wi-Fi','RAM Türü'],
+  'Tablet': ['İşlemci','RAM (GB)','Depolama (GB)','Ekran (inç)','Ekran Türü','Çözünürlük','Yenileme Hızı (Hz)','Pil (mAh)',['Arka Kamera (MP)','Kamera (MP)'],'Ön Kamera (MP)','Kalem Desteği','Klavye Desteği','Ürünün Ağırlığı (g)','İşletim Sistemi'],
+  'Kulaklık': ['Aktif Gürültü Engelleme (ANC)',['Pil Ömrü (Kulaklık)','Pil (saat)'],['Bluetooth Versiyonu','Bluetooth'],['Su Geçirmezlik','Su/Ter Direnci'],['Ürünün Ağırlığı (g)','Ağırlık (g)'],'Kablosuz Şarj','Hızlı Şarj','Bağlantı Teknolojisi'],
+  'Akıllı Saat': ['Ekran Türü',['Pil Süresi (Gün)','Pil (saat)'],'İşletim Sistemi','GPS','Sensörler','Su Geçirmezlik','Kasa Malzemesi','Ürünün Ağırlığı (g)','Kalınlık (mm)','Bağlantı Teknolojisi','Android Uyumluluğu','iPhone Uyumluluğu'],
+  'Televizyon': ['Ekran (inç)','Ekran Türü','Çözünürlük','Yenileme Hızı (Hz)','HDR Desteği','Ses Çıkış Gücü (W)','İşletim Sistemi','Uydu Alıcısı'],
+  'Kamera': ['Sensör Boyutu','Çözünürlük (MP)','Video','ISO Aralığı','Lens Mount','Ekran Türü','Su/Toz Direnci','Ürünün Ağırlığı (g)','Konektör Türü']
+};
+function veriYeterliligi(p){
+  const s = (p && p.specs) || {}, alan = TEMEL_ALANLAR[p && p.cat] || [];
+  const dolu = k => [].concat(k).some(x => !specValueMissing(s[x]));
+  const bilinen = alan.filter(dolu).length, yuzde = alan.length ? Math.round(bilinen / alan.length * 100) : 0;
+  const e = VERI_ESIK.find(x => yuzde >= x[0]);
+  const dogr = String(s['Doğrulanan Alanlar'] || (p && p.rawSpecs && p.rawSpecs['Doğrulanan Alanlar']) || '').split(/\s*;\s*/).filter(Boolean).length;
+  return { data_completeness: yuzde, known_spec_count: bilinen, verified_spec_count: dogr, total_applicable_spec_count: alan.length,
+    score_confidence: e[1], etiket: e[2], eksik: alan.filter(k => !dolu(k)).map(k => [].concat(k)[0]),
+    last_verified_at: (p && p.kontrol && p.kontrol.tarih) || null };
+}
+// Bu üründe kesin üstünlük ilan edilebilir mi? (puanlar hesaplandıktan sonra çağrılır)
+function kazananOlabilir(p){ return !!p && !p.__veriYetersiz && veriYeterliligi(p).data_completeness >= 60; }
 
 // Tabloda olmayan kategoriler için eski genel yöntem (eşit ağırlık)
 function scoreGenericPerf(list){
@@ -1211,13 +1253,7 @@ function computeScoreDetails(products){
   Object.keys(byCat).forEach(cat => {
     const list = byCat[cat];
     // Fiyat: 0 ve altı "bilinmiyor" sayılır.
-    list.forEach(p => {
-      const specs = p.specs || {};
-      const priceKey = Object.keys(specs).find(k => /fiyat/i.test(k));
-      const raw = priceKey ? specs[priceKey] : null;
-      const num = raw ? parseFloat(raw.toString().replace(/[^\d.,]/g,'').replace(',','.')) : NaN;
-      p.__price = (isNaN(num) || num <= 0) ? null : num;
-    });
+    list.forEach(p => { const f = fiyatBilgisi(p); p.__price = f.price_status === 'estimated' ? null : f.price; });
     const perf = SCORE_FEATURES[cat] ? scoreWeightedPerf(list, SCORE_FEATURES[cat]) : scoreGenericPerf(list);
 
     // Çip nesli olmayan kategorilerde eski güncellik indirimi korunur (kategorinin en yenisine göre).
@@ -1237,7 +1273,9 @@ function computeScoreDetails(products){
 
     // Fiyat/performans: log(fiyat) → performans doğrusal eğrisi (en küçük kareler).
     // Fiyatı bilinmeyen ürün puanlanmaz (değerlendirilemez ≠ kötü).
-    const priced = list.filter(p => p.__price);
+    // Verisi çok az olan ürüne hiç puan verilmez (0 değil: "puan yok").
+    list.forEach(p => { if(p.__scoreCoverage != null && p.__scoreCoverage < SCORE_PUANSIZ) delete out[p.id]; });
+    const priced = list.filter(p => p.__price && out[p.id]);
     if(priced.length >= 5){
       const xs = priced.map(p => Math.log(p.__price)), ys = priced.map(p => p.__perf);
       const n = xs.length, mx = xs.reduce((a,b) => a+b, 0) / n, my = ys.reduce((a,b) => a+b, 0) / n;
@@ -1343,10 +1381,111 @@ function fmtDate(iso){
 // Marka çıkarımı — lib/generate-site.js'teki sunucu tarafı mantığıyla
 // BİREBİR AYNI (tek istisna listesi burada tutulur, kart/tablo/filtre
 // gibi istemci tarafı kullanımlar için).
-const BRAND_EXCEPTIONS = { 'iphone':'Apple', 'macbook':'Apple', 'airpods':'Apple' };
-function brandFor(p){
-  const firstWord = (p.name.split(' ')[0] || '').toLowerCase();
-  return BRAND_EXCEPTIONS[firstWord] || p.name.split(' ')[0];
+// 25 Aralık 2026: merkezi marka kaydı. [id, ad, slug, [diğer yazımlar / ürün ailesi adları], resmî site].
+// Slug yalnızca kimliktir; yayındaki marka/ adresleri bu tabloyla DEĞİŞMEZ.
+// Ürün adı markayla başlamıyorsa ("WH-1000XM5", "T13 ANC") aile adı buradan markaya bağlanır.
+// Alt markalar (Redmi, POCO, Beats) bilerek ayrı: ziyaretçi onları ayrı arıyor.
+const TV_MARKALAR = [
+  ['apple','Apple','apple',['iphone','ipad','macbook','airpods'],'https://www.apple.com/tr/'],
+  ['samsung','Samsung','samsung',['galaxy'],'https://www.samsung.com/tr/'],
+  ['honor','HONOR','honor',[],'https://www.honor.com/tr/'],
+  ['huawei','Huawei','huawei',['freebuds'],'https://consumer.huawei.com/tr/'],
+  ['oppo','OPPO','oppo',[],'https://www.oppo.com/tr/'],
+  ['vivo','vivo','vivo',[],'https://www.vivo.com/tr/'],
+  ['general-mobile','General Mobile','general-mobile',['general'],'https://www.generalmobile.com/'],
+  ['asus','ASUS','asus',['rog'],'https://www.asus.com/tr/'],
+  ['akaso','AKASO','akaso',[],'https://www.akasotech.com/'],
+  ['ricoh','Ricoh','ricoh',[],'https://www.ricoh-imaging.co.jp/'],
+  ['monster','Monster','monster',[],'https://www.monsternotebook.com.tr/'],
+  ['game-garaj','Game Garaj','game-garaj',[],'https://www.gamegaraj.com/'],
+  ['sony','Sony','sony',['wh-1000xm4','wh-1000xm5','wh-1000xm6','wf-1000xm5','wf-1000xm6','wf-c510'],'https://www.sony.com.tr/'],
+  ['jbl','JBL','jbl',['tour pro','tune','wave beam','live pro'],'https://www.jbl.com.tr/'],
+  ['qcy','QCY','qcy',['t13'],'https://www.qcy.com/'],
+  ['soundcore','Soundcore','soundcore',['anker soundcore','liberty','anker'],'https://www.soundcore.com/'],
+  ['bose','Bose','bose',['quietcomfort'],'https://www.bose.com.tr/'],
+  ['sennheiser','Sennheiser','sennheiser',['momentum','accentum'],'https://www.sennheiser-hearing.com/'],
+  ['beats','Beats','beats',['powerbeats','studio buds+','studio buds'],'https://www.beatsbydre.com/tr'],
+  ['nothing','Nothing','nothing',['ear (3)','ear'],'https://tr.nothing.tech/'],
+  ['cmf','CMF','cmf',[],'https://cmf.tech/'],
+  ['technics','Technics','technics',['eah-az100'],'https://www.technics.com/'],
+  ['bowers-wilkins','Bowers & Wilkins','bowers-wilkins',['pi8','bowers'],'https://www.bowerswilkins.com/'],
+  ['shokz','Shokz','shokz',['openfit','openrun'],'https://shokz.com/'],
+  ['marshall','Marshall','marshall',['minor iii','minor'],'https://www.marshall.com/'],
+  ['skullcandy','Skullcandy','skullcandy',['indy'],'https://www.skullcandy.com/'],
+  ['baseus','Baseus','baseus',['bass bp1'],'https://www.baseus.com/'],
+  ['earfun','EarFun','earfun',['air pro'],'https://www.myearfun.com/'],
+  ['soundpeats','SoundPEATS','soundpeats',[],'https://soundpeats.com/'],
+  ['turtle-beach','Turtle Beach','turtle-beach',['turtle'],'https://www.turtlebeach.com/'],
+  ['fujifilm','Fujifilm','fujifilm',['gfx100'],'https://www.fujifilm.com/tr/'],
+  ['om-system','OM System','om-system',['om'],'https://om-system.com/'],
+  ['kodak','Kodak','kodak',[],'https://www.kodak.com/'],
+  ['hi-level','Hi-Level','hi-level',[],''],
+  ['iffalcon','iFFALCON','iffalcon',[],'']
+];
+let TV_MARKA_DIZIN = null;
+function markaDizini(){
+  if(TV_MARKA_DIZIN) return TV_MARKA_DIZIN;
+  TV_MARKA_DIZIN = [];
+  TV_MARKALAR.forEach(m => [m[1], ...m[3]].forEach(a => TV_MARKA_DIZIN.push([markaAnahtar(a), m])));
+  return TV_MARKA_DIZIN.sort((x, y) => y[0].length - x[0].length);
+}
+// Büyük/küçük harf, Türkçe harf ve fazla boşluk farkını siler ("HUAWEI" = "Huawei", "İPHONE" = "iphone").
+function markaAnahtar(s){
+  return String(s == null ? '' : s).replace(/[İIı]/g, 'i').toLowerCase().replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ç/g,'c')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+}
+// { id, ad, slug, site } (kayıtta olmayan marka: adın ilk kelimesi olduğu gibi)
+function markaBilgisi(ad){
+  const k = markaAnahtar(ad);
+  const hit = markaDizini().find(([a]) => k === a || k.startsWith(a + ' '));
+  if(hit) return { id: hit[1][0], ad: hit[1][1], slug: hit[1][2], site: hit[1][4] };
+  const ilk = String(ad || '').trim().split(/\s+/)[0] || '';
+  return { id: slugify(ilk), ad: ilk, slug: slugify(ilk), site: '' };
+}
+function brandFor(p){ return markaBilgisi(p && p.name).ad; }
+
+// ============================================================
+// FİYAT BİLGİSİ (25 Aralık 2026): fiyatın kaynağı, son kontrol tarihi ve güncelliği TEK yerden.
+// Kaynak: specs["Fiyat (₺)"], specs["Fiyat Kaynağı"] ("Akakçe en düşük fiyat, 25 Aralık 2026"),
+// varsa specs["Fiyat Kaynak Linki"], ["Fiyat Türü"], ["Lansman Fiyatı (₺)"], ["Garanti Türü"].
+// Kontrol tarihi kayıtlı değilse UYDURULMAZ: durum 'outdated', kontrol null.
+// Eşikler (gün) yalnızca buradan değişir.
+// ============================================================
+const FIYAT_ESIK = { guncel: 7, tarihli: 14, uyari: 30 };
+const TV_AYLAR = ['ocak','şubat','mart','nisan','mayıs','haziran','temmuz','ağustos','eylül','ekim','kasım','aralık'];
+function fiyatSayi(v){
+  const t = String(v == null ? '' : v).replace(/[^\d.,]/g, '');
+  if(!t) return null;
+  const n = parseFloat(/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(t) ? t.replace(/\./g, '').replace(',', '.') : t.replace(',', '.'));
+  return isFinite(n) && n > 0 ? n : null;
+}
+function fiyatBilgisi(p, bugun){
+  const s = (p && p.specs) || {}, kaynakHam = String(s['Fiyat Kaynağı'] || '').trim();
+  const price = fiyatSayi(s['Fiyat (₺)']);
+  const m = kaynakHam.toLocaleLowerCase('tr-TR').match(/(\d{1,2})\s+([a-zçğıöşü]+)\s+(20\d{2})/);
+  const ay = m ? TV_AYLAR.indexOf(m[2]) : -1;
+  const kontrol = ay >= 0 ? `${m[3]}-${String(ay + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}` : null;
+  const gun = kontrol ? Math.max(0, Math.floor((new Date(bugun || Date.now()) - new Date(kontrol + 'T00:00:00+03:00')) / 864e5)) : null;
+  const tur = String(s['Fiyat Türü'] || 'Sıfır').trim();
+  const tahmini = /tahmin|beklenen/i.test(kaynakHam + ' ' + tur);
+  const kalkti = /satıştan kalktı|üretimi durdu|satışta değil/i.test(String(s['Satış Durumu'] || ''));
+  let status = 'unavailable';
+  if(price != null) status = tahmini ? 'estimated' : (gun != null && gun <= FIYAT_ESIK.uyari ? 'current' : 'outdated');
+  else if(kalkti) status = 'discontinued';
+  const tazelik = price == null ? null : gun == null ? 'bilinmiyor' : gun <= FIYAT_ESIK.guncel ? 'guncel' : gun <= FIYAT_ESIK.tarihli ? 'tarihli' : gun <= FIYAT_ESIK.uyari ? 'uyari' : 'eski';
+  return { price, price_currency: 'TRY', price_source: kaynakHam.replace(/,?\s*\d{1,2}\s+\S+\s+20\d{2}/, '').trim() || null,
+    price_source_url: s['Fiyat Kaynak Linki'] || null, price_checked_at: kontrol, price_status: status, price_type: tur,
+    storage_variant: s['Depolama (GB)'] || null, ram_variant: s['RAM (GB)'] || null, warranty_type: s['Garanti Türü'] || null,
+    launch_price: fiyatSayi(s['Lansman Fiyatı (₺)']), gun, tazelik };
+}
+// Kartta ve ürün sayfasında fiyatın altına yazılan kısa durum. Günlük değişen ifade kullanılmaz (sahte tazelik olmasın).
+function fiyatDurumMetni(p, bugun){
+  const f = fiyatBilgisi(p, bugun);
+  if(f.price == null) return f.price_status === 'discontinued' ? 'Satıştan kalktı' : '';
+  if(f.price_status === 'estimated') return 'Tahmini fiyat';
+  if(!f.price_checked_at) return 'Kontrol tarihi yok';
+  const d = f.price_checked_at, t = `${+d.slice(8, 10)} ${TV_AYLAR[+d.slice(5, 7) - 1].charAt(0).toLocaleUpperCase('tr-TR') + TV_AYLAR[+d.slice(5, 7) - 1].slice(1)}`;
+  return f.tazelik === 'eski' ? `${t} fiyatı, güncel olmayabilir` : f.tazelik === 'uyari' ? `${t} fiyatı, kontrol edin` : `Son kontrol: ${t}`;
 }
 
 function parsePrice(p){
@@ -1357,13 +1496,16 @@ function parsePrice(p){
   return isNaN(n) ? null : n;
 }
 
+function fiyatSirasi(p){ const d = fiyatBilgisi(p).price_status; return d === 'current' ? 0 : d === 'outdated' ? 1 : d === 'estimated' ? 2 : 3; }
+
 function sortProducts(list){
   const arr = [...list];
   switch(sortMode){
     case 'date_desc': return arr.sort((a,b)=> new Date(b.addedAt)-new Date(a.addedAt));
     case 'date_asc': return arr.sort((a,b)=> new Date(a.addedAt)-new Date(b.addedAt));
-    case 'price_asc': return arr.sort((a,b)=> (parsePrice(a)??Infinity) - (parsePrice(b)??Infinity));
-    case 'price_desc': return arr.sort((a,b)=> (parsePrice(b)??-Infinity) - (parsePrice(a)??-Infinity));
+    // Kontrol tarihi bilinen ve eskimemiş fiyatlar önce, diğerleri sonra, fiyatsızlar en sonda.
+    case 'price_asc': return arr.sort((a,b)=> fiyatSirasi(a) - fiyatSirasi(b) || (parsePrice(a)??Infinity) - (parsePrice(b)??Infinity));
+    case 'price_desc': return arr.sort((a,b)=> fiyatSirasi(a) - fiyatSirasi(b) || (parsePrice(b)??-Infinity) - (parsePrice(a)??-Infinity));
     case 'views_desc': return arr.sort((a,b)=> (viewCounts[b.id]||0) - (viewCounts[a.id]||0));
     case 'score_desc':
     default: return arr.sort((a,b)=> (scores[b.id]||0) - (scores[a.id]||0));
@@ -1450,7 +1592,7 @@ function cardSpecEntries(p, limit){
 // ============================================================
 // 15 Aralık 2026: 'Doğrulama Durumu/Tarihi/Kaynağı' (628 üründe, iç kayıt alanı) ürün ve karşılaştırma tablolarında görünüyordu.
 // Skor bu alanları kullanmaz (SCORE_FEATURES regex'leri ^ ile başlar); ham veri admin panelinde kalır.
-const INTERNAL_SPEC_KEY_RE = /^(yeni alanlar notu|kaynak|kaynak notu|not|notlar|doğrulama notu|doğrulama durumu|doğrulama tarihi|doğrulama kayna[gğ][ıi]|asin)$/i;
+const INTERNAL_SPEC_KEY_RE = /^(yeni alanlar notu|kaynak|kaynak notu|not|notlar|doğrulama notu|doğrulama durumu|doğrulama tarihi|doğrulama kayna[gğ][ıi]|doğrulanan alanlar|kaynak bölgesi|resmî ürün linki|resmî özellik linki|fiyat kaynak linki|fiyat notu|asin)$/i;
 const NUMERIC_UNIT_KEY_RE = /\((gb|tb|mb|wh|mah|w|mp|nit|mm|g|kg|hz|inç|ms|tops|ppi|saat)\)\s*$/i;
 
 // Değer, bulunduğu sütuna ait olamayacak kadar bozuk mu? (hücre kayması)
@@ -1545,6 +1687,23 @@ function specSummary(p){
 //   özelliklerinden üretilen kısa özetle değiştirilir (özet kurulamıyorsa
 //   sorunlu cümleler atılır).
 // - 500 karakter sınırında yarıda kesilmiş son cümle atılır.
+// 25 Aralık 2026: ürün açıklamasına GÖMÜLÜ fiyat gösterilmez (kartta 104.999, metinde 119.999 TL yazıyordu).
+// Fiyatın tek kaynağı specs["Fiyat (₺)"]. Önce fiyat öbeği cümleden çıkarılır, çıkmıyorsa cümle atılır.
+// Lansman fiyatı isteniyorsa specs["Lansman Fiyatı (₺)"] alanına yazılır, metne değil.
+const BLURB_FIYAT_RE = /\d[\d.]*\s*(TL|₺|lira)(?![a-zçğıöşü])/i;
+const BLURB_OBEK = [
+  [/ve bütçesi\s+\d[\d.]*\s*TL\s+(?:civarında|altında)\s+olanlar/gi, 've bütçesi sınırlı olanlar'],
+  [/;\s*[^;.]*\d[\d.]*\s*TL(?![a-zçğıöşü])[^;.]*(?:\.\d{3}[^;.]*)*(?=\.)/gi, ''],
+  [/,?\s*(?:yaklaşık\s+)?\d[\d.]*\s*TL\s+civarındaki\s+fiyatıyla\s*/gi, ' '],
+  [/(^|\.\s+)(?:Fiyatı\s+)?\d[\d.]*\s*TL\s+(?:civarında|altında)[;,]\s*/gi, '$1'],
+  [/(^|\.\s+)\d[\d.]*\s*TL\s+(?:civarında|altında)\s+/gi, '$1'],
+  [/\s*\d[\d.]*\s*TL\s+(?:civarında|altında)(?:,(?=\s)|(?=\s))/gi, '']
+];
+function blurbFiyatsiz(t){
+  if(!BLURB_FIYAT_RE.test(t)) return t;
+  BLURB_OBEK.forEach(([re, y]) => { t = t.replace(re, y); });
+  return t.replace(/\s+([.,;])/g, '$1').replace(/\s{2,}/g, ' ').replace(/(^|[.!?]\s+)([a-zçğıöşü])/g, (m, a, h) => a + h.toLocaleUpperCase('tr-TR')).trim();
+}
 function cleanBlurb(p){
   const raw = String((p && p.blurb) || '').replace(/\s+/g, ' ').trim();
   if(!raw) return '';
@@ -1552,7 +1711,7 @@ function cleanBlurb(p){
     const sum = specSummary(p);
     if(sum) return sum;
   }
-  const sentences = splitSentences(raw).filter(s => !BLURB_PLACEHOLDER_RE.test(s) && !BLURB_TEMPLATE_RE.test(s));
+  const sentences = splitSentences(blurbFiyatsiz(raw)).filter(s => !BLURB_PLACEHOLDER_RE.test(s) && !BLURB_TEMPLATE_RE.test(s) && !BLURB_FIYAT_RE.test(s));
   if(sentences.length > 1 && raw.length >= 400){
     const last = sentences[sentences.length - 1];
     if(!/[.!?]["”')]*$/.test(last) || /(\.\.\.|…|,\.)$/.test(last)) sentences.pop();
@@ -1587,12 +1746,19 @@ function prepareProduct(p){
 function prepareProducts(list){ return (list || []).map(prepareProduct); }
 
 function formatCardPrice(v){const s=String(v==null?'':v).trim();if(!/^[\d.,]+$/.test(s))return s;const t=/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)?s.replace(/\./g,'').replace(',','.'):s.replace(',','.');const n=parseFloat(t);if(!isFinite(n)||n<=0)return s;return Math.round(n).toLocaleString('tr-TR')+' TL';}
+// Bütün listelerde aynı iki puan + veri yeterliliği (metinle; anlam yalnızca renge bırakılmaz).
+const PUAN_ACIKLAMA = { perf: 'Yalnızca teknik özelliklerden hesaplanır, fiyata bakmaz.', fp: 'Aynı fiyattaki ürünlere göre değeri. 50 fiyatına göre tipik demektir.', veri: 'Kategorinin temel özelliklerinden kaçının bilindiği.' };
+function puanSatirlari(p, pf, fp){
+  const v = veriYeterliligi(p);
+  const n = x => x == null ? '<strong>yok</strong>' : `<strong style="color:${scoreColor(x)};">${Math.round(x)}</strong>/100`;
+  return `<ul class="puanlar"><li title="${PUAN_ACIKLAMA.perf}">Teknik performans: ${n(pf)}</li><li title="${PUAN_ACIKLAMA.fp}">Fiyat/performans: ${n(fp)}</li><li title="${PUAN_ACIKLAMA.veri}">Veri yeterliliği: <strong>%${v.data_completeness}</strong></li></ul>`;
+}
 function cardHTML(p, opts){
   opts = opts || {};
   const newIds = opts.newIds instanceof Set ? opts.newIds : new Set(Array.isArray(opts.newIds) ? opts.newIds : []);
   const reasons = opts.reasons;
   const color = colorFor(p.cat);
-  const priceEntries = Object.entries(p.specs || {}).filter(([k]) => /fiyat/i.test(k));
+  const priceEntries = Object.entries(p.specs || {}).filter(([k]) => k === 'Fiyat (₺)');
   const otherSpecs = cardSpecEntries(p, 3);
   const isFav = favorites.includes(p.id);
   const s = scores[p.id];
@@ -1613,9 +1779,9 @@ function cardHTML(p, opts){
     </div>
     <div class="card-cat">${p.cat}${releaseLabel(p.addedAt) ? ' · ' + releaseLabel(p.addedAt) : ''}</div>
     <a class="card-name" href="${productUrl(p)}">${p.name}</a>
+    ${puanSatirlari(p, ((SCORE_DETAILS_CACHE && SCORE_DETAILS_CACHE.out[p.id]) || {}).perf, s)}
     <div class="card-score-price">
-      ${s!=null ? `<span class="card-score" style="color:${scoreColor(s)};">${s}<small>/100</small></span>` : `<span class="card-score card-score-empty">—</span>`}
-      <span class="card-price${priceEntries.length?'':' card-price-empty'}">${priceText}</span>
+      <span class="card-price${priceEntries.length?'':' card-price-empty'}">${priceText}</span>${fiyatDurumMetni(p) ? `<small class="fiyat-durum">${fiyatDurumMetni(p)}</small>` : ''}
     </div>
     ${rating ? `<div class="card-rating" style="font-size:12px;color:var(--ink-soft);margin:-2px 0 4px;">★ ${rating.average} (${rating.count})</div>` : ''}
     <div class="card-blurb">${p.blurb||''}</div>

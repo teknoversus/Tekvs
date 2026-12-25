@@ -7,14 +7,19 @@ TeknoVersus iki ayrı puan kullanır, ikisi de 0-100 arasındadır ve yalnızca 
 - Performans puanı: yalnızca teknik özelliklere bakar, fiyatı hesaba katmaz. Ürünün kendi kategorisindeki donanım gücünü gösterir.
 - Fiyat/performans puanı: ürünü benzer fiyattaki modellerle kıyaslar. 50, fiyatına göre tipik; 70 üstü, fiyatına göre güçlü demektir.
 
-İki puan farklı ürünleri öne çıkarabilir. Bunlar kullanıcı puanı, laboratuvar ölçümü veya elle verilmiş editör notu değildir; TeknoVersus ürün testi yapmaz. Fiyatı açıklanmamış ürünler için fiyat veya fiyat/performans puanı uydurulmaz.
+İki puan farklı ürünleri öne çıkarabilir. Bunlar kullanıcı puanı, laboratuvar ölçümü veya elle verilmiş editör notu değildir; TeknoVersus ürün testi yapmaz. Fiyatı açıklanmamış ürünler için fiyat veya fiyat/performans puanı uydurulmaz. Her üründe ayrıca veri yeterliliği yüzdesi (temel özelliklerin kaçı biliniyor) yazar; temel verisi eksik ürün kesin kazanan gösterilmez.
+
+Fiyatlar sıfır ürünün Türkiye'deki en düşük satış fiyatıdır, ikinci el ve yenilenmiş ilanlar alınmaz. Son kontrol günü ürün sayfasında yazar. Alıntı yaparken bu tarihi de belirtin.
 
 Site tamamen Türkçedir ve Türkiye pazarına (TL fiyatları, Türkiye'de satılan modeller, Türkçe teknik terimler) odaklıdır.
 
 ## Hakkında ve Metodoloji
 
 - [Hakkımızda](https://teknoversus.com.tr/hakkimizda.html): Sitenin kim tarafından ve nasıl hazırlandığı
-- [Puanlar Nasıl Hesaplanıyor?](https://teknoversus.com.tr/hakkimizda.html#skor): Puanlama metodolojisi
+- [Puanlama Yöntemi](https://teknoversus.com.tr/puanlama-yontemi.html): Yedi kategorinin ağırlık tabloları, eksik veri kuralı, fiyat güncelliği ve veri yeterliliği
+- [Sinan Tanrı](https://teknoversus.com.tr/yazar/sinan-tanri.html): Yazar profili, araştırma ve doğrulama yöntemi
+- [Düzeltme Politikası](https://teknoversus.com.tr/yazar/sinan-tanri.html#duzeltme): Hata bildirilince ne yapılıyor
+- [Veri Kaynakları ve Editoryal İlkeler](https://teknoversus.com.tr/hakkimizda.html#editoryal-ilkeler): Kaynak önceliği, yapay zekâ kullanımı, reklam ayrımı
 - [Yayın İlkeleri](https://teknoversus.com.tr/hakkimizda.html#yayin-ilkeleri): Kaynak, doğrulama ve düzeltme kuralları
 
 ## Kategoriler
@@ -42,6 +47,18 @@ Site tamamen Türkçedir ve Türkiye pazarına (TL fiyatları, Türkiye'de satı
 
 - [Tüm Karşılaştırmalar](https://teknoversus.com.tr/karsilastirmalar.html): İki ürünü yan yana karşılaştırma aracı, tüm kategorilerde arama/filtreleme
 - [Fiyat/Performans İndeksi](https://teknoversus.com.tr/fiyat-performans-indeksi-2026.html): Her kategoride en iyi fiyat/performans skoruna sahip 10 ürünün listesi
+
+- [iPhone 17 Pro ve Galaxy S26 Ultra](https://teknoversus.com.tr/karsilastir/iphone-17-pro-vs-samsung-galaxy-s26-ultra-1c7804219350.html): Özellikleri iki üreticinin teknik sayfasından doğrulanmış örnek karşılaştırma
+
+## Araştırmalar
+
+- [Bütün araştırmalar](https://teknoversus.com.tr/arastirmalar.html): Kendi kataloğumuzdan çıkarılan, yöntemi ve örneklem sayısı açık araştırmalar
+- [Telefon fiyatları](https://teknoversus.com.tr/arastirma/telefon-fiyatlari.html): Fiyat bantları ve marka ortancaları
+- [Telefonda RAM ve depolama](https://teknoversus.com.tr/arastirma/telefon-ram-depolama.html): Bütçeye göre ortanca bellek
+- [Dizüstü fiyatları](https://teknoversus.com.tr/arastirma/dizustu-fiyatlari.html): Ekran kartına göre fiyat basamakları
+- [Televizyon panelleri](https://teknoversus.com.tr/arastirma/televizyon-panel-turleri.html): LED, QLED, Mini LED ve OLED fiyat farkı
+- [Akıllı saat pil süresi](https://teknoversus.com.tr/arastirma/akilli-saat-pil-suresi.html): İşletim sistemine göre pil
+- [ANC kulaklık fiyatları](https://teknoversus.com.tr/arastirma/kulaklik-anc-fiyat.html): Gürültü engelleme kaç liradan başlıyor
 
 ## Optional
 

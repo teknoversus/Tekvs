@@ -1,0 +1,838 @@
+{
+ "tarih": "2026-12-26",
+ "telefonFiyat": {
+  "incelenen": 286,
+  "gecerli": 120,
+  "genel": {
+   "n": 120,
+   "ortalama": 48228.3,
+   "medyan": 39023.5,
+   "enAz": 7680,
+   "enCok": 196999
+  },
+  "bant": [
+   {
+    "ad": "15.000 - 30.000 TL",
+    "n": 37,
+    "ortalama": 21899.4,
+    "medyan": 20805,
+    "enAz": 15099,
+    "enCok": 29999,
+    "adet": 37
+   },
+   {
+    "ad": "30.000 - 60.000 TL",
+    "n": 35,
+    "ortalama": 45167.8,
+    "medyan": 43811,
+    "enAz": 31187,
+    "enCok": 59999,
+    "adet": 35
+   },
+   {
+    "ad": "60.000 TL üstü",
+    "n": 35,
+    "ortalama": 92798.1,
+    "medyan": 83163,
+    "enAz": 60400,
+    "enCok": 196999,
+    "adet": 35
+   },
+   {
+    "ad": "15.000 TL'ye kadar",
+    "n": 13,
+    "ortalama": 11408.5,
+    "medyan": 11114,
+    "enAz": 7680,
+    "enCok": 14624,
+    "adet": 13
+   }
+  ],
+  "marka": [
+   {
+    "ad": "Samsung",
+    "n": 32,
+    "ortalama": 52283.7,
+    "medyan": 51550,
+    "enAz": 12576,
+    "enCok": 116999,
+    "adet": 32
+   },
+   {
+    "ad": "Apple",
+    "n": 16,
+    "ortalama": 82291.8,
+    "medyan": 75951.5,
+    "enAz": 37799,
+    "enCok": 196999,
+    "adet": 16
+   },
+   {
+    "ad": "Xiaomi",
+    "n": 16,
+    "ortalama": 43295.3,
+    "medyan": 30474,
+    "enAz": 13800,
+    "enCok": 104999,
+    "adet": 16
+   },
+   {
+    "ad": "Redmi",
+    "n": 16,
+    "ortalama": 18871.1,
+    "medyan": 17300,
+    "enAz": 10339,
+    "enCok": 36226,
+    "adet": 16
+   },
+   {
+    "ad": "POCO",
+    "n": 10,
+    "ortalama": 32760.9,
+    "medyan": 32419.5,
+    "enAz": 9033,
+    "enCok": 55944,
+    "adet": 10
+   },
+   {
+    "ad": "Huawei",
+    "n": 9,
+    "ortalama": 52766,
+    "medyan": 32999,
+    "enAz": 25480,
+    "enCok": 119999,
+    "adet": 9
+   },
+   {
+    "ad": "HONOR",
+    "n": 6,
+    "ortalama": 58691,
+    "medyan": 51748,
+    "enAz": 25999,
+    "enCok": 109999,
+    "adet": 6
+   },
+   {
+    "ad": "OPPO",
+    "n": 5,
+    "ortalama": 94485.2,
+    "medyan": 99999,
+    "enAz": 17460,
+    "enCok": 158969,
+    "adet": 5
+   }
+  ]
+ },
+ "ramDepolama": {
+  "incelenen": 286,
+  "gecerli": 282,
+  "ram": {
+   "n": 282,
+   "ortalama": 7.5,
+   "medyan": 8,
+   "enAz": 0.5,
+   "enCok": 16
+  },
+  "depolama": {
+   "n": 282,
+   "ortalama": 195.4,
+   "medyan": 128,
+   "enAz": 4,
+   "enCok": 512
+  },
+  "ramDagilim": [
+   {
+    "ad": "8 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 78
+   },
+   {
+    "ad": "12 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 68
+   },
+   {
+    "ad": "6 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 37
+   },
+   {
+    "ad": "4 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 36
+   },
+   {
+    "ad": "2 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 20
+   },
+   {
+    "ad": "3 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 17
+   },
+   {
+    "ad": "16 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 12
+   },
+   {
+    "ad": "1 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 8
+   },
+   {
+    "ad": "1.5 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 5
+   },
+   {
+    "ad": "0.5 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 1
+   }
+  ],
+  "depDagilim": [
+   {
+    "ad": "256 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 105
+   },
+   {
+    "ad": "128 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 68
+   },
+   {
+    "ad": "512 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 33
+   },
+   {
+    "ad": "64 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 24
+   },
+   {
+    "ad": "32 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 21
+   },
+   {
+    "ad": "16 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 20
+   },
+   {
+    "ad": "8 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 10
+   },
+   {
+    "ad": "4 GB",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 1
+   }
+  ],
+  "bant": [
+   {
+    "ad": "15.000 TL'ye kadar",
+    "adet": 13,
+    "ram": 4,
+    "depolama": 128,
+    "kart": 10
+   },
+   {
+    "ad": "15.000 - 30.000 TL",
+    "adet": 37,
+    "ram": 8,
+    "depolama": 256,
+    "kart": 17
+   },
+   {
+    "ad": "30.000 - 60.000 TL",
+    "adet": 34,
+    "ram": 8,
+    "depolama": 256,
+    "kart": 2
+   },
+   {
+    "ad": "60.000 TL üstü",
+    "adet": 32,
+    "ram": 12,
+    "depolama": 256,
+    "kart": 2
+   }
+  ]
+ },
+ "dizustu": {
+  "incelenen": 204,
+  "gecerli": 119,
+  "genel": {
+   "n": 119,
+   "ortalama": 124548.1,
+   "medyan": 88999,
+   "enAz": 23999,
+   "enCok": 569999
+  },
+  "kart": [
+   {
+    "ad": "Tümleşik",
+    "n": 39,
+    "ortalama": 52655.2,
+    "medyan": 48068,
+    "enAz": 23999,
+    "enCok": 126899,
+    "adet": 39
+   },
+   {
+    "ad": "RTX 5060",
+    "n": 24,
+    "ortalama": 102833.9,
+    "medyan": 100046,
+    "enAz": 73489,
+    "enCok": 179444,
+    "adet": 24
+   },
+   {
+    "ad": "RTX 5070",
+    "n": 19,
+    "ortalama": 142624.9,
+    "medyan": 133399,
+    "enAz": 99999,
+    "enCok": 248999,
+    "adet": 19
+   },
+   {
+    "ad": "RTX 5050",
+    "n": 10,
+    "ortalama": 82606,
+    "medyan": 71970.5,
+    "enAz": 63840,
+    "enCok": 134999,
+    "adet": 10
+   },
+   {
+    "ad": "RTX 5090",
+    "n": 10,
+    "ortalama": 462801.7,
+    "medyan": 442499,
+    "enAz": 379999,
+    "enCok": 569999,
+    "adet": 10
+   },
+   {
+    "ad": "RTX 4050",
+    "n": 8,
+    "ortalama": 70262.4,
+    "medyan": 64741.5,
+    "enAz": 52079,
+    "enCok": 95799,
+    "adet": 8
+   },
+   {
+    "ad": "RTX 5070 Ti",
+    "n": 3,
+    "ortalama": 187654.3,
+    "medyan": 153115,
+    "enAz": 145349,
+    "enCok": 264499,
+    "adet": 3
+   },
+   {
+    "ad": "RTX 3050",
+    "n": 3,
+    "ortalama": 55082,
+    "medyan": 56048,
+    "enAz": 49199,
+    "enCok": 59999,
+    "adet": 3
+   },
+   {
+    "ad": "RTX 5080",
+    "n": 3,
+    "ortalama": 281799,
+    "medyan": 279499,
+    "enAz": 250999,
+    "enCok": 314899,
+    "adet": 3
+   }
+  ],
+  "ram": [
+   {
+    "ad": "16 GB",
+    "n": 64,
+    "ortalama": 79576.3,
+    "medyan": 73137,
+    "enAz": 24699,
+    "enCok": 197196,
+    "adet": 64
+   },
+   {
+    "ad": "32 GB",
+    "n": 27,
+    "ortalama": 163728.6,
+    "medyan": 137999,
+    "enAz": 76737,
+    "enCok": 399999,
+    "adet": 27
+   },
+   {
+    "ad": "8 GB",
+    "n": 13,
+    "ortalama": 37452.5,
+    "medyan": 34000,
+    "enAz": 23999,
+    "enCok": 64528,
+    "adet": 13
+   },
+   {
+    "ad": "64 GB",
+    "n": 9,
+    "ortalama": 325365.9,
+    "medyan": 399999,
+    "enAz": 104699,
+    "enCok": 499999,
+    "adet": 9
+   },
+   {
+    "ad": "24 GB",
+    "n": 3,
+    "ortalama": 84164,
+    "medyan": 87494,
+    "enAz": 64999,
+    "enCok": 99999,
+    "adet": 3
+   },
+   {
+    "ad": "128 GB",
+    "n": 2,
+    "ortalama": 534999,
+    "medyan": 534999,
+    "enAz": 510999,
+    "enCok": 558999,
+    "adet": 2
+   },
+   {
+    "ad": "96 GB",
+    "n": 1,
+    "ortalama": 569999,
+    "medyan": 569999,
+    "enAz": 569999,
+    "enCok": 569999,
+    "adet": 1
+   }
+  ]
+ },
+ "tv": {
+  "incelenen": 270,
+  "gecerli": 269,
+  "fiyatli": 122,
+  "panel": [
+   {
+    "ad": "LED",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 98
+   },
+   {
+    "ad": "QLED ve benzeri",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 77
+   },
+   {
+    "ad": "Mini LED",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 47
+   },
+   {
+    "ad": "OLED",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 47
+   }
+  ],
+  "fiyat": [
+   {
+    "ad": "QLED ve benzeri",
+    "n": 36,
+    "ortalama": 124028.8,
+    "medyan": 42164,
+    "enAz": 16228,
+    "enCok": 1200000,
+    "adet": 36
+   },
+   {
+    "ad": "Mini LED",
+    "n": 33,
+    "ortalama": 110463.7,
+    "medyan": 73125,
+    "enAz": 30999,
+    "enCok": 883200,
+    "adet": 33
+   },
+   {
+    "ad": "LED",
+    "n": 27,
+    "ortalama": 34577.2,
+    "medyan": 28704,
+    "enAz": 8900,
+    "enCok": 134640,
+    "adet": 27
+   },
+   {
+    "ad": "OLED",
+    "n": 25,
+    "ortalama": 210618.5,
+    "medyan": 154302,
+    "enAz": 67197,
+    "enCok": 877500,
+    "adet": 25
+   }
+  ],
+  "boy55": [
+   {
+    "ad": "QLED ve benzeri",
+    "n": 12,
+    "ortalama": 33095.7,
+    "medyan": 27285,
+    "enAz": 21399,
+    "enCok": 52248,
+    "adet": 12
+   },
+   {
+    "ad": "LED",
+    "n": 7,
+    "ortalama": 31346.9,
+    "medyan": 28704,
+    "enAz": 21399,
+    "enCok": 59520,
+    "adet": 7
+   },
+   {
+    "ad": "Mini LED",
+    "n": 4,
+    "ortalama": 43399,
+    "medyan": 45999,
+    "enAz": 33999,
+    "enCok": 47599,
+    "adet": 4
+   },
+   {
+    "ad": "OLED",
+    "n": 3,
+    "ortalama": 80298.7,
+    "medyan": 74699,
+    "enAz": 67197,
+    "enCok": 99000,
+    "adet": 3
+   }
+  ],
+  "boy65": [
+   {
+    "ad": "OLED",
+    "n": 11,
+    "ortalama": 122456,
+    "medyan": 110828,
+    "enAz": 74587,
+    "enCok": 213748,
+    "adet": 11
+   },
+   {
+    "ad": "Mini LED",
+    "n": 10,
+    "ortalama": 62895.5,
+    "medyan": 62499,
+    "enAz": 35999,
+    "enCok": 93600,
+    "adet": 10
+   },
+   {
+    "ad": "QLED ve benzeri",
+    "n": 10,
+    "ortalama": 41915.3,
+    "medyan": 42164,
+    "enAz": 23854,
+    "enCok": 80160,
+    "adet": 10
+   },
+   {
+    "ad": "LED",
+    "n": 5,
+    "ortalama": 52389.6,
+    "medyan": 32899,
+    "enAz": 29151,
+    "enCok": 134640,
+    "adet": 5
+   }
+  ],
+  "hz": [
+   {
+    "ad": "Mini LED|100 Hz ve üstü",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 23
+   },
+   {
+    "ad": "QLED ve benzeri|100 Hz ve üstü",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 15
+   },
+   {
+    "ad": "OLED|100 Hz ve üstü",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 14
+   },
+   {
+    "ad": "LED|60 Hz",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 8
+   },
+   {
+    "ad": "QLED ve benzeri|60 Hz",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 6
+   },
+   {
+    "ad": "Mini LED|60 Hz",
+    "n": 0,
+    "ortalama": null,
+    "medyan": null,
+    "enAz": null,
+    "enCok": null,
+    "adet": 3
+   }
+  ]
+ },
+ "saat": {
+  "incelenen": 343,
+  "gecerli": 186,
+  "genel": {
+   "n": 186,
+   "ortalama": 10.9,
+   "medyan": 10,
+   "enAz": 0.75,
+   "enCok": 50
+  },
+  "sistem": [
+   {
+    "ad": "HarmonyOS",
+    "n": 36,
+    "ortalama": 8.4,
+    "medyan": 7.5,
+    "enAz": 1,
+    "enCok": 21,
+    "adet": 36
+   },
+   {
+    "ad": "Wear OS",
+    "n": 24,
+    "ortalama": 2.5,
+    "medyan": 1.7,
+    "enAz": 1,
+    "enCok": 6,
+    "adet": 24
+   },
+   {
+    "ad": "watchOS",
+    "n": 22,
+    "ortalama": 1,
+    "medyan": 0.75,
+    "enAz": 0.75,
+    "enCok": 3,
+    "adet": 22
+   },
+   {
+    "ad": "Zepp OS",
+    "n": 16,
+    "ortalama": 17.8,
+    "medyan": 14,
+    "enAz": 8,
+    "enCok": 30,
+    "adet": 16
+   },
+   {
+    "ad": "Garmin",
+    "n": 14,
+    "ortalama": 14.9,
+    "medyan": 13.5,
+    "enAz": 8,
+    "enCok": 36,
+    "adet": 14
+   },
+   {
+    "ad": "HyperOS",
+    "n": 10,
+    "ortalama": 16.8,
+    "medyan": 18,
+    "enAz": 4,
+    "enCok": 24,
+    "adet": 10
+   }
+  ],
+  "enUzun": [
+   "Garmin Enduro: 50",
+   "Garmin Enduro 3: 36",
+   "COROS Vertix 2S: 36",
+   "Garmin Enduro 2: 34",
+   "Amazfit Cheetah 2 Ultra: 30"
+  ]
+ },
+ "kulaklik": {
+  "incelenen": 184,
+  "gecerli": 111,
+  "fiyat": [
+   {
+    "ad": "ANC var",
+    "n": 61,
+    "ortalama": 9929.4,
+    "medyan": 7998,
+    "enAz": 1499,
+    "enCok": 83590,
+    "adet": 61
+   },
+   {
+    "ad": "ANC yok",
+    "n": 50,
+    "ortalama": 5456.9,
+    "medyan": 3939,
+    "enAz": 450,
+    "enCok": 19354,
+    "adet": 50
+   }
+  ],
+  "bant": [
+   {
+    "ad": "2.000 TL'ye kadar",
+    "adet": 16,
+    "anc": 3
+   },
+   {
+    "ad": "2.000 - 5.000 TL",
+    "adet": 36,
+    "anc": 17
+   },
+   {
+    "ad": "5.000 - 10.000 TL",
+    "adet": 28,
+    "anc": 19
+   },
+   {
+    "ad": "10.000 TL üstü",
+    "adet": 31,
+    "anc": 22
+   }
+  ],
+  "enUcuzAnc": [
+   "EarFun Air Pro 4i: 1499",
+   "JBL Wave Buds 2: 1799",
+   "QCY MeloBuds Pro HT08: 1998",
+   "Soundcore R50i NC: 2099"
+  ]
+ }
+}

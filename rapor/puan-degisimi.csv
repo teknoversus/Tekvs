@@ -1,0 +1,1350 @@
+﻿id;ad;kat;eskiPerf;yeniPerf;eskiFP;yeniFP;kapsam;veri;yetersiz
+ac01;Acer Predator Galea 570;Kulaklık;20;18;19;19;88;88;false
+ac02;Acer Predator Galea 550;Kulaklık;11;8;14;13;88;88;false
+ac03;Acer Predator Galea 530;Kulaklık;11;8;15;15;88;88;false
+ac04;Acer Predator Galea 370;Kulaklık;16;8;19;16;65;75;false
+ac05;Acer Predator Galea 365;Kulaklık;16;8;21;17;65;75;false
+ac06;Acer Predator Galea 350;Kulaklık;16;8;21;17;65;75;false
+ac07;Acer Predator Galea 311;Kulaklık;16;8;22;18;65;75;false
+ac08;Acer Predator Galea 315;Kulaklık;16;8;22;18;65;75;false
+ac09;Acer Predator Galea 330;Kulaklık;16;8;23;20;65;75;false
+ac10;Acer Nitro Gaming Headset II NHW200;Kulaklık;16;8;28;25;65;75;false
+act01;DJI Osmo Action 6;Kamera;54;54;77;78;100;100;false
+act02;GoPro Mission 1 Pro;Kamera;64;64;79;79;100;100;false
+act04;Insta360 Ace Pro 2;Kamera;54;54;81;81;100;100;false
+act05;Insta360 X5;Kamera;64;55;90;79;59;100;true
+act07;Insta360 GO Ultra;Kamera;33;33;31;31;79;89;false
+act08;DJI Osmo Action 4;Kamera;33;33;45;47;100;100;false
+add01;Sony A6700;Kamera;59;59;53;53;100;100;false
+add02;Canon EOS R7;Kamera;58;58;53;53;100;100;false
+add04;Panasonic Lumix S5IIX;Kamera;74;74;67;67;100;100;false
+add05;Panasonic Lumix S1II;Kamera;74;74;48;47;100;100;false
+add06;Nikon Z9;Kamera;85;85;75;74;100;100;false
+add08;Nikon Zf;Kamera;70;70;60;60;100;100;false
+add09;Sony FX3;Kamera;68;68;46;46;100;100;false
+add10;Sony FX30;Kamera;59;59;50;50;100;100;false
+add12;Canon EOS R50 V;Kamera;55;55;65;66;100;100;false
+add13;Canon EOS R8;Kamera;71;71;80;80;100;100;false
+add14;Canon EOS R10;Kamera;55;55;58;58;100;100;false
+add15;Fujifilm X-H2;Kamera;68;68;62;62;100;100;false
+add16;Fujifilm X-H2S;Kamera;45;45;11;12;100;100;false
+add17;GFX100 II;Kamera;85;85;54;53;100;100;false
+add18;Kandao QooCam 3 Ultra;Kamera;64;55;89;77;59;100;true
+add20;AKASO V50X;Kamera;21;20;45;46;93;100;false
+add21;AKASO Brave 4;Kamera;26;25;57;58;93;100;false
+add22;KODAK Pixpro SP360;Kamera;23;21;37;34;79;100;false
+add23;Canon PowerShot V1;Kamera;35;44;16;32;48;78;true
+add24;Panasonic Lumix TZ99;Kamera;27;26;11;11;90;78;false
+add25;Panasonic Lumix TX3;Kamera;36;36;;;90;78;false
+add26;OM SYSTEM PEN;Kamera;44;45;;;83;89;false
+add27;OM SYSTEM Tough TG-7;Kamera;27;26;11;11;90;78;false
+add28;RICOH GR IV Monochrome;Kamera;52;57;;;69;78;false
+add30;Insta360 Luna Pro;Kamera;54;56;;;90;78;false
+add31;Canon EOS R8 Mark II;Kamera;78;78;80;80;100;100;false
+add32;Nikon COOLPIX P1100;Kamera;24;24;5;5;100;89;false
+add33;Sony A7CR;Kamera;78;78;72;71;100;100;false
+add34;Canon EOS R3;Kamera;74;74;44;43;100;100;false
+add35;Fujifilm X-S20;Kamera;42;42;16;16;100;100;false
+add36;OM SYSTEM OM-5 Mark II;Kamera;51;51;22;23;100;100;false
+add37;Panasonic Lumix S5II;Kamera;74;74;;;100;100;false
+amazon_20260924_001;Lenovo IdeaPad Slim 3 15ARP10;Dizüstü;30;29;59;56;81;77;false
+amazon_20260924_002;Lenovo LOQ 15IRX10;Dizüstü;46;46;28;28;96;77;false
+amazon_20260924_003;Lenovo IdeaPad Slim 3 16IRH10;Dizüstü;30;29;40;37;81;69;false
+amazon_20260924_004;ASUS Vivobook Go 15 E1504FA-BQ4892;Dizüstü;26;26;66;66;96;77;false
+amazon_20260924_005;Apple MacBook Air M5 15.3;Dizüstü;52;53;49;50;96;77;false
+amazon_20260924_007;Apple MacBook Pro Laptop: M5 Pro çip;Dizüstü;70;72;27;29;96;77;false
+amazon_20260924_008;MSI CYBORG 15 A13VE-2269XTRNN;Dizüstü;38;38;23;23;96;85;false
+amazon_20260924_012;Lenovo ThinkPad L13 2in1 21LM0037TX;Dizüstü;44;44;23;23;96;85;false
+amazon_20260924_013;ASUS Vivobook S14 S5406SA-QD146W;Dizüstü;55;55;52;50;100;92;false
+amazon_20260924_014;Acer Nitro V15 NH.QZ7EY.005;Dizüstü;55;56;78;80;96;77;false
+amazon_20260924_015;ASUS ExpertBook P5 P5405CSA-I7321TBS0D;Dizüstü;56;56;57;56;100;85;false
+amazon_20260924_016;Lenovo Legion Pro 5 16ADR10;Dizüstü;76;76;87;85;100;92;false
+amazon_20260924_017;Lenovo IdeaPad Slim 3 15AMN8;Dizüstü;27;27;40;39;96;77;false
+amazon_20260924_019;MSI PRESTIGE 16 AI+ C3MG-039TR;Dizüstü;67;67;67;64;100;92;false
+amazon_20260924_020;Lenovo LOQ 15ARP10E;Dizüstü;51;51;62;61;100;85;false
+amazon_20260924_021;MSI CYBORG 15 B13WFKG-494XTR;Dizüstü;51;51;54;52;100;92;false
+amazon_20260924_023;Lenovo Yoga 7 2-in-1 14AKP10;Dizüstü;45;45;44;45;96;85;false
+amazon_20260924_024;ASUS TUF Gaming F16 FX607VJB-RL279;Dizüstü;36;36;34;33;83;77;false
+amazon_20260924_026;Lenovo IdeaPad Slim 3 16IRH10 83K2001VTR;Dizüstü;39;40;49;52;77;69;false
+amazon_20260924_027;MSI KATANA 15 HX B14WFK-448XTR;Dizüstü;65;68;73;80;89;77;false
+amazon_20260924_028;ASUS Vivobook 15 X1504VA-BQ4126W;Dizüstü;26;25;45;44;96;77;false
+amazon_20260924_029;HP AI 15-FD2026NTA70 D51E0EAA70;Dizüstü;29;27;20;16;83;85;false
+amazon_20260924_031;Lenovo V15 83A100HXTR;Dizüstü;32;32;27;26;94;92;false
+amazon_20260924_032;Lenovo ThinkBook 16p G6 IAX;Dizüstü;72;72;88;86;100;92;false
+amazon_20260924_033;MSI CYBORG 15 A13VE-2270XTRNN;Dizüstü;43;43;30;30;96;85;false
+amazon_20260924_034;Lenovo ThinkBook 14 G7 21MR0095TR;Dizüstü;34;34;18;18;70;69;false
+amazon_20260924_035;Dell Pro 15 Essential PV15250-004-UBU;Dizüstü;22;19;48;41;87;100;false
+amazon_20260924_037;Lenovo IdeaPad Slim 3 15ABR8 82XM00U4TX;Dizüstü;32;32;55;55;100;85;false
+amazon_20260924_038;MSI CYBORG 15 B13WEKG-613XTR;Dizüstü;50;50;61;59;100;92;false
+amazon_20260924_040;Dell Vostro 3530 N3404PVNB3530U08;Dizüstü;28;28;16;15;96;85;false
+amazon_20260924_latest_001;ASUS Zenbook 14 UX3405CA-ST826W;Dizüstü;63;65;82;86;89;69;false
+amazon_20260924_latest_002;MSI CROSSHAIR A16 HX E8WGXK-058XTRY;Dizüstü;66;66;59;56;100;100;false
+amazon_20260924_latest_003;MSI CYBORG 17 B13WFKG-092XTR;Dizüstü;56;56;70;68;100;100;false
+amazon_20260924_latest_004;HP Omen 16-AP0006NT C52R1EA;Dizüstü;58;59;33;35;96;85;false
+amazon_20260924_latest_005;MSI CYBORG 15 A13VE-1479XTR;Dizüstü;45;45;16;16;96;85;false
+amazon_20260924_latest_006;Lenovo IdeaPad Slim 3 83K1004ETR020;Dizüstü;30;29;36;35;96;85;false
+amazon_20260924_latest_007;Apple MacBook Air M2 13.6;Dizüstü;45;45;71;71;96;85;false
+amazon_20260924_latest_008;MSI CROSSHAIR 16 MAX HX E2WGXK-043TR;Dizüstü;76;76;77;74;100;92;false
+amazon_20260924_latest_009;Lenovo LOQ 15AHP10;Dizüstü;48;48;48;47;100;92;false
+amazon_20260924_latest_010;ASUS Zenbook A14 UX3407NA-QD165W;Dizüstü;39;45;16;31;57;77;true
+amazon_20260924_latest_011;Dell Alienware 16X Aurora AC16251;Dizüstü;67;68;32;34;96;85;false
+amazon_20260924_latest_012;ASUS ExpertBook P5 P5405CSA-I516512S0D;Dizüstü;40;40;24;23;96;92;false
+amazon_20260924_latest_014;Casper Excalibur G870.1362-CF60A-C;Dizüstü;55;55;57;55;100;92;false
+amazon_20260924_latest_015;MSI CROSSHAIR A16 HX E8WGK-011XTR;Dizüstü;70;72;80;82;96;85;false
+amazon_20260924_latest_016;Lenovo Yoga Slim 7 83HM005MTRP302;Dizüstü;53;53;26;25;100;92;false
+amazon_20260924_latest_017;GIGABYTE GAMING A18 PRO Slim Gaming;Dizüstü;67;69;42;45;94;69;false
+amazon_20260924_latest_019;MSI CYBORG 15 B13WFKG-489TR;Dizüstü;58;58;60;58;100;100;false
+amazon_20260924_latest_020;ASUS Vivobook Go 15 E1504TA-BQ265W;Dizüstü;16;11;31;19;83;77;false
+amazon_20260924_latest_021;Dell Vostro 3530 N1601PVNB3530U09;Dizüstü;33;33;40;38;89;77;false
+amazon_20260924_latest_022;Dell Vostro 3530 N3404PVNB3530U;Dizüstü;31;31;30;29;96;92;false
+amazon_20260924_latest_023;Dell Pro 15 Essential PV15255;Dizüstü;22;22;50;51;100;100;false
+amazon_20260924_latest_025;Lenovo IdeaPad Slim 3 82XQ00JKTX;Dizüstü;21;21;48;49;100;100;false
+amazon_20260924_latest_026;GameRaider FLUX GR16;Dizüstü;58;59;77;78;96;92;false
+amazon_20260924_latest_027;HP 2N2N7EA;Dizüstü;14;13;18;16;96;92;false
+amazon_20260924_latest_028;MSI VECTOR 16 HX AI A2XWHG-091XTR;Dizüstü;61;61;10;9;100;85;false
+amazon_20260924_latest_031;Lenovo ThinkPad E16 21SR006RTX;Dizüstü;40;41;19;21;83;69;false
+amazon_20260924_latest_032;MSI Vector 16 HX AI;Dizüstü;67;69;13;14;96;85;false
+amazon_20260924_latest_033;MSI KATANA 17 HX B14WGK-048XTR;Dizüstü;73;73;72;69;100;92;false
+amazon_20260924_latest_034;MSI KATANA 17 HX B14WFK-248XTR;Dizüstü;62;62;70;68;100;92;false
+amazon_20260924_latest_035;MSI KATANA 17 HX B14WFK-216XTR;Dizüstü;61;62;61;63;96;77;false
+app_air11m2;Apple iPad Air 11 (M2);Tablet;53;51;34;33;100;100;false
+app_air13m2;Apple iPad Air 13 (M2);Tablet;59;57;33;32;100;100;false
+app_ipad9;Apple iPad (9. Nesil);Tablet;33;32;7;7;100;100;false
+apple-ipad-6-nesil;Apple iPad (6. nesil);Tablet;26;25;;;74;100;true
+apple-ipad-7-nesil;Apple iPad (7. nesil);Tablet;27;25;;;74;100;true
+apple-ipad-air-3-nesil;Apple iPad Air (3. nesil);Tablet;31;30;;;74;100;true
+apple-ipad-mini-5-nesil;Apple iPad mini (5. nesil);Tablet;25;23;;;74;100;true
+apple-ipad-pro-11-2-nesil;Apple iPad Pro 11 (2. nesil);Tablet;49;51;;;74;100;true
+apple-ipad-pro-12-9-3-nesil;Apple iPad Pro 12.9 (3. nesil);Tablet;46;48;;;74;100;true
+apple-ipad-pro-12-9-4-nesil;Apple iPad Pro 12.9 (4. nesil);Tablet;54;57;;;74;100;true
+apple-iphone-16e;iPhone 16e;Telefon;62;62;24;22;96;94;false
+apple-iphone-17-pro;iPhone 17 Pro;Telefon;80;85;39;49;86;88;false
+apple-iphone-18-pro-max;iPhone 18 Pro Max;Telefon;81;91;24;49;78;81;false
+apple-iphone-air;Apple iPhone Air;Telefon;76;76;39;38;96;94;false
+apple-iphone-duo;iPhone Duo;Telefon;80;89;9;24;78;81;false
+apple-iphone-se-2020;Apple iPhone SE (2020);Telefon;26;25;;;100;100;false
+c15;Canon EOS R5 Mark II;Kamera;91;91;88;87;100;100;false
+c16;Canon EOS R1;Kamera;81;81;50;49;100;100;false
+c17;Canon EOS R6 Mark III;Kamera;89;89;91;90;100;100;false
+comp_20260924_01;ASUS TUF Gaming A16 FA608UM-RV131;Dizüstü;54;54;34;32;100;100;false
+comp_20260924_02;ASUS TUF Gaming A16 FA608UM-RV130;Dizüstü;54;54;44;42;100;100;false
+comp_20260924_05;Casper Nirvana S500.1021-8D50R-G;Dizüstü;17;16;57;56;94;85;false
+comp_20260924_06;Casper Nirvana C550.1235-8V00T-G-F;Dizüstü;21;21;48;49;100;100;false
+comp_20260924_07;MSI Cyborg 15 A13VE-2055TR;Dizüstü;39;39;27;26;100;100;false
+comp_20260924_08;HP HyperX OMEN 15-gb0008nt (D2QW4EA);Dizüstü;45;45;45;44;100;100;false
+comp_20260924_09;Dell Alienware 16 Aurora AC16250-RPLHR006HOM21;Dizüstü;49;49;26;25;100;100;false
+comp_20260924_10;Lenovo IdeaPad Slim 3 82XQ00RWTX;Dizüstü;22;22;49;50;100;100;false
+comp_20260924_11;Dell Pro 15 Essential PV15250-RPLU-005-U;Dizüstü;29;29;18;18;100;100;false
+comp_20260924_12;ASUS TUF Gaming A16 FA607NUQ-RL071;Dizüstü;44;44;49;48;100;100;false
+comp_20260924_13;HP HyperX OMEN 15-gb0015nt (D62C9EA);Dizüstü;43;43;32;31;100;100;false
+comp_20260924_14;Lenovo IdeaPad Gaming 3 82SA0065TX;Dizüstü;56;56;96;96;100;100;false
+comp_20260924_15;Lenovo IdeaPad Gaming 3 82SA0063TX;Dizüstü;36;36;6;6;100;100;false
+comp_20260924_18;ASUS ROG Flow Z13 GZ302EA-RU004W;Dizüstü;55;61;9;19;74;100;true
+comp_20260924_19;Dell Alienware 18 Area-51 AA18250;Dizüstü;82;86;49;62;89;92;false
+comp_20260924_20;Apple MacBook Air M2 15.3 MQKP3TU/A;Dizüstü;40;40;33;32;100;100;false
+d15;DJI Osmo Action 5 Pro;Kamera;47;47;67;68;100;100;false
+f15;Fujifilm X-M5;Kamera;44;44;32;33;100;100;false
+f16;Fujifilm X-T50;Kamera;47;47;23;23;100;100;false
+f17;Fujifilm X-E5;Kamera;49;49;26;26;100;100;false
+f18;Fujifilm GFX100RF;Kamera;73;75;41;45;93;100;false
+final01;Insta360 Luna Ultra;Kamera;53;53;62;63;100;89;false
+final02;DJI Osmo Pocket 4P;Kamera;49;49;55;56;100;89;false
+final03;SJCAM SJ6 Ultra;Kamera;37;45;77;85;52;67;true
+final04;Sony FX5;Kamera;69;69;27;27;100;89;false
+final05;Yashica Tank;Kamera;30;33;70;73;52;67;true
+final06;GoPro HERO9 Black;Kamera;36;36;52;54;100;89;false
+final08;DJI Osmo 360;Kamera;52;55;74;80;79;89;false
+finaladd01;Panasonic Lumix S1RII;Kamera;79;79;;;100;100;false
+finaladd02;Panasonic Lumix GH7;Kamera;56;56;24;24;100;100;false
+finaladd04;Sony A7C II;Kamera;72;72;74;73;100;100;false
+finaladd05;Sony RX100 VII;Kamera;36;36;16;16;100;100;false
+finaladd06;Canon EOS R5 C;Kamera;87;87;93;93;100;100;false
+finaladd07;OM System OM-1 Mark II;Kamera;47;47;8;8;100;100;false
+g01;SteelSeries Arctis Nova Pro Wireless 2;Kulaklık;61;47;62;41;54;63;true
+g02;SteelSeries Arctis Nova 7 Wireless Gen 2;Kulaklık;26;26;25;25;77;75;false
+g03;SteelSeries Arctis Nova 5 Wireless;Kulaklık;31;31;34;34;88;88;false
+g04;SteelSeries Arctis Nova 5X Wireless;Kulaklık;31;31;32;32;88;88;false
+g05;Razer BlackShark V3 Pro;Kulaklık;76;84;81;83;77;75;false
+g06;Razer BlackShark V3;Kulaklık;30;29;30;30;77;88;false
+g07;Razer Kraken V4 Pro;Kulaklık;29;29;24;23;88;88;false
+g08;Logitech G PRO X 2 LIGHTSPEED;Kulaklık;26;26;22;22;77;75;false
+g09;Logitech G522 LIGHTSPEED;Kulaklık;17;12;17;15;54;63;true
+g10;HyperX Cloud III Wireless;Kulaklık;30;31;30;30;77;88;false
+g11;HyperX Cloud III S Wireless;Kulaklık;33;34;37;37;88;88;false
+g12;HyperX Cloud Alpha 2 Wireless;Kulaklık;31;30;27;27;88;75;false
+g13;Audeze Maxwell 2;Kulaklık;33;34;27;26;88;88;false
+g14;Sony INZONE H9 II;Kulaklık;68;75;66;67;77;88;false
+g15;GoPro HERO13 Black;Kamera;33;33;28;30;100;100;false
+g16;ASUS ROG Delta II;Kulaklık;17;12;14;11;54;75;true
+g18;Corsair VIRTUOSO MAX Wireless;Kulaklık;67;81;67;75;65;63;false
+g19;Corsair HS80 MAX Wireless;Kulaklık;17;12;18;16;54;63;true
+g20;Turtle Beach Stealth 700 Gen 3;Kulaklık;31;30;28;28;88;75;false
+g21;Turtle Beach Atlas Air;Kulaklık;18;14;17;15;65;75;false
+g22;Astro A50 X;Kulaklık;17;12;12;9;54;63;true
+g23;JBL Quantum 910 Wireless;Kulaklık;24;24;21;21;88;88;false
+g24;JBL Quantum 810 Wireless;Kulaklık;71;73;80;77;88;88;false
+g25;Turtle Beach Stealth 600 Gen 3;Kulaklık;31;30;33;34;88;75;false
+g26;Razer BlackShark V2 X;Kulaklık;16;8;24;20;65;88;false
+g27;Razer Barracuda X;Kulaklık;25;23;30;31;88;100;false
+g28;SteelSeries Arctis Nova 3P Wireless;Kulaklık;23;21;27;28;88;100;false
+g29;SteelSeries Arctis Nova 3X Wireless;Kulaklık;23;21;26;26;88;100;false
+g30;Logitech G733 LIGHTSPEED;Kulaklık;20;17;21;21;88;100;false
+g31;Logitech G321 LIGHTSPEED;Kulaklık;16;13;25;26;88;100;false
+g32;HyperX Cloud Jet;Kulaklık;18;16;25;26;88;88;false
+g33;JBL Quantum 360 Wireless;Kulaklık;17;14;27;29;88;100;false
+g35;Sony PULSE 3D;Kulaklık;11;8;15;14;88;100;false
+g36;Havit Gamenote H2015 Pro;Kulaklık;19;16;28;30;88;88;false
+g37;Havit Gamenote Fuxi-H3;Kulaklık;19;16;34;37;88;88;false
+g38;Gamepower Aero Ultra 7.1;Kulaklık;13;10;24;25;88;88;false
+g39;Baseus Z1 AeQur GH02;Kulaklık;28;27;39;41;88;88;false
+g40;Mchose X9 MC-X9;Kulaklık;23;21;28;29;88;88;false
+g42;Razer Hammerhead HyperSpeed TWS;Kulaklık;10;6;17;17;88;100;false
+g43;Havit Gamenote Fuxi-H7;Kulaklık;19;16;30;32;88;88;false
+g44;Havit Gamenote H2040D;Kulaklık;16;8;41;39;65;75;false
+g45;JBL Quantum 100M2;Kulaklık;16;8;28;24;65;88;false
+g46;JBL Quantum 50 Type-C;Kulaklık;16;8;31;28;65;88;false
+g47;SteelSeries TusQ;Kulaklık;16;8;25;22;65;88;false
+g48;HyperX Cloud Earbuds III S;Kulaklık;16;8;22;19;65;75;false
+g49;ASUS TUF Gaming H3;Kulaklık;16;8;25;21;65;88;false
+h1;iPhone 16 Pro;Telefon;74;74;23;21;96;94;false
+h10;iPhone 12;Telefon;43;41;3;2;96;94;false
+h11;MacBook Pro 14" (M4);Dizüstü;56;56;55;53;100;100;false
+h12;MacBook Air (M3;Dizüstü;42;42;72;72;100;100;false
+h13;MacBook Pro 14" (M3);Dizüstü;47;47;47;46;100;100;false
+h14;MacBook Air (M2;Dizüstü;37;37;46;46;100;100;false
+h15;MacBook Pro 14" (M1 Pro);Dizüstü;46;46;36;35;100;100;false
+h16;MacBook Air (M1;Dizüstü;32;32;26;26;100;100;false
+h17;AirPods Pro (2. Nesil);Kulaklık;52;52;53;49;92;75;false
+h18;WH-1000XM5;Kulaklık;60;60;62;57;100;100;false
+h19;WH-1000XM4;Kulaklık;48;49;40;36;92;88;false
+h2;Samsung Galaxy S25 Ultra;Telefon;81;81;57;54;96;94;false
+h20;Apple iPad Pro (M4, 11");Tablet;75;74;40;40;100;100;false
+h21;Apple iPad Pro (M2, 11");Tablet;60;59;34;34;100;100;false
+h22;Apple iPad Pro (M1, 11");Tablet;56;55;40;39;100;100;false
+h23;Apple iPad Air (4. Nesil);Tablet;36;34;9;10;100;100;false
+h24;Apple Watch Series 10;Akıllı Saat;59;59;63;49;100;100;false
+h25;Apple Watch Series 9;Akıllı Saat;55;55;60;44;100;100;false
+h26;Apple Watch Ultra;Akıllı Saat;69;69;74;69;100;100;false
+h27;Apple Watch Series 8;Akıllı Saat;52;52;52;33;100;100;false
+h28;Apple Watch Series 7;Akıllı Saat;45;45;35;16;100;100;false
+h29;Apple Watch Series 6;Akıllı Saat;41;41;31;12;100;100;false
+h3;Samsung Galaxy S24 Ultra;Telefon;78;77;49;46;96;94;false
+h30;Fujifilm X100VI;Kamera;59;59;43;44;100;100;false
+h31;Canon EOS R6 Mark II;Kamera;71;71;74;73;100;100;false
+h32;Sony A7 IV;Kamera;70;70;70;70;100;100;false
+h4;iPhone 15 Pro;Telefon;70;69;14;12;96;94;false
+h5;Samsung Galaxy S23 Ultra;Telefon;73;72;50;46;96;94;false
+h6;iPhone 14 Pro;Telefon;64;64;6;5;96;94;false
+h7;Samsung Galaxy S22 Ultra;Telefon;70;70;45;41;96;94;false
+h8;iPhone 13 Pro;Telefon;59;58;4;3;96;94;false
+h9;Samsung Galaxy S21 Ultra;Telefon;72;72;;;96;94;false
+hon_magic2;HONOR MagicPad 2;Tablet;82;82;91;89;100;100;false
+hon_pad_x9b_max;HONOR Pad X9b Max;Tablet;50;50;58;59;95;100;false
+hon_pad20;HONOR Pad 20;Tablet;58;58;69;71;95;100;false
+hon_pad20_paper;HONOR Pad 20 Paperlike Edition;Tablet;64;66;67;72;90;86;false
+hon_pad20_pro_paper;HONOR Pad 20 Pro Paperlike Edition;Tablet;72;76;74;80;90;79;false
+hon_x8a;HONOR Pad X8a;Tablet;33;32;36;36;100;100;false
+hon_x8c;HONOR Pad X8c;Tablet;39;38;78;76;100;100;false
+honor-400;HONOR 400;Telefon;68;70;56;60;92;81;false
+honor-600;HONOR 600;Telefon;78;78;87;85;100;94;false
+honor-600-lite;HONOR 600 Lite;Telefon;71;70;83;81;100;100;false
+honor-magic-v6;HONOR Magic V6;Telefon;91;91;68;62;100;100;false
+honor-turbo;HONOR Turbo;Telefon;65;68;;;90;88;false
+hua_m104_2022;Huawei MatePad 10.4 (2022);Tablet;29;29;11;13;100;100;false
+hua_m11;Huawei MatePad 11;Tablet;52;51;44;43;100;100;false
+hua_m115_2025;Huawei MatePad 11.5 2025;Tablet;61;60;90;87;100;100;false
+hua1152025pm;Huawei MatePad 11.5 2025 PaperMatte Edition;Tablet;65;64;89;86;100;100;false
+hua12x12;Huawei MatePad 12 X PaperMatte Edition;Tablet;69;71;63;69;74;100;true
+hua12x8;Huawei MatePad 12 X;Tablet;64;67;48;55;74;100;true
+huase11lte;Huawei MatePad SE 11 LTE;Tablet;29;29;33;33;100;100;false
+huase11wifi8;Huawei MatePad SE 11;Tablet;37;36;58;57;100;100;false
+huawei_matepad_air12_2026;Huawei MatePad Air 12 (2026);Tablet;75;79;52;64;69;93;true
+huawei_matepad_pro_12_2026;Huawei MatePad Pro 12 (2026);Tablet;64;52;18;7;54;71;true
+huawei_matepad_pro_max_132;Huawei MatePad Pro Max 13.2;Tablet;70;52;32;8;59;86;true
+huawei-mate-x7;HUAWEI Mate X7;Telefon;84;84;41;35;100;100;false
+huawei-matepad-10-4-2020;Huawei MatePad 10.4 (2020);Tablet;28;27;;;100;100;false
+huawei-matepad-air-z;Huawei MatePad Air Z;Tablet;62;65;64;70;74;93;true
+huawei-matepad-pro-10-8-2021;Huawei MatePad Pro 10.8 (2021);Tablet;54;53;;;100;100;false
+huawei-matepad-pro-11-2022;Huawei MatePad Pro 11 (2022);Tablet;65;64;;;100;100;false
+huawei-matepad-pro-12-6-2021;Huawei MatePad Pro 12.6 (2021);Tablet;63;62;;;100;100;false
+huawei-mediapad-m5-lite;Huawei MediaPad M5 Lite;Tablet;19;19;;;100;100;false
+huawei-nova-10;Huawei Nova 10;Telefon;55;56;37;38;94;94;false
+huawei-nova-10-se;Huawei Nova 10 SE;Telefon;49;50;15;18;86;88;false
+huawei-nova-11;Huawei Nova 11;Telefon;57;57;41;43;94;94;false
+huawei-nova-12s;Huawei Nova 12s;Telefon;57;58;43;48;90;88;false
+huawei-nova-14-pro;HUAWEI nova 14 Pro;Telefon;49;53;13;20;52;38;true
+huawei-nova-9;HUAWEI nova 9;Telefon;57;57;;;94;94;false
+huawei-p30;HUAWEI P30;Telefon;41;39;;;100;100;false
+huawei-p30-pro;HUAWEI P30 Pro;Telefon;52;50;;;100;100;false
+huawei-p40;Huawei P40;Telefon;47;45;14;12;100;100;false
+huawei-pro122-2025;Huawei MatePad Pro 12.2 (2025);Tablet;75;78;62;67;74;100;true
+huawei-pura-80-pro;HUAWEI Pura 80 Pro;Telefon;81;80;62;55;100;100;false
+huawei-pura-80-ultra;HUAWEI Pura 80 Ultra;Telefon;82;81;56;49;100;100;false
+huawei-pura-90s-pro;Huawei Pura 90s Pro;Telefon;87;87;85;81;100;94;false
+huawei-pura-90s-pro-max;Huawei Pura 90s Pro Max;Telefon;90;89;73;68;100;94;false
+iphone-17e-2026;iPhone 17e;Telefon;67;70;25;31;86;88;false
+laptop_20260924_004;Lenovo Legion 5 15IPH11 83RW0004TRAT104;Dizüstü;79;79;73;70;100;92;false
+laptop_20260924_005;ASUS ROG Zephyrus G16 GU606AR-TB044;Dizüstü;86;86;67;63;100;100;false
+laptop_20260924_006;Acer Predator Helios Neo 16 AI PHN16-73-94TF (NH.QX4EY.003);Dizüstü;70;70;76;74;100;100;false
+laptop_20260924_007;Acer Predator Helios Neo 16 AI PHN16-73-9128 (NH.QVUEY.001);Dizüstü;66;66;87;86;100;100;false
+laptop_20260924_008;ASUS ROG Zephyrus G16 GU606AW-TB026W;Dizüstü;87;87;30;26;100;100;false
+laptop_20260924_009;Casper Excalibur G915.356H-EF60A-C;Dizüstü;69;69;53;50;100;100;false
+laptop_20260924_010;Lenovo ThinkBook 16p G6 IAX 21R0001GTXP304;Dizüstü;71;74;90;94;87;92;false
+laptop_20260924_015;ERAZER Beast 16 X10 MD600093;Dizüstü;82;92;34;66;77;69;false
+laptop_20260924_016;ERAZER Beast 16 X10 MD600094;Dizüstü;84;84;57;53;100;100;false
+laptop_20260924_017;Asus ROG Strix G18 G815LR-TT341W;Dizüstü;80;80;51;47;100;100;false
+laptop_20260924_019;Casper Excalibur G915.356H-EN60A-C;Dizüstü;73;73;52;49;100;100;false
+laptop_20260924_020;Casper Excalibur G915.356H-EX60A-C;Dizüstü;73;73;61;58;100;100;false
+len_yoga_tab_plus_g2;Lenovo Yoga Tab Plus Gen 2;Tablet;83;85;;;95;93;false
+lenovo-m11;Lenovo Tab M11;Tablet;41;41;46;46;100;100;false
+lenovo-p12;Lenovo Tab P12;Tablet;54;53;26;27;100;100;false
+lenovo-tab-m10-hd-gen-2;Lenovo Tab M10 HD Gen 2;Tablet;18;17;;;100;100;false
+lenovo-tab-m10-plus-gen-2;Lenovo Tab M10 Plus Gen 2;Tablet;21;21;;;100;100;false
+lenovo-tab-m8-4th-gen;Lenovo Tab M8 (4th Gen);Tablet;10;9;;;100;100;false
+lenovo-tab-p11;Lenovo Tab P11;Tablet;33;32;;;100;100;false
+lenovo-tab-p11-plus;Lenovo Tab P11 Plus;Tablet;30;30;24;25;100;100;false
+lenovo-yoga-smart-tab;Lenovo Yoga Smart Tab;Tablet;24;24;;;100;100;false
+monster_20260901;Monster Abra A5 V22.2.5;Dizüstü;45;45;13;13;100;100;false
+monster_20260902;Monster Abra A7 V16.2;Dizüstü;46;47;42;44;87;85;false
+monster_20260903;Monster Tulpar T7 V26.5.5;Dizüstü;66;66;53;51;100;100;false
+monster_20260904;Monster Tulpar T7 V26.5.4;Dizüstü;60;60;42;39;100;100;false
+monster_20260905;Monster Tulpar T7 V26.5.2;Dizüstü;66;66;53;51;100;100;false
+monster_20260906;Monster Tulpar T7 V26.5.1;Dizüstü;60;60;42;39;100;100;false
+monster_20260907;Monster Tulpar T7 V26.5;Dizüstü;56;56;30;28;100;100;false
+monster_20260908;Monster Tulpar T7 V26.4.3;Dizüstü;51;51;22;21;100;100;false
+monster_20260909;Monster Tulpar T7 V26.3.3;Dizüstü;45;45;11;10;100;100;false
+monster_20260910;Monster Tulpar T7 V26.2.2;Dizüstü;55;55;25;24;100;100;false
+monster_20260911;Monster Semruk S8 V1.2.1;Dizüstü;82;82;17;14;100;100;false
+monster_20260912;Monster Semruk S8 V1.2.3;Dizüstü;92;92;41;36;100;100;false
+monster_20260913;Monster Semruk S8 V1.2.4;Dizüstü;92;92;27;23;100;100;false
+monster_20260914;Monster Semruk S8 V1.2.5;Dizüstü;92;92;20;17;100;100;false
+n01;Galaxy Buds 4 Pro;Kulaklık;68;69;74;69;92;75;false
+n03;Galaxy Buds 3 FE;Kulaklık;70;83;83;88;69;75;false
+n04;Galaxy Buds Core;Kulaklık;70;83;86;91;69;63;false
+n05;AirPods 4 ANC;Kulaklık;72;83;80;84;77;100;false
+n06;AirPods Max 2;Kulaklık;63;63;60;53;100;100;false
+n07;Soundcore Liberty 5;Kulaklık;72;84;83;88;77;100;false
+n08;Soundcore Liberty 4 NC;Kulaklık;68;80;78;83;77;88;false
+n09;Soundcore Liberty 5 Pro;Kulaklık;72;84;76;81;77;88;false
+n1;iPhone 11;Telefon;33;31;1;1;96;94;false
+n10;Samsung Galaxy Tab S10 FE;Tablet;61;61;67;67;100;100;false
+n11;Samsung Galaxy Tab S10 FE+;Tablet;67;66;67;66;100;100;false
+n12;Samsung Galaxy Tab S11 Ultra;Tablet;87;86;76;75;100;100;false
+n13;Xiaomi Redmi Pad 2 Pro;Tablet;68;68;87;85;100;100;false
+n15;Nikon Z5 II;Kamera;75;75;81;81;100;100;false
+n16;Nikon Z50 II;Kamera;55;56;54;57;93;100;false
+n17;Nikon Z8;Kamera;71;71;57;56;100;100;false
+n18;Nikon ZR;Kamera;82;82;87;87;100;89;false
+n2;iPhone 13;Telefon;47;46;5;4;96;94;false
+n22;Momentum True Wireless 4;Kulaklık;71;71;75;70;92;75;false
+n23;Momentum 4 Wireless SE;Kulaklık;55;65;47;52;77;63;false
+n29;WH-1000XM6;Kulaklık;70;70;71;65;100;88;false
+n3;iPhone 14;Telefon;49;48;4;3;96;94;false
+n36;WF-1000XM6;Kulaklık;77;90;80;84;77;88;false
+n37;Ear (3);Kulaklık;72;85;80;86;69;75;false
+n39;Tour Pro 3;Kulaklık;79;91;84;88;77;50;false
+n4;iPhone 15;Telefon;55;53;7;6;96;94;false
+n40;Powerbeats Pro 2;Kulaklık;77;90;80;85;77;50;false
+n41;Liberty 4 Pro;Kulaklık;79;91;84;88;77;50;false
+n42;Buds 2;Kulaklık;74;87;86;91;69;88;false
+n43;Air Pro 4+;Kulaklık;74;87;85;90;69;38;false
+n44;Buds Pro 2;Kulaklık;71;84;84;89;69;38;false
+n45;OpenRun Pro 2;Kulaklık;25;23;20;19;77;50;false
+n46;Samsung Galaxy Buds3 Pro;Kulaklık;80;80;85;80;100;100;false
+n47;Samsung Galaxy Buds FE;Kulaklık;68;68;80;76;100;100;false
+n48;Xiaomi Redmi Buds 5 Pro;Kulaklık;75;75;84;80;100;100;false
+n49;JBL Tune Buds 2;Kulaklık;77;77;90;88;100;100;false
+n5;iPhone 16;Telefon;62;62;11;10;96;94;false
+n50;Huawei FreeClip 2;Kulaklık;35;35;35;35;100;100;false
+n51;Huawei FreeBuds SE 4 ANC;Kulaklık;81;81;92;90;100;100;false
+n52;Huawei FreeBuds SE 3;Kulaklık;33;33;48;51;100;100;false
+n53;Nothing Ear (a);Kulaklık;76;76;86;82;100;100;false
+n54;Nothing Ear ANC;Kulaklık;76;76;87;83;100;100;false
+n55;Google Pixel Buds 2a;Kulaklık;72;72;78;73;100;100;false
+n56;Google Pixel Buds Pro 2;Kulaklık;84;84;86;80;100;100;false
+n57;Sony WH-CH720N;Kulaklık;71;71;80;76;100;100;false
+n58;JBL Tune 770NC;Kulaklık;77;77;79;72;100;100;false
+n59;JBL Live 770NC;Kulaklık;76;76;82;77;100;100;false
+n6;iPhone 17;Telefon;76;77;37;36;96;94;false
+n60;Soundcore Space One;Kulaklık;66;66;77;74;100;100;false
+n61;Soundcore Space Q45;Kulaklık;68;68;73;68;100;100;false
+n62;Soundcore Life Q30;Kulaklık;67;67;79;76;100;100;false
+n63;Marshall Major V;Kulaklık;39;39;46;46;100;100;false
+n64;Beats Studio Pro;Kulaklık;72;72;78;73;100;100;false
+n65;Bose QuietComfort Headphones;Kulaklık;61;61;64;59;100;100;false
+n66;Bose QuietComfort Ultra Headphones 2;Kulaklık;72;72;71;64;100;100;false
+n67;Philips Fidelio L4;Kulaklık;74;74;77;71;100;100;false
+n68;Shokz OpenFit Air;Kulaklık;23;23;27;28;100;100;false
+n69;Shokz OpenDots One;Kulaklık;32;32;31;30;100;100;false
+n7;iFFALCON 65U95A;Televizyon;79;79;94;91;100;100;false
+n70;SoundPEATS Capsule3 Pro;Kulaklık;78;78;89;86;100;100;false
+n71;JBL Tune 520BT;Kulaklık;29;29;42;45;100;100;false
+n72;JBL Wave Flex;Kulaklık;25;25;38;41;100;100;false
+n73;QCY Buds ANC HT15;Kulaklık;76;76;94;93;100;100;false
+n74;Huawei FreeBuds SE 2;Kulaklık;30;30;46;50;100;100;false
+n75;Anker Soundcore K20i;Kulaklık;25;25;43;48;100;100;false
+n8;TCL 65C6K;Televizyon;79;79;93;90;100;100;false
+n9;Honor MagicPad 4;Tablet;90;89;91;90;100;100;false
+o15;OM System OM-3;Kamera;52;52;16;16;100;100;false
+oppo-find-n6;OPPO Find N6;Telefon;91;90;45;38;100;100;false
+oppo-find-x10;OPPO Find X10;Telefon;97;97;85;82;100;100;false
+oppo-find-x10-pro-max;OPPO Find X10 Pro Max;Telefon;98;98;76;72;100;100;false
+oppo-reno16-pro-5g;OPPO Reno16 Pro 5G;Telefon;85;85;79;75;100;100;false
+p_1787255318000;Samsung Galaxy S26 FE;Telefon;77;81;76;83;88;81;false
+p_1787255489051;Apple MacBook Neo 13";Dizüstü;40;42;74;79;74;100;true
+p_1787255590831;Apple Watch Ultra 3;Akıllı Saat;81;81;88;88;100;100;false
+p_1787255725941;Samsung Galaxy Watch8 Classic;Akıllı Saat;69;69;87;83;100;100;false
+p_1787680633621_65;Xiaomi 15;Telefon;80;80;75;73;96;94;false
+p_1787680633621_66;Xiaomi 15 Pro;Telefon;84;84;;;96;94;false
+p_1787680633621_67;OnePlus 13;Telefon;82;82;;;96;94;false
+p_1787680633621_68;Google Pixel 9;Telefon;72;72;;;96;94;false
+p_1787680633621_69;Google Pixel 9 Pro;Telefon;76;76;;;96;94;false
+p_1787680633621_70;Honor Magic7 Pro;Telefon;84;84;74;72;96;94;false
+p_1787680633621_71;Xiaomi Redmi Note 14 Pro;Telefon;68;69;87;87;96;94;false
+p_1787680633621_72;Realme 13 Pro+;Telefon;65;65;63;62;96;94;false
+p_1787680633621_73;Vivo V40;Telefon;70;70;77;76;96;94;false
+p_1787680633621_74;Nothing Phone (2a);Telefon;62;62;;;96;94;false
+p_1787680633621_75;Tecno Camon 30 Premier;Telefon;66;66;;;96;94;false
+p_1787680633621_76;Tecno Phantom X2 Pro;Telefon;64;63;;;96;94;false
+p_1787680633621_77;Tecno Spark 20 Pro+;Telefon;55;55;64;65;96;94;false
+p_1787680633621_78;Tecno Pova 6 Pro;Telefon;61;62;;;96;94;false
+p_1787680633621_79;Xiaomi 14 Ultra;Telefon;79;79;56;52;96;94;false
+p_1787680633621_80;Redmi Note 13 Pro+;Telefon;69;69;80;80;96;94;false
+p_1787680633621_81;Redmi Note 13 Pro;Telefon;61;61;73;72;96;94;false
+p_1787680633621_83;Oppo Find X7 Ultra;Telefon;79;79;;;96;94;false
+p_1787680633621_84;Oppo Reno 12 Pro;Telefon;68;68;;;96;94;false
+p_1787680633621_85;Oppo A60;Telefon;40;39;18;17;96;94;false
+p_1787680633621_86;Realme GT 6;Telefon;72;72;54;53;96;94;false
+p_1787680633621_87;Realme C67;Telefon;45;45;;;96;94;false
+p_1787680633621_88;Reeder S19 Max Pro S;Telefon;32;31;35;36;96;94;false
+p_1787680633621_89;Reeder P13 Blue Max L;Telefon;28;27;;;64;94;true
+p_1787680633621_90;POCO F6 Pro;Telefon;70;70;;;96;94;false
+p_2026090501;Apple MacBook Pro 14" (M5);Dizüstü;64;64;72;70;100;100;false
+p_2026090507;Lenovo Legion Pro 5 16ADR10 (83LT0046TR);Dizüstü;76;76;84;82;100;100;false
+p_2026090508;ASUS ProArt P16 H7606WP;Dizüstü;80;80;75;72;100;100;false
+p_2026090509;HP Victus 16-S0065NT;Dizüstü;60;60;86;85;100;92;false
+p_2026090510;Dell Precision 5690;Dizüstü;74;74;46;42;100;100;false
+p_2026090511;Huawei MateBook D 16 2024;Dizüstü;26;26;52;53;100;100;false
+p_a26_5g;Samsung Galaxy A26 5G;Telefon;57;57;55;54;96;94;false
+p_amazfit_037;Amazfit T-Rex 3;Akıllı Saat;69;74;75;81;81;100;false
+p_amazfit_043;Amazfit Active 2 Square;Akıllı Saat;59;62;;;81;100;false
+p_amazfit_044;Amazfit Active Max;Akıllı Saat;57;60;72;68;81;100;false
+p_amazfit_046;Amazfit Balance;Akıllı Saat;67;72;89;92;81;100;false
+p_amazfit_052;Amazfit Cheetah 2 Pro;Akıllı Saat;70;76;;;81;100;false
+p_amazfit_053;Amazfit Cheetah 2 Ultra;Akıllı Saat;61;65;;;81;100;false
+p_apple_2015_apple_watch_1_nesil;Apple Watch (1. Nesil);Akıllı Saat;38;38;;;91;100;false
+p_apple_2016_apple_watch_series_1;Apple Watch Series 1;Akıllı Saat;36;36;;;91;100;false
+p_apple_2016_apple_watch_series_2;Apple Watch Series 2;Akıllı Saat;48;48;;;100;100;false
+p_apple_2017_apple_watch_series_3;Apple Watch Series 3;Akıllı Saat;48;48;;;100;100;false
+p_apple_2018_apple_watch_series_4;Apple Watch Series 4;Akıllı Saat;54;54;;;100;100;false
+p_apple_2019_apple_watch_series_5;Apple Watch Series 5;Akıllı Saat;54;54;;;100;100;false
+p_apple_2020_apple_watch_se_1_nesil;Apple Watch SE (1. Nesil);Akıllı Saat;49;49;;;100;100;false
+p_apple_2026_apple_watch_series_12;Apple Watch Series 12;Akıllı Saat;65;65;73;64;100;100;false
+p_apple_2026_apple_watch_ultra_4;Apple Watch Ultra 4;Akıllı Saat;81;81;84;85;100;100;false
+p_casper_via_a40;Casper VIA A40;Telefon;42;41;33;33;96;94;false
+p_garmin_001;Garmin Forerunner 45;Akıllı Saat;37;48;17;19;47;75;true
+p_garmin_004;Garmin Forerunner 170;Akıllı Saat;48;53;35;29;63;92;true
+p_garmin_005;Garmin Forerunner 245;Akıllı Saat;38;44;13;9;53;92;true
+p_garmin_006;Garmin Forerunner 255;Akıllı Saat;38;44;11;6;53;92;true
+p_garmin_008;Garmin Forerunner 745;Akıllı Saat;42;52;;;53;92;true
+p_garmin_009;Garmin Forerunner 945;Akıllı Saat;42;52;;;53;92;true
+p_garmin_010;Garmin Forerunner 955;Akıllı Saat;38;44;14;9;53;92;true
+p_garmin_011;Garmin Forerunner 965;Akıllı Saat;48;53;27;22;63;92;true
+p_garmin_013;Garmin vívoactive 4;Akıllı Saat;42;50;;;53;92;true
+p_garmin_014;Garmin vívoactive 5;Akıllı Saat;45;49;;;63;92;true
+p_garmin_015;Garmin vívoactive 6;Akıllı Saat;45;49;29;19;63;92;true
+p_garmin_017;Garmin Venu 2;Akıllı Saat;47;51;;;63;92;true
+p_garmin_018;Garmin Venu 2 Plus;Akıllı Saat;51;58;;;63;92;true
+p_garmin_022;Garmin fēnix 5;Akıllı Saat;55;58;;;53;92;true
+p_garmin_023;Garmin fēnix 6;Akıllı Saat;56;58;;;53;92;true
+p_garmin_024;Garmin fēnix 7;Akıllı Saat;55;58;;;53;92;true
+p_garmin_025;Garmin fēnix 8;Akıllı Saat;62;70;49;61;63;92;true
+p_garmin_028;Garmin Instinct 2;Akıllı Saat;51;58;;;53;92;true
+p_garmin_029;Garmin Instinct 3;Akıllı Saat;57;64;54;60;63;92;true
+p_garmin_030;Garmin Instinct Crossover;Akıllı Saat;51;58;33;34;53;92;true
+p_garmin_031;Garmin Lily;Akıllı Saat;25;22;;;63;92;true
+p_garmin_032;Garmin Lily 2;Akıllı Saat;27;24;4;1;63;92;true
+p_garmin_033;Garmin vívomove 3;Akıllı Saat;33;33;;;63;92;true
+p_garmin_034;Garmin vívomove Trend;Akıllı Saat;29;27;;;63;92;true
+p_garmin_036;Garmin Enduro;Akıllı Saat;56;58;;;53;92;true
+p_garmin_037;Garmin Enduro 2;Akıllı Saat;56;58;39;30;53;92;true
+p_garmin_039;Garmin epix;Akıllı Saat;56;63;;;63;83;true
+p_garmin_040;Garmin epix Pro;Akıllı Saat;62;70;48;60;63;92;true
+p_garmin_041;Garmin tactix 7;Akıllı Saat;56;58;;;53;92;true
+p_garmin_042;Garmin tactix 8;Akıllı Saat;62;70;38;50;63;92;true
+p_garmin_044;Garmin quatix 7;Akıllı Saat;55;58;;;53;92;true
+p_garmin_046;Garmin Descent Mk2;Akıllı Saat;55;58;;;53;92;true
+p_garmin_047;Garmin Descent G1;Akıllı Saat;51;58;31;32;53;92;true
+p_garmin_048;Garmin Approach S42;Akıllı Saat;33;40;;;47;92;true
+p_garmin_049;Garmin Approach S62;Akıllı Saat;37;48;;;47;83;true
+p_garmin_050;Garmin Swim 2;Akıllı Saat;37;48;15;16;47;75;true
+p_google_pixel_watch_001;Google Pixel Watch;Akıllı Saat;56;56;71;56;100;100;false
+p_google_pixel_watch_003;Google Pixel Watch 3;Akıllı Saat;60;60;61;48;100;100;false
+p_google_pixel_watch_005;Google Pixel Watch 5;Akıllı Saat;61;61;80;70;100;100;false
+p_huawei_2018_huawei_watch_gt;Huawei Watch GT;Akıllı Saat;39;39;;;81;100;false
+p_huawei_2020_huawei_watch_gt_2_pro;Huawei Watch GT 2 Pro;Akıllı Saat;45;46;;;81;100;false
+p_huawei_2021_huawei_band_6;Huawei Band 6;Akıllı Saat;42;45;;;63;92;false
+p_huawei_2021_huawei_watch_3;Huawei Watch 3;Akıllı Saat;49;51;;;81;100;false
+p_huawei_2021_huawei_watch_3_pro;Huawei Watch 3 Pro;Akıllı Saat;46;47;;;81;100;false
+p_huawei_2021_huawei_watch_d;Huawei Watch D;Akıllı Saat;49;51;;;72;100;false
+p_huawei_2021_huawei_watch_gt_3;Huawei Watch GT 3;Akıllı Saat;49;51;;;81;100;false
+p_huawei_2022_huawei_band_7;Huawei Band 7;Akıllı Saat;42;45;;;63;92;false
+p_huawei_2022_huawei_watch_fit_2;Huawei Watch Fit 2;Akıllı Saat;43;44;61;39;81;100;false
+p_huawei_2022_huawei_watch_gt_3_pro;Huawei Watch GT 3 Pro;Akıllı Saat;51;53;62;49;81;100;false
+p_huawei_2022_huawei_watch_gt_3_se;Huawei Watch GT 3 SE;Akıllı Saat;41;42;42;20;81;92;false
+p_huawei_2022_huawei_watch_gt_cyber;Huawei Watch GT Cyber;Akıllı Saat;45;46;;;81;83;false
+p_huawei_2023_huawei_band_8;Huawei Band 8;Akıllı Saat;42;45;;;63;92;false
+p_huawei_2023_huawei_watch_buds;Huawei Watch Buds;Akıllı Saat;46;48;37;22;72;92;false
+p_huawei_2023_huawei_watch_gt_4;Huawei Watch GT 4;Akıllı Saat;49;51;58;44;81;100;false
+p_huawei_2023_huawei_watch_ultimate;Huawei Watch Ultimate;Akıllı Saat;64;69;64;67;81;100;false
+p_huawei_2023_huawei_watch_ultimate_design;Huawei Watch Ultimate Design;Akıllı Saat;60;63;52;49;81;100;false
+p_huawei_2024_huawei_watch_fit_3;Huawei Watch Fit 3;Akıllı Saat;43;44;54;32;81;100;false
+p_huawei_2025_huawei_band_10;Huawei Band 10;Akıllı Saat;39;41;59;37;63;92;false
+p_huawei_2025_huawei_watch_5;Huawei Watch 5;Akıllı Saat;52;54;45;33;81;100;false
+p_huawei_2025_huawei_watch_d3;Huawei Watch D3;Akıllı Saat;54;57;;;72;92;false
+p_huawei_2025_huawei_watch_fit_4;Huawei Watch Fit 4;Akıllı Saat;43;44;49;28;81;100;false
+p_huawei_2025_huawei_watch_fit_4_pro;Huawei Watch Fit 4 Pro;Akıllı Saat;55;58;72;66;81;100;false
+p_huawei_2025_huawei_watch_gt_7;Huawei Watch GT 7;Akıllı Saat;49;51;52;37;81;100;false
+p_huawei_2025_huawei_watch_gt_7_pro;Huawei Watch GT 7 Pro;Akıllı Saat;55;58;57;49;81;100;false
+p_huawei_2026_huawei_band_11;Huawei Band 11;Akıllı Saat;39;41;58;36;63;92;false
+p_huawei_2026_huawei_band_11_pro;Huawei Band 11 Pro;Akıllı Saat;39;41;;;63;92;false
+p_huawei_2026_huawei_watch_6;Huawei Watch 6;Akıllı Saat;50;52;;;81;100;false
+p_huawei_2026_huawei_watch_6_pro;Huawei Watch 6 Pro;Akıllı Saat;52;54;;;81;100;false
+p_huawei_2026_huawei_watch_buds_2;Huawei Watch Buds 2;Akıllı Saat;53;56;52;44;72;83;false
+p_huawei_2026_huawei_watch_gt_runner_2;Huawei Watch GT Runner 2;Akıllı Saat;51;51;55;36;100;100;false
+p_huawei_2026_huawei_watch_kids_x1;Huawei Watch Kids X1;Akıllı Saat;41;42;30;12;81;100;false
+p_mid_01;Samsung Galaxy A56 5G;Telefon;63;63;50;50;96;94;false
+p_mid_02;Samsung Galaxy A36 5G;Telefon;60;60;58;58;96;94;false
+p_mid_03;Xiaomi Redmi Note 14 Pro+;Telefon;71;72;75;74;96;94;false
+p_mid_04;POCO X7 Pro;Telefon;77;77;89;89;96;94;false
+p_mid_05;Realme 14 Pro+;Telefon;65;65;;;96;94;false
+p_mid_06;Honor 200 Pro;Telefon;73;73;79;78;96;94;false
+p_new_001;Google Pixel Watch 4;Akıllı Saat;68;68;71;64;100;100;false
+p_new_002;Samsung Galaxy Watch8;Akıllı Saat;66;68;85;84;94;92;false
+p_new_003;Garmin Venu 4;Akıllı Saat;61;61;54;41;100;100;false
+p_new_004;Huawei Watch GT 6;Akıllı Saat;67;67;87;82;100;100;false
+p_new_005;Xiaomi Watch 5;Akıllı Saat;62;62;70;59;100;100;false
+p_new_006;Amazfit Balance 2;Akıllı Saat;62;62;69;58;100;100;false
+p_new_007;Garmin Instinct 3 AMOLED;Akıllı Saat;61;61;64;51;100;83;false
+p_new_008;Xiaomi Redmi Watch 5;Akıllı Saat;54;54;76;61;100;100;false
+p_new_011;Samsung Galaxy Watch9 44mm;Akıllı Saat;70;73;87;87;94;92;false
+p_new_012;Samsung Galaxy Watch Ultra 2;Akıllı Saat;85;85;94;96;100;92;false
+p_new_013;Huawei Watch GT 6 Pro;Akıllı Saat;75;75;91;90;100;100;false
+p_new_014;Huawei Watch Fit 5 Pro;Akıllı Saat;63;63;81;73;100;100;false
+p_new_015;Huawei Watch Fit 5;Akıllı Saat;63;63;85;78;100;83;false
+p_new_016;Huawei Watch Ultimate 2;Akıllı Saat;87;87;95;97;100;100;false
+p_new_017;Garmin Forerunner 970;Akıllı Saat;63;63;53;41;100;83;false
+p_new_018;Garmin Forerunner 570;Akıllı Saat;56;56;48;32;100;83;false
+p_new_019;Garmin Fenix 8;Akıllı Saat;65;65;56;45;100;83;false
+p_new_020;Garmin Forerunner 265;Akıllı Saat;45;45;21;8;100;83;false
+p_new_021;Amazfit T-Rex 3 Pro;Akıllı Saat;80;80;93;94;100;100;false
+p_new_022;Amazfit Active 2;Akıllı Saat;59;59;79;69;100;100;false
+p_new_023;Amazfit Bip 6;Akıllı Saat;53;53;74;58;100;100;false
+p_new_024;Amazfit T-Rex Ultra 2;Akıllı Saat;82;82;93;94;100;100;false
+p_new_025;Xiaomi Watch S4;Akıllı Saat;52;52;65;46;100;100;false
+p_new_026;Xiaomi Smart Band 10;Akıllı Saat;39;39;53;27;100;100;false
+p_new_027;Xiaomi Redmi Watch 6;Akıllı Saat;57;57;80;67;100;100;false
+p_new_028;OnePlus Watch 3;Akıllı Saat;73;73;88;86;100;100;false
+p_new_031;Apple Watch SE 3;Akıllı Saat;53;53;56;38;100;100;false
+p_new_032;Apple Watch Series 10 (46mm);Akıllı Saat;59;59;62;48;100;100;false
+p_new_033;Apple Watch Ultra 2;Akıllı Saat;74;74;77;75;100;100;false
+p_new_034;Apple Watch SE (2. Nesil) 44mm;Akıllı Saat;39;39;31;12;100;100;false
+p_new_035;Garmin Venu 3;Akıllı Saat;54;54;33;18;100;83;false
+p_new_036;Garmin Vivoactive 6;Akıllı Saat;55;55;51;34;100;100;false
+p_new_037;Garmin Venu X1;Akıllı Saat;60;60;44;31;100;100;false
+p_new_038;Garmin Enduro 3;Akıllı Saat;69;72;61;63;91;83;false
+p_new_039;Garmin Epix Pro Gen 2;Akıllı Saat;63;63;51;39;100;100;false
+p_new_040;Garmin Forerunner 955 Solar;Akıllı Saat;42;44;18;7;91;83;false
+p_new_041;Suunto Race;Akıllı Saat;69;69;75;69;100;83;false
+p_new_042;Suunto Race S;Akıllı Saat;60;60;65;52;100;83;false
+p_new_043;Suunto Vertical;Akıllı Saat;67;70;68;68;91;83;false
+p_new_044;Suunto Ocean;Akıllı Saat;68;68;70;63;100;83;false
+p_new_045;COROS Pace 3;Akıllı Saat;53;56;60;51;91;83;false
+p_new_046;COROS Pace Pro;Akıllı Saat;61;61;63;50;100;83;false
+p_new_047;COROS Apex 2 Pro;Akıllı Saat;57;60;53;46;91;83;false
+p_new_048;COROS Vertix 2S;Akıllı Saat;72;75;75;79;91;83;false
+p_new_051;Honor Watch 5 Ultra;Akıllı Saat;53;57;75;69;72;83;false
+p_new_052;Honor Watch 5;Akıllı Saat;56;56;81;68;100;83;false
+p_new_053;Honor Watch 4 Pro;Akıllı Saat;52;52;60;41;100;100;false
+p_new_054;OnePlus Watch 2R;Akıllı Saat;57;57;66;52;100;100;false
+p_new_055;OPPO Watch X2;Akıllı Saat;73;73;86;84;100;100;false
+p_new_061;Redmi Watch 4;Akıllı Saat;50;50;77;60;100;100;false
+p_new_062;Xiaomi Watch 2 Pro;Akıllı Saat;63;63;80;71;100;92;false
+p_new_063;Xiaomi Watch 2;Akıllı Saat;63;63;79;70;100;92;false
+p_new_064;Huawei Watch 4 Pro;Akıllı Saat;57;57;56;40;100;100;false
+p_new_065;Huawei Watch 4;Akıllı Saat;52;52;42;24;100;100;false
+p_new_066;Huawei Watch D2;Akıllı Saat;54;54;50;34;91;100;false
+p_new_067;Amazfit Cheetah Pro;Akıllı Saat;55;55;56;40;100;83;false
+p_new_068;Amazfit GTR 4;Akıllı Saat;50;50;56;36;100;100;false
+p_new_069;Amazfit GTR Mini;Akıllı Saat;48;48;61;40;100;100;false
+p_new_075;Oppo Watch Free;Akıllı Saat;32;32;42;16;94;100;false
+p_new_076;Amazfit Active 3 Premium;Akıllı Saat;63;63;75;66;100;100;false
+p_new_078;Redmi Watch 5 Active;Akıllı Saat;35;35;51;23;94;100;false
+p_new_079;Redmi Watch 5 Lite;Akıllı Saat;50;50;77;59;100;100;false
+p_new_080;Samsung Galaxy Fit3;Akıllı Saat;35;35;41;16;100;92;false
+p_new_081;Garmin Forerunner 55;Akıllı Saat;38;39;17;5;91;100;false
+p_recent_2026_003;Galaxy Watch9;Akıllı Saat;64;71;;;75;83;false
+p_recent_2026_008;Xiaomi Watch S5;Akıllı Saat;41;56;39;57;44;58;true
+p_samsung_2022_samsung_galaxy_watch5;Samsung Galaxy Watch5;Akıllı Saat;64;69;;;81;100;false
+p_samsung_2022_samsung_galaxy_watch5_pro;Samsung Galaxy Watch5 Pro;Akıllı Saat;63;67;81;82;81;100;false
+p_samsung_2023_samsung_galaxy_watch6;Samsung Galaxy Watch6;Akıllı Saat;66;73;86;92;66;83;false
+p_samsung_2023_samsung_galaxy_watch6_classi;Samsung Galaxy Watch6 Classic;Akıllı Saat;66;73;84;91;66;83;false
+p_samsung_2024_samsung_galaxy_watch_fe;Samsung Galaxy Watch FE;Akıllı Saat;59;65;79;81;75;92;false
+p_samsung_2024_samsung_galaxy_watch_ultra;Samsung Galaxy Watch Ultra;Akıllı Saat;77;83;90;96;81;100;false
+p_suunto_028;Suunto Race 2;Akıllı Saat;57;64;44;50;63;83;true
+p_suunto_029;Suunto Vertical 2;Akıllı Saat;57;64;44;50;63;83;true
+p_suunto_030;Suunto Run 2;Akıllı Saat;41;56;27;44;44;75;true
+p_tcl_002;TCL MOVETIME MT43A;Akıllı Saat;42;44;;;66;83;false
+p_tcl_30_se;TCL 30 Se;Telefon;28;27;16;17;96;94;false
+p_xiaomi_005;Xiaomi Watch S1;Akıllı Saat;51;58;51;50;63;75;true
+p_xiaomi_006;Xiaomi Watch S1 Active;Akıllı Saat;48;56;;;56;75;true
+p_xiaomi_007;Xiaomi Watch S1 Pro;Akıllı Saat;56;63;;;63;92;true
+p_xiaomi_009;Xiaomi Watch S3;Akıllı Saat;51;58;65;65;63;92;true
+p_xiaomi_011;Xiaomi Watch S4 41mm;Akıllı Saat;53;56;68;58;81;100;false
+p_xiaomi_015;Xiaomi Watch S5 46mm;Akıllı Saat;48;50;55;39;81;92;false
+p_xiaomi_018;Redmi Watch 2 Lite;Akıllı Saat;39;43;;;56;83;true
+p_xiaomi_019;Redmi Watch 3;Akıllı Saat;48;56;59;63;56;67;true
+p_xiaomi_026;Redmi Watch 6 Active;Akıllı Saat;40;46;63;56;53;92;true
+p_xiaomi_027;Redmi Watch 6 Lite;Akıllı Saat;45;46;62;42;81;100;false
+p_zflip7;Samsung Galaxy Z Flip7;Telefon;79;79;60;59;96;94;false
+p_zfold7;Samsung Galaxy Z Fold7;Telefon;78;78;36;33;96;94;false
+p01;Xiaomi Redmi Buds 8 Pro;Kulaklık;67;67;80;77;100;100;false
+p02;Anker Soundcore P31i (R60i);Kulaklık;68;68;85;83;100;100;false
+p03;QCY MeloBuds Pro HT08;Kulaklık;61;61;80;78;100;100;false
+p04;JBL Tune 530BT;Kulaklık;32;32;47;50;100;100;false
+p05;JBL Tune 525BT;Kulaklık;29;29;43;46;100;100;false
+p06;JBL Tune 730BT;Kulaklık;32;32;44;47;100;100;false
+p07;JBL Tune 680BT NC;Kulaklık;74;74;87;85;100;100;false
+p08;JBL Wave Buds 2;Kulaklık;76;76;91;89;100;100;false
+p09;JBL Tune Beam 2;Kulaklık;77;77;88;85;100;100;false
+p10;JBL Wave Beam 2;Kulaklık;76;76;89;87;100;100;false
+p11;JBL Endurance Peak 4;Kulaklık;85;85;92;89;100;100;false
+p12;JBL Soundgear Clips;Kulaklık;30;30;33;34;100;100;false
+p13;Sony WH-CH520;Kulaklık;25;25;33;36;100;100;false
+p14;Apple AirPods 5;Kulaklık;59;59;65;61;100;100;false
+p15;Apple AirPods 5 ve Kablosuz Şarj Kutusu;Kulaklık;67;67;73;68;100;100;false
+p16;EarFun Air Pro 4i;Kulaklık;67;67;87;86;100;100;false
+p17;Honor Choice Earbuds X7;Kulaklık;16;16;32;38;100;100;false
+p18;Honor Choice Earbuds Clip 2 Pro;Kulaklık;17;17;24;28;100;100;false
+p19;Jabra Evolve2 85 USB-A;Kulaklık;62;62;65;59;100;100;false
+p20;Havit H652BT;Kulaklık;12;12;28;35;100;100;false
+p21;Baseus Bowie MA10;Kulaklık;64;64;81;79;100;100;false
+p22;QCY T13 ANC 2;Kulaklık;61;61;85;84;100;100;false
+p23;QCY T20 AilyPods;Kulaklık;13;13;29;35;100;100;false
+p24;Anker Soundcore P40i;Kulaklık;66;66;81;78;100;100;false
+p25;JBL Tune 660NC;Kulaklık;64;64;81;79;100;100;false
+poco_f8_pro;POCO F8 Pro;Telefon;83;83;78;76;96;94;false
+poco_pad_c1;POCO Pad C1;Tablet;44;46;68;70;85;93;false
+poco_pad_m1;POCO Pad M1;Tablet;66;68;86;87;95;100;false
+poco_pad_x1;POCO Pad X1;Tablet;69;71;75;77;95;100;false
+poco_x8;POCO X8;Telefon;68;69;76;77;96;94;false
+poco-c81-pro;POCO C81 Pro;Telefon;41;41;54;57;90;88;false
+poco-f2-pro;POCO F2 Pro;Telefon;54;53;;;94;94;false
+poco-f3;POCO F3;Telefon;62;62;;;94;94;false
+poco-f3-gt;POCO F3 GT;Telefon;61;62;;;94;94;false
+poco-f5;POCO F5;Telefon;66;65;48;43;100;100;false
+poco-f9-pro-2026;POCO F9 Pro;Telefon;83;89;68;80;86;81;false
+poco-f9-ultra-2026;POCO F9 Ultra;Telefon;85;91;62;76;86;81;false
+poco-m2-pro;POCO M2 Pro;Telefon;39;38;;;94;94;false
+poco-m3;POCO M3;Telefon;35;34;;;94;94;false
+poco-m3-pro-5g;POCO M3 Pro 5G;Telefon;40;40;;;94;94;false
+poco-m4-pro;POCO M4 Pro;Telefon;46;45;;;100;100;false
+poco-m6-pro;POCO M6 Pro;Telefon;58;58;;;100;100;false
+poco-m7-pro-5g;POCO M7 Pro 5G;Telefon;61;60;;;100;100;false
+poco-m8-5g;POCO M8 5G;Telefon;62;62;65;63;100;100;false
+poco-m8-pro-5g;POCO M8 Pro 5G;Telefon;75;75;80;78;100;100;false
+poco-x3-gt;POCO X3 GT;Telefon;54;53;;;100;100;false
+poco-x3-nfc;POCO X3 NFC;Telefon;49;48;;;100;100;false
+poco-x3-pro;POCO X3 Pro;Telefon;56;54;;;100;100;false
+poco-x4-pro-5g;POCO X4 Pro 5G;Telefon;54;53;;;100;100;false
+poco-x5-pro-5g;POCO X5 Pro 5G;Telefon;59;58;68;65;100;100;false
+poco-x6-5g;POCO X6 5G;Telefon;64;63;;;100;100;false
+poco-x7;POCO X7;Telefon;68;68;69;68;96;94;false
+poco-x8-pro-2026;POCO X8 Pro;Telefon;80;81;89;88;96;94;false
+poco-x8-pro-max-2026;POCO X8 Pro Max;Telefon;87;88;94;94;96;94;false
+r15;Ricoh GR IV;Kamera;61;67;44;59;72;100;false
+redmi-1;Redmi;Telefon;14;8;;;80;88;false
+redmi-12c;Redmi 12C;Telefon;28;27;9;9;94;94;false
+redmi-15;Redmi 15;Telefon;52;51;57;56;100;100;false
+redmi-15-5g-2026;Xiaomi Redmi 15 5G;Telefon;56;57;54;57;92;88;false
+redmi-15c-5g-2026;Xiaomi Redmi 15C 5G;Telefon;53;53;50;51;96;94;false
+redmi-17;Redmi 17;Telefon;48;48;46;46;96;94;false
+redmi-17-5g;Redmi 17 5G;Telefon;50;51;49;51;96;94;false
+redmi-1s;Redmi 1S;Telefon;10;6;;;86;88;false
+redmi-2;Redmi 2;Telefon;10;7;;;90;88;false
+redmi-3;Redmi 3;Telefon;15;12;;;90;88;false
+redmi-4;Redmi 4;Telefon;14;12;;;90;88;false
+redmi-5;Redmi 5;Telefon;13;10;;;90;88;false
+redmi-5-plus;Redmi 5 Plus;Telefon;20;17;;;94;94;false
+redmi-6;Redmi 6;Telefon;17;15;;;90;88;false
+redmi-6a;Redmi 6A;Telefon;13;10;;;90;88;false
+redmi-9a;Redmi 9A;Telefon;19;17;;;94;94;false
+redmi-a7-pro;Redmi A7 Pro;Telefon;41;41;43;46;90;88;false
+redmi-note;Redmi Note;Telefon;13;9;;;86;88;false
+redmi-note-10;Redmi Note 10;Telefon;40;39;;;100;100;false
+redmi-note-10-pro;Redmi Note 10 Pro;Telefon;53;52;;;100;100;false
+redmi-note-10s;Redmi Note 10S;Telefon;41;41;;;100;100;false
+redmi-note-11;Redmi Note 11;Telefon;45;44;;;100;100;false
+redmi-note-11-pro;Redmi Note 11 Pro;Telefon;53;52;56;55;100;100;false
+redmi-note-11-pro-plus-5g;Redmi Note 11 Pro+ 5G;Telefon;59;58;;;100;100;false
+redmi-note-12-pro;Redmi Note 12 Pro;Telefon;56;55;65;63;100;100;false
+redmi-note-12-pro-5g;Redmi Note 12 Pro 5G;Telefon;60;59;76;73;100;100;false
+redmi-note-13;Redmi Note 13;Telefon;55;55;63;62;100;100;false
+redmi-note-14;Redmi Note 14;Telefon;58;58;67;66;100;100;false
+redmi-note-15-5g-2026;Xiaomi Redmi Note 15 5G;Telefon;49;53;23;35;46;69;true
+redmi-note-15-pro-5g-2026;Xiaomi Redmi Note 15 Pro 5G;Telefon;73;73;90;90;96;94;false
+redmi-note-15-pro-plus-5g-2026;Xiaomi Redmi Note 15 Pro+ 5G;Telefon;73;74;83;83;96;94;false
+redmi-note-17-4g;Redmi Note 17 4G;Telefon;56;55;62;61;100;100;false
+redmi-note-17-5g;Redmi Note 17 5G;Telefon;57;57;53;52;100;100;false
+redmi-note-17-pro-5g;Redmi Note 17 Pro 5G;Telefon;70;70;75;73;100;100;false
+redmi-note-17-pro-max;Redmi Note 17 Pro Max;Telefon;73;73;75;73;100;100;false
+redmi-note-4g;Redmi Note 4G;Telefon;12;9;;;90;88;false
+redmi-note-5;Redmi Note 5;Telefon;23;21;;;94;94;false
+redmi-note-5-pro;Redmi Note 5 Pro;Telefon;25;23;;;94;94;false
+redmi-note-6-pro;Redmi Note 6 Pro;Telefon;23;21;;;94;94;false
+redmi-note-7;Redmi Note 7;Telefon;28;27;;;94;94;false
+redmi-note-8-pro;Redmi Note 8 Pro;Telefon;33;33;;;94;94;false
+redmi-note-9;Redmi Note 9;Telefon;34;33;26;26;94;94;false
+redmi-note-9-pro;Redmi Note 9 Pro;Telefon;41;40;;;94;94;false
+ree_a11s;Reeder A11S;Tablet;12;8;42;33;74;93;true
+ree_m10blue;Reeder M10 Blue Max LTE;Tablet;26;24;22;21;74;100;true
+ree_m11pro;Reeder M11 Pro Max;Tablet;37;37;77;77;100;93;false
+ree_t71;Reeder T71;Tablet;30;29;51;50;100;100;false
+retro02;Canon PowerShot SX740 HS;Kamera;24;24;9;10;100;100;false
+retro03;Canon IXUS 285 HS;Kamera;18;18;8;8;100;100;false
+retro04;Sony Cyber-shot DSC-T9;Kamera;16;12;19;15;79;100;false
+retro05;Sony Cyber-shot DSC-W110;Kamera;16;12;21;17;79;100;false
+retro06;Sony Cyber-shot DSC-TX9;Kamera;13;13;11;12;100;100;false
+retro07;Sony Cyber-shot DSC-W830;Kamera;25;23;;;79;100;false
+retro08;Fujifilm FinePix F30;Kamera;16;12;;;79;100;false
+retro09;Fujifilm FinePix F31fd;Kamera;16;12;;;79;100;false
+retro10;Fujifilm FinePix JV310;Kamera;22;19;31;28;79;100;false
+retro11;Casio Exilim EX-Z4;Kamera;16;12;21;17;79;100;false
+retro12;Nikon Coolpix P330;Kamera;25;23;;;79;100;false
+retro13;Olympus Stylus 710;Kamera;16;12;;;79;100;false
+retro14;Panasonic Lumix DMC-LX3;Kamera;21;18;;;79;100;false
+retro15;Canon EOS Rebel T7;Kamera;50;53;;;79;100;false
+rz01;Razer BlackShark V3 X HyperSpeed;Kulaklık;28;27;32;32;88;100;false
+rz02;Razer BlackShark V3 X HyperSpeed for PlayStation;Kulaklık;28;27;30;30;88;100;false
+rz03;Razer BlackShark V2 Pro (2023);Kulaklık;28;27;26;26;88;100;false
+rz04;Razer BlackShark V2 HyperSpeed;Kulaklık;28;27;29;29;88;100;false
+rz05;Razer Barracuda X Chroma;Kulaklık;28;27;27;27;88;100;false
+rz06;Razer Barracuda Pro;Kulaklık;69;75;76;77;88;100;false
+rz07;Razer Barracuda;Kulaklık;25;23;25;25;88;100;false
+rz08;Razer Kraken V4;Kulaklık;24;22;29;29;88;100;false
+rz09;Razer Kraken V4 X;Kulaklık;16;8;24;21;65;88;false
+rz10;Razer Kraken Kitty V3 Pro;Kulaklık;23;21;17;16;88;100;false
+rz11;Razer Kraken Kitty V3 X;Kulaklık;16;8;21;17;65;88;false
+rz12;Razer Kaira Pro HyperSpeed;Kulaklık;20;18;19;19;88;100;false
+rz13;Razer Kaira HyperSpeed;Kulaklık;20;18;21;21;88;100;false
+rz14;Razer Hammerhead V3;Kulaklık;56;60;60;61;88;88;false
+rz15;Razer Hammerhead Pro HyperSpeed;Kulaklık;10;6;16;16;88;100;false
+s1;Apple MacBook Air (M5);Dizüstü;52;52;63;61;100;100;false
+s16;Sony Alpha 1 II;Kamera;90;90;67;66;100;100;false
+s17;Sony Alpha 9 III;Kamera;73;73;36;36;100;100;false
+s18;Sony ZV-E10 II;Kamera;54;54;52;53;100;100;false
+s19;Sony RX1R III;Kamera;74;74;45;45;100;100;false
+s2;Samsung Galaxy S26 Ultra;Telefon;85;86;60;58;96;94;false
+s3;Apple iPad Pro (M5, 11");Tablet;82;82;59;59;100;100;false
+s4;Apple iPhone 17 Pro Max;Telefon;83;84;42;41;96;94;false
+s5;AirPods Pro 3;Kulaklık;67;67;70;65;92;75;false
+s6;Apple Watch Series 11 (42mm);Akıllı Saat;64;64;75;66;100;100;false
+s7;Samsung Galaxy S24;Telefon;74;74;57;54;96;94;false
+sam_a7lite;Samsung Galaxy Tab A7 Lite;Tablet;7;7;10;10;100;100;false
+sam_a8;Samsung Galaxy Tab A8;Tablet;22;21;23;24;100;100;false
+sam_a9plus;Samsung Galaxy Tab A9+;Tablet;38;37;26;27;100;100;false
+sam_active5;Samsung Galaxy Tab Active5 5G;Tablet;43;42;9;11;100;100;false
+sam_active5pro;Samsung Galaxy Tab Active5 Pro 5G;Tablet;54;53;17;19;100;100;false
+sam_s12plus;Samsung Galaxy Tab S12+;Tablet;86;88;77;82;95;100;false
+sam_s12ultra;Samsung Galaxy Tab S12 Ultra;Tablet;87;90;74;78;95;100;false
+sam_s6lite24;Samsung Galaxy Tab S6 Lite (2024);Tablet;33;32;14;15;100;100;false
+sam_s7fe;Samsung Galaxy Tab S7 FE;Tablet;37;36;3;4;100;100;false
+sam_s8;Samsung Galaxy Tab S8;Tablet;59;58;41;40;100;100;false
+sam_s8plus;Samsung Galaxy Tab S8+;Tablet;68;67;50;49;100;100;false
+sam_s8ultra;Samsung Galaxy Tab S8 Ultra;Tablet;70;69;47;46;100;100;false
+sam_s9feplus;Samsung Galaxy Tab S9 FE+;Tablet;55;54;15;17;100;100;false
+samsung-a57-5g-2026;Samsung Galaxy A57 5G;Telefon;61;65;45;56;64;88;true
+samsung-galaxy-a01;Samsung Galaxy A01;Telefon;14;12;;;90;88;false
+samsung-galaxy-a07-5g;Samsung Galaxy A07 5G;Telefon;48;48;58;59;96;94;false
+samsung-galaxy-a10;Samsung Galaxy A10;Telefon;15;12;;;90;88;false
+samsung-galaxy-a10s;Samsung Galaxy A10s;Telefon;18;16;;;90;88;false
+samsung-galaxy-a11;Samsung Galaxy A11;Telefon;20;18;;;94;94;false
+samsung-galaxy-a12;Samsung Galaxy A12;Telefon;29;28;9;9;94;94;false
+samsung-galaxy-a17-5g;Samsung Galaxy A17 5G;Telefon;53;54;45;49;90;88;false
+samsung-galaxy-a20;Samsung Galaxy A20;Telefon;23;21;;;94;94;false
+samsung-galaxy-a20s;Samsung Galaxy A20s;Telefon;20;18;;;94;94;false
+samsung-galaxy-a21s;Samsung Galaxy A21s;Telefon;28;27;;;94;94;false
+samsung-galaxy-a22;Samsung Galaxy A22;Telefon;38;38;;;94;94;false
+samsung-galaxy-a27-5g;Samsung Galaxy A27 5G;Telefon;56;55;58;56;100;100;false
+samsung-galaxy-a3-2016;Samsung Galaxy A3 (2016);Telefon;15;12;;;90;88;false
+samsung-galaxy-a30;Samsung Galaxy A30;Telefon;26;25;;;94;94;false
+samsung-galaxy-a31;Samsung Galaxy A31;Telefon;37;37;;;94;94;false
+samsung-galaxy-a32;Samsung Galaxy A32;Telefon;44;45;23;24;94;94;false
+samsung-galaxy-a37-5g;Samsung Galaxy A37 5G;Telefon;62;62;61;61;96;94;false
+samsung-galaxy-a40;Samsung Galaxy A40;Telefon;27;26;;;94;94;false
+samsung-galaxy-a41;Samsung Galaxy A41;Telefon;31;31;;;94;94;false
+samsung-galaxy-a5-2016;Samsung Galaxy A5 (2016);Telefon;18;15;;;90;88;false
+samsung-galaxy-a50;Samsung Galaxy A50;Telefon;41;40;;;94;94;false
+samsung-galaxy-a51;Samsung Galaxy A51;Telefon;44;43;;;94;94;false
+samsung-galaxy-a52;Samsung Galaxy A52;Telefon;53;52;24;21;100;100;false
+samsung-galaxy-a53;Samsung Galaxy A53 5G;Telefon;59;58;;;100;100;false
+samsung-galaxy-a7-2016;Samsung Galaxy A7 (2016);Telefon;20;18;;;90;88;false
+samsung-galaxy-a70;Samsung Galaxy A70;Telefon;39;39;;;94;94;false
+samsung-galaxy-a71;Samsung Galaxy A71;Telefon;44;44;;;94;94;false
+samsung-galaxy-a72;Samsung Galaxy A72;Telefon;54;53;;;100;100;false
+samsung-galaxy-a8-2015;Samsung Galaxy A8 (2015);Telefon;23;20;;;90;88;false
+samsung-galaxy-a80;Samsung Galaxy A80;Telefon;42;41;;;94;94;false
+samsung-galaxy-a90-5g;Samsung Galaxy A90 5G;Telefon;49;49;;;94;94;false
+samsung-galaxy-grand-prime;Samsung Galaxy Grand Prime;Telefon;11;6;;;86;81;false
+samsung-galaxy-j2-prime;Samsung Galaxy J2 Prime;Telefon;10;7;;;90;88;false
+samsung-galaxy-j3-2016;Samsung Galaxy J3 (2016);Telefon;21;18;;;58;81;true
+samsung-galaxy-j4-plus;Samsung Galaxy J4+ Plus;Telefon;15;12;;;90;88;false
+samsung-galaxy-j5;Samsung Galaxy J5;Telefon;15;12;;;90;88;false
+samsung-galaxy-j5-prime;Samsung Galaxy J5 Prime;Telefon;11;8;;;90;88;false
+samsung-galaxy-j7;Samsung Galaxy J7;Telefon;16;13;;;90;88;false
+samsung-galaxy-m20;Samsung Galaxy M20;Telefon;24;22;;;94;94;false
+samsung-galaxy-m31;Samsung Galaxy M31;Telefon;50;49;;;94;94;false
+samsung-galaxy-m51;Samsung Galaxy M51;Telefon;50;50;;;94;94;false
+samsung-galaxy-note;Samsung Galaxy Note;Telefon;17;13;;;86;88;false
+samsung-galaxy-note-10;Samsung Galaxy Note 10;Telefon;46;44;;;100;100;false
+samsung-galaxy-note-10-lite;Samsung Galaxy Note 10 Lite;Telefon;42;41;;;94;94;false
+samsung-galaxy-note-10-plus;Samsung Galaxy Note 10 Plus;Telefon;54;52;9;7;100;100;false
+samsung-galaxy-note-2;Samsung Galaxy Note II;Telefon;18;14;;;86;88;false
+samsung-galaxy-note-20;Samsung Galaxy Note 20;Telefon;50;48;3;2;100;100;false
+samsung-galaxy-note-20-ultra;Samsung Galaxy Note 20 Ultra;Telefon;63;61;17;13;100;100;false
+samsung-galaxy-note-3-neo;Samsung Galaxy Note 3 Neo;Telefon;19;16;;;90;88;false
+samsung-galaxy-note-4;Samsung Galaxy Note 4;Telefon;27;24;;;90;88;false
+samsung-galaxy-note-5;Samsung Galaxy Note 5;Telefon;27;25;;;94;94;false
+samsung-galaxy-s;Samsung Galaxy S;Telefon;20;15;;;76;88;false
+samsung-galaxy-s10;Samsung Galaxy S10;Telefon;45;43;;;100;100;false
+samsung-galaxy-s2;Samsung Galaxy S II;Telefon;17;12;;;86;88;false
+samsung-galaxy-s20;Samsung Galaxy S20;Telefon;57;56;;;100;100;false
+samsung-galaxy-s21;Samsung Galaxy S21;Telefon;61;59;;;100;100;false
+samsung-galaxy-s22;Samsung Galaxy S22;Telefon;65;64;43;37;100;100;false
+samsung-galaxy-s23;Samsung Galaxy S23;Telefon;67;66;47;40;100;100;false
+samsung-galaxy-s25;Samsung Galaxy S25;Telefon;75;75;64;61;96;94;false
+samsung-galaxy-s25-edge;Samsung Galaxy S25 Edge;Telefon;76;76;54;52;96;94;false
+samsung-galaxy-s25-fe;Samsung Galaxy S25 FE;Telefon;76;76;76;75;96;94;false
+samsung-galaxy-s26;Samsung Galaxy S26;Telefon;80;81;64;63;96;94;false
+samsung-galaxy-s26-plus;Samsung Galaxy S26+;Telefon;83;83;72;71;96;94;false
+samsung-galaxy-s3;Samsung Galaxy S III;Telefon;17;13;;;86;88;false
+samsung-galaxy-s3-mini;Samsung Galaxy S3 Mini;Telefon;16;11;;;84;88;false
+samsung-galaxy-s4;Samsung Galaxy S4;Telefon;21;17;;;86;88;false
+samsung-galaxy-s5;Samsung Galaxy S5;Telefon;24;22;;;96;94;false
+samsung-galaxy-s6;Samsung Galaxy S6;Telefon;25;23;;;94;94;false
+samsung-galaxy-s7;Samsung Galaxy S7;Telefon;31;29;;;100;100;false
+samsung-galaxy-s8;Samsung Galaxy S8;Telefon;34;32;;;100;100;false
+samsung-galaxy-s9;Samsung Galaxy S9;Telefon;35;34;;;100;100;false
+samsung-galaxy-tab-a-10-1-2019;Samsung Galaxy Tab A 10.1 (2019);Tablet;17;16;;;100;100;false
+samsung-galaxy-tab-s4;Samsung Galaxy Tab S4;Tablet;38;37;;;100;100;false
+samsung-galaxy-tab-s5e;Samsung Galaxy Tab S5e;Tablet;35;35;;;100;100;false
+samsung-galaxy-tab-s6;Samsung Galaxy Tab S6;Tablet;48;47;;;100;100;false
+samsung-galaxy-tab-s6-lite-2020;Samsung Galaxy Tab S6 Lite (2020);Tablet;32;30;4;5;100;100;false
+samsung-galaxy-z-flip8;Samsung Galaxy Z Flip8;Telefon;79;78;52;47;100;100;false
+samsung-galaxy-z-fold8;Samsung Galaxy Z Fold8;Telefon;82;82;39;34;100;100;false
+samsung-galaxy-z-fold8-ultra;Samsung Galaxy Z Fold8 Ultra;Telefon;84;84;42;37;100;100;false
+ss01;SteelSeries Arctis Nova Elite;Kulaklık;75;75;63;52;100;88;false
+ss02;SteelSeries Arctis Nova Pro Omni;Kulaklık;75;75;76;68;100;88;false
+ss03;SteelSeries Arctis Nova Pro;Kulaklık;16;8;12;9;65;75;false
+ss04;SteelSeries Arctis Nova 3 Wireless;Kulaklık;23;21;26;26;88;100;false
+ss05;SteelSeries Arctis Nova 7X Wireless;Kulaklık;25;23;22;21;88;100;false
+ss06;SteelSeries Arctis Nova 1;Kulaklık;16;8;23;19;65;88;false
+ss07;SteelSeries Arctis Nova 5 Wireless - South Park Edition;Kulaklık;26;25;25;24;88;100;false
+ss08;SteelSeries Arctis GameBuds;Kulaklık;62;67;68;70;88;100;false
+ss09;SteelSeries Arctis 7P+ Wireless;Kulaklık;20;18;20;20;88;100;false
+ss10;SteelSeries Arctis 7X Wireless;Kulaklık;22;20;22;22;88;100;false
+t21;Apple iPad 11 (A16);Tablet;47;46;27;27;100;100;false
+t22;Apple iPad Air 11 (M3);Tablet;55;54;17;18;100;100;false
+t23;Apple iPad Air 13 (M3);Tablet;60;59;18;19;100;100;false
+t24;Apple iPad Pro 13 (M5);Tablet;87;87;60;61;100;100;false
+t25;Samsung Galaxy Tab S11;Tablet;81;80;70;69;100;100;false
+t26;Samsung Galaxy Tab A11+;Tablet;44;45;66;68;74;100;true
+t27;Xiaomi Pad 7;Tablet;71;70;79;77;100;100;false
+t28;Xiaomi Pad 7 Pro;Tablet;78;77;87;85;100;100;false
+t29;Xiaomi Pad 8;Tablet;74;73;81;80;100;100;false
+t30;Xiaomi Pad 8 Pro;Tablet;82;81;88;87;100;100;false
+t31;Xiaomi Pad Mini;Tablet;77;76;67;66;100;100;false
+t32;HONOR Pad 10;Tablet;64;63;80;78;100;100;false
+t33;HONOR Pad V9;Tablet;70;69;79;77;100;100;false
+t34;Huawei MatePad 11.5 S 2026;Tablet;67;69;82;85;74;100;true
+t35;Huawei MatePad Pro 13.2 (2025);Tablet;77;79;52;59;74;100;true
+t36;Samsung Galaxy Tab A11;Tablet;21;21;28;28;100;100;false
+t37;Samsung Galaxy Tab S10 Lite;Tablet;50;49;44;45;100;100;false
+t38;Samsung Galaxy Tab S10+;Tablet;81;80;66;65;100;100;false
+t39;Samsung Galaxy Tab S10 Ultra;Tablet;83;82;67;66;100;100;false
+t40;Samsung Galaxy Tab S9;Tablet;67;66;65;63;100;100;false
+t41;Samsung Galaxy Tab S9+;Tablet;78;77;62;60;100;100;false
+t42;Samsung Galaxy Tab S9 Ultra;Tablet;81;80;57;56;100;100;false
+t44;Apple iPad Air 11 (M4);Tablet;62;61;37;37;100;100;false
+t45;Apple iPad Air 13 (M4);Tablet;68;67;36;36;100;100;false
+t46;Apple iPad Pro 13 (M4);Tablet;80;79;52;52;100;100;false
+t47;Xiaomi Redmi Pad 2;Tablet;48;48;69;68;100;100;false
+t48;Xiaomi Redmi Pad SE;Tablet;47;47;42;42;100;100;false
+t49;HONOR Pad X9a;Tablet;49;49;79;77;100;100;false
+t50;HONOR Pad 9;Tablet;56;56;51;51;100;100;false
+t51;Lenovo Idea Tab;Tablet;49;48;81;79;100;100;false
+t52;Lenovo Idea Tab Pro;Tablet;70;70;85;83;100;100;false
+t53;Lenovo Tab K11 Gen 2;Tablet;41;41;49;48;100;100;false
+t54;Huawei MatePad 11.5 S PaperMatte;Tablet;67;66;76;73;100;100;false
+t55;Google Pixel Tablet;Tablet;46;45;30;30;100;100;false
+tcl_10gen2;TCL Tab 10 Gen 2;Tablet;24;23;18;17;74;100;true
+tcl_10l2;TCL Tab 10L Gen 2;Tablet;13;9;35;28;74;100;true
+tcl_11gen2;TCL Tab 11 Gen2;Tablet;38;38;58;57;100;100;false
+tr_acer_aspire_go_16;Acer Aspire Go AG16-71P-592Y;Dizüstü;34;34;40;42;62;54;false
+tr_huawei_matebook_d16;Huawei MateBook D16 (i5-13420H);Dizüstü;31;31;46;44;70;46;false
+tr_lg_oled65b46la;LG OLED65B4 (OLED65B46LA);Televizyon;68;68;;;100;88;false
+tr_samsung_55q70d;Samsung 55Q70D (QE55Q70D);Televizyon;49;49;;;100;100;false
+tr_samsung_65s85d;Samsung 65S85D (QE65S85D);Televizyon;65;65;;;100;100;false
+tr_samsung_65s90h;Samsung 65S90H;Televizyon;81;81;89;81;100;100;false
+tr_tcl_50c6k;TCL 50C6K;Televizyon;68;73;92;94;87;88;false
+tr_tcl_65c7l;TCL 65C7L;Televizyon;72;79;83;87;77;75;false
+tr_tcl_75c6k;TCL 75C6K;Televizyon;75;81;84;85;87;88;false
+tr_tcl_85p8l;TCL 85P8L;Televizyon;77;83;91;92;87;88;false
+trend_2026090501;ASUS ROG Strix G16 G614PR-RV052;Dizüstü;72;72;57;54;100;100;false
+trend_2026090502;ASUS Zenbook 14 OLED UX3405;Dizüstü;51;51;55;53;100;100;false
+trend_2026090503;ASUS TUF Gaming A16 (2025) FA608UM;Dizüstü;75;75;98;97;100;100;false
+trend_2026090504;Acer Nitro 16 AN16-51-596G;Dizüstü;50;50;57;56;100;100;false
+trend_2026090505;Lenovo LOQ 15IRX10 83JE00K1TR;Dizüstü;41;41;21;21;100;100;false
+trend_2026090508;HP OMEN 16-am0044nt (CD8M2EA);Dizüstü;60;64;69;79;81;85;false
+trend_2026090509;Dell Inspiron 3530 I35301018TU;Dizüstü;35;35;59;59;96;100;false
+trend_2026090510;Lenovo IdeaPad Slim 3 15IRH10;Dizüstü;32;32;47;46;68;85;false
+trend_2026090511;MSI Thin 15 B13VE;Dizüstü;46;46;57;56;100;100;false
+trend_2026090512;ASUS ROG Strix G16 G615JH-RV052;Dizüstü;47;47;21;20;100;100;false
+trend_2026090513;ASUS ROG Strix G18 G814PP;Dizüstü;76;76;75;72;100;100;false
+trend_2026090514;Lenovo LOQ 15IRX10 83JE01BETR;Dizüstü;53;53;48;46;100;100;false
+trend_2026090515;MSI Thin 15 B13VE-2884TR;Dizüstü;46;46;57;56;100;100;false
+trend_2026090516;ASUS TUF Gaming F16 FX608JMR-RV024;Dizüstü;62;62;34;31;100;100;false
+trend_2026090517;HP Victus Gaming 15-fa2021nt (BV7V8EA);Dizüstü;42;42;37;36;100;100;false
+trend_2026090518;HP HyperX OMEN 15 15-ga0005nt (D2QD1EA);Dizüstü;49;49;77;76;100;100;false
+trend_2026090519;ASUS TUF Gaming A16 FA607NUQ-RL048;Dizüstü;51;51;76;75;100;100;false
+trend_2026090520;Lenovo LOQ Essential 15IRX11 83SC000QTR;Dizüstü;41;41;27;26;100;100;false
+trend_2026090521;Lenovo LOQ 15ARP10E 83S0002VTR;Dizüstü;39;39;49;48;100;100;false
+trend_2026090522;ASUS ROG Strix G16 G614PH-RV036;Dizüstü;64;64;47;45;100;100;false
+trend_2026090523;ASUS TUF Gaming F16 FX608JH-RV010;Dizüstü;49;49;34;33;100;100;false
+trend_2026090524;ASUS TUF Gaming F16 FX608JMR-RV078;Dizüstü;68;68;89;88;100;100;false
+trend_2026090525;Lenovo LOQ 15IRX10 83JE00ENTR K7;Dizüstü;42;42;6;6;100;100;false
+trend_2026090526;Lenovo LOQ 15IRX10 83JE012LTR;Dizüstü;42;42;23;22;100;100;false
+trend_2026090527;Huawei MateBook 14 2024 (53014NBF);Dizüstü;45;45;72;71;100;100;false
+trend_2026090528;Game Garaj Slayer R9T-5070Ti C2;Dizüstü;90;90;99;98;100;100;false
+trend_2026090529;Apple MacBook Air 13.6 M4 (MW0W3TU/A);Dizüstü;46;46;30;29;100;100;false
+trend_2026090530;Lenovo ThinkBook 16p G6 21U00014TX;Dizüstü;77;77;95;94;100;100;false
+trend_2026090531;Acer Nitro V 15 ANV15-52A7;Dizüstü;63;63;88;87;100;100;false
+trend_2026090532;HP Victus Gaming 15-fb3038nt (BX9U9EA);Dizüstü;48;48;76;76;100;100;false
+trend_2026090533;MSI Titan 18 HX Dragon Edition Draco Epic A2WJ-1223TR;Dizüstü;93;93;23;19;100;100;false
+trend_2026090534;MSI Raider 18 Max HX A2WJ-1059TR;Dizüstü;95;99;41;48;94;92;false
+trend_2026090535;MSI Raider A18 HX A9WIG-092TR;Dizüstü;88;88;40;35;100;100;false
+trend_2026090536;MSI Raider 18 Max HX A2WI-1040TR;Dizüstü;92;95;73;78;94;92;false
+trend_2026090537;MSI Stealth 18 HX AI A2WI-081TR;Dizüstü;83;83;51;47;100;100;false
+trend_2026090538;MSI Raider 16 Max HX B2WJ-022TR;Dizüstü;86;88;31;36;94;92;false
+trend_2026090539;MSI Raider 16 Max HX B2WI-092TR;Dizüstü;86;88;66;70;94;92;false
+trend_2026090540;ASUS ROG Zephyrus G16 GU606AX-TB044;Dizüstü;92;92;51;46;100;100;false
+trend_2026090541;ASUS ROG Strix SCAR 18 G835LXG-TQ548;Dizüstü;93;96;44;50;94;92;false
+trend_2026090542;Casper Excalibur G915.356H-EN70A-C;Dizüstü;74;74;51;47;100;100;false
+trend_2026090543;Casper Excalibur G915.356H-EX70A-C;Dizüstü;74;74;60;56;100;100;false
+trend_2026090544;MSI Stealth A16 AI+ B3WI-003TR;Dizüstü;82;82;58;54;100;100;false
+trend_2026090547;ASUS ROG Strix SCAR 18 G835LXG-TQ378W;Dizüstü;90;90;37;33;100;100;false
+trend_2026090549;Lenovo ThinkBook 16p G6 IAX 21R0001JTX023;Dizüstü;88;88;63;59;100;100;false
+trend_2026090551;Lenovo ThinkBook 16p G6 IAX 21R0001JTXAT30;Dizüstü;87;87;90;88;100;100;false
+trend_2026090552;Lenovo ThinkBook 16p G6 21U00013TX;Dizüstü;87;87;99;99;100;100;false
+trend_2026090553;Dell Pro Max 18 Plus 64GB/4TB;Dizüstü;82;85;25;29;94;92;false
+trend_2026090555;HP OMEN Gaming 16-ap00014nta60;Dizüstü;83;83;89;87;100;100;false
+trend_2026090559;Lenovo LOQ 17IRX10 83JE012MTR;Dizüstü;45;45;34;33;100;100;false
+trend_2026090560;Lenovo Yoga Pro 7 82Y7004LTX;Dizüstü;55;55;90;89;100;100;false
+trend_2026090561;Acer Nitro V 16 ANV16-71-751Z NH.QTMEY.001;Dizüstü;53;53;86;85;100;100;false
+trend_2026090562;HP OMEN Slim Gaming 16-an0004nt (BQ2D2EA);Dizüstü;49;50;76;79;87;85;false
+trend_2026090563;Lenovo LOQ 15AHP10 83JG00BMTR;Dizüstü;45;45;30;29;100;92;false
+trend_2026090564;Game Garaj Slayer R9M3D XL-5070 C3;Dizüstü;73;80;94;98;81;77;false
+trend_2026090565;Game Garaj Slayer R9T-5070 V2 C2;Dizüstü;76;83;94;98;81;77;false
+trend_2026090566;MSI Katana 17 HX B14WGK-048XTR FR38;Dizüstü;80;80;86;84;100;100;false
+trend_2026090567;Lenovo Legion Pro 5 83F3008BTR;Dizüstü;76;76;79;77;100;100;false
+trend_2026090568;Lenovo Legion 5 15IAX10 83F0008BTRP55;Dizüstü;75;75;78;75;100;92;false
+trend_2026090569;MSI Cyborg 17 B13WFKGA94-092XTRA94;Dizüstü;65;65;26;23;100;100;false
+trend_2026090570;MSI Cyborg 17 B13WFKG-091XTR K34;Dizüstü;65;65;46;43;100;100;false
+trend_2026090574;ASUS ROG Strix G16 G615PR;Dizüstü;73;79;35;53;81;77;false
+trend_2026090575;Acer Predator Helios Neo 16 AI PHN16-73;Dizüstü;77;77;81;78;100;100;false
+trend02;Insta360 X6;Kamera;62;55;79;66;59;100;true
+trend04;DJI Osmo Pocket 4;Kamera;54;54;71;72;100;100;false
+trend06;Sony RX10 V;Kamera;40;40;6;6;93;89;false
+trend07;Canon EOS R6 V;Kamera;80;80;79;79;100;100;false
+trend08;Sony a7R VI;Kamera;88;88;79;78;100;100;false
+trend10;SJCAM SJ30;Kamera;45;55;78;92;52;67;true
+trend11;Akaso 360 Standart;Kamera;67;55;97;88;59;89;true
+trend14;Sony A7 V;Kamera;79;79;78;77;100;100;false
+tv1;Vestel 55UA9540;Televizyon;21;21;9;6;100;88;false
+tv10;TCL 65T8D;Televizyon;73;73;89;84;100;100;false
+tv100;LG OLED97G64LW;Televizyon;78;90;28;29;74;88;false
+tv101;LG OLED97G54LW;Televizyon;78;90;38;41;74;88;false
+tv102;TCL 115X955 Max;Televizyon;48;52;1;1;74;75;false
+tv103;Samsung 115MR95;Televizyon;77;89;30;30;74;88;false
+tv104;TCL 115C7K;Televizyon;70;80;14;11;74;88;false
+tv105;Samsung 115QN90F;Televizyon;70;79;9;6;74;88;false
+tv106;Samsung 83S95F;Televizyon;73;84;58;64;74;88;false
+tv107;Samsung 98QN990F;Televizyon;74;84;28;27;74;88;false
+tv108;LG OLED83W69LA;Televizyon;75;86;48;53;74;88;false
+tv109;LG OLED83G64LW;Televizyon;75;86;51;57;74;88;false
+tv11;LG OLED55C54LA;Televizyon;69;69;77;66;100;100;false
+tv110;LG OLED83G55LW;Televizyon;75;86;54;60;74;88;false
+tv111;Samsung 77S95F;Televizyon;72;82;57;62;74;88;false
+tv112;LG OLED83M59LA;Televizyon;75;86;60;67;74;88;false
+tv113;LG 115QNED93B6;Televizyon;70;79;23;21;74;88;false
+tv114;TCL 98C8L;Televizyon;70;80;41;43;74;88;false
+tv115;Philips 77OLED810;Televizyon;77;89;72;80;74;88;false
+tv116;LG OLED77G64LW;Televizyon;73;84;65;72;74;88;false
+tv117;LG OLED77G55LW;Televizyon;73;84;53;59;74;88;false
+tv118;Samsung 65S95H;Televizyon;69;79;63;69;74;88;false
+tv119;LG OLED83C64LA;Televizyon;75;75;68;51;100;100;false
+tv12;LG OLED55C64LA;Televizyon;69;69;79;70;100;100;false
+tv120;LG OLED77M59LA;Televizyon;73;84;67;74;74;75;false
+tv121;Samsung 83S90H;Televizyon;73;73;62;43;100;100;false
+tv122;Samsung 98QN90F;Televizyon;70;79;44;47;74;88;false
+tv123;Samsung 85QN990F;Televizyon;71;81;28;27;74;88;false
+tv124;Samsung 85R95H;Televizyon;67;75;45;42;61;100;true
+tv125;Samsung 85QN900D;Televizyon;71;81;55;60;74;88;false
+tv126;LG OLED83C54LA;Televizyon;72;83;60;66;74;88;false
+tv127;Samsung 65S95F;Televizyon;69;79;58;64;74;88;false
+tv128;Samsung 98QN100B;Televizyon;74;84;51;56;74;88;false
+tv129;Philips 65OLED810;Televizyon;74;85;83;90;74;88;false
+tv13;iFFALCON 75U95A;Televizyon;70;70;83;75;100;100;false
+tv130;Samsung 85QN900F;Televizyon;68;77;36;36;74;88;false
+tv131;Samsung 83S90F;Televizyon;70;79;53;58;74;88;false
+tv132;Samsung 75QN990F;Televizyon;68;78;44;46;74;88;false
+tv133;Samsung 75QN900D;Televizyon;68;78;52;56;74;88;false
+tv134;TCL 85C7K;Televizyon;63;71;33;32;74;88;false
+tv135;Samsung 77S90F;Televizyon;68;77;58;64;74;88;false
+tv136;LG OLED65G55LW;Televizyon;70;80;53;58;74;88;false
+tv137;Samsung 75M80H;Televizyon;59;66;61;65;74;88;false
+tv14;TCL 55T8C;Televizyon;61;61;77;69;100;100;false
+tv15;LG 55QNED87B6A;Televizyon;60;60;74;65;100;88;false
+tv16;iFFALCON 55U65A;Televizyon;40;40;53;48;100;100;false
+tv18;LG 65QNED70B6C;Televizyon;43;43;34;25;100;100;false
+tv19;iFFALCON 50U95A;Televizyon;74;74;97;95;100;100;false
+tv2;Samsung 55QN80F;Televizyon;67;67;81;73;100;88;false
+tv20;iFFALCON 65U75A;Televizyon;56;56;68;60;100;100;false
+tv21;Philips 55OLED810;Televizyon;81;81;90;84;100;100;false
+tv22;Onvo 50VQ90F3UA;Televizyon;43;43;66;63;100;100;false
+tv23;LG OLED65C64LA;Televizyon;71;71;75;63;100;100;false
+tv24;LG 65QNED87B6A;Televizyon;63;63;67;56;100;88;false
+tv25;Next YE-65IDWG11;Televizyon;53;53;68;61;100;100;false
+tv26;LG 55QNED70B6C;Televizyon;40;40;31;23;100;100;false
+tv27;LG OLED65C54LA;Televizyon;71;71;72;58;100;100;false
+tv28;LG 65QNED93A6A;Televizyon;65;65;76;66;100;88;false
+tv29;TCL 65C8L;Televizyon;87;87;95;92;100;100;false
+tv3;LG OLED55B4 (OLED55B46LA);Televizyon;66;66;79;71;100;100;false
+tv30;TCL 75C7L;Televizyon;85;85;93;88;100;100;false
+tv31;Onvo 65VQ90F3UA;Televizyon;47;47;62;56;100;100;false
+tv32;Onvo 55VQ90F3UA;Televizyon;44;44;64;59;100;100;false
+tv33;LG OLED65B65LA;Televizyon;69;69;76;65;100;100;false
+tv34;TCL 50P7L;Televizyon;38;38;49;43;100;100;false
+tv35;TCL 55Q6C;Televizyon;78;78;96;94;100;100;false
+tv36;TCL 55P8L;Televizyon;53;53;62;53;100;100;false
+tv37;LG OLED65G64LW;Televizyon;74;74;72;58;100;100;false
+tv38;Philips 55OLED760;Televizyon;74;74;89;83;100;100;false
+tv4;TCL 65P8L;Televizyon;79;79;94;91;100;100;false
+tv41;Samsung 50U8000F;Televizyon;22;22;12;8;100;100;false
+tv42;TCL 65Q6C;Televizyon;80;80;94;91;100;100;false
+tv44;Samsung 75QN70F;Televizyon;63;63;60;46;100;100;false
+tv45;Hi-Level 32HRT900;Televizyon;15;15;26;26;100;100;false
+tv46;TCL 55P8K;Televizyon;67;67;87;82;100;100;false
+tv47;TCL 65T61C;Televizyon;33;33;20;14;100;100;false
+tv48;Samsung 65Q7FA;Televizyon;37;37;20;13;100;88;false
+tv5;iFFALCON 55U95A;Televizyon;66;66;82;75;100;100;false
+tv50;TCL 55C6K;Televizyon;78;78;96;93;100;100;false
+tv6;Samsung 55QN70F;Televizyon;58;58;68;58;100;100;false
+tv65m80h;Samsung 65M80H;Televizyon;72;72;89;84;100;100;false
+tv7;TCL 75P8L;Televizyon;82;82;94;91;100;100;false
+tv8;Samsung 65QN70F;Televizyon;60;60;62;50;100;100;false
+tv9;Next YE-65IDWP14;Televizyon;79;79;96;94;100;100;false
+tvbrand003;Beko B55 E 895 A;Televizyon;29;28;21;13;74;75;false
+tvbrand004;Beko B55 OLED D 975 A;Televizyon;58;64;48;50;74;88;false
+tvbrand009;Regal 55V01900;Televizyon;29;27;29;22;74;75;false
+tvbrand010;Regal 55A11750;Televizyon;29;28;23;15;74;88;false
+tvbrand013;Toshiba 55QL5D63DT;Televizyon;29;28;19;12;74;75;false
+tvbrand014;Toshiba 65UL3063DT;Televizyon;32;31;;;74;75;false
+tvbrand015;Xiaomi TV A 65 2026;Televizyon;32;31;24;17;74;75;false
+tvbrand016;Xiaomi TV A Pro 75 2026;Televizyon;42;42;37;29;100;100;false
+tvbrand019;Sunny SN50QMN252;Televizyon;40;41;57;57;74;88;false
+tvbrand020;Sunny SN055LED071;Televizyon;29;27;;;74;63;false
+tvbrand021;Dijitsu 55DQ33000;Televizyon;29;28;;;74;75;false
+tvbrand022;Dijitsu 50DG29000;Televizyon;28;26;33;25;74;88;false
+tvbrand025;Skytech 55ST1305;Televizyon;29;28;;;74;63;false
+tvbrand026;Skytech 55ST1405;Televizyon;41;43;55;55;74;88;false
+tvbrand027;Axen AX65QUMLN-W02M;Televizyon;43;45;51;50;74;88;false
+tvbrand028;Axen AX55QUPRL-W02M;Televizyon;40;42;55;55;74;88;false
+tvbrand029;Hi-Level HL55QUPRL-W02S;Televizyon;40;42;53;52;74;88;false
+tvbrand030;Hi-Level HL65QUMLN-W02S;Televizyon;43;45;49;48;74;88;false
+tvbrand031;Onvo 55OVF5000AQ;Televizyon;41;43;56;55;74;88;false
+tvbrand032;Onvo 65OVF9000UQ;Televizyon;43;46;52;52;74;88;false
+tvbrand033;Awox B225500UHD/S/V;Televizyon;29;27;;;74;75;false
+tvbrand034;Awox B225800UHD/S/V;Televizyon;29;28;;;74;75;false
+tvbrand035;SEG 65SBU740;Televizyon;32;32;25;18;74;63;false
+tvbrand036;SEG 50SBU705;Televizyon;28;26;31;24;74;63;false
+tvbrand039;Sony XR-55X93J;Televizyon;37;38;;;74;75;false
+tvbrand040;Sony KD-55X9305C;Televizyon;45;48;;;74;75;false
+tvpop001;Samsung 55Q80F;Televizyon;47;51;35;31;74;75;false
+tvpop002;Samsung 65Q80F;Televizyon;50;54;33;29;74;75;false
+tvpop003;Samsung 75Q80F;Televizyon;52;57;30;26;74;75;false
+tvpop004;Samsung 65QN80F;Televizyon;59;66;50;52;74;75;false
+tvpop005;Samsung 75QN80F;Televizyon;64;73;53;56;74;75;false
+tvpop006;Samsung 65QN90F;Televizyon;62;70;52;55;74;75;false
+tvpop007;Samsung 75QN90F;Televizyon;64;73;47;49;74;75;false
+tvpop008;Samsung 65S90F;Televizyon;65;74;62;68;74;88;false
+tvpop009;TCL 65C7K;Televizyon;58;65;48;50;74;88;false
+tvpop010;TCL 75C7K;Televizyon;61;68;49;51;74;88;false
+tvpop011;TCL 85C6K;Televizyon;60;68;55;58;74;88;false
+tvpop012;TCL 75C8L;Televizyon;65;73;48;51;74;88;false
+tvpop013;TCL 98C6K;Televizyon;63;71;50;53;74;88;false
+tvpop014;TCL 55Q7C;Televizyon;35;35;10;5;74;75;false
+tvpop015;TCL 65Q7C;Televizyon;37;38;11;6;74;75;false
+tvpop016;iFFALCON 55U85A;Televizyon;53;58;72;76;74;88;false
+tvpop017;iFFALCON 65U85A;Televizyon;56;61;64;68;74;88;false
+tvpop018;iFFALCON 75U85A;Televizyon;58;64;65;70;74;88;false
+tvpop019;iFFALCON 43U65;Televizyon;38;39;55;54;74;88;false
+tvpop020;iFFALCON 98U95A;Televizyon;63;71;51;54;74;88;false
+tvpop021;iFFALCON 85U95A;Televizyon;60;68;61;65;74;88;false
+tvpop022;LG 86QNED87B6A;Televizyon;64;73;64;69;74;88;false
+tvpop023;LG 100QNED86A6;Televizyon;57;64;22;18;74;88;false
+tvpop024;LG OLED77W69LA;Televizyon;73;84;54;59;74;88;false
+tvpop025;Philips 65OLED808;Televizyon;74;85;74;82;74;75;false
+tvpop026;Philips 65OLED760;Televizyon;68;77;78;85;74;88;false
+tvpop027;Philips 75MLED910;Televizyon;67;76;70;76;74;88;false
+tvpop028;Philips 65PUS9000;Televizyon;55;61;48;49;74;88;false
+tvpop029;Philips 75MLED810;Televizyon;64;73;75;82;74;88;false
+tvpop030;Philips 55PUS9000;Televizyon;53;58;56;58;74;88;false
+tvpop031;Philips 65PUS8909;Televizyon;43;46;13;8;74;88;false
+tvpop032;Philips 65MLED810;Televizyon;62;70;70;76;74;88;false
+tvpop033;Philips 50PUS9000;Televizyon;40;41;20;14;74;75;false
+tvpop034;Philips 55PUS8909;Televizyon;41;43;26;20;74;88;false
+tvpop035;Philips 55MLED810;Televizyon;60;67;79;85;74;75;false
+tvsearch001;Vestel 65QT9850;Televizyon;43;54;41;58;52;50;true
+tvsearch002;Vestel 55QT9850;Televizyon;41;51;40;54;52;50;true
+tvsearch003;Vestel 50QT9850;Televizyon;40;49;42;56;52;50;true
+tvsearch004;Vestel 75UG9750;Televizyon;35;41;13;13;52;63;true
+tvsearch005;Vestel 55UG9760;Televizyon;30;34;22;22;52;63;true
+tvsearch006;Vestel 65UG9760;Televizyon;33;37;;;52;25;true
+tvsearch007;Vestel 50UG9760;Televizyon;29;32;;;52;25;true
+tvsearch008;Vestel 43UG9760;Televizyon;28;30;;;52;25;true
+tvsearch017;Beko B65 OLED D 975 A;Televizyon;58;55;52;32;52;63;true
+tvsearch018;Beko B65 E 895 A;Televizyon;33;37;;;52;25;true
+tvsearch019;Beko B50 E 895 A;Televizyon;29;32;21;20;52;63;true
+tvsearch020;Beko B43 E 895 A;Televizyon;28;30;;;52;25;true
+tvsearch021;Beko B50K 790G;Televizyon;29;32;;;52;25;true
+tvsearch022;Beko B43K 690;Televizyon;28;30;;;52;25;true
+tvsearch023;Beko B55K 790G;Televizyon;30;34;;;52;25;true
+tvsearch024;Beko B65K 790G;Televizyon;33;37;;;52;25;true
+tvsearch025;Toshiba 70QA5D63DT;Televizyon;45;55;32;45;52;63;true
+tvsearch026;Toshiba 70UA5D63DT;Televizyon;34;39;21;23;52;63;true
+tvsearch027;Toshiba 65QA5D63DT;Televizyon;33;37;;;52;25;true
+tvsearch028;Toshiba 55QA5D63DT;Televizyon;30;34;;;52;25;true
+tvsearch029;Toshiba 55UL3063DT;Televizyon;30;34;;;52;25;true
+tvsearch030;Toshiba 50UL3063DT;Televizyon;29;32;;;52;25;true
+tvsearch031;Toshiba 43UL3063DT;Televizyon;28;30;;;52;25;true
+tvsearch043;Regal 55RT01900;Televizyon;30;34;31;33;52;50;true
+tvsearch044;Regal 50RT01900;Televizyon;29;32;28;28;52;50;true
+tvsearch045;Regal 50R75U01;Televizyon;29;32;25;25;52;50;true
+tvsearch046;Regal 50V01900;Televizyon;29;32;25;25;52;50;true
+tvsearch047;Regal 43A11750;Televizyon;28;30;29;29;52;63;true
+tvsearch048;Regal 43T01900;Televizyon;28;30;32;32;52;63;true
+tvsearch049;Regal 43T01750;Televizyon;28;30;;;52;25;true
+tvsearch061;Xiaomi TV A Pro 55 2026;Televizyon;30;34;29;31;52;38;true
+tvsearch062;Xiaomi TV A Pro 65 2026;Televizyon;33;37;24;26;52;38;true
+tvsearch063;Xiaomi TV A 55 2026;Televizyon;30;34;31;33;52;38;true
+tvsearch073;Sunny SN75QLEDM-W02M;Televizyon;46;55;46;59;52;63;true
+tvsearch074;Sunny SN65LEDS-W03M;Televizyon;43;54;40;57;52;63;true
+tvsearch075;Sunny SN75LEDB252;Televizyon;35;41;20;23;52;63;true
+tvsearch076;Sunny SN55LEDS-W03M;Televizyon;41;51;44;60;52;63;true
+tvsearch077;Sunny SN65QMN252;Televizyon;43;54;53;72;52;63;true
+tvsearch078;Sunny SN65FMN252;Televizyon;33;37;26;28;52;63;true
+tvsearch079;Sunny SN65FMN503;Televizyon;33;37;25;27;52;50;true
+tvsearch080;Sunny SN55QUPRL-T08I;Televizyon;41;51;57;74;52;50;true
+tvsearch081;Dijitsu 75DG22000;Televizyon;35;41;29;34;52;63;true
+tvsearch082;Dijitsu 65DG22000;Televizyon;33;37;30;34;52;63;true
+tvsearch083;Dijitsu 65OVF5000;Televizyon;33;37;;;52;25;true
+tvsearch084;Dijitsu 55DG22000;Televizyon;30;34;33;35;52;63;true
+tvsearch085;Dijitsu 50DG22000;Televizyon;29;32;30;31;52;63;true
+tvsearch086;Dijitsu 43DG22000;Televizyon;28;30;;;52;25;true
+tvsearch087;Dijitsu 55DG32000;Televizyon;30;34;;;52;25;true
+tvsearch088;Dijitsu 65DG32000;Televizyon;33;37;;;52;25;true
+tvsearch097;Skytech Q65ST3405;Televizyon;43;54;59;78;52;50;true
+tvsearch098;Skytech 65ST4105;Televizyon;33;37;28;31;52;63;true
+tvsearch099;Skytech Q50ST1405;Televizyon;40;49;60;76;52;50;true
+tvsearch100;Skytech Q50ST3405;Televizyon;40;49;63;79;52;63;true
+tvsearch101;Skytech 55ST4105;Televizyon;30;34;35;38;52;50;true
+tvsearch102;Skytech 55ST2104;Televizyon;30;34;30;32;52;63;true
+tvsearch103;Skytech 43ST1405;Televizyon;28;30;38;39;52;50;true
+tvsearch104;Skytech 43ST3203;Televizyon;28;30;40;42;52;63;true
+tvsearch105;Axen AX65QUPRL-W02M;Televizyon;43;54;;;52;25;true
+tvsearch106;Axen AX55QUMLN-W02M;Televizyon;41;51;;;52;25;true
+tvsearch107;Axen AX50QUPRL-W02M;Televizyon;40;49;59;76;52;63;true
+tvsearch108;Axen AX43QUPRL-W02M;Televizyon;39;47;;;52;25;true
+tvsearch109;Axen AX50QUMLN-W02M;Televizyon;40;49;;;52;25;true
+tvsearch110;Axen AX65QUPRL-W02S;Televizyon;43;54;;;52;25;true
+tvsearch111;Axen AX55QUPRL-W02S;Televizyon;41;51;;;52;25;true
+tvsearch112;Axen AX43QUPRL-W02S;Televizyon;39;47;;;52;25;true
+tvsearch113;Hi-Level HL50QUPRL-W02S;Televizyon;40;49;;;52;25;true
+tvsearch114;Hi-Level HL43QUPRL-W02S;Televizyon;39;47;;;52;25;true
+tvsearch115;Hi-Level HL55QUMLN-W02S;Televizyon;41;51;;;52;25;true
+tvsearch116;Hi-Level HL65QUPRL-W02S;Televizyon;43;54;;;52;25;true
+tvsearch117;Hi-Level HL50QUMLN-W02S;Televizyon;40;49;;;52;25;true
+tvsearch118;Hi-Level HL43QUMLN-W02S;Televizyon;39;47;;;52;25;true
+tvsearch119;Hi-Level HL55UHD2025;Televizyon;30;34;;;52;38;true
+tvsearch120;Onvo 65OVF9001UQ;Televizyon;43;54;54;72;52;63;true
+tvsearch121;Onvo 65OVF5000AQ;Televizyon;33;37;;;52;25;true
+tvsearch122;Onvo OV70F500;Televizyon;34;39;26;30;52;63;true
+tvsearch123;Onvo 65OV9000U;Televizyon;33;37;29;32;52;63;true
+tvsearch124;Onvo 55OVF9250UQ;Televizyon;41;51;57;74;52;63;true
+tvsearch133;SEG 55SBU740;Televizyon;30;34;;;52;38;true
+tvsearch134;SEG 50SBU740;Televizyon;29;32;;;52;38;true
+tvsearch135;SEG 65SBU705;Televizyon;33;37;;;52;38;true
+tvsearch136;SEG 55SBU705;Televizyon;30;34;;;52;38;true
+tvsearch137;SEG 50SBU700;Televizyon;29;32;;;52;38;true
+tvsearch138;SEG 43SBU700;Televizyon;28;30;;;52;38;true
+tvsearch139;SEG 55SBU700;Televizyon;30;34;;;52;38;true
+tvsearch140;SEG 43SBU705;Televizyon;28;30;;;52;38;true
+tvsearch149;Sony XR-85Z9K;Televizyon;66;76;;;65;50;false
+tvsearch150;Sony XR-65A75K;Televizyon;67;78;;;65;50;false
+tvsearch151;Sony KD-65AG9;Televizyon;67;78;;;65;50;false
+tvsearch152;Sony XR-55A80K;Televizyon;64;75;;;65;50;false
+tvsearch153;Sony KE-65A8;Televizyon;67;78;;;65;50;false
+tvsearch154;Sony KD-65A8;Televizyon;67;78;;;65;50;false
+tvsearch155;Sony XR-55A95K;Televizyon;64;75;;;65;50;false
+tvsearch156;Sony XR-55A90J;Televizyon;64;75;;;65;50;false
+u1;iPhone 18 Pro;Telefon;80;90;36;62;78;81;false
+vivo-x300-ultra-2026;vivo X300 Ultra;Telefon;85;91;45;60;86;75;false
+x_17t;Xiaomi 17T;Telefon;80;81;79;79;96;94;false
+x_17t_pro;Xiaomi 17T Pro;Telefon;88;89;90;90;96;94;false
+x1;Xiaomi Redmi Note 13 Pro;Telefon;56;56;57;58;96;94;false
+x10;HP Pavilion 15-eg2002nt;Dizüstü;26;26;65;65;100;100;false
+x11;HP Omen 16;Dizüstü;46;46;68;67;100;100;false
+x12;ASUS Vivobook 15 X1504VA-NJ009W;Dizüstü;18;18;13;13;100;100;false
+x13;Asus ROG Strix G16;Dizüstü;78;78;52;49;100;100;false
+x14;Acer Aspire 5 A515-56G NX.AT1EY.001;Dizüstü;18;17;58;57;87;100;false
+x15;Acer Nitro Lite 16;Dizüstü;33;33;18;18;100;100;false
+x16;Monster Abra A5 V21.6;Dizüstü;31;31;11;11;100;100;false
+x17;Casper Excalibur G915.1362-CQ70A-C;Dizüstü;62;62;69;67;100;100;false
+x18;Samsung Galaxy A55;Telefon;60;61;45;48;92;88;false
+x19;Huawei Nova 12;Telefon;54;56;43;49;86;81;false
+x2;POCO X6 Pro;Telefon;67;68;67;69;92;88;false
+x20;Realme 12 Pro+;Telefon;61;62;65;68;92;88;false
+x21;Tune 510BT;Kulaklık;14;14;26;31;100;100;false
+x22;Soundcore R50i NC;Kulaklık;70;70;87;85;100;75;false
+x23;Galaxy Buds3;Kulaklık;76;76;86;82;92;88;false
+x24;WF-C510;Kulaklık;23;23;28;31;100;88;false
+x25;Sony Alpha a6400;Kamera;48;48;48;48;100;100;false
+x26;Nikon Z50;Kamera;49;49;46;47;100;100;false
+x27;GoPro HERO12 Black;Kamera;38;38;41;43;100;89;false
+x28;Samsung Galaxy Tab S9 FE;Tablet;50;50;34;34;100;100;false
+x29;Huawei MatePad 11.5;Tablet;53;52;67;65;100;100;false
+x3;Reeder P13 Blue Max;Telefon;28;27;;;90;88;false
+x30;Lenovo Tab M10 Plus;Tablet;24;23;13;14;100;100;false
+x31;Samsung Galaxy Watch7;Akıllı Saat;61;61;78;69;100;100;false
+x32;Huawei Watch GT 5;Akıllı Saat;60;60;77;66;100;100;false
+x33;Garmin Forerunner 165;Akıllı Saat;52;52;41;24;100;100;false
+x34;TCL 55C655;Televizyon;46;46;40;30;100;100;false
+x35;Philips 55PUS8118;Televizyon;25;25;21;17;100;100;false
+x36;Vestel 65UA9500;Televizyon;22;22;8;5;100;88;false
+x37;Lenovo IdeaPad Slim 3;Dizüstü;19;19;59;59;100;100;false
+x38;MSI Katana 15;Dizüstü;41;41;67;66;100;100;false
+x4;Casper Excalibur G870.1362-BFB0X-B;Dizüstü;42;42;57;57;100;100;false
+x5;Redmi Buds 5;Kulaklık;71;71;85;83;100;75;false
+x6;Xiaomi Pad 6;Tablet;64;62;87;84;100;100;false
+x7;Amazfit GTS 4;Akıllı Saat;51;51;60;41;100;83;false
+x8;Canon EOS R50;Kamera;49;49;50;51;100;100;false
+x9;Xiaomi TV A Pro 55;Televizyon;33;33;31;25;100;88;false
+xia_6spro;Xiaomi Pad 6S Pro 12.4;Tablet;79;77;92;90;100;100;false
+xia_redmipro;Xiaomi Redmi Pad Pro;Tablet;62;62;74;73;100;100;false
+xia_redmise87;Xiaomi Redmi Pad SE 8.7;Tablet;29;29;44;44;100;100;false
+xiaomi-11t-pro;Xiaomi 11T Pro;Telefon;68;69;;;94;94;false
+xiaomi-15t-pro-2025;Xiaomi 15T Pro;Telefon;79;82;65;71;90;88;false
+xiaomi-17-2026;Xiaomi 17;Telefon;83;87;62;69;90;88;false
+xiaomi-17-ultra-2026;Xiaomi 17 Ultra;Telefon;84;88;56;63;90;88;false
+xiaomi-18-pro;Xiaomi 18 Pro;Telefon;94;94;76;72;100;100;false
+xiaomi-18-pro-max;Xiaomi 18 Pro Max;Telefon;96;96;77;73;100;100;false
+xiaomi-mi-10;Xiaomi Mi 10;Telefon;59;59;;;94;94;false
+xiaomi-mi-2;Xiaomi Mi 2;Telefon;13;8;;;86;88;false
+xiaomi-mi-3;Xiaomi Mi 3;Telefon;18;13;;;86;88;false
+xiaomi-mi-4;Xiaomi Mi 4;Telefon;21;17;;;86;88;false
+xiaomi-mi-5;Xiaomi Mi 5;Telefon;22;19;;;94;94;false
+xiaomi-mi-6;Xiaomi Mi 6;Telefon;29;27;;;94;94;false
+xiaomi-mi-8;Xiaomi Mi 8;Telefon;36;34;;;94;94;false
+xiaomi-mi-9;Xiaomi Mi 9;Telefon;42;41;;;94;94;false
+xiaomi-pad-4;Xiaomi Pad 4;Tablet;24;23;;;100;100;false
+xiaomi-pad-5-pro-12-4;Xiaomi Pad 5 Pro 12.4;Tablet;60;59;;;100;100;false
+xiaomi-pad-6-pro;Xiaomi Pad 6 Pro;Tablet;69;68;;;100;100;false
+xiaomi-pocophone-f1;Xiaomi Pocophone F1;Telefon;33;31;;;94;94;false
+xiaomi-redmi-8;Xiaomi Redmi 8;Telefon;21;20;;;94;94;false
+xiaomi-redmi-9;Xiaomi Redmi 9;Telefon;30;29;;;94;94;false
+xiaomi-redmi-note-12s;Xiaomi Redmi Note 12S;Telefon;48;47;47;46;100;100;false
+xiaomi-redmi-note-8;Xiaomi Redmi Note 8;Telefon;32;31;;;94;94;false
+y1;Apple iPhone SE (2022);Telefon;35;33;;;96;94;false
+y10;Samsung Galaxy Z Fold6;Telefon;72;73;26;26;92;88;false
+y11;Xiaomi Redmi 13C;Telefon;35;34;16;16;86;81;false
+y12;Infinix Note 40;Telefon;55;58;;;86;81;false
+y13;Tecno Camon 30;Telefon;57;60;56;64;86;81;false
+y14;Xiaomi 14;Telefon;74;76;;;92;88;false
+y15;Dell Inspiron 15 3520;Dizüstü;19;19;5;5;100;100;false
+y16;Dell XPS 13 9340;Dizüstü;38;38;36;35;100;100;false
+y17;Lenovo Legion 5 Pro;Dizüstü;45;45;54;53;100;100;false
+y18;Lenovo ThinkPad E14 Gen 5 21JK0005TX;Dizüstü;20;20;1;1;100;100;false
+y19;MSI Modern 14;Dizüstü;19;19;59;59;100;100;false
+y2;Google Pixel 8;Telefon;66;67;;;92;88;false
+y20;Huawei MateBook D 14 2024;Dizüstü;28;28;67;68;100;100;false
+y21;Apple MacBook Pro 16" (M3 Pro);Dizüstü;57;57;67;65;100;100;false
+y22;Samsung Galaxy Book4 15.6" (NP750XGJ);Dizüstü;20;20;28;29;100;100;false
+y23;LG Gram 16;Dizüstü;42;42;52;51;100;100;false
+y24;Casper Nirvana X500;Dizüstü;18;18;13;14;100;100;false
+y25;Monster Tulpar T5 V22.1;Dizüstü;37;37;;;100;100;false
+y26;HP EliteBook 840 G10;Dizüstü;26;26;4;4;100;100;false
+y27;WF-1000XM5;Kulaklık;65;65;70;65;92;100;false
+y28;AirPods 4;Kulaklık;70;70;80;76;100;88;false
+y29;Studio Buds+;Kulaklık;68;68;73;68;100;75;false
+y3;OnePlus 12;Telefon;73;74;;;92;88;false
+y30;Live Pro 2;Kulaklık;67;67;79;75;92;88;false
+y31;QuietComfort Ultra Earbuds;Kulaklık;65;65;70;64;100;88;false
+y32;Samsung Galaxy Buds 4;Kulaklık;69;70;80;76;92;88;false
+y33;FreeBuds Pro 3;Kulaklık;66;66;68;62;100;88;false
+y34;Minor III;Kulaklık;20;20;22;24;100;75;false
+y35;Indy;Kulaklık;13;13;26;31;100;75;false
+y36;X3;Kulaklık;54;55;78;80;81;63;false
+y37;Sony ZV-E10;Kamera;47;47;57;58;100;89;false
+y38;Fujifilm X-T5;Kamera;63;63;52;52;100;89;false
+y39;Panasonic Lumix G100;Kamera;38;38;22;23;100;89;false
+y4;Motorola Edge 50 Pro;Telefon;67;69;;;92;88;false
+y40;Canon PowerShot G7X Mark III;Kamera;30;30;6;6;100;78;false
+y41;Nikon Z6 III;Kamera;80;80;83;82;100;89;false
+y42;DJI Osmo Pocket 3;Kamera;30;30;27;28;100;78;false
+y43;Insta360 X4;Kamera;40;42;49;53;79;67;false
+y44;Apple iPad (10. Nesil);Tablet;36;35;8;9;100;100;false
+y45;Apple iPad mini (7. Nesil);Tablet;48;47;19;19;100;100;false
+y46;Samsung Galaxy Tab A9;Tablet;17;17;21;21;100;100;false
+y47;Lenovo Yoga Tab 11;Tablet;31;30;31;32;100;100;false
+y48;Huawei MatePad Pro 13.2;Tablet;76;78;57;64;74;100;true
+y49;Amazon Fire HD 10;Tablet;12;11;24;25;100;100;false
+y5;Nothing Phone (2);Telefon;64;67;48;55;86;81;false
+y50;Apple Watch SE (2. Nesil);Akıllı Saat;39;39;25;9;100;100;false
+y51;Xiaomi Smart Band 8;Akıllı Saat;34;34;55;26;100;100;false
+y53;Google Pixel Watch 2;Akıllı Saat;52;52;62;44;100;100;false
+y54;OnePlus Watch 2;Akıllı Saat;57;57;67;53;100;92;false
+y55;Honor Watch GS 4;Akıllı Saat;48;48;56;35;100;83;false
+y57;Samsung 43Q60D;Televizyon;31;31;22;16;100;88;false
+y58;LG 43UR78;Televizyon;17;17;14;12;100;88;false
+y59;TCL 65C655;Televizyon;48;48;45;35;100;88;false
+y6;Vivo V29;Telefon;57;58;53;54;92;88;false
+y60;Hisense 55U7;Televizyon;62;62;85;81;100;100;false
+y62;Toshiba 50UA2263DG;Televizyon;18;18;9;7;100;88;false
+y63;Regal 55R8UB;Televizyon;20;20;12;9;100;88;false
+y7;Oppo Reno11;Telefon;63;67;;;86;81;false
+y8;Huawei P60 Pro;Telefon;66;66;41;41;92;88;false
+y9;Samsung Galaxy Z Flip6;Telefon;70;71;38;39;92;88;false
+z1;Honor Magic8 Pro;Telefon;93;92;86;82;100;100;false
+z10;Casper VIA X40;Telefon;51;51;76;77;96;94;false
+z11;TCL 40 NXTPAPER 5G;Telefon;43;43;;;96;94;false
+z12;TCL 50 SE;Telefon;34;33;;;96;94;false
+z13;Nubia Z80 Ultra;Telefon;88;89;88;87;96;94;false
+z14;ZTE Red Magic 11 Air;Telefon;76;76;72;70;96;94;false
+z15;Nubia Red Magic 10 Pro;Telefon;77;78;;;96;94;false
+z2;Honor 600 Pro;Telefon;88;87;84;79;100;100;false
+z3;Honor Magic8 Lite;Telefon;70;70;;;100;100;false
+z4;General Mobile GM 26 Pro 5G;Telefon;59;59;58;58;96;94;false
+z5;General Mobile GM Fenix II Pro 5G;Telefon;68;68;44;42;96;94;false
+z6;General Mobile GM Era 50;Telefon;33;32;11;11;96;94;false
+z9;Casper VIA M40;Telefon;31;31;16;17;96;94;false

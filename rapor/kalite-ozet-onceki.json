@@ -1,0 +1,67 @@
+{
+ "calisma": "2026-12-25T20:02:30.062Z",
+ "urun": 1532,
+ "sayfa": 17362,
+ "indeksli": 1508,
+ "yonlendirme": 12378,
+ "sitemap": 1506,
+ "kritik": 0,
+ "kurallar": {
+  "mukerrer-urun": {
+   "onem": "uyari",
+   "adet": 2
+  },
+  "fiyat-tarihsiz": {
+   "onem": "uyari",
+   "adet": 451
+  },
+  "resmi-kaynak-yok": {
+   "onem": "bilgi",
+   "adet": 1428
+  },
+  "fiyatsiz-urun": {
+   "onem": "bilgi",
+   "adet": 263
+  },
+  "eksik-ozellik": {
+   "onem": "bilgi",
+   "adet": 250
+  },
+  "gecersiz-deger": {
+   "onem": "uyari",
+   "adet": 4
+  },
+  "metin-fiyati": {
+   "onem": "uyari",
+   "adet": 5
+  },
+  "metin-farki": {
+   "onem": "uyari",
+   "adet": 1
+  },
+  "uzun-aciklama": {
+   "onem": "bilgi",
+   "adet": 193
+  },
+  "sitemap": {
+   "onem": "uyari",
+   "adet": 1
+  },
+  "uzun-baslik": {
+   "onem": "bilgi",
+   "adet": 37
+  },
+  "schema": {
+   "onem": "uyari",
+   "adet": 3
+  },
+  "canonical": {
+   "onem": "bilgi",
+   "adet": 1
+  },
+  "yinelenen-aciklama": {
+   "onem": "uyari",
+   "adet": 1
+  }
+ }
+}

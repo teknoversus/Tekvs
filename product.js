@@ -145,13 +145,14 @@ async function initRatings(p){
 
     box.innerHTML = `
       <h2 style="font-size:15px;margin:22px 0 6px;">Kullanıcı değerlendirmeleri</h2>
-      <p style="font-size:12px;color:var(--ink-soft);margin:-4px 0 10px;">Yorumlar yayınlanmadan önce incelenir.</p>
+      <p style="font-size:12px;color:var(--ink-soft);margin:-4px 0 10px;">Yorumlar yayınlanmadan önce incelenir. Yazan kişinin ürünü satın aldığı doğrulanmaz.</p>
       ${summaryHTML}
       <div class="rating-form">
         <div class="star-input" id="starInput">${[1,2,3,4,5].map(i=>`<span data-v="${i}">★</span>`).join('')}</div>
-        <input type="text" id="reviewName" placeholder="Adın (isteğe bağlı)" maxlength="40" />
+        <input type="text" id="reviewName" placeholder="Takma ad (isteğe bağlı)" maxlength="40" />
         <textarea id="reviewText" rows="3" placeholder="Bu ürün hakkında düşüncen (isteğe bağlı)" maxlength="400"></textarea>
         <button class="btn btn-dark" id="submitReview" type="button">Değerlendirmeyi Gönder</button>
+        <p style="font-size:12px;color:var(--ink-soft);margin:8px 0 0;">Yorumun Almanya'daki veritabanımızda saklanır. Gerçek adını ve iletişim bilgilerini yazma. <a href="../gizlilik-politikasi.html">Aydınlatma metni</a></p>
       </div>
       <div id="reviewList">${listHTML}</div>
     `;

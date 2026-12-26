@@ -372,6 +372,9 @@ async function main(){
   // ---- noindex sayfalardan AdSense script'i çıkar (lib/ads-noindex-strip.js; en son, tüm noindex kararlarından sonra) ----
   stripAdsFromNoindexPages({ rootDir });
 
+  // ---- Google Analytics yalnızca istatistik onayından sonra yüklenir (lib/olcum-onay.js + consent.js) ----
+  require('./lib/olcum-onay').applyOlcumOnay({ rootDir });
+
   console.log('→ sitemap.xml parçalara bölünüyor (hosting WAF limiti için)...');
   splitSitemap({ rootDir });
 

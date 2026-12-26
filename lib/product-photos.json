@@ -3073,5 +3073,35 @@
     "url": "https://soundpeats.com/cdn/shop/files/capsule3_pro.png",
     "credit": "SoundPEATS",
     "trim": true
+  },
+  "tv75m1eh": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue75m1ehauxtk/gallery/tr-mini-led-m1eh-ue75m1ehauxtk-554836686?$1164_776_PNG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "tv100m90h": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue100m90huxtk/gallery/tr-mini-led-m90h-ue100m90huxtk-554607306?$1164_776_PNG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "tv55u8000f": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/ue55u8000fuxtk/gallery/tr-uhd-u8000-556251-ue55u8000fuxtk-547695486?$1164_776_PNG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "tv55qned7e": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/tr/ms/lgcom/2026/tv-audio-video/tv/qned/qned70/gp1/gallery/55-qned70/gallery/lg-qned-qned70-2026-55-gallery-01-product-front-new.jpg/jcr:content/renditions/thum-1600x1062.jpeg",
+    "credit": "LG",
+    "trim": true
+  },
+  "tv32020gfsg4": {
+    "url": "https://next.tsoftstatic.com/ye-32020gfsg4-32-82-ekran-hd-android-tv-android-tv-next-2523-66-B.jpg",
+    "credit": "Next",
+    "trim": true
+  },
+  "tv85idwp14": {
+    "url": "https://next.tsoftstatic.com/ye-85idwp14-85-215-ekran-4k-ultra-hd-144hz-premium-qd-super-miniled-google-tv-miniled-google-tv-nextstar-2787-67-O.jpg",
+    "credit": "Next",
+    "trim": true
   }
 }

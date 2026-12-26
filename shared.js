@@ -1798,7 +1798,7 @@ function cardHTML(p, opts){
     </div>
     <div class="card-foot">
       <span class="view-count">${viewCounts[p.id] ? viewCounts[p.id]+' görüntülenme' : ''}</span>
-      <a class="buy-link" href="${affiliateLink(p)}" target="_blank" rel="noopener noreferrer sponsored" onclick="event.stopPropagation()">Satın Al →</a>
+      <a class="buy-link" href="${affiliateLink(p)}" target="_blank" rel="noopener sponsored" onclick="event.stopPropagation()">Satın Al →</a>
     </div>
   </div>`;
 }

@@ -74,7 +74,7 @@ function kategoriKartHTML(p, o){
       <p class="kk-fiyat">${f != null ? `<strong>${kkBin(f)} TL</strong>` : '<strong class="yok">Fiyat bilgisi yok</strong>'}${durum ? `<span>${kkEsc(durum)}</span>` : ''}</p>
       <div class="kk-puan">${kkPuan('Performans', o.perf, PUAN_ACIKLAMA.perf, 'p')}${kkPuan('Fiyat/performans', o.fp, PUAN_ACIKLAMA.fp, 'f')}</div>
       ${neden}<div class="kk-dugme"><a class="kk-incele" href="${url}">İncele</a><label class="kk-kars"><input type="checkbox" aria-label="${ad} ürününü karşılaştırmaya ekle"${o.secili ? ' checked' : ''} onchange="toggleSelect('${p.id}')"/>Karşılaştır</label></div>
-      <p class="kk-alt"><span title="${PUAN_ACIKLAMA.veri}">Veri yeterliliği: %${v}</span><a href="${kkEsc(affiliateLink(p))}" target="_blank" rel="noopener noreferrer sponsored">Satın Al</a></p>
+      <p class="kk-alt"><span title="${PUAN_ACIKLAMA.veri}">Veri yeterliliği: %${v}</span><a href="${kkEsc(affiliateLink(p))}" target="_blank" rel="noopener sponsored">Satın Al</a></p>
     </div>
   </article>`;
 }

@@ -2905,27 +2905,27 @@
     "trim": true
   },
   "n05": {
-    "url": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-airpods-4/article/Apple-AirPods-4-with-case-240909_big.jpg.large.jpg",
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/airpods-4-anc-select-202409?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
   },
   "y28": {
-    "url": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-airpods-4/article/Apple-AirPods-4-with-case-240909_big.jpg.large.jpg",
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/airpods-4-select-202409?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
   },
   "trend_2026090529": {
-    "url": "https://www.apple.com/newsroom/images/2025/03/apple-introduces-the-new-macbook-air-with-the-m4-chip-and-a-sky-blue-color/tile/Apple-MacBook-Air-hero-250305-lp.jpg.og.jpg",
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mba13-skyblue-select-202503?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
   },
   "h13": {
-    "url": "https://www.apple.com/newsroom/images/2023/10/apple-unveils-new-macbook-pro-featuring-m3-chips/tile/Apple-MacBook-Pro-2up-231030.jpg.og.jpg",
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp14-spacegray-select-202310?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
   },
   "y21": {
-    "url": "https://www.apple.com/newsroom/images/2023/10/apple-unveils-new-macbook-pro-featuring-m3-chips/tile/Apple-MacBook-Pro-2up-231030.jpg.og.jpg",
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp16-spaceblack-select-202310?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
   },
@@ -2977,6 +2977,11 @@
   "n61": {
     "url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/D1402Z11_Rich_image_TD01_DTC_US_V1.png",
     "credit": "Soundcore",
+    "trim": true
+  },
+  "h11": {
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp14-spaceblack-select-202410?wid=1200&hei=1000&fmt=jpeg&qlt=90",
+    "credit": "Apple",
     "trim": true
   }
 }

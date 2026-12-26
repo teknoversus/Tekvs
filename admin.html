@@ -121,6 +121,11 @@
     <div class="field"><label>Şifre</label><input id="loginPassword" type="password" placeholder="••••••••" onkeydown="if(event.key==='Enter') doLogin()" aria-label="Parola" /></div>
     <div id="loginError" style="color:var(--bad);font-size:12.5px;margin-bottom:10px;display:none;"></div>
     <button class="btn btn-dark" style="width:100%;" onclick="doLogin()" id="loginBtn">Giriş Yap</button>
+    <div id="mfaBox" style="display:none;">
+      <div class="field"><label for="mfaCode">Telefondaki 6 haneli kod</label><input id="mfaCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" onkeydown="if(event.key==='Enter') doMfaLogin()" /></div>
+      <button class="btn btn-dark" style="width:100%;" onclick="doMfaLogin()" id="mfaBtn">Kodu Onayla</button>
+      <button class="btn btn-outline" style="width:100%;margin-top:8px;" onclick="location.reload()">Baştan Başla</button>
+    </div>
   </div>
   <p style="font-size:11px;color:var(--ink-soft);margin-top:14px;text-align:center;">
     Hesabın yok mu? Supabase panelinde Authentication → Users → Add user'dan oluşturabilirsin.
@@ -135,6 +140,7 @@
       <button class="btn btn-outline" onclick="doLogout()">Çıkış Yap</button>
     </div>
   </div>
+  <div id="mfaSetup" style="display:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;"></div>
 
   <div class="admin-tabs">
     <div class="admin-tab active" id="tabProducts" role="tab" tabindex="0" onclick="switchAdminTab('products')" onkeydown="if(event.key==='Enter')switchAdminTab('products')">Ürünler</div>
@@ -552,6 +558,99 @@ function clearSession(){
   localStorage.removeItem('tv_admin_session');
 }
 
+// ---- İki adımlı doğrulama (telefondaki doğrulama uygulaması, TOTP) ----
+// Asıl engel veritabanında: is_admin(), doğrulama kurulu hesapta kodsuz (aal1) oturumu yönetici saymaz.
+let mfaPending = null, mfaNewFactor = null;
+
+function sessionFrom(d){
+  return { access_token: d.access_token, refresh_token: d.refresh_token, expires_at: Date.now() + (d.expires_in || 3600) * 1000 };
+}
+
+function verifiedFactor(user){
+  return ((user && user.factors) || []).find(f => f.factor_type === 'totp' && f.status === 'verified') || null;
+}
+
+function tokenAal(token){
+  try{
+    const p = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    return JSON.parse(atob(p)).aal || 'aal1';
+  }catch(e){ return 'aal1'; }
+}
+
+async function authCall(method, path, token, body){
+  const res = await fetch(SUPABASE_URL + '/auth/v1' + path, {
+    method,
+    headers: { 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  const data = await res.json().catch(() => ({}));
+  return { ok: res.ok, data };
+}
+
+async function verifyCode(token, factorId, code){
+  const ch = await authCall('POST', '/factors/' + factorId + '/challenge', token, {});
+  if(!ch.ok) return null;
+  const v = await authCall('POST', '/factors/' + factorId + '/verify', token, { challenge_id: ch.data.id, code });
+  return v.ok && v.data.access_token ? v.data : null;
+}
+
+async function doMfaLogin(){
+  const code = document.getElementById('mfaCode').value.replace(/\D/g, '');
+  const errEl = document.getElementById('loginError');
+  const btn = document.getElementById('mfaBtn');
+  errEl.style.display = 'none';
+  if(!mfaPending || code.length !== 6){ errEl.textContent = '6 haneli kodu yaz.'; errEl.style.display = ''; return; }
+  btn.disabled = true;
+  let d = null;
+  try{ d = await verifyCode(mfaPending.token, mfaPending.factorId, code); }catch(e){}
+  btn.disabled = false;
+  if(!d){ errEl.textContent = 'Kod kabul edilmedi. Uygulamadaki yeni kodu dene.'; errEl.style.display = ''; return; }
+  mfaPending = null;
+  setSession(sessionFrom(d));
+  showAdmin();
+}
+
+// Doğrulama kurulu değilse panelin üstünde kurulum kutusu gösterir.
+async function renderMfaSetup(){
+  const box = document.getElementById('mfaSetup');
+  const token = getAdminAccessToken();
+  if(!box || !token || tokenAal(token) === 'aal2'){ if(box) box.style.display = 'none'; return; }
+  box.innerHTML = '<b>İki adımlı doğrulama kapalı.</b> <span style="font-size:13px;color:var(--ink-soft);">Şifren çalınsa bile panele girilememesi için telefonundaki doğrulama uygulamasını bağla.</span> ' +
+    '<button class="btn btn-dark" style="margin-top:10px;" onclick="startMfaSetup()">Şimdi Kur</button>';
+  box.style.display = '';
+}
+
+async function startMfaSetup(){
+  const box = document.getElementById('mfaSetup');
+  const token = getAdminAccessToken();
+  if(!token){ doLogout(); return; }
+  try{
+    // Yarım kalmış eski kurulumları temizle.
+    const u = await authCall('GET', '/user', token);
+    for(const f of ((u.data && u.data.factors) || [])) if(f.status !== 'verified') await authCall('DELETE', '/factors/' + f.id, token);
+    const r = await authCall('POST', '/factors', token, { factor_type: 'totp', friendly_name: 'TeknoVersus panel', issuer: 'TeknoVersus' });
+    if(!r.ok || !r.data.totp){ box.textContent = 'Kurulum başlatılamadı. Sayfayı yenileyip tekrar dene.'; return; }
+    mfaNewFactor = r.data.id;
+    const svg = r.data.totp.qr_code || '';
+    box.innerHTML = '<b>1.</b> Google Authenticator ya da benzeri bir uygulamayla karekodu okut.<br><img id="mfaQr" alt="Doğrulama karekodu" width="200" height="200" style="background:#fff;padding:8px;border-radius:8px;margin:10px 0;" /><br>' +
+      '<span style="font-size:12.5px;">Okutamıyorsan bu anahtarı uygulamaya elle gir, kimseyle paylaşma: <code id="mfaSecret" style="word-break:break-all;"></code></span><br><br>' +
+      '<b>2.</b> Uygulamadaki 6 haneli kodu yaz: <input id="mfaNewCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="6 haneli kod" style="width:110px;" /> ' +
+      '<button class="btn btn-dark" onclick="finishMfaSetup()">Onayla</button><div id="mfaSetupError" style="color:var(--bad);font-size:12.5px;margin-top:8px;"></div>';
+    document.getElementById('mfaQr').src = svg.startsWith('data:') ? svg : 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    document.getElementById('mfaSecret').textContent = r.data.totp.secret || '';
+  }catch(e){ box.textContent = 'Bağlantı hatası. Sayfayı yenileyip tekrar dene.'; }
+}
+
+async function finishMfaSetup(){
+  const code = document.getElementById('mfaNewCode').value.replace(/\D/g, '');
+  const token = getAdminAccessToken();
+  let d = null;
+  try{ if(code.length === 6 && token) d = await verifyCode(token, mfaNewFactor, code); }catch(e){}
+  if(!d){ document.getElementById('mfaSetupError').textContent = 'Kod kabul edilmedi. Uygulamadaki yeni kodu dene.'; return; }
+  setSession(sessionFrom(d));
+  document.getElementById('mfaSetup').innerHTML = '<b>İki adımlı doğrulama açıldı.</b> Bundan sonra girişte telefondaki kod da sorulacak.';
+}
+
 async function doLogin(){
   const email = document.getElementById('loginEmail').value.trim();
   const password = document.getElementById('loginPassword').value;
@@ -574,11 +673,17 @@ async function doLogin(){
       btn.disabled = false; btn.textContent = 'Giriş Yap';
       return;
     }
-    setSession({
-      access_token: data.access_token,
-      refresh_token: data.refresh_token,
-      expires_at: Date.now() + (data.expires_in || 3600) * 1000
-    });
+    // Telefon doğrulaması kuruluysa oturum, kod onaylanana kadar kaydedilmez.
+    const factor = verifiedFactor(data.user);
+    if(factor){
+      mfaPending = { token: data.access_token, factorId: factor.id };
+      ['loginEmail','loginPassword'].forEach(id => { document.getElementById(id).value = ''; document.getElementById(id).closest('.field').style.display = 'none'; });
+      btn.style.display = 'none';
+      document.getElementById('mfaBox').style.display = '';
+      document.getElementById('mfaCode').focus();
+      return;
+    }
+    setSession(sessionFrom(data));
     showAdmin();
   }catch(e){
     errEl.textContent = 'Bağlantı hatası, tekrar dene.';
@@ -618,6 +723,11 @@ async function checkSessionAndBoot(){
     const refreshed = await tryRefreshSession();
     if(!refreshed) s = null;
   }
+  // Doğrulama kuruluysa eski kodsuz oturumla devam edilmez.
+  if(s && getAdminAccessToken() && tokenAal(getAdminAccessToken()) !== 'aal2'){
+    const u = await authCall('GET', '/user', getAdminAccessToken()).catch(() => null);
+    if(!u || !u.ok || verifiedFactor(u.data)){ clearSession(); s = null; }
+  }
   if(s && getAdminAccessToken()){
     showAdmin();
   } else {
@@ -629,6 +739,7 @@ async function checkSessionAndBoot(){
 function showAdmin(){
   document.getElementById('loginGate').style.display = 'none';
   document.getElementById('adminApp').style.display = '';
+  renderMfaSetup();
   init();
 }
 

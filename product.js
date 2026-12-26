@@ -112,72 +112,9 @@ async function initProductPage(){
     if(sEl) sEl.textContent = v ? v + ' görüntülenme' : '';
   });
 
-  await initRatings(p);
 }
 
-// ---- Puan / yorum sistemi ----
-// Ziyaretçiden gelen metin (isim, yorum) innerHTML'e daima kaçışlanarak basılır.
-function pdEsc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function pdStarsHTML(avg){
-  const rounded = Math.round(avg);
-  let out = '';
-  for(let i=1;i<=5;i++) out += i<=rounded ? '★' : '☆';
-  return out;
-}
-
-async function initRatings(p){
-  const box = document.getElementById('ratingsBox');
-  if(!box) return;
-
-  async function refresh(){
-    const list = await getRatings(p.id);
-    const { avg, count } = ratingSummary(list);
-    const summaryHTML = count
-      ? `<div class="ratings-summary"><span class="stars">${pdStarsHTML(avg)}</span> ${avg} / 5 · ${count} değerlendirme</div>`
-      : `<div class="ratings-summary">Henüz değerlendirme yok — ilk yorumu sen yaz.</div>`;
-    const heroEl = document.getElementById('heroRatingSummary');
-    if(heroEl) heroEl.textContent = count ? `★ ${avg}/5 (${count} değerlendirme)` : '';
-    const listHTML = list.slice().reverse().slice(0,20).map(r => `
-      <div class="review-item">
-        <div class="meta"><span class="stars">${pdStarsHTML(Math.max(0,Math.min(5,Number(r.stars)||0)))}</span> — ${pdEsc(r.name || 'Anonim')}</div>
-        ${r.comment ? `<div class="txt">${pdEsc(r.comment)}</div>` : ''}
-      </div>`).join('');
-
-    box.innerHTML = `
-      <h2 style="font-size:15px;margin:22px 0 6px;">Kullanıcı değerlendirmeleri</h2>
-      <p style="font-size:12px;color:var(--ink-soft);margin:-4px 0 10px;">Yorumlar yayınlanmadan önce incelenir. Yazan kişinin ürünü satın aldığı doğrulanmaz.</p>
-      ${summaryHTML}
-      <div class="rating-form">
-        <div class="star-input" id="starInput">${[1,2,3,4,5].map(i=>`<span data-v="${i}">★</span>`).join('')}</div>
-        <input type="text" id="reviewName" placeholder="Takma ad (isteğe bağlı)" maxlength="40" />
-        <textarea id="reviewText" rows="3" placeholder="Bu ürün hakkında düşüncen (isteğe bağlı)" maxlength="400"></textarea>
-        <button class="btn btn-dark" id="submitReview" type="button">Değerlendirmeyi Gönder</button>
-        <p style="font-size:12px;color:var(--ink-soft);margin:8px 0 0;">Yorumun Almanya'daki veritabanımızda saklanır. Gerçek adını ve iletişim bilgilerini yazma. <a href="../gizlilik-politikasi.html">Aydınlatma metni</a></p>
-      </div>
-      <div id="reviewList">${listHTML}</div>
-    `;
-
-    let chosenStars = 0;
-    const starInput = document.getElementById('starInput');
-    starInput.querySelectorAll('span').forEach(sp => {
-      sp.addEventListener('click', () => {
-        chosenStars = parseInt(sp.getAttribute('data-v'));
-        starInput.querySelectorAll('span').forEach(s2 => s2.classList.toggle('active', parseInt(s2.getAttribute('data-v')) <= chosenStars));
-      });
-    });
-
-    document.getElementById('submitReview').addEventListener('click', async () => {
-      if(!chosenStars){ alert('Lütfen yıldız puanı seç.'); return; }
-      const name = document.getElementById('reviewName').value.trim();
-      const text = document.getElementById('reviewText').value.trim();
-      await addRating(p.id, chosenStars, name, text);
-      await refresh();
-      alert('Teşekkürler! Yorumun incelendikten sonra yayınlanacak.');
-    });
-  }
-
-  await refresh();
-}
+// Yorum ve puan formu 27 Aralık 2026'da kapatıldı (KVKK 9: takma ad ve metin yurt dışına aktarılıyordu).
 
 document.addEventListener('DOMContentLoaded', initProductPage);
 document.addEventListener('DOMContentLoaded', () => renderCookieBanner('../gizlilik-politikasi.html'));

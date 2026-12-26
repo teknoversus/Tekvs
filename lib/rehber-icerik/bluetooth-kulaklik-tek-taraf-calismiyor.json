@@ -1,8 +1,8 @@
 {
  "slug": "bluetooth-kulaklik-tek-taraf-calismiyor",
- "title": "Bluetooth Kulaklığın Bir Tarafı Çalışmıyor: Neden ve Çözüm Sırası",
- "description": "Kablosuz kulaklığın tek tarafından ses gelmiyor veya kısık mı? Pil, ses dengesi, kir, eşleşme ve arıza ihtimallerini doğru sırayla eleyin.",
- "tldr": "Önce sessiz tarafın pilini ve telefondaki ses dengesi ayarını kontrol edin, sonra hoparlör ızgarasını ve şarj kontaklarını temizleyin. Sorun sürerse iki kulaklığı kutuya koyup yeniden başlatın, olmazsa telefondaki kaydı silip kulaklığı fabrika ayarlarına döndürün. Bir taraf hiçbir cihazda ses vermiyor ya da şarj olmuyorsa arıza büyük olasılıkla donanımsaldır ve garanti kapsamında servise gitmelidir.",
+ "title": "Bluetooth Kulaklığın Tek Tarafı Çalışmıyor: Markaya Göre Çözüm",
+ "description": "Tek taraftan ses gelmiyorsa önce kutuya koyup 30 saniye bekleyin. AirPods, Galaxy Buds ve Sony için ayrı ayrı yeniden eşleştirme adımları.",
+ "tldr": "İki kulaklığı da kutuya koyun, kapağı kapatın, 30 saniye bekleyip birlikte çıkarın. Geçici bağlantı kopmaları bununla düzelir. Düzelmezse sessiz tarafın pilini, telefondaki sol-sağ ses dengesini ve hoparlör ızgarasını kontrol edin, ardından kulaklığı sıfırlayın. Başka bir telefonda da ses gelmiyorsa arıza donanımdadır, garantiye verin.",
  "intro": [
   "Şarkı başladı ama yalnızca sağ kulaktan geliyor. Sol kulaklığı çıkarıp takıyorsunuz, yine sessiz. Kablosuz kulak içi kulaklıklarda bu, en sık karşılaşılan şikâyetlerden biridir ve nedeni her zaman arıza değildir. Boşalmış bir pil, kulak kiriyle tıkanmış bir ızgara ya da telefonda yanlışlıkla kaydırılmış bir denge ayarı aynı belirtiyi verir.",
   "Bu sorunu çözmenin en kısa yolu, olasılıkları en kolay kontrol edilenden başlayarak elemektir. Aşağıdaki sıra, birkaç dakikalık kontrollerle başlayıp sıfırlamaya ve gerekirse servise uzanıyor."
@@ -48,6 +48,41 @@
      ]
     ]
    }
+  },
+  {
+   "h": "Markaya göre çözüm: AirPods, Galaxy Buds, Sony",
+   "p": [
+    "Yöntem markadan markaya değişiyor. Aşağıdaki adımlar üreticilerin kendi destek sayfalarından alındı."
+   ],
+   "table": {
+    "head": [
+     "Kulaklık",
+     "Yapılacak"
+    ],
+    "rows": [
+     [
+      "AirPods",
+      "İki AirPod'u 30 saniye kutuda şarj edin, kutuyu iPhone'un yanında açıp iki tarafın da dolduğunu görün. Yalnızca sessiz olanı takın, diğeri kutudayken kapağı kapatıp müzik açın. Ses gelirse ikisini tekrar 30 saniye kutuya koyun. Gelmezse AirPods'u sıfırlayın."
+     ],
+     [
+      "Galaxy Buds4, Buds4 Pro",
+      "Kulaklıklar kutuda, kapak açıkken kutunun arkasındaki düğmeye 7 saniye basın. Işık mavi yanıp sönünce eşleşme tamamdır."
+     ],
+     [
+      "Galaxy Buds3 serisi",
+      "Kapak açıkken kutunun altındaki düğmeye 7 saniye basın."
+     ],
+     [
+      "Galaxy Buds+, Live, Pro, Buds2, Buds2 Pro, Buds FE",
+      "İkisi de kutudayken iki kulaklığa aynı anda 7 saniye dokunun. Kırmızı ışık yanıp sönmeye devam ederse çıkarıp takın, tekrarlayın."
+     ],
+     [
+      "Sony WF serisi",
+      "Kutuya koyup kapağı kapatın, yaklaşık 10 saniye bekleyip yeniden takın. Düzelmezse kulaklığı temizleyin, son adım olarak fabrika ayarlarına döndürün."
+     ]
+    ]
+   },
+   "note": "Galaxy Buds'ta telefonun sol-sağ ses dengesi ayarı aramalarda çalışmaz. Aramada iki taraf da normalse, müzikte tek taraf kısıksa önce bu ayara bakın."
   },
   {
    "h": "Pil ve şarj kontaklarını kontrol edin",
@@ -132,6 +167,18 @@
   {
    "t": "Apple Destek: AirPods'u yeniden başlatma, eşleştirmeyi kaldırma veya sıfırlama",
    "u": "https://support.apple.com/guide/airpods/iph561965261/web"
+  },
+  {
+   "t": "Samsung Destek: Galaxy Buds'ta tek taraftan ses gelmiyorsa",
+   "u": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-when-sound-is-not-heard-from-one-side-of-your-samsung-galaxy-buds-series/"
+  },
+  {
+   "t": "Apple Destek: Sol veya sağ AirPod çalışmıyorsa",
+   "u": "https://support.apple.com/en-euro/100494"
+  },
+  {
+   "t": "Sony Destek: Yalnızca bir kulaklıktan ses geliyorsa",
+   "u": "https://www.sony.ca/en/electronics/support/articles/00265209"
   }
  ]
 }

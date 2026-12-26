@@ -61,16 +61,90 @@
   "sonKarar": "Galaxy Tab S9 FE alınır, özellikle S Pen'i kullanacaksanız. Kalem ve su geçirmezlik bu fiyat aralığında rakiplerinde çoğu zaman yok."
  },
  "y46": {
-  "tarih": "2026-10-18",
-  "kisa": "Galaxy Tab A9, video izlemek, internette gezinmek ve çocuklar için uygun fiyatlı, kompakt bir tablet. 8,7 inç ekranı küçük; ders çalışmak ve çoklu görev için daha büyük bir model daha uygun olabilir.",
-  "metin": [
-   "Tab A9, Samsung'un en uygun fiyatlı tabletlerinden. 8,7 inçlik ekranı onu elde taşımayı kolaylaştırıyor; yatakta video izlemek, kitap okumak ya da çocuklara vermek için iyi bir boyut. Ekran LCD ve 60 Hz; fiyatına göre yeterli ama renkler ve akıcılık üst modellerle kıyaslanamaz.",
-   "4 GB RAM ve 64 GB depolamalı sürüm temel işlerde idare ediyor; birçok uygulama ve oyun yükleyecekseniz 8 GB RAM / 128 GB sürüme bakın. Hafıza kartı yuvası sayesinde depolama alanı genişletilebiliyor. Kalem desteği yok ve ön kamera görüntülü görüşme için ancak yeterli.",
-   "Sık karıştırılan bir nokta: Galaxy Tab A9+ farklı bir model. 11 inç ekranlı ve 90 Hz; ders ve not için daha uygun. Hangisini aldığınızı satın alırken kontrol edin."
+  "tarih": "2026-12-26",
+  "seoTitle": "Galaxy Tab A9 mu Tab A11 mi? 100 TL Fark Var",
+  "seoDescription": "Galaxy Tab A9 ile yeni Tab A11 neredeyse aynı fiyata. Güncelleme süresi, kamera ve hafıza farkıyla hangisi alınmalı?",
+  "kisa": "Galaxy Tab A9'u artık almayın, aynı boydaki Galaxy Tab A11'i alın. 64 GB'lık A9 25 Aralık 2026'da 7.699 TL'ydi, 128 GB'lık A11 ise 26 Aralık'ta 7.799 TL'den listeleniyordu. A11 yıllarca daha uzun güncelleme alacak.",
+  "bolumler": [
+   {
+    "h": "Neden Tab A11?",
+    "p": [
+     "İki tablet yan yana konunca ayırmak zor. Gövde ölçüleri aynı, ekran ikisinde de 8,7 inç, pil 5.100 mAh. İşlemci de değişmedi, Helio G99.",
+     "Farklar başka yerde. A11'in ön kamerası 2 yerine 5 MP, görüntülü derste yüz daha net çıkıyor. 128 GB'lık sürümde RAM 8 GB, 64 GB'lık A9'da 4 GB. Hafıza kartı sınırı 1 TB'tan 2 TB'a yükselmiş. Asıl önemlisi güncelleme: Engadget'a göre Tab A9'un son büyük sürümü Android 16 oldu ve bir yıl daha güvenlik yaması alacak. Tab A11'e yedi yıl destek sözü var."
+    ]
+   },
+   {
+    "h": "Elinizde Tab A9 varsa",
+    "p": [
+     "Değiştirmeniz için neden yok. YouTube, çizgi film, e-kitap ve tarayıcı için bir süre daha iş görür. Güvenlik yamaları bittikten sonra içinde banka uygulaması ve kart bilgisi tutmamak iyi olur.",
+     "4 GB RAM'li sürümde yavaşlama başladıysa kullanılmayan uygulamaları silin, videoları hafıza kartına alın. Bu iki adım çoğu zaman yeni tablet ihtiyacını erteletiyor."
+    ]
+   },
+   {
+    "h": "Fiyat tuzağı",
+    "p": [
+     "A9'un 128 GB'lık sürümü 26 Aralık'ta 12.999 TL'den listeleniyordu. Aynı gün 11 inçlik Galaxy Tab A11+ 10.599 TL'ydi. Yani eski ve küçük model, yeni ve büyük olandan pahalı.",
+     "İlanlarda 'A9' ile 'A9+' da karışıyor. A9+ 11 inç, A9 8,7 inç. Model kodu SM-X110 ise A9, SM-X210 ise A9+ alıyorsunuz."
+    ]
+   },
+   {
+    "h": "8,7 inç kime uygun?",
+    "p": [
+     "Tek elle tutulabilen, 332 gramlık bir tablet. Çocuk, yolculuk ve yatakta okuma için iyi bir boy. PDF ders notu ya da yan yana iki pencere için küçük kalıyor, o iş için 11 inçten aşağı inmeyin."
+    ]
+   }
   ],
-  "kimlerAlmali": "Çocuğuna ilk tabletini almak isteyenler, video ve internet için uygun fiyatlı ikinci bir ekran arayanlar.",
-  "kimlerAlmamali": "Tableti ders, not alma ya da ofis işi için kullanacaklar ve oyun oynayacaklar. Bu ihtiyaçlar için Tab A9+ veya Tab S9 FE daha doğru.",
-  "sonKarar": "Galaxy Tab A9, beklentiyi doğru tuttuğunuzda alınır: ucuz, hafif ve günlük medya kullanımı için yeterli. Daha büyük ekran istiyorsanız Tab A9+'a bakın."
+  "kimlerAlmali": "Tab A11'den en az 2.000 TL ucuza sıfır ürün bulanlar.",
+  "kimlerAlmamali": "Birkaç yıl kullanacağı yeni bir tablet arayan herkes. Fiyatlar yakınken A11 daha doğru.",
+  "sonKarar": "Kötü bir tablet değil, ama yerini alan model aynı fiyata duruyor. Tab A11'i alın.",
+  "artilar": [
+   "332 gram, tek elle tutulur",
+   "Hafıza kartı takılıyor",
+   "Çocuk için uygun boy"
+  ],
+  "eksiler": [
+   "Büyük Android güncellemeleri bitti",
+   "2 MP ön kamera",
+   "4 GB RAM",
+   "Tab A11 ile aynı fiyatta"
+  ],
+  "rakipler": [
+   "t36",
+   "t26",
+   "t51"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Ekran (inç)",
+   "Pil (mAh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Galaxy Tab A9 kaç yıl daha güncelleme alacak?",
+    "a": "Büyük Android sürümleri Android 16 ile bitti. Güvenlik yamaları da 2027'de sona eriyor."
+   },
+   {
+    "q": "Tab A9 kalem destekliyor mu?",
+    "a": "S Pen desteklemiyor. Ucu yumuşak sıradan dokunmatik kalemler çalışır ama basınç algılamaz."
+   },
+   {
+    "q": "Tab A9 çocuk için uygun mu?",
+    "a": "Boyu uygun. Sıfır alacaksanız aynı boydaki Tab A11 daha uzun destek aldığı için daha iyi seçim."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Samsung: Tab A11, A9+ ve A9 karşılaştırması",
+    "url": "https://www.samsung.com/ie/support/mobile-devices/what-are-the-features-of-the-galaxy-tab-a11/"
+   },
+   {
+    "ad": "Engadget: Samsung tabletlerin yazılım desteği",
+    "url": "https://engadget.com/2284679/samsung-galaxy-tablets-last-year-software-support"
+   }
+  ]
  },
  "x29": {
   "tarih": "2026-10-18",
@@ -1100,15 +1174,90 @@
   "sonKarar": "Bugün en iyi Android tableti arıyorsanız bu. Değer arıyorsanız Tab S10 Ultra."
  },
  "sam_a8": {
-  "tarih": "2026-11-24",
-  "kisa": "Galaxy Tab A8, video izlemek ve çocukların ders uygulamaları için yeterli, ama yaşını hissettiren bir tablet. Tab A9+ ya da A11+ fiyatına yakınsa onlar daha iyi seçim.",
-  "metin": [
-   "Tab A8'in 10,5 inç ekranı 60 Hz ve Full HD'nin biraz üzerinde çözünürlük sunuyor. Unisoc T618 işlemci YouTube, Netflix ve EBA gibi uygulamalar için yeterli, ama birden fazla uygulama açınca yavaşlıyor. 4 GB RAM bugün için az.",
-   "Dört hoparlör ve Dolby Atmos desteği film izlerken iyi bir ses veriyor. Batarya 7.040 mAh ve bir gün boyunca video izlemeye yetiyor. Yeni Tab A9+ ve A11+ ise 90 Hz ekran, daha hızlı işlemci ve daha fazla RAM sunuyor."
+  "tarih": "2026-12-26",
+  "seoTitle": "Galaxy Tab A8 Alınır mı? Güvenlik Güncellemesi Bitti",
+  "seoDescription": "Galaxy Tab A8'in güvenlik desteği Şubat 2026'da sona erdi. Elinizde varsa ne yapmalı, yerine 11 bin TL altında hangi tablet alınır?",
+  "kisa": "Hayır, Galaxy Tab A8 bugün sıfır alınacak bir tablet değil. Güvenlik güncellemeleri Şubat 2026'da bitti. Yerine 10.599 TL'lik Galaxy Tab A11+ ya da 8.999 TL'lik Lenovo Idea Tab alın (Akakçe, 26 Aralık 2026).",
+  "bolumler": [
+   {
+    "h": "Neden artık alınmaz?",
+    "p": [
+     "Tablet Ocak 2022'de çıktı. Büyük Android sürümleri 2025'te, güvenlik yamaları Şubat 2026'da sona erdi. Yani bugün kutusunu açacağınız tablet hiç yeni yama almayacak.",
+     "Donanım da yaşlandı. Unisoc T618 işlemci ve 4 GB RAM, tek uygulama açıkken idare ediyor, tarayıcıdan videoya geçince beklemeye başlıyorsunuz. Yeni uygulamalar ağırlaştıkça bu artacak."
+    ]
+   },
+   {
+    "h": "İlan fiyatları yanıltıyor",
+    "p": [
+     "26 Aralık 2026'da Akakçe'de sıfır olarak yalnızca SIM kartlı, 3 GB RAM ve 32 GB depolamalı sürümü bulduk, 17.999 TL istiyorlardı. Aynı paraya 12,1 inçlik, 256 GB'lık yeni bir tablet alınıyor.",
+     "İkinci el düşünüyorsanız fiyatı buna göre kırın. Video oynatıcı olarak birkaç bin TL eder, ana tablet olarak etmez."
+    ]
+   },
+   {
+    "h": "Elinizde varsa",
+    "p": [
+     "Atmanıza gerek yok. 10,5 inç ekranı ve dört hoparlörü film, çizgi film ve mutfakta tarif için hâlâ iyi. Uygulamalar Play Store üzerinden güncellenmeye devam ediyor.",
+     "Yama almayan cihazda dikkat etmeniz gerekenler basit: banka uygulamasını ve kart bilgisini kaldırın, bilinmeyen kaynaktan uygulama kurmayın, mümkünse çocuk hesabı açıp yalnızca izin verdiğiniz uygulamaları bırakın."
+    ]
+   },
+   {
+    "h": "Yerine ne almalı?",
+    "p": [
+     "Doğal halefi Galaxy Tab A11+: 11 inç, 90 Hz ve uzun yazılım desteği. Daha keskin ekran isteyene Lenovo Idea Tab var, 2560 x 1600 çözünürlükle bu fiyatın en net görüntülerinden birini veriyor. Küçük ve hafif bir şey arıyorsanız 7.799 TL'lik Galaxy Tab A11'e bakın."
+    ]
+   }
   ],
-  "kimlerAlmali": "Çok kısıtlı bütçeyle film izleme ya da çocuk tableti arayanlar.",
-  "kimlerAlmamali": "Tableti birkaç yıl kullanacak ve ders, not, çoklu uygulama işleri yapacaklar.",
-  "sonKarar": "Ancak çok ucuza bulunursa mantıklı; aksi hâlde Tab A9+ veya A11+'ya bakın."
+  "kimlerAlmali": "Yalnızca çok ucuza ikinci el bir video ekranı arayanlar.",
+  "kimlerAlmamali": "Sıfır tablet alacak olanlar, ders ve bankacılık için kullanacaklar.",
+  "sonKarar": "Yeni alım için listeden çıkarın. Evdekini ise video tableti olarak kullanmaya devam edin.",
+  "artilar": [
+   "10,5 inç ekran",
+   "Dört hoparlör",
+   "Hafıza kartı yuvası"
+  ],
+  "eksiler": [
+   "Güvenlik desteği bitti",
+   "Eski işlemci, en fazla 4 GB RAM",
+   "60 Hz ekran",
+   "Kalan stokta fiyat yüksek"
+  ],
+  "rakipler": [
+   "t26",
+   "t51",
+   "t36"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Ekran (inç)",
+   "Pil (mAh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Galaxy Tab A8 hâlâ güncelleme alıyor mu?",
+    "a": "Hayır. BGR ve endoflife.date kayıtlarına göre güvenlik yamaları Şubat 2026'da sona erdi."
+   },
+   {
+    "q": "Güncelleme almayan tablet kullanılır mı?",
+    "a": "Video, müzik ve okuma için kullanılır. Bankacılık, alışveriş ve önemli e-posta hesapları için kullanmayın."
+   },
+   {
+    "q": "Galaxy Tab A8 yerine hangi tablet alınmalı?",
+    "a": "Aynı boyda Galaxy Tab A11+ en yakın karşılığı. Daha ucuz ve keskin ekranlı seçenek Lenovo Idea Tab."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "BGR: Samsung'un desteği biten tabletleri",
+    "url": "https://www.bgr.com/2238266/samsung-galaxy-tablets-losing-support-2027/"
+   },
+   {
+    "ad": "endoflife.date: Galaxy Tab destek takvimi",
+    "url": "https://endoflife.date/samsung-galaxy-tab"
+   }
+  ]
  },
  "sam_a9plus": {
   "tarih": "2026-11-24",
@@ -1797,15 +1946,96 @@
   "sonKarar": "Xiaomi 18 Pro Max, büyük ekran ve pil karşılığında ağırlığı göze alan biri için alınır. Kamera iddialarını bağımsız testlerde görmek istiyorsanız bir süre beklemek mantıklı; kompakt bir gövde istiyorsanız 18 Pro daha uygun."
  },
  "t21": {
-  "tarih": "2026-12-23",
-  "kisa": "iPad 11 (A16), tablete ilk kez geçecekler için en sorunsuz iPad. Kağıt üstünde aynı paraya daha güçlü Android tabletler var; onu seçtiren şey uygulama kalitesi ve uzun kullanım ömrü.",
-  "metin": [
-   "Bu tabletin puanı performans sıralamasında orta sıralarda çıkıyor ve bunun nedeni açık: 60 Hz ekran, 6 GB RAM ve 128 GB başlangıç depolaması. Aynı bütçede 144 Hz ekranlı ve 256 GB'lık Android tabletler bulabiliyorsunuz. Yalnızca özellik listesine bakıyorsanız iPad 11 zayıf görünür.",
-   "Günlük kullanımda tablo değişiyor. A16 işlemci ders, video, not ve çoğu oyun için rahatlıkla yeterli; iPadOS tarafında tablete göre hazırlanmış uygulama sayısı Android'den belirgin fazla. 477 gram ağırlık elde okumayı kolaylaştırıyor. Kalem tarafına dikkat edin: Apple Pencil Pro bu modelde çalışmıyor. USB-C'li Pencil kullanılıyor ama basınç algılamıyor; basınç isterseniz birinci nesil kalemi adaptörle bağlamanız gerekiyor. Ciddi çizim yapacaksanız iPad Air daha rahat eder."
+  "tarih": "2026-12-26",
+  "seoTitle": "iPad 11 (A16) Alınır mı, Yeni Modeli Beklemeli mi?",
+  "seoDescription": "iPad 11 26.725 TL'den başlıyor, yenisi 2027'nin ilk yarısında bekleniyor. Kime yeter, hangi kalem çalışıyor, ne zaman beklemek mantıklı?",
+  "kisa": "Tablete şimdi ihtiyacınız varsa iPad 11 (A16) alınır: ders, video ve not için yeterli, yıllarca kullanılır. Aceleniz yoksa bekleyin. MacRumors'a göre yeni modelin 2027'nin ilk yarısında çıkması bekleniyor, Apple'ın resmî açıklaması yok.",
+  "bolumler": [
+   {
+    "h": "Şimdi mi, yeni model mi?",
+    "p": [
+     "iPad 11 Mart 2025'te çıktı, yani ömrünün sonuna yaklaşıyor. Yeni modelde daha hızlı işlemci ve Apple Intelligence desteği bekleniyor. Bunlar söylenti, tarihi ve fiyatı kimse bilmiyor.",
+     "Tablet ocakta okula gidecekse beklemenin getireceği bir şey yok. Yaza kadar idare edebiliyorsanız hem yeni modeli görür hem bunun ucuzlama ihtimalini kollarsınız."
+    ]
+   },
+   {
+    "h": "Neye yeter, neye yetmez?",
+    "p": [
+     "A16 işlemci ders uygulamaları, video, not ve çoğu oyun için rahat. 6 GB RAM ise Apple Intelligence'a yetmiyor, yazı özetleme ve görsel düzenleme gibi yapay zekâ araçları bu modelde açılmayacak. Bunları kullanmayacaksanız kaybınız yok.",
+     "Ekran 11 inç sınıfında, 2360 x 1640 ve 500 nit. Yenileme hızı 60 Hz. Telefonunuz 120 Hz ise kaydırmadaki fark ilk gün gözünüze çarpar, sonra alışılıyor."
+    ]
+   },
+   {
+    "h": "Hangi kalem çalışıyor?",
+    "p": [
+     "USB-C'li Apple Pencil ve birinci nesil Apple Pencil. Pencil Pro desteklenmiyor. USB-C'li kalem not almak için iyi, ama basınç algılamıyor, çizgi kalınlığı bastırınca değişmiyor.",
+     "Basınç isteyenin birinci nesil kalemi USB-C adaptörüyle eşleştirmesi gerekiyor. Ciddi çizim yapacaksanız bu uğraş yerine iPad Air'e bakın."
+    ]
+   },
+   {
+    "h": "Aynı paraya ne alınır?",
+    "p": [
+     "26 Aralık 2026'da 128 GB Wi-Fi sürümü Akakçe'de 26.725 TL'den listeleniyordu. Bu paraya 12,1 inçlik bir Redmi Pad 2 Pro alıp üstüne kalem ve klavye de eklersiniz. Yalnızca video için 10.599 TL'lik Galaxy Tab A11+ bile yeter.",
+     "iPad'e fazladan verilen para uygulamalara gidiyor. GoodNotes, Procreate ve müzik uygulamalarında iPad tarafı daha zengin. Tableti yalnızca YouTube için alacaksanız bu farkı ödemeyin."
+    ]
+   }
   ],
-  "kimlerAlmali": "Çocuğuna ya da kendine uzun yıllar kullanılacak basit bir tablet arayanlar, iPhone kullananlar, ders ve not uygulamaları için iPad isteyenler.",
-  "kimlerAlmamali": "120 Hz akıcılığına alışmış olanlar, Apple Pencil Pro ile çizim yapacaklar ve aynı fiyata en yüksek donanımı isteyenler.",
-  "sonKarar": "Donanım yarışını kaybediyor ama ihtiyacı ders, video ve internet olan biri için hâlâ en az pişman eden tabletlerden. Çizim ve oyun önceliğinizse bütçeyi başka bir modele kaydırın."
+  "kimlerAlmali": "iPhone kullananlar, ders ve not için iPad uygulamalarına ihtiyaç duyanlar, tabletini uzun yıllar değiştirmeyenler.",
+  "kimlerAlmamali": "Birkaç ay bekleyebilenler, basınçlı kalemle çizim yapacaklar ve tableti yalnızca video için isteyenler.",
+  "sonKarar": "İhtiyaç bugünse alın, pişman etmez. İhtiyaç yoksa ilkbaharı bekleyin.",
+  "artilar": [
+   "Zengin tablet uygulamaları",
+   "477 gram",
+   "Kutudan 20 W adaptör çıkıyor",
+   "128 GB başlangıç depolaması"
+  ],
+  "eksiler": [
+   "Apple Intelligence yok",
+   "60 Hz ekran",
+   "Apple Pencil Pro çalışmıyor",
+   "Yeni modeli yaklaşıyor"
+  ],
+  "rakipler": [
+   "n13",
+   "t26",
+   "t44"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Depolama (GB)",
+   "Ekran (inç)",
+   "Pil (mAh)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "iPad 11 (A16) Apple Intelligence destekliyor mu?",
+    "a": "Hayır. A16 işlemcili model desteklenen cihazlar arasında değil."
+   },
+   {
+    "q": "iPad 11'in kutusundan şarj adaptörü çıkıyor mu?",
+    "a": "Apple'ın teknik özellik sayfasında kutu içeriği iPad, 1 metre USB-C kablo ve 20 W adaptör olarak yazıyor. Bazı ülkelerde adaptör konmuyor, siparişten önce ilanı okuyun."
+   },
+   {
+    "q": "iPad 11 ile iPad 10 arasında ne fark var?",
+    "a": "Gövde ve ekran aynı. iPad 11 daha yeni A16 işlemci ve 64 yerine 128 GB depolama ile geliyor. Fiyatlar yakınsa iPad 10 almayın."
+   },
+   {
+    "q": "iPad 11'e SIM kart takılıyor mu?",
+    "a": "Fiziksel kart takılmıyor. Hücresel sürüm yalnızca eSIM ile çalışıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Apple Destek: iPad (A16) teknik özellikleri",
+    "url": "https://support.apple.com/en-euro/122240"
+   },
+   {
+    "ad": "MacRumors: iPad rehberi",
+    "url": "https://www.macrumors.com/roundup/ipad/"
+   }
+  ]
  },
  "tvpop016": {
   "tarih": "2026-12-23",

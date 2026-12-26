@@ -3334,6 +3334,7 @@ hon_pad20_paper|n10	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-s10-fe-
 hon_pad20_paper|x28	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-s9-fe-ba3e461ae5b9.html
 hon_pad20_paper|tcl_10gen2	honor-pad-20-paperlike-edition-vs-tcl-tab-10-gen-2-3a79402d156a.html
 hon_pad20_paper|t28	honor-pad-20-paperlike-edition-vs-xiaomi-pad-7-pro-6b45f25d02a5.html
+hon_pad20_paper|t30	honor-pad-20-paperlike-edition-vs-xiaomi-pad-8-pro-5e22e56036af.html
 hon_pad20_pro_paper|t21	honor-pad-20-pro-paperlike-edition-vs-apple-ipad-11-a16-1376c0598375.html
 hon_pad20_pro_paper|t33	honor-pad-20-pro-paperlike-edition-vs-honor-pad-v9-ad1dd12ed35e.html
 hon_pad20_pro_paper|t54	honor-pad-20-pro-paperlike-edition-vs-huawei-matepad-11-5-s-papermatte-7e6b71bf0239.html
@@ -3769,6 +3770,7 @@ huawei_matepad_air12_2026|t31	huawei-matepad-air-12-2026-vs-xiaomi-pad-mini-ec07
 huawei-matepad-air-z|t32	huawei-matepad-air-z-vs-honor-pad-10-fdb4e962b9b8.html
 huawei-matepad-air-z|x29	huawei-matepad-air-z-vs-huawei-matepad-11-5-db08ef403e77.html
 huawei-matepad-air-z|t34	huawei-matepad-air-z-vs-huawei-matepad-11-5-s-2026-91d54945d1a9.html
+huawei-matepad-air-z|poco_pad_m1	huawei-matepad-air-z-vs-poco-pad-m1-685a6873445b.html
 huawei-matepad-air-z|poco_pad_x1	huawei-matepad-air-z-vs-poco-pad-x1-749cf1f8541a.html
 huawei-matepad-air-z|t36	huawei-matepad-air-z-vs-samsung-galaxy-tab-a11-33d55471162c.html
 huawei-matepad-air-z|n13	huawei-matepad-air-z-vs-xiaomi-redmi-pad-2-pro-41db59bc90f9.html
@@ -3844,6 +3846,7 @@ huawei-nova-10-se|huawei-p40	huawei-nova-10-se-vs-huawei-p40-08dab0fc7397.html
 huawei-nova-10-se|y5	huawei-nova-10-se-vs-nothing-phone-2-81bff1e9e3c9.html
 huawei-nova-10-se|poco-m8-pro-5g	huawei-nova-10-se-vs-poco-m8-pro-5g-34759ba49098.html
 huawei-nova-10-se|poco-x5-pro-5g	huawei-nova-10-se-vs-poco-x5-pro-5g-5179c18dd7dd.html
+huawei-nova-10-se|poco-x8-pro-2026	huawei-nova-10-se-vs-poco-x8-pro-fd717ceaf124.html
 huawei-nova-10-se|redmi-12c	huawei-nova-10-se-vs-redmi-12c-d0aa26736c3c.html
 huawei-nova-10-se|redmi-17-5g	huawei-nova-10-se-vs-redmi-17-5g-9bba3edb4ca5.html
 huawei-nova-10-se|redmi-17	huawei-nova-10-se-vs-redmi-17-631b3c8f4631.html
@@ -5317,6 +5320,7 @@ lenovo-m11|ree_a11s	lenovo-tab-m11-vs-reeder-a11s-3d62ce06bc28.html
 lenovo-m11|t25	lenovo-tab-m11-vs-samsung-galaxy-tab-s11-7f7b59ce05a6.html
 lenovo-m11|tcl_10gen2	lenovo-tab-m11-vs-tcl-tab-10-gen-2-15ddfbe2ec2b.html
 lenovo-m11|t28	lenovo-tab-m11-vs-xiaomi-pad-7-pro-078f10cd3097.html
+lenovo-m11|n13	lenovo-tab-m11-vs-xiaomi-redmi-pad-2-pro-fc333da5891c.html
 lenovo-tab-m8-4th-gen|lenovo-yoga-smart-tab	lenovo-tab-m8-4th-gen-vs-lenovo-yoga-smart-tab-230d1b0f0c6d.html
 lenovo-tab-m8-4th-gen|xiaomi-pad-6-pro	lenovo-tab-m8-4th-gen-vs-xiaomi-pad-6-pro-2b40922df5c5.html
 lenovo-tab-p11-plus|x30	lenovo-tab-p11-plus-vs-lenovo-tab-m10-plus-4d884211b9ff.html
@@ -7017,9 +7021,12 @@ poco_pad_m1|t32	poco-pad-m1-vs-honor-pad-10-5bd01ddfb083.html
 poco_pad_m1|t34	poco-pad-m1-vs-huawei-matepad-11-5-s-2026-d1b1608e482b.html
 poco_pad_m1|t54	poco-pad-m1-vs-huawei-matepad-11-5-s-papermatte-ebc552e4cfd4.html
 poco_pad_m1|poco_pad_x1	poco-pad-m1-vs-poco-pad-x1-e97b01f28f86.html
+poco_pad_m1|t36	poco-pad-m1-vs-samsung-galaxy-tab-a11-50541bc7c78c.html
+poco_pad_m1|sam_a8	poco-pad-m1-vs-samsung-galaxy-tab-a8-6d4013e65ac8.html
 poco_pad_m1|tcl_10gen2	poco-pad-m1-vs-tcl-tab-10-gen-2-a1e5d7605e57.html
 poco_pad_m1|tcl_10l2	poco-pad-m1-vs-tcl-tab-10l-gen-2-a52a07340056.html
 poco_pad_m1|t28	poco-pad-m1-vs-xiaomi-pad-7-pro-2443817f7c2e.html
+poco_pad_m1|xia_redmise87	poco-pad-m1-vs-xiaomi-redmi-pad-se-8-7-24a905e06fac.html
 poco_pad_x1|t32	poco-pad-x1-vs-honor-pad-10-e1065ebddc28.html
 poco_pad_x1|t34	poco-pad-x1-vs-huawei-matepad-11-5-s-2026-6b6264a1d5e9.html
 poco_pad_x1|t54	poco-pad-x1-vs-huawei-matepad-11-5-s-papermatte-088196670c91.html
@@ -7847,6 +7854,7 @@ p_child_016|p_new_061	reeder-kiddo-vs-redmi-watch-4-da72c7129fde.html
 p_child_016|p_child_017	reeder-kiddo-vs-reeder-kiddo-2-ab4357802437.html
 p_child_016|p_child_023	reeder-kiddo-vs-xiaomi-mibro-p5-67f0e9513b50.html
 p_child_016|p_zeblaze_024	reeder-kiddo-vs-zeblaze-gtr-3-pro-1708472459ec.html
+ree_m10blue|t32	reeder-m10-blue-max-lte-vs-honor-pad-10-4f0e047350a2.html
 ree_m10blue|t50	reeder-m10-blue-max-lte-vs-honor-pad-9-889223bd7340.html
 ree_m10blue|x29	reeder-m10-blue-max-lte-vs-huawei-matepad-11-5-94e5344a3499.html
 ree_m10blue|t52	reeder-m10-blue-max-lte-vs-lenovo-idea-tab-pro-98ed3a8203a5.html

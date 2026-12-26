@@ -177,6 +177,7 @@ ac01|g05	acer-predator-galea-570-vs-razer-blackshark-v3-pro-d28c530ceb27.html
 ac01|rz14	acer-predator-galea-570-vs-razer-hammerhead-v3-5f193c1cb8de.html
 ac01|rz12	acer-predator-galea-570-vs-razer-kaira-pro-hyperspeed-6b66fa67ea8e.html
 ac01|n47	acer-predator-galea-570-vs-samsung-galaxy-buds-fe-3778e857bd70.html
+ac01|ss10	acer-predator-galea-570-vs-steelseries-arctis-7x-wireless-630c9c910311.html
 ac01|ss05	acer-predator-galea-570-vs-steelseries-arctis-nova-7x-wireles-c48155f823b0.html
 ac01|ss01	acer-predator-galea-570-vs-steelseries-arctis-nova-elite-d0755fa3b3d1.html
 ac01|g20	acer-predator-galea-570-vs-turtle-beach-stealth-700-gen-3-7fdfc7d105f8.html
@@ -2631,6 +2632,7 @@ p_garmin_015|p_garmin_037	garmin-v-voactive-6-vs-garmin-enduro-2-f01c85222b11.ht
 p_garmin_015|p_garmin_040	garmin-v-voactive-6-vs-garmin-epix-pro-0b13724e78ef.html
 p_garmin_015|p_garmin_025	garmin-v-voactive-6-vs-garmin-f-nix-8-b52a6e181bdb.html
 p_garmin_015|p_garmin_029	garmin-v-voactive-6-vs-garmin-instinct-3-7681991a8496.html
+p_garmin_015|p_new_035	garmin-v-voactive-6-vs-garmin-venu-3-6e22729b4056.html
 p_garmin_015|p_new_036	garmin-v-voactive-6-vs-garmin-vivoactive-6-1baa904faba5.html
 p_garmin_015|p_huawei_2025_huawei_watch_5	garmin-v-voactive-6-vs-huawei-watch-5-0d9fdf2c3328.html
 p_garmin_015|p_new_014	garmin-v-voactive-6-vs-huawei-watch-fit-5-pro-dbc428afdb95.html
@@ -2657,6 +2659,7 @@ p_garmin_017|p_garmin_018	garmin-venu-2-vs-garmin-venu-2-plus-487cc92cc928.html
 p_new_035|p_new_067	garmin-venu-3-vs-amazfit-cheetah-pro-6b8dca8b6c83.html
 p_new_035|p_new_047	garmin-venu-3-vs-coros-apex-2-pro-f5a671dd64bd.html
 p_new_035|p_new_048	garmin-venu-3-vs-coros-vertix-2s-f9e304c4ddec.html
+p_new_035|p_new_038	garmin-venu-3-vs-garmin-enduro-3-1b43ca0fe20e.html
 p_new_035|p_new_039	garmin-venu-3-vs-garmin-epix-pro-gen-2-5fbf34a2ed3a.html
 p_new_035|x33	garmin-venu-3-vs-garmin-forerunner-165-8564b1cd7031.html
 p_new_035|p_new_036	garmin-venu-3-vs-garmin-vivoactive-6-5bcb7980d72f.html
@@ -2671,6 +2674,7 @@ p_new_003|p_new_012	garmin-venu-4-vs-samsung-galaxy-watch-ultra-2-f1ccd9d7fc37.h
 p_garmin_016|p_garmin_017	garmin-venu-vs-garmin-venu-2-22180c5398e9.html
 p_garmin_016|p_garmin_018	garmin-venu-vs-garmin-venu-2-plus-29e648a84474.html
 p_new_037|p_new_038	garmin-venu-x1-vs-garmin-enduro-3-0f98e83e92d8.html
+p_new_037|p_new_040	garmin-venu-x1-vs-garmin-forerunner-955-solar-d54b78821493.html
 p_new_036|p_new_046	garmin-vivoactive-6-vs-coros-pace-pro-802aa47946fc.html
 p_new_036|p_new_040	garmin-vivoactive-6-vs-garmin-forerunner-955-solar-66fa39b676ca.html
 p_new_036|p_new_037	garmin-vivoactive-6-vs-garmin-venu-x1-c2edd6d7d4e2.html
@@ -2741,6 +2745,7 @@ p_google_pixel_watch_003|p_suunto_021	google-pixel-watch-3-vs-suunto-7-db336d45f
 p_google_pixel_watch_003|p_suunto_028	google-pixel-watch-3-vs-suunto-race-2-dfc6ddd2ccbf.html
 p_google_pixel_watch_003|p_suunto_029	google-pixel-watch-3-vs-suunto-vertical-2-37528ed56d08.html
 p_google_pixel_watch_003|p_xiaomi_015	google-pixel-watch-3-vs-xiaomi-watch-s5-46mm-f9b83f773f30.html
+p_new_001|p_new_033	google-pixel-watch-4-vs-apple-watch-ultra-2-c9b0f6a6339b.html
 p_new_001|p_new_038	google-pixel-watch-4-vs-garmin-enduro-3-806fba34eb5e.html
 p_new_001|p_new_019	google-pixel-watch-4-vs-garmin-fenix-8-18bbd458197d.html
 p_new_001|p_new_018	google-pixel-watch-4-vs-garmin-forerunner-570-41264ab7026e.html
@@ -4681,6 +4686,7 @@ n3|n6	iphone-14-vs-iphone-17-5d232034613b.html
 n3|oppo-find-x10	iphone-14-vs-oppo-find-x10-22926613f4c6.html
 n3|samsung-galaxy-note-20	iphone-14-vs-samsung-galaxy-note-20-4548902f181c.html
 n3|samsung-galaxy-note-20-ultra	iphone-14-vs-samsung-galaxy-note-20-ultra-b1fb4e4bbf23.html
+n3|s2	iphone-14-vs-samsung-galaxy-s26-ultra-4f773b37ecb1.html
 n3|samsung-galaxy-s3-mini	iphone-14-vs-samsung-galaxy-s3-mini-35d6452f51ac.html
 n3|samsung-galaxy-z-flip8	iphone-14-vs-samsung-galaxy-z-flip8-a7cf4af5f8d2.html
 n3|y10	iphone-14-vs-samsung-galaxy-z-fold6-68037339968a.html
@@ -4763,6 +4769,7 @@ apple-iphone-17-pro|n3	iphone-17-pro-vs-iphone-14-a7f0e4b2e584.html
 apple-iphone-17-pro|n4	iphone-17-pro-vs-iphone-15-26408c6de8bd.html
 apple-iphone-17-pro|n5	iphone-17-pro-vs-iphone-16-08cbb3fcff4e.html
 apple-iphone-17-pro|n6	iphone-17-pro-vs-iphone-17-b93fc0a653ad.html
+apple-iphone-17-pro|u1	iphone-17-pro-vs-iphone-18-pro-d96c50e152e5.html
 apple-iphone-17-pro|oppo-find-x10	iphone-17-pro-vs-oppo-find-x10-0f41df6d3f92.html
 apple-iphone-17-pro|samsung-galaxy-note-20-ultra	iphone-17-pro-vs-samsung-galaxy-note-20-ultra-1d48fe77a276.html
 apple-iphone-17-pro|samsung-galaxy-s26	iphone-17-pro-vs-samsung-galaxy-s26-97dc951057c7.html
@@ -4781,6 +4788,7 @@ n6|samsung-galaxy-z-fold8-ultra	iphone-17-vs-samsung-galaxy-z-fold8-ultra-22650f
 iphone-17e-2026|n2	iphone-17e-vs-iphone-13-e87ad1c9157a.html
 iphone-17e-2026|n3	iphone-17e-vs-iphone-14-c5b4aa5963d0.html
 iphone-17e-2026|n4	iphone-17e-vs-iphone-15-10ddc7ef17a6.html
+iphone-17e-2026|oppo-find-x10	iphone-17e-vs-oppo-find-x10-9a2fc440c43f.html
 iphone-17e-2026|samsung-galaxy-note-20-ultra	iphone-17e-vs-samsung-galaxy-note-20-ultra-2db43bfee52e.html
 iphone-17e-2026|samsung-galaxy-s26-plus	iphone-17e-vs-samsung-galaxy-s26-3dee4a3fc7ae.html
 iphone-17e-2026|s2	iphone-17e-vs-samsung-galaxy-s26-ultra-63b1968c2e33.html
@@ -4803,6 +4811,7 @@ apple-iphone-18-pro-max|oppo-find-x10-pro-max	iphone-18-pro-max-vs-oppo-find-x10
 apple-iphone-18-pro-max|p_1787255318000	iphone-18-pro-max-vs-samsung-galaxy-s26-fe-2c8328994b95.html
 apple-iphone-18-pro-max|s2	iphone-18-pro-max-vs-samsung-galaxy-s26-ultra-b3906a34431a.html
 apple-iphone-18-pro-max|x_17t_pro	iphone-18-pro-max-vs-xiaomi-17t-pro-7657b6929dcb.html
+apple-iphone-18-pro-max|xiaomi-18-pro	iphone-18-pro-max-vs-xiaomi-18-pro-94c94afbd0d6.html
 apple-iphone-18-pro-max|xiaomi-18-pro-max	iphone-18-pro-max-vs-xiaomi-18-pro-max-e8293c432f8f.html
 u1|x_17t_pro	iphone-18-pro-vs-xiaomi-17t-pro-0cee2a94ccad.html
 apple-iphone-duo|y1	iphone-duo-vs-apple-iphone-se-2022-06f41a9230f2.html
@@ -7269,6 +7278,8 @@ g05|rz04	razer-blackshark-v3-pro-vs-razer-blackshark-v2-hyperspeed-7bbfe91a3b37.
 g05|rz13	razer-blackshark-v3-pro-vs-razer-kaira-hyperspeed-8f656dec1c87.html
 g05|rz12	razer-blackshark-v3-pro-vs-razer-kaira-pro-hyperspeed-7ac8e0b41e2d.html
 g05|g07	razer-blackshark-v3-pro-vs-razer-kraken-v4-pro-43ab66893708.html
+g05|y32	razer-blackshark-v3-pro-vs-samsung-galaxy-buds-4-2a1d1996e97a.html
+g05|n68	razer-blackshark-v3-pro-vs-shokz-openfit-air-15c9929e9275.html
 g05|g35	razer-blackshark-v3-pro-vs-sony-pulse-3d-d8514e93575f.html
 g05|n08	razer-blackshark-v3-pro-vs-soundcore-liberty-4-nc-e119b9f93f4e.html
 g05|n70	razer-blackshark-v3-pro-vs-soundpeats-capsule3-pro-a167f4685ef8.html
@@ -8833,6 +8844,7 @@ s2|samsung-galaxy-z-flip8	samsung-galaxy-s26-ultra-vs-samsung-galaxy-z-flip8-450
 s2|y10	samsung-galaxy-s26-ultra-vs-samsung-galaxy-z-fold6-14c665bb765b.html
 s2|vivo-x300-ultra-2026	samsung-galaxy-s26-ultra-vs-vivo-x300-ultra-c0bb5d70a3e7.html
 s2|xiaomi-17-2026	samsung-galaxy-s26-ultra-vs-xiaomi-17-195d02698393.html
+s2|xiaomi-17-ultra-2026	samsung-galaxy-s26-ultra-vs-xiaomi-17-ultra-8f8403d7cf71.html
 s2|x_17t_pro	samsung-galaxy-s26-ultra-vs-xiaomi-17t-pro-105e5746d226.html
 samsung-galaxy-s26-plus|z1	samsung-galaxy-s26-vs-honor-magic8-pro-3d93a7438622.html
 samsung-galaxy-s26|z1	samsung-galaxy-s26-vs-honor-magic8-pro-6a9f99981c57.html

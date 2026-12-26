@@ -2139,16 +2139,6 @@
     "credit": "Sony",
     "trim": true
   },
-  "finaladd05": {
-    "url": "https://www.sony.com.tr/image/fa5e09f443737954476853d67fb65a13?wid=1200&fmt=png-alpha",
-    "credit": "Sony",
-    "trim": true
-  },
-  "h18": {
-    "url": "https://www.sony.com.tr/image/6145c1d32e6ac8e63a46c912dc33c5bb?wid=1200&fmt=png-alpha",
-    "credit": "Sony",
-    "trim": true
-  },
   "comp_20260924_01": {
     "url": "https://dlcdnwebimgs.asus.com/gain/c18cb414-d4a8-4ca3-a34b-242a62df40e2/",
     "credit": "ASUS",
@@ -2302,6 +2292,441 @@
   "g23": {
     "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2f6c9dc5/JBL_QUANTUM_910_Wireless_Product%20Image_Angle.png?sw=1200",
     "credit": "JBL",
+    "trim": true
+  },
+  "amazon_20260924_027": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_174521807461ffa4f9c2de564cda2daeac3bf2e6e8.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_033": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17453875563e17f33fdf5d6848a9796baf44abb506.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_034": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17453875563e17f33fdf5d6848a9796baf44abb506.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_035": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17453875563e17f33fdf5d6848a9796baf44abb506.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_015": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1774926995f6bf0088078d52592b67533057c02c42.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_002": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1774926995f6bf0088078d52592b67533057c02c42.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_008": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_177503349345a939db60b3b870fa64b6e51abdec52.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_008": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17108324276d0872836dfddeca71a41a6352ffb9df.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_033": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17108324276d0872836dfddeca71a41a6352ffb9df.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_005": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17108324276d0872836dfddeca71a41a6352ffb9df.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "comp_20260924_07": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17108324276d0872836dfddeca71a41a6352ffb9df.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_021": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_175617661604bc4cd71181808f19d86b16d2408d9e.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_038": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_175617661604bc4cd71181808f19d86b16d2408d9e.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_019": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_175617661604bc4cd71181808f19d86b16d2408d9e.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_003": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1750749196231f1e6ad409be93186eb125dc516f46.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090569": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1750749196231f1e6ad409be93186eb125dc516f46.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090570": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1750749196231f1e6ad409be93186eb125dc516f46.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_028": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1736409237d3e130c0898585dcedcf212aa5d4c955.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "amazon_20260924_latest_032": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1736409237d3e130c0898585dcedcf212aa5d4c955.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090511": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1703836693ff8b55b4424fb493710de474680ad50e.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090515": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1703836693ff8b55b4424fb493710de474680ad50e.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090533": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17785677876796d1e20b2b0ce55bbe8eb209afcc37.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090534": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1772762516a6a574717c95ea02d014f42331f7558b.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090536": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1772762516a6a574717c95ea02d014f42331f7558b.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090535": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_1737450989d93663953d259792385783ca033d4f84.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090538": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_177198729233f9f069a10ac670b5f6898f76ed2418.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090539": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_177198729233f9f069a10ac670b5f6898f76ed2418.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "trend_2026090537": {
+    "url": "https://storage-asset.msi.com/global/picture/product/product_17345998209a86bc20e6503c87ea365905b546f025.webp",
+    "credit": "MSI",
+    "trim": true
+  },
+  "monster_20260904": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_4/V26_5/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260905": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_4/V26_5/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260906": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_4/V26_5/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260902": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/ABRA/A7V16-2/1.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260908": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_4/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260910": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_1/T7-V26_2_.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260909": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T7_V26_3/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260911": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/SEMRUK/S8_V1/2/02.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260912": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/SEMRUK/S8_V1/2/02.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260913": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/SEMRUK/S8_V1/2/02.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260914": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/SEMRUK/S8_V1/2/02.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "x16": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/ABRA/A5-V21-6/2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "y25": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/TULPAR/T5-V22-1/kucuk-resimler/t5-v22.1-resim-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "monster_20260901": {
+    "url": "https://cdn.monsternotebook.com.tr/mnresize/2000/-/monsternotebook-tr/UPLOAD/urun-gorselleri-yeni/ABRA/A5_V22_2/2560x1706-2.png",
+    "credit": "Monster Notebook",
+    "trim": true
+  },
+  "ss01": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/7tSln6l9gp3Xhcbx0jWsYN/0e947bfefcb76dfd702a02f290a9ebeb/arctis_nova_elite_sage_gold_img_buy_primary.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "ss02": {
+    "url": "https://images.ctfassets.net/w5r1fvmogo3f/27NElqwmiYpHtHmzpfeKvW/b355f73e7288daa9cad6960c0cb72be7/arctis_nova_pro_omni_black_img_buy_primary.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "ss03": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/3EoJHnP4AakXyMrchbizqX/17174b4619d5cb30275c8076611c78b2/dd382ccef9884c39b044e6e1f7ef7806-3654.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "ss04": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/7kTnfg7LHWJEiCxl1vd2h2/d9ebe1d080a8e378a4cfe6eff8b35631/arctis_nova_3p_wl_black_img_buy_primary_off.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "g28": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/7kTnfg7LHWJEiCxl1vd2h2/d9ebe1d080a8e378a4cfe6eff8b35631/arctis_nova_3p_wl_black_img_buy_primary_off.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "ss08": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/1uBiu3xMUDwMC4iGwm9Gpn/f622bca4fec6cab75e3d64a624f49401/arctis_gamebuds_black_hero_1.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "ss07": {
+    "url": "https://images.ctfassets.net/hmm5mo4qf4mf/6eylYUlmfa8PxgYEwhT7DM/37ea040bd3a196d2ff131f41f31b4120/nova_5_wireless_south_park_pdp_img_buy_primary.png?w=1200&fm=jpg&bg=rgb:ffffff",
+    "credit": "SteelSeries",
+    "trim": true
+  },
+  "add15": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2022/09/ajgz_x-h2_thum.png",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "add16": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2022/05/sgew_x-h2s_thum-1.png",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "add17": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2023/09/wfqs_gfx100-ii_thum.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "add35": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2023/05/dwga_x-s20_thum.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "f15": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2024/10/product_thumb_x-m5.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "f16": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2024/05/product-list_X-T50_front_16-50_silver.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "f17": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/06/thum_X-E5.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "f18": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/03/product-list_gfx100rf.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "y38": {
+    "url": "https://fujifilm-x.b-cdn.net/wp-content/uploads/2022/10/koes_x-t5_thum.jpg",
+    "credit": "Fujifilm",
+    "trim": true
+  },
+  "n19": {
+    "url": "https://cdn.shopify.com/s/files/1/0639/3492/2809/files/01_e1a505d9-3849-4a73-9b6f-8a3a1730d6f3.png",
+    "credit": "QCY",
+    "trim": true
+  },
+  "n20": {
+    "url": "https://cdn.shopify.com/s/files/1/0639/3492/2809/files/HT23_-3_755afe5c-5cb2-400f-b30e-8d01cda6b7e0.png",
+    "credit": "QCY",
+    "trim": true
+  },
+  "n43": {
+    "url": "https://api.myearfun.com/image/product/7360ili5hgeuybwascb.png",
+    "credit": "EarFun",
+    "trim": true
+  },
+  "n37": {
+    "url": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Ear3-white_9c7c5465-3f29-4bb9-a438-7883444a6bad.png",
+    "credit": "Nothing",
+    "trim": true
+  },
+  "n53": {
+    "url": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0026_Ear-a-white.png",
+    "credit": "Nothing",
+    "trim": true
+  },
+  "n42": {
+    "url": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0077_CMF-Buds-2-case-lightgreen_80b2e76e-a990-452b-83bf-81f5924a97d3.png",
+    "credit": "Nothing",
+    "trim": true
+  },
+  "d15": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/20dd07025c2d44092cd9dbf76ad1ecb6@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "y42": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/d852fdc57c106fe64bd093c4a498b5bc@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "trend04": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/60bfee7136934ecc799a7495681cace4@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "final02": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/e090ead33f5d760094ae7611d3cee5b5@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "act03": {
+    "url": "https://static.gopro.com/assets/blta2b8522e5372af40/bltb1a485ac26c5ab2e/68acb967b3421a3117096ddf/05-clp-lineup-max2-1920-375.png",
+    "credit": "GoPro",
+    "trim": true
+  },
+  "act07": {
+    "url": "https://res.insta360.com/static/6de3a19dd41ca7c0f9686215d54ba92d/insta360-go-ultra.png",
+    "credit": "Insta360",
+    "trim": true
+  },
+  "add13": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r8-frt_in-page-navigation_341e728cb8354a0a91532f15d9eac1e6?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "add14": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r10-frt_range_9feaf965e90e48d3a164d106d9939020?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "add34": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r3-frt_range-module_898d909798374ccbb03b3b372483336e?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "x8": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r50-bk-frt-rf-s-18-45mm-f4.5-6.3-is-stm-01_fa4b08c0583a4c10b4363d16c65f2be5?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "trend07": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r6v_range-page_5caa423be92245daab8c5f34ca70cee4?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "finaladd06": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r5-c_range-page_06_008c9fdf0df548718865a50d3442e8eb?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "y40": {
+    "url": "https://cdn.media.amplience.net/i/canon/g7_x_mark_iii_bk_frt_d39de1737aa145cfa5ab1c2f2fe7fa49?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "retro02": {
+    "url": "https://cdn.media.amplience.net/i/canon/powershot-sx740-hs-lite-edition_range-page_3eb186b0b07742b29a6a07b920f37cb4?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "retro03": {
+    "url": "https://cdn.media.amplience.net/i/canon/ixus_285_hs-bk-frt_a9a649bb121d4650ab434f5ae9f1d661?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "p_2026090511": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/pc/matebook-d-16-2024/list/list-gray.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "trend_2026090527": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/pc/matebook-14-2024/list/green-list.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "amazon_20260924_latest_001": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/428cc0dd-7ac1-49c7-84ee-0314e5c993c9/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090502": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/428cc0dd-7ac1-49c7-84ee-0314e5c993c9/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "amazon_20260924_024": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/e9c59cb2-b5ef-4952-a078-ac69e8c16314/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "amazon_20260924_latest_010": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/d8fba7d6-5fe3-4e21-8509-463018dd8e81/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "amazon_20260924_028": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/a8bae69a-07ab-47e9-9a17-86f1dc658230/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "x12": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/a8bae69a-07ab-47e9-9a17-86f1dc658230/",
+    "credit": "ASUS",
     "trim": true
   }
 }

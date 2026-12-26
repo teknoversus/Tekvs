@@ -11,6 +11,7 @@
 .kat-arac #viewToggle button.active{background:#1c1917;color:#fff;border-color:#1c1917}
 .kat-govde{display:grid;grid-template-columns:216px minmax(0,1fr);gap:28px;align-items:start}
 .kat-suz{display:flex;flex-direction:column;gap:18px;font-size:14px}.kat-suz fieldset{border:0;margin:0;padding:0 0 18px;border-bottom:1px solid var(--line);min-width:0}.kat-suz legend{font-weight:700;padding:0;margin-bottom:8px}
+.kat-suz #brandFilterChips[data-liste]{display:block}
 .kat-suz label.s{display:flex;align-items:center;gap:10px;min-height:32px;cursor:pointer}.kat-suz input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:#c2410c}.kat-suz label.s span{margin-left:auto;color:#6b6560;font-size:13px}
 .kat-suz .fy{display:flex;gap:8px}.kat-suz .fy input{width:100%;min-width:0;min-height:44px;padding:0 10px;border:1px solid var(--line-strong);border-radius:8px;font:inherit;background:var(--surface);color:var(--ink)}
 .kat-suz .bt{min-height:44px;width:100%;margin-top:8px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}

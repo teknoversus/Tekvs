@@ -1,3 +1,4 @@
+-- NOT (26 Aralık): 4. bölüm (53 tanıtım metni temizliği) ÇALIŞTIRILMADI; sayfada fiyatı zaten kod ayıklıyor. Diğer bölümler 25 Aralık 23:33'te çalıştı.
 -- 26 Aralık 2026 kalite çalışması. Kod yayınıyla aynı turda çalıştırıldı.
 begin;
 -- 1) iPhone 17 Pro ve Galaxy S26 Ultra: üreticinin kendi teknik özellik belgesinden okunan alanlar

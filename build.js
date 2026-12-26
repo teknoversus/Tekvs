@@ -71,6 +71,7 @@ function loadHelpers(){
   };
   vm.createContext(context);
   vm.runInContext(sharedSrc, context);
+  vm.runInContext(fs.readFileSync(path.join(rootDir, 'kategori-kart.js'), 'utf8'), context);
   return {
     CATS: vm.runInContext('CATS', context),
     ICONS: vm.runInContext('ICONS', context),
@@ -81,6 +82,7 @@ function loadHelpers(){
     computePerfScores: vm.runInContext('computePerfScores', context),
     ...vm.runInContext('({ computeScoreDetails, puanSatirlari, veriYeterliligi, kazananOlabilir, fiyatBilgisi, fiyatDurumMetni, markaBilgisi, FIYAT_ESIK, TEMEL_ALANLAR, TV_MARKALAR })', context),
     productSlug: vm.runInContext('productSlug', context),
+    kategoriKart: vm.runInContext('({ kart: kategoriKartHTML, butce: (cat, l) => kkButceHTML(cat, l, null), ozet: kkOzet, bantlar: kkBantlar })', context),
     // 23 Aralık 2026: megapiksel artı/eksi sayılmaz. Ortalamayı 108-200 MP'lik uygun fiyatlı telefonlar
     // yükselttiği için 50 MP'lik amiral gemilerine "kamera ortalamanın altında" yazılıyordu.
     prosConsFor: (() => {
@@ -251,6 +253,13 @@ async function main(){
   console.log('→ Onaylanmış yorum özeti çekiliyor (AggregateRating için)...');
   const ratingsSummary = await fetchRatingsSummary();
   setProductPhotos(await buildProductPhotos({ products, rootDir }));
+  // Kategori kartı görselleri ürüne ve tarayıcının okuduğu kataloğa eklenir.
+  try{
+    const kg = require('./lib/kart-gorsel').kartGorselleri({ products, illustrationFor, productPhotoFor, colorFor: helpers.colorFor, rootDir });
+    products.forEach(p => { if(kg[p.id]) p.gorsel = kg[p.id]; });
+    const yol = path.join(rootDir, 'assets', 'urunler.json');
+    fs.writeFileSync(yol, JSON.stringify(JSON.parse(fs.readFileSync(yol, 'utf8')).map(p => kg[p.id] ? { ...p, gorsel: kg[p.id] } : p)));
+  }catch(e){ console.warn('Kategori kartı görselleri hazırlanamadı:', e.message); }
   // Haberler, Yakında Çıkacak sayfasındaki "ilgili haberler" bağlantıları için
   // ürün sayfalarından ÖNCE çekilir (sayfaların kendisi yine aşağıda üretilir).
   console.log('→ Supabase\'den haber verisi çekiliyor...');
@@ -287,7 +296,7 @@ async function main(){
   generatePopulerKarsilastirmalar({ products, computeScores: helpers.computeScores, rootDir, productPhotoFor });
   generateTurkiyePopuler({ products, computeScores: helpers.computeScores, productSlug: helpers.productSlug, rootDir, productPhotoFor });
 
-  refreshCategoryCards({ products, colorFor: helpers.colorFor, fmtDate: helpers.fmtDate, computeScores: helpers.computeScores, ICONS: helpers.ICONS, rootDir, cardSpecEntries: helpers.cardSpecEntries });
+  refreshCategoryCards({ products, colorFor: helpers.colorFor, fmtDate: helpers.fmtDate, computeScores: helpers.computeScores, ICONS: helpers.ICONS, rootDir, cardSpecEntries: helpers.cardSpecEntries, kategoriKart: helpers.kategoriKart });
 
   console.log('→ "Alınır mı" / "Fiyat-performans" rehber sayfaları üretiliyor...');
   generateBuyingGuides({ products, prosConsFor: helpers.prosConsFor, computeScores: helpers.computeScores, targetIds: FAZ2_TARGET_IDS, rootDir });

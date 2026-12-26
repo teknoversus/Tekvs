@@ -111,7 +111,7 @@ jobs:
           bust_files = [
               'shared.js', 'nlp-parser.js', 'performance-data.js',
               'product-filter.js', 'recommendation-reason.js',
-              'category.js', 'product.js', 'styles.css', 'pwa.js', 'consent.js',
+              'category.js', 'kategori-kart.js', 'product.js', 'styles.css', 'pwa.js', 'consent.js',
           ]
 
           # Her dosyanın versiyonu KENDİ içerik hash'i (ilk 10 hex karakter) —

@@ -1490,7 +1490,8 @@ function fiyatDurumMetni(p, bugun){
 
 function parsePrice(p){
   const specs = p.specs || {};
-  const key = Object.keys(specs).find(k=>/fiyat/i.test(k));
+  // Yalnızca satış fiyatı: 'Fiyat Kaynağı' ve 'Lansman Fiyatı' alanları fiyat sayılmaz.
+  const key = Object.keys(specs).find(k=>/^\s*(güncel )?fiyat\s*(\(|$)/i.test(k));
   if(!key) return null;
   const n = parseFloat((specs[key]||'').toString().replace(/[^\d.,]/g,'').replace(',','.'));
   return isNaN(n) ? null : n;
@@ -1507,6 +1508,7 @@ function sortProducts(list){
     case 'price_asc': return arr.sort((a,b)=> fiyatSirasi(a) - fiyatSirasi(b) || (parsePrice(a)??Infinity) - (parsePrice(b)??Infinity));
     case 'price_desc': return arr.sort((a,b)=> fiyatSirasi(a) - fiyatSirasi(b) || (parsePrice(b)??-Infinity) - (parsePrice(a)??-Infinity));
     case 'views_desc': return arr.sort((a,b)=> (viewCounts[b.id]||0) - (viewCounts[a.id]||0));
+    case 'perf_desc': { const d = (SCORE_DETAILS_CACHE && SCORE_DETAILS_CACHE.out) || {}; const v = p => (d[p.id] && d[p.id].perf) || 0; return arr.sort((a,b)=> v(b) - v(a)); }
     case 'score_desc':
     default: return arr.sort((a,b)=> (scores[b.id]||0) - (scores[a.id]||0));
   }

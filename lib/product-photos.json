@@ -1348,5 +1348,960 @@
   "comp_20260924_13": {
     "url": "https://hp.widen.net/content/4rkvg0gopy/png/4rkvg0gopy.png",
     "credit": "HP"
+  },
+  "p_1787680633621_80": {
+    "url": "https://i02.appmifile.com/949_item_tr/25/04/2024/f79e8cbf95cff3e50f8df281aaf4fcba.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_1787680633621_90": {
+    "url": "https://i02.appmifile.com/396_item_tr/18/09/2024/c099be60fd4243c450e23b0a344e97fd.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_1787680633621_65": {
+    "url": "https://i02.appmifile.com/964_item_tr/28/02/2025/b1c5ccb2ca89a6ba0672e5a177ceeff9.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_008": {
+    "url": "https://i02.appmifile.com/521_item_tr/06/01/2025/94ed863079bc72cf008d96f2b448e262.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_1787680633621_79": {
+    "url": "https://i02.appmifile.com/351_item_tr/15/03/2024/bc6c8f98bee178caf5f8512d421978d5.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_1787680633621_81": {
+    "url": "https://i02.appmifile.com/180_item_tr/19/08/2024/9013ec38a31208274b312efc10310e32.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_025": {
+    "url": "https://i02.appmifile.com/538_item_tr/26/02/2025/8bd5279d3521459981ca23cd1657a049.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_027": {
+    "url": "https://i02.appmifile.com/11_item_tr/21/04/2026/64982a52cfcb425ccd4b4ee047699c78.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_061": {
+    "url": "https://i02.appmifile.com/383_item_tr/22/01/2024/e76b0a4e297b8f5cbdd50074f2a35350.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_026": {
+    "url": "https://i02.appmifile.com/575_item_tr/17/09/2025/2d1b4a6dd899125dba9d64b66dcb905e.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_063": {
+    "url": "https://i02.appmifile.com/512_item_tr/08/05/2024/34608b7c0e3ff36ac1f165c5655431a5.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_062": {
+    "url": "https://i02.appmifile.com/541_item_tr/24/09/2024/c950c679905935be29077ce2cf1b537d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_006": {
+    "url": "https://i02.appmifile.com/359_operator_in/01/04/2022/f4c805148859e8ed5c97ef9d27d7a15c.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_079": {
+    "url": "https://i02.appmifile.com/170_item_tr/08/10/2024/2b65f9c8eb397bfeadc691440df541dc.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_new_078": {
+    "url": "https://i02.appmifile.com/787_item_tr/08/10/2024/d7cda5bbf91d4a67d6a5cba22628ef4a.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_005": {
+    "url": "https://i02.appmifile.com/399_operator_in/01/04/2022/11540e5fd1d443a27e0715a6ab496897.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_015": {
+    "url": "https://i02.appmifile.com/784_item_tr/27/04/2026/ab995f66a24684fdfbca010f1df9c968.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_026": {
+    "url": "https://i02.appmifile.com/924_item_tr/25/08/2026/37760adc19356d36f27121db8c12a220.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_020": {
+    "url": "https://i02.appmifile.com/645_item_tr/31/10/2023/b15d89614c9ae88fd707760fd582a98d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_009": {
+    "url": "https://i02.appmifile.com/527_item_tr/25/02/2024/e6a4611f802fe21d3e132a49e9be4c60.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p_xiaomi_027": {
+    "url": "https://i02.appmifile.com/321_item_tr/25/08/2026/b2be44c40a755f7e45e118db4ff7bb2d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-c81-pro": {
+    "url": "https://i02.appmifile.com/209_item_tr/07/05/2026/5e06e982888c5d90680c0cf751f90ae2.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-f5": {
+    "url": "https://i02.appmifile.com/673_item_tr/10/05/2023/971a1a6211fe2b1ed6445a16d372114e.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "p01": {
+    "url": "https://i02.appmifile.com/661_item_tr/06/02/2026/f1a8397af2ffa72bb151ece661b0e3f2.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco_pad_c1": {
+    "url": "https://i02.appmifile.com/335_operatorx_operatorx_xm/27/05/2026/c6d1db8c7625171e6f1d0bb690c0af35.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-m6-pro": {
+    "url": "https://i02.appmifile.com/735_item_tr/18/09/2024/ccc9c6d3e423025207dbe880d5bc83be.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-m8-5g": {
+    "url": "https://i02.appmifile.com/794_item_tr/29/12/2025/73161d1125fa07bce5447f135aa7a0c8.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-m7-pro-5g": {
+    "url": "https://i02.appmifile.com/286_item_tr/25/03/2025/bc8b8ff83535985e89a7a4a0cb86b7a5.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "redmi-15": {
+    "url": "https://i02.appmifile.com/638_item_tr/25/06/2026/ea6e820780f7941d798efecce072795b.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-x7": {
+    "url": "https://i02.appmifile.com/16_item_tr/06/01/2025/7cccaa07fd330aab502f28959e6d744b.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "redmi-note-10s": {
+    "url": "https://i02.appmifile.com/438_item_tr/13/06/2023/b87ee788bcefab9e4aaeba20f19b0bae.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "redmi-note-13": {
+    "url": "https://i02.appmifile.com/940_item_tr/31/01/2024/30a384160160df286aab086d3662253d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "redmi-note-11-pro": {
+    "url": "https://i02.appmifile.com/572_operator_in/29/03/2022/18696975e28ffdc0920b7fa8ce835a1c.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "redmi-note-14": {
+    "url": "https://i02.appmifile.com/81_item_tr/07/01/2025/bd464cd82cd24e526547e2b85a2dd85a.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvbrand015": {
+    "url": "https://i02.appmifile.com/545_item_tr/30/09/2026/d60133a516b24b0496e926d4740a7f8b.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch060": {
+    "url": "https://i02.appmifile.com/755_item_tr/30/09/2026/5b948afad8a659cc4176dc42810fd38e.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvbrand016": {
+    "url": "https://i02.appmifile.com/425_item_tr/30/09/2026/158b1cc5ef425dd5ec4088d5b3dd8842.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch061": {
+    "url": "https://i02.appmifile.com/587_item_tr/30/09/2026/0f5759f6aa72c4c3588396f43a72d424.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch058": {
+    "url": "https://i02.appmifile.com/662_item_tr/30/09/2026/81d97f0d5dbeaee7de229fe060aaa21d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch059": {
+    "url": "https://i02.appmifile.com/783_item_tr/30/09/2026/39f9b115ef5ddda18ae5b9f4e16b68f1.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch063": {
+    "url": "https://i02.appmifile.com/358_item_tr/30/09/2026/db20238441ced4528e87fef4446560ef.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "tvsearch062": {
+    "url": "https://i02.appmifile.com/253_item_tr/30/09/2026/196555d727c79f2cd722a33cb2101cbf.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "x5": {
+    "url": "https://i02.appmifile.com/524_item_tr/08/02/2024/7916809b46e11acf7d2e1919c004191b.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-17-ultra-2026": {
+    "url": "https://i02.appmifile.com/399_item_tr/09/02/2026/c1ed83858a7490837891082bd5797ffc.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-17-2026": {
+    "url": "https://i02.appmifile.com/509_item_tr/06/02/2026/86bb8978be4011c746ea8c4e0026ea0c.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-redmi-note-12s": {
+    "url": "https://i02.appmifile.com/462_item_tr/02/06/2023/a3d3f8f6161c37c521125330841f8de5.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xia_redmipro": {
+    "url": "https://i02.appmifile.com/405_item_tr/11/07/2024/0c828a842268cab662abce45076637e8.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "y51": {
+    "url": "https://i02.appmifile.com/900_item_tr/31/10/2023/7a665223705ef95bd4d7579c5e995e91.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "y11": {
+    "url": "https://i02.appmifile.com/985_item_tr/01/02/2024/fb83956e06f9338f229d0f1db038459c.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-x8-pro-max-2026": {
+    "url": "https://i02.appmifile.com/643_item_tr/09/03/2026/5d1d76db337ecbbeef4a6434c8489fe7.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "x_17t_pro": {
+    "url": "https://i02.appmifile.com/747_item_tr/18/05/2026/f90bbe3f952158e51b19b5890f5e5369.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "x_17t": {
+    "url": "https://i02.appmifile.com/385_item_tr/18/05/2026/1522805fb70d6ad3d0525c783fdc137d.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-f9-pro-2026": {
+    "url": "https://i02.appmifile.com/706_item_tr/27/08/2026/29ccdbd0d403da0fb12211a46e723f34.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco-m8-pro-5g": {
+    "url": "https://i02.appmifile.com/706_item_tr/29/12/2025/6cbd5d5e2677be0c4a76507c99bc5bfb.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "poco_x8": {
+    "url": "https://i02.appmifile.com/137_item_tr/27/08/2026/f94e73858ff48f1285df1066c7db16f0.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "t28": {
+    "url": "https://i02.appmifile.com/697_item_tr/10/02/2026/ab49599937d717c06af929d905eb8b71.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "x6": {
+    "url": "https://i02.appmifile.com/717_item_tr/20/06/2024/ed956140c7580c6341b9596c14a3e4c3.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xia_6spro": {
+    "url": "https://i05.appmifile.com/341_item_uk/27/11/2024/98cf270937a26d4b7b24015f7b21a331.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "n04": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-r410nzkatur/gallery/tr-galaxy-buds-core-r410-sm-r410nzkatur-thumb-547787419?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "n03": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-r420nzaatur/gallery/tr-galaxy-buds3-fe-sm-r420nzaatur-thumb-548598574?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "x23": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-buds3-r530-sm-r530nzaatur-thumb-542191934?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "n01": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/s2602/gallery/tr-galaxy-buds4-r640-sm-r640nzwatur-thumb-550975743?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_samsung_2024_samsung_galaxy_watch_ultra": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2407/gallery/tr-galaxy-watch-ultra-l705-sm-l705fdaatur-thumb-542170080?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_samsung_2022_samsung_galaxy_watch5": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2208/gallery/tr-galaxy-watch5-44mm-sm-r910nzaatur-thumb-533188255?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "honor-600": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-600/honor-600-list-orange.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "honor-600-lite": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-600-lite/honor-600-lite-green.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "z2": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-600-pro/honor-600-pro-list-white.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "z1": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-list-gold.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "n9": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/tablets/product-series/honor-magicpad-4/honor-magicpad-4-grey-list.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "t49": {
+    "url": "https://www.honor.com/content/dam/honor/common/product-list/tablets/product-series/honor-pad-x9a/honor-pad-x9a-gray-list.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "p_mid_06": {
+    "url": "https://www.honor.com/content/dam/honor/tr/product-list/smartphone/honor-200-pro/honor-200-pro-cyan-list.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "huawei_matepad_pro_12_2026": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-pro-12/list-space-gray.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-mate-x7": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/mate-x7/list-red.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "hua1152025pm": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-11-5-2025/list-violet.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "hua_m115_2025": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/tablets/matepad-11-5-2025/list-violet.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-nova-14-pro": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/nova14-pro/list-crystal-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-pura-80-pro": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura80-pro/list-red.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-pura-80-ultra": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura80-ultra/list-gold.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "huawei-pura-90s-pro": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura90s-pro/list-orange-soda.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2023_huawei_watch_buds": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/wearables/watch-buds/list/black.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2025_huawei_watch_5": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-5/list-purple-46mm.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2023_huawei_watch_gt_4": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt4/watch-gt4/list/46mm-green.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2026_huawei_band_11": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/band11/list-polymer-purple.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2026_huawei_band_11_pro": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/band11-pro/list-green.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2026_huawei_watch_gt_runner_2": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt-runner-2/list-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2026_huawei_watch_6": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-6/list-42mm-white.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_huawei_2026_huawei_watch_6_pro": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-6-pro/list-43mm-ceramic-edition.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "p_new_066": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/wearables/watch-d2/list/list-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "t54": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/tablets/matepad-11-5-s/list/gray-list.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "x32": {
+    "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/admin-image/wearables/watch-gt5/list/46mm-blue.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "laptop_20260924_010": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_IAX/Compressedimage/ThinkBook_16p_G6_IAX_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_032": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_IAX/Compressedimage/ThinkBook_16p_G6_IAX_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090549": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_IAX/Compressedimage/ThinkBook_16p_G6_IAX_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090551": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_IAX/Compressedimage/ThinkBook_16p_G6_IAX_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090530": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_ADR/Compressedimage/ThinkBook_16p_G6_ADR_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090552": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_16p_G6_ADR/Compressedimage/ThinkBook_16p_G6_ADR_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_034": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkBook/ThinkBook_14_G7_IML/Compressedimage/ThinkBook_14_G7_IML_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_002": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15IRX10/Compressedimage/LOQ_15IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090505": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15IRX10/Compressedimage/LOQ_15IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090514": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15IRX10/Compressedimage/LOQ_15IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090525": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15IRX10/Compressedimage/LOQ_15IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090526": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15IRX10/Compressedimage/LOQ_15IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090559": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_17IRX10/Compressedimage/LOQ_17IRX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_latest_009": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15AHP10/Compressedimage/LOQ_15AHP10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090563": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15AHP10/Compressedimage/LOQ_15AHP10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090520": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_Essential_15IRX11/Compressedimage/LOQ_Essential_15IRX11_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090521": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/LOQ/LOQ_15ARP10E/Compressedimage/LOQ_15ARP10E_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_001": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15ARP10/Compressedimage/IdeaPad_Slim_3_15ARP10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_017": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15AMN8/Compressedimage/IdeaPad_Slim_3_15AMN8_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_latest_025": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15AMN8/Compressedimage/IdeaPad_Slim_3_15AMN8_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "comp_20260924_10": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15AMN8/Compressedimage/IdeaPad_Slim_3_15AMN8_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_026": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_16IRH10/Compressedimage/IdeaPad_Slim_3_16IRH10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_037": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15ABR8/Compressedimage/IdeaPad_Slim_3_15ABR8_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_latest_006": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15IRH10/Compressedimage/IdeaPad_Slim_3_15IRH10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090510": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Slim_3_15IRH10/Compressedimage/IdeaPad_Slim_3_15IRH10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "comp_20260924_14": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Gaming_3_16IAH7/Compressedimage/IdeaPad_Gaming_3_16IAH7_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "comp_20260924_15": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/IdeaPad/IdeaPad_Gaming_3_16IAH7/Compressedimage/IdeaPad_Gaming_3_16IAH7_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_016": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Legion/Legion_Pro_5_16ADR10/Compressedimage/Legion_Pro_5_16ADR10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "p_2026090507": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Legion/Legion_Pro_5_16ADR10/Compressedimage/Legion_Pro_5_16ADR10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "laptop_20260924_004": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Legion/Legion_5_15IPH11/Compressedimage/Legion_5_15IPH11_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090568": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Legion/Legion_5_15IAX10/Compressedimage/Legion_5_15IAX10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090567": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Legion/Legion_Pro_5_16IAX10H/Compressedimage/Legion_Pro_5_16IAX10H_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_023": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_7_2_in_1_14AKP10/Compressedimage/Yoga_7_2_in_1_14AKP10_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "trend_2026090560": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_Pro_7_14IRH8/Compressedimage/Yoga_Pro_7_14IRH8_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_latest_016": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Yoga/Yoga_Slim_7_15ILL9/Compressedimage/Yoga_Slim_7_15ILL9_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_031": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Lenovo/Lenovo_V15_G4_IRU/Compressedimage/Lenovo_V15_G4_IRU_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_012": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkPad/ThinkPad_L13_2_in_1_Gen_5_Intel/Compressedimage/ThinkPad_L13_2_in_1_Gen_5_Intel_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "amazon_20260924_latest_031": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkPad/ThinkPad_E16_Gen_3_Intel/Compressedimage/ThinkPad_E16_Gen_3_Intel_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "y18": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/ThinkPad/ThinkPad_E14_Gen_5_Intel/Compressedimage/ThinkPad_E14_Gen_5_Intel_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "t52": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "t51": {
+    "url": "https://psrefstuff.lenovo.com/syspool/Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_01.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "add02": {
+    "url": "https://cdn.media.amplience.net/i/canon/canon_eos-r7_frt_4988f3aaac3f405faffa6edc5c96f15f?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "add12": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r50-v_range-page_ff749732a682410b813787bcfd54b7a7?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "add23": {
+    "url": "https://cdn.media.amplience.net/i/canon/powershot-v1_ff1532b3d1e14f8d94a166d483472a4f?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "add31": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r8-mark-ii_range-page_f79ec50820f046ad9e04937e6d0e99e8?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "c15": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r5-mark-ii_range-page_a9a48f70e80f40fe8479d0a561efb938?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "c17": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r6-mark-iii_range-page_618c5075dbe4493795f46d18a7f7dcaa?w=1200&fmt=jpg&bg=rgb(255,255,255)",
+    "credit": "Canon",
+    "trim": true
+  },
+  "y41": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/190065-en-z6iii_24-70_4_front-v10AC2733DFED.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "n18": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/202093-en-zr_z24-70_4_front-vC0D1B3A5A05C.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "n15": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/198732-en-z5ii_z24-70_4_front-v7EABED9646C3.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "add32": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/195998-en-p1100_bk_front_lo-vC6752BBAAA82.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "n16": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/193993-en-z50ii_16-50dx_3.5-6.3_front-v89E98658B652.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "add08": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/201739-en-zf_sl_z24-70_4_front34l-vFEDD462D5017.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "n17": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/175815-en-z8_24-120_4_front-v7A0488714A83.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "add06": {
+    "url": "https://www.nikon.com.tr/globalassets/digizuite/158445-en-z9_24-70_2.8_front-v8450E80DEAB3.png/OptimizelyDesktopWebP",
+    "credit": "Nikon",
+    "trim": true
+  },
+  "finaladd04": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/og-5?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "add01": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/og-4?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "add09": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/01_Primary_image?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "add33": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image-20?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "s17": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image-21?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "y37": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "x25": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/02_Primary_image-2?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "n36": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/WF-1000XM6_black-1?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "n29": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/WH1000XM6_Primary_image_Black?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "n57": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/wh-ch720_Primary_image?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "p13": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/wh-ch520_Primary_image?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "x24": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/C510_Primary_image_Blue?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "y27": {
+    "url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image_black?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "finaladd05": {
+    "url": "https://www.sony.com.tr/image/fa5e09f443737954476853d67fb65a13?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "h18": {
+    "url": "https://www.sony.com.tr/image/6145c1d32e6ac8e63a46c912dc33c5bb?wid=1200&fmt=png-alpha",
+    "credit": "Sony",
+    "trim": true
+  },
+  "comp_20260924_01": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/c18cb414-d4a8-4ca3-a34b-242a62df40e2/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "comp_20260924_02": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/c18cb414-d4a8-4ca3-a34b-242a62df40e2/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090503": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/c18cb414-d4a8-4ca3-a34b-242a62df40e2/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090516": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/425797b1-a292-4654-a846-a2898f7b9cf5/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090523": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/425797b1-a292-4654-a846-a2898f7b9cf5/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090524": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/425797b1-a292-4654-a846-a2898f7b9cf5/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "comp_20260924_12": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/7f8d804d-3316-4841-bc31-e931d0929719/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "trend_2026090519": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/7f8d804d-3316-4841-bc31-e931d0929719/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "p_2026090508": {
+    "url": "https://dlcdnwebimgs.asus.com/gain/b6f5b8f0-4746-4aca-a64f-18d4ad86b83b/",
+    "credit": "ASUS",
+    "trim": true
+  },
+  "tv129": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_279176?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tv21": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_279176?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tv115": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280303?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tv38": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280248?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop026": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_280248?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop025": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_278897?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop027": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274832?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop029": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274828?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop032": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274828?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop035": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274828?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop028": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274700?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "tvpop030": {
+    "url": "https://images.philips.com/is/image/philipsconsumer/tpv_274700?wid=1200&hei=900",
+    "credit": "Philips",
+    "trim": true
+  },
+  "p11": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw55d88ca5/01.LS_JBL_Endurance_Peak_4_Product_Image_Hero_Black_Lime.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "n49": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwafa87ac7/01.LS_JBL_Tune_Buds_2_ProductImage_Hero_White.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "p07": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw227ecca6/01.LS_JBL_Tune_680NC_Product_Image_Hero_White.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "p05": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwbc7b6e46/01.JBL_Tune_520BT_ProductImage_Hero_Black.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "p06": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7e17d4e2/01.LS_JBL_Tune_730BT_Product_Image_Hero_Beige.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "n58": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw6700a087/JBL_TUNE_770NC_FOLD_REGULAR_WHITE_41791_x1.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "n71": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfecd0c7f/01.JBL_Tune_520BT_ProductImage_Hero_White.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "p12": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0268d38c/01.LS_JBL_Soundgear_Clips_Product-Image_Hero_Blue.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "n39": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf464c2d9/01.LS_JBL_Tour_Pro_3_Product_Hero_Blue.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
+  },
+  "g23": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2f6c9dc5/JBL_QUANTUM_910_Wireless_Product%20Image_Angle.png?sw=1200",
+    "credit": "JBL",
+    "trim": true
   }
 }

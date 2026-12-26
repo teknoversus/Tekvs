@@ -71,7 +71,7 @@
   "kisa": "26.000 ile 80.000 TL arasında HONOR. Oppo'nun bu aralıktaki tek modeli Reno16 Pro ve HONOR 600 Pro 2.800 TL farkla daha güçlü işlemci ve kablosuz şarj veriyor. 8.000 mAh pil ve 144 Hz ekran istiyorsanız Oppo Find X10 güçlü, ama 100.000 TL ödemeniz gerekiyor.",
   "metin": [
    "60.000 TL'nin altında bir Oppo arıyorsanız kataloğumuzda karşınıza 17.460 TL'lik A60 çıkar, başka fiyatlı model yok. HONOR aynı aralığa 25.999 TL'den 38.729 TL'ye üç telefon dizmiş. Alışveriş çoğu kişi için burada bitiyor: HONOR 600, 34.828 TL ve 7.000 mAh pilli.",
-   "İki markanın gerçekten çarpıştığı yer 60.000 TL civarı. Reno16 Pro 5G 61.999 TL, HONOR 600 Pro 64.767 TL. İkisinde de 200 MP kamera, 12 GB RAM, 512 GB alan ve 80 W kablolu şarj var. HONOR'da Snapdragon 8 Elite, 7.000 mAh pil ve 50 W kablosuz şarj bulunuyor. Reno'nun pili 6.700 mAh, kablosuz şarjı ise belirtilmiyor.",
+   "İki markanın gerçekten çarpıştığı yer 60.000 TL civarı. Reno16 Pro 5G 61.999 TL, HONOR 600 Pro 64.767 TL. İkisinde de 200 MP kamera, 12 GB RAM, 512 GB alan ve 80 W kablolu şarj var. HONOR'da Snapdragon 8 Elite, 6.400 mAh pil ve 50 W kablosuz şarj bulunuyor. Reno'nun pili 6.700 mAh, kablosuz şarjı ise belirtilmiyor.",
    "2.800 TL'lik farka rağmen seçimimiz HONOR 600 Pro. Reno'nun kozu fiyatı ve 144 Hz ekranı, suya dayanıklılıkta ikisi de IP69K'ya uzanıyor. 144 Hz'i yalnız hızlı oyunlarda fark edersiniz, kablosuz şarjı ise her gece kullanırsınız.",
    "Find X10 kâğıt üzerinde etkileyici, 8.000 mAh pil amiral gemilerinde az görülür. Ama 99.999 TL'ye 256 GB alan veriyor. 77.824 TL'lik Magic8 Pro ise bunun iki katı depolamayla 22.000 TL daha ucuz, pili de 7.100 mAh.",
    "Katlanabilir bakanlar için Find N6 158.969 TL, HONOR Magic V6 109.999 TL. İkisinde de 16 GB RAM ve aynı işlemci var. Oppo'nun 200 MP kamerası, 49.000 TL'lik farkı tek başına taşıyamıyor."
@@ -1622,7 +1622,7 @@
   "metin": [
    "HONOR 2020'ye kadar Huawei'nin markasıydı. Ayrılık en çok yazılımda hissediliyor: HONOR'da Play Store var, Huawei'de yok. Eski bir P30'dan geçiş yapan pek çok kişinin iki marka arasında kalması da bundan.",
    "Kataloğumuzda fiyatlar her basamakta birbirine çok yakın. 34.828 TL'lik HONOR 600'ün karşısında 32.999 TL'lik nova 14 Pro bulunuyor. HONOR'da 7.000 mAh pil ve IP68 koruma var. Huawei'de pil 5.500 mAh, ama alan 512 GB ve şarj 100 W. 1.800 TL pahalı olsa da burada tercihimiz HONOR.",
-   "60-65 bin TL'de HONOR 600 Pro ile Pura 90s Pro karşılaşıyor. HONOR 512 GB alan ve Snapdragon 8 Elite veriyor, Huawei 256 GB ile Kirin 9030S. Pil 7.000'e karşı 6.000 mAh. Pura'nın LTPO OLED ekranı ve kamera yaklaşımı onu ilginç kılıyor, 5.000 TL de ucuz, ama depolamanın yarıya inmesi can sıkıcı.",
+   "60-65 bin TL'de HONOR 600 Pro ile Pura 90s Pro karşılaşıyor. HONOR 512 GB alan ve Snapdragon 8 Elite veriyor, Huawei 256 GB ile Kirin 9030S. Pil 6.400'e karşı 6.000 mAh. Pura'nın LTPO OLED ekranı ve kamera yaklaşımı onu ilginç kılıyor, 5.000 TL de ucuz, ama depolamanın yarıya inmesi can sıkıcı.",
    "Pura 80 Pro ise 69.949 TL. Pura 90s Pro'dan 10.000 TL pahalı, karşılığında 512 GB alan, 100 W kablolu ve 80 W kablosuz şarj veriyor. Bu depolama 64.767 TL'lik HONOR 600 Pro'da zaten var. Huawei'den tek model seçecek olsak 90s Pro'da kalırdık.",
    "Katlanabilirde Magic V6 109.999 TL, Mate X7 119.999 TL. HONOR'un pili 6.660 mAh, Huawei'ninki 5.300 mAh. Büyük ekranı uygulama çalıştırmak için alırsınız, dolayısıyla Play Store'un varlığı bu sınıfta daha da belirleyici. Hem ucuz hem büyük pilli olan Magic V6 bir adım önde."
   ],
@@ -1662,7 +1662,7 @@
   "sss": [
    {
     "q": "POCO F9 Pro mu HONOR Magic8 Pro mu?",
-    "a": "İkisinde de Snapdragon 8 Elite Gen 5 ve 200 MP kamera var. F9 Pro yaklaşık 7.800 TL ucuz ve ekranı 185 Hz. Magic8 Pro'da 7.100 mAh pil, 80 W kablosuz şarj ve IP68 bulunuyor. Oyun için POCO, genel kullanım için HONOR."
+    "a": "İkisinde de Snapdragon 8 Elite Gen 5 ve 200 MP kamera var. F9 Pro yaklaşık 7.800 TL ucuz ve ekranı 185 Hz. Magic8 Pro'da 7.100 mAh pil, 80 W kablosuz şarj var. İkisi de IP68. Oyun için POCO, genel kullanım için HONOR."
    },
    {
     "q": "HONOR Turbo'yu neden önermediniz?",
@@ -1721,11 +1721,11 @@
  "honor-vs-xiaomi-telefon": {
   "tarih": "2026-12-25",
   "seoTitle": "Honor mu Xiaomi mi? 35-90 Bin TL Arası Karşılaştırma",
-  "seoDescription": "Xiaomi 17T Pro 51.399 TL, HONOR 600 Pro 64.767 TL, pilleri aynı. HONOR 600, Magic8 Pro ve Xiaomi 17 Ultra ile doğru seçimi rakamlarla anlattık.",
+  "seoDescription": "Xiaomi 17T Pro 51.399 TL, HONOR 600 Pro 64.767 TL. HONOR 600, Magic8 Pro ve Xiaomi 17 Ultra ile doğru seçimi rakamlarla anlattık.",
   "kisa": "51.399 TL'ye Xiaomi 17T Pro, 78.000 TL'ye HONOR Magic8 Pro. Xiaomi üst sınıf işlemciyi daha ucuza veriyor, HONOR depolama ve pilde cömert davranıyor. Kamera için telefon alıyorsanız Leica imzalı Xiaomi 17 Ultra listenizde bulunsun.",
   "metin": [
    "Xiaomi'nin adında \"Redmi\" geçen modellerini bu sayfada bir kenara bırakıyoruz, onlar ayrı bir hesap. Burada Xiaomi 17 ve T serisini HONOR'un 600 ve Magic modelleriyle karşılaştırıyoruz.",
-   "Önce 50.000 TL. Xiaomi 17T Pro 51.399 TL ve Dimensity 9500 işlemci, 12 GB RAM, 144 Hz ekranla geliyor. HONOR'da üst sınıf işlemciye ulaşmak için 64.767 TL'lik 600 Pro'ya çıkmanız gerekiyor. Pilleri aynı, 7.000 mAh. HONOR'un alanı 512 GB, Xiaomi'ninki 256 GB.",
+   "Önce 50.000 TL. Xiaomi 17T Pro 51.399 TL ve Dimensity 9500 işlemci, 12 GB RAM, 144 Hz ekranla geliyor. HONOR'da üst sınıf işlemciye ulaşmak için 64.767 TL'lik 600 Pro'ya çıkmanız gerekiyor. Pilde Xiaomi önde, 7.000 mAh karşısında HONOR Türkiye sürümü 6.400 mAh. HONOR'un alanı 512 GB, Xiaomi'ninki 256 GB.",
    "Fark 13.400 TL ve bizce Xiaomi'den yana. Çok dosya saklamıyorsanız 17T Pro'yu alıp parayı cebinizde tutun, arşiv biriktiriyor ya da 200 MP kamera istiyorsanız HONOR. Eski Xiaomi 15'i arayanlar boşuna uğraşmasın, bugün satıcısı kalmamış.",
    "80.000 TL civarında dengeler HONOR'a kayıyor. Magic8 Pro 77.824 TL ve 7.100 mAh pilli, 80 W kablosuz şarjlı. Xiaomi 17 Ultra 89.998 TL, 16 GB RAM ve 6.000 mAh pille geliyor. İşlemci ikisinde de Snapdragon 8 Elite Gen 5. 12.000 TL'lik farkı ancak fotoğraf için ödeyin, günlük kullanımda Magic8 Pro daha uzun dayanır.",
    "Cebiniz 35.000 TL ile sınırlıysa Xiaomi adlı güncel bir telefon çıkmıyor, en yakını 47.614 TL'lik 17T. HONOR 600 bu boşluğu 200 MP kamera ve 7.000 mAh pille dolduruyor. Katlanabilir isteyen de kataloğumuzda yalnızca HONOR'da seçenek bulur."

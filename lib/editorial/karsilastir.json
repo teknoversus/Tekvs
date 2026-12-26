@@ -27,24 +27,29 @@
   "kisa": "İki televizyonun özellikleri neredeyse aynı, kararı fiyat ve stok verir. 24 Aralık 2026'da iFFALCON 65U95A'yı satan mağaza bulamadık, TCL 65C6K ise kolay bulunuyordu."
  },
  "h3|s2": {
-  "tarih": "2026-10-18",
+  "tarih": "2026-12-26",
   "baslik": "Editör Değerlendirmesi: Galaxy S24 Ultra mı, S26 Ultra mı?",
+  "seoTitle": "Galaxy S24 Ultra mı S26 Ultra mı? Geçmeye Değer mi?",
+  "seoDescription": "S26 Ultra 60 W şarj, gizlilik ekranı ve f/1.4 kamera getiriyor. S24 Ultra'dan geçmeye değer mi, arada S25 Ultra neden mantıklı?",
+  "kisa": "Elinizde S24 Ultra varsa kalın. Sıfır alacaksanız 88.999 TL'lik S26 Ultra ile 71.900 TL'lik S24 Ultra arasında S25 Ultra da duruyor: 75.999 TL. S24 Ultra'ya 4 bin TL ekleyip onu almak daha akıllıca. Fiyatlar 24-25 Aralık 2026'dan.",
   "metin": [
-   "İki nesil arasında telefonun karakteri değişmedi: ikisi de 200 MP ana kameralı, S Pen'li, IP68 korumalı ve 5000 mAh pilli büyük ekranlı amiral gemisi. Değişen şeyler daha çok günlük konforla ilgili.",
-   "S26 Ultra elde belirgin şekilde daha rahat: kalınlık 8,6 mm'den 7,9 mm'ye, ağırlık 232 g'dan 218 g'a iniyor. İşlemci Snapdragon 8 Gen 3'ten Snapdragon 8 Elite Gen 5'e geçiyor; günlük kullanımda ikisi de çok hızlı, fark daha çok ağır oyunlarda ve uzun vadede hissedilir. Ultra geniş açı kamera 12 MP'den 50 MP'ye çıktı ve kablolu şarj hızı 45 W'tan 60 W'a yükseldi.",
-   "S24 Ultra'nın kendine ait bir artısı da var: S Pen'i Bluetooth destekli. Kalemle uzaktan fotoğraf çekme ya da sunum kaydırma gibi hareketleri kullanıyorsanız bunu bilin; sonraki nesillerde S Pen'den Bluetooth kaldırıldı. Yazılım tarafında Samsung iki modele de yedi yıl güncelleme sözü verdi; S24 Ultra 2024'te çıktığı için bu süre onda daha erken bitecek."
+   "İki yılda en çok hissedilen değişiklik gövde. S26 Ultra 7,9 mm ve 214 gram, S24 Ultra 8,6 mm ve 232 gram. Köşeleri de yumuşadı. S24 Ultra'nın çerçevesi titanyum, S26 Ultra'da Samsung alüminyuma döndü.",
+   "Şarjda S26 Ultra 60 W ile yaklaşık yarım saatte yüzde 75'e çıkıyor. S24 Ultra 45 W'ta kalıyor. Kablosuzda 25 W'a karşı 15 W. Pil kapasitesi değişmedi, ikisi de 5.000 mAh.",
+   "S26 Ultra'ya özgü yenilik Privacy Display. Açınca ekran yandan bakanlara kararıyor. Toplu taşımada banka uygulaması açan biri için kullanışlı. Donanıma bağlı olduğu için S24 Ultra'ya güncellemeyle gelmeyecek.",
+   "Kamerada ana sensör 200 MP kaldı, diyafram f/1.7'den f/1.4'e açıldı. Gece ve kapalı mekânda daha çok ışık demek. Ultra geniş 12 MP'den 50 MP'ye çıktı, manzara ve makro çekiminde fark burada. 3x ve 5x yakınlaştırma ikisinde de var.",
+   "S24 Ultra'nın tek üstünlüğü kalem. S Pen'i Bluetooth'lu, uzaktan deklanşör ve sunum kumandası olarak çalışıyor. S26 Ultra'nın kaleminde bu yok. Güncelleme sözü ikisinde de yedi yıl, S24 Ultra'nınki 2031'de, S26 Ultra'nınki 2033'te doluyor."
   ],
   "secim": [
    {
-    "urun": "h3",
-    "metin": "Amiral gemisi kamerası ve S Pen'i makul fiyata istiyorsanız. İndirimli bir S24 Ultra hâlâ çok güçlü ve önünde yıllarca güncelleme var."
+    "urun": "s2",
+    "metin": "Gece fotoğrafı çeken, hızlı şarj isteyen ve telefonu beş yıldan uzun kullanacaklar için."
    },
    {
-    "urun": "s2",
-    "metin": "Telefonu 4-5 yıl kullanmayı planlıyorsanız, daha hafif bir gövde ve daha hızlı şarj sizin için önemliyse."
+    "urun": "h3",
+    "metin": "S Pen'i uzaktan kumanda olarak kullananlar ya da 65 bin TL'nin altında bulanlar için."
    }
   ],
-  "sonuc": "Elinizde S24 Ultra varsa yükseltme zorunlu değil. Sıfırdan alıyorsanız aradaki fiyat farkına bakın: fark büyükse S24 Ultra, küçükse S26 Ultra daha doğru tercih."
+  "sonuc": "S24 Ultra sahibiyseniz geçmek için acele yok. Yeni alıyorsanız önce S25 Ultra'nın fiyatına bakın, gizlilik ekranı ve 60 W şarj şartsa S26 Ultra'yı alın."
  },
  "h1|h4": {
   "tarih": "2026-10-18",
@@ -147,24 +152,29 @@
   "sonuc": "Çoğu kullanıcı için Honor 600 Pro fiyatına göre daha mantıklı. Fotoğrafta uzak çekim sizin için öncelikliyse Magic8 Pro'ya ödenen fark karşılığını verir."
  },
  "h3|z2": {
-  "tarih": "2026-10-18",
-  "baslik": "Editör Değerlendirmesi: Honor 600 Pro mu, Galaxy S24 Ultra mı?",
+  "tarih": "2026-12-26",
+  "baslik": "Editör Değerlendirmesi: HONOR 600 Pro mu, Galaxy S24 Ultra mı?",
+  "seoTitle": "HONOR 600 Pro mu Galaxy S24 Ultra mı? Hangisi Alınır",
+  "seoDescription": "HONOR 600 Pro 7 bin TL ucuz, daha küçük ve hızlı şarjlı. S24 Ultra S Pen ve 5x zoom veriyor. Türkiye sürümünün pil farkına dikkat.",
+  "kisa": "S Pen ve büyük ekran şart değilse HONOR 600 Pro. 512 GB'lık HONOR 64.767 TL'den, 256 GB'lık S24 Ultra 71.900 TL'den listeleniyordu (25-26 Aralık 2026).",
   "metin": [
-   "Bu iki telefon benzer fiyat aralığında karşılaşıyor ama çok farklı kullanıcıları hedefliyor. Galaxy S24 Ultra büyük ekranlı, S Pen'li ve 5x zoom kameralı bir üretkenlik telefonu. Honor 600 Pro ise daha yeni bir işlemciyi (Snapdragon 8 Elite), daha büyük pili ve çok daha hızlı şarjı daha kompakt bir gövdede sunuyor.",
-   "Honor'un artıları: 80 W kablolu ve 50 W kablosuz şarj (S24 Ultra'da 45 W ve 15 W), IP68'e ek olarak IP69 koruma, 6,57 inç ekranla daha rahat tek el kullanımı ve 200 gram civarında ağırlık. S24 Ultra'nın artıları: kutudan çıkan S Pen, 6,8 inç QHD+ ekran, 5x optik zoom ve Samsung'un servis ağı ile yedi yıllık güncelleme sözü.",
-   "Kamera tarafında ikisinde de 200 MP ana sensör var. S24 Ultra daha uzun zoom sunuyor, Honor ise 3,5x periskop telefotoyla orta mesafede güçlü."
+   "HONOR'un 512 GB'lık sürümü, Samsung'un 256 GB'lık sürümünden 7 bin TL ucuz. Üstelik işlemcisi bir nesil yeni: Snapdragon 8 Elite'e karşı Snapdragon 8 Gen 3.",
+   "Alırken bir ayrıntı var. HONOR 600 Pro yurt dışında 7.000 mAh pille tanıtılıyor, ama HONOR Türkiye'nin karşılaştırma sayfasında 6.400 mAh yazıyor. Yine de S24 Ultra'nın 5.000 mAh'sinden epey büyük.",
+   "Şarjda da HONOR önde: 80 W kablolu, 50 W kablosuz. Samsung'da 45 W ve 15 W. HONOR ayrıca IP68'in yanında IP69 ve IP69K sertifikası taşıyor, basınçlı suya karşı da test edilmiş.",
+   "S24 Ultra'nın karşılığı S Pen, 6,8 inç QHD+ ekran ve 5x optik zoom. HONOR'un telefotosu 3,5x. Konser ve tribün fotoğrafında Samsung, portrede ikisi de iyi iş çıkarır. Ana kamera ikisinde de 200 MP.",
+   "Boyut kararı kolaylaştırıyor. HONOR 6,57 inç ve 200 gram, Samsung 6,8 inç ve 232 gram. S24 Ultra 2031'e kadar güncelleme alacak. S24 Ultra'yı düşünüyorsanız 4 bin TL daha ekleyip S25 Ultra'ya da bakın."
   ],
   "secim": [
    {
     "urun": "z2",
-    "metin": "Hızlı şarj, uzun pil ve daha yeni işlemci sizin için önemliyse; büyük ve ağır telefon sevmiyorsanız."
+    "metin": "Hızlı şarj, küçük gövde ve uzun pil isteyenler için."
    },
    {
     "urun": "h3",
-    "metin": "S Pen kullanıyorsanız, büyük ekranda çalışıyorsanız ve uzun süreli yazılım desteğini öncelikli görüyorsanız."
+    "metin": "Kalemle çalışan, uzaktan fotoğraf çeken ve Samsung servisini tercih edenler için."
    }
   ],
-  "sonuc": "S Pen'e ihtiyacınız yoksa Honor 600 Pro günlük kullanımda daha pratik bir seçim. S Pen ve büyük ekran vazgeçilmezse S24 Ultra'yı alın."
+  "sonuc": "Çoğu kişiye HONOR 600 Pro. S Pen'i gerçekten kullanacaksanız S24 Ultra."
  },
  "n3|n6": {
   "tarih": "2026-10-18",
@@ -247,24 +257,29 @@
   "sonuc": "Fiyatlar birbirine yakınsa Series 9 daha mantıklı. Series 8'i yalnızca belirgin şekilde ucuzsa tercih edin; ikinci el alıyorsanız pil sağlığını mutlaka kontrol edin."
  },
  "p_mid_03|samsung-galaxy-a37-5g": {
-  "tarih": "2026-10-18",
+  "tarih": "2026-12-26",
   "baslik": "Editör Değerlendirmesi: Galaxy A37 5G mi, Redmi Note 14 Pro+ mı?",
+  "seoTitle": "Galaxy A37 mi Redmi Note 14 Pro+ mı? Hangisi Alınır",
+  "seoDescription": "A37 6 bin TL ucuz ve 6 yıl güncelleme alıyor, Redmi 200 MP kamera ve 120 W şarj sunuyor. Hangisi size uygun, fiyatlar ne durumda?",
+  "kisa": "Uzun kullanacaksanız Galaxy A37, hızlı şarj ve kamera istiyorsanız Redmi Note 14 Pro+. A37'nin 256 GB'lık sürümü 25.547 TL'den, 512 GB'lık Redmi 31.719 TL'den listeleniyordu (26 Aralık 2026).",
   "metin": [
-   "Bu iki telefon orta segmentte iki farklı yaklaşımı temsil ediyor. Galaxy A37 5G, 2026'da çıkan yeni bir model ve en büyük kozu uzun yazılım desteği: Samsung altı yıl işletim sistemi ve güvenlik güncellemesi sözü veriyor. Redmi Note 14 Pro+ ise 2025 başında çıktı; donanım tarafında daha iddialı ama daha eski.",
-   "Redmi'nin öne çıkan yanları 200 MP ana kamera, 1,5K çözünürlüklü 120 Hz AMOLED ekran ve çok hızlı, 120 W HyperCharge şarj. Telefonu yarım saatten kısa sürede doldurmak mümkün. Snapdragon 7s Gen 3 işlemci günlük kullanımda ve orta seviye oyunlarda rahat.",
-   "Galaxy A37 5G ise 6,7 inç 120 Hz Super AMOLED ekran, optik görüntü sabitlemeli 50 MP ana kamera, 5000 mAh pil ve 45 W şarjla geliyor. Exynos 1480 işlemci günlük işler için yeterli. 7,4 mm kalınlığıyla ince; iki telefonda da IP68 koruma var."
+   "Bu karşılaştırmayı belirleyen iki rakam var: 6 yıl ve 120 W. İlki Samsung'un A37'ye verdiği işletim sistemi ve güvenlik güncellemesi sözü. İkincisi Redmi'nin şarj hızı.",
+   "A37'yi bugün alan biri 2032'ye kadar güvenlik güncellemesi alacak. Banka uygulaması kullanan, telefonunu eskiyene kadar değiştirmeyen kişiler için bu, kameradan önemli. Pil 5.000 mAh, Samsung yarım saatte yüzde 60 dolduğunu söylüyor. Kutudan adaptör çıkmıyor.",
+   "Redmi donanımda önde. 200 MP ana kamera f/1.65 diyaframlı ve optik sabitlemeli. Ekran 1,5K çözünürlükte, A37'ninki Full HD+. RAM 12 GB, depolama 512 GB. A37'nin bu fiyattaki sürümü 8 GB ve 256 GB. Redmi 210 gram, A37 196 gram.",
+   "İkisi de IP68. Yan kameralar ikisinde de vasat: 8 MP ultra geniş, yanında 2 ya da 5 MP makro. Zoom için hiçbirini almayın, Redmi yalnızca ana sensörü kırparak yakınlaştırıyor.",
+   "Redmi almayı düşünüyorsanız bir üst nesle de bakın. Kataloğumuzda Redmi Note 15 Pro+ 5G 28.949 TL, yani eski modelden ucuz. Depolama farkını kontrol edip karar verin."
   ],
   "secim": [
    {
     "urun": "samsung-galaxy-a37-5g",
-    "metin": "Telefonu 4-5 yıl kullanacaksanız ve düzenli güncelleme, Samsung servis ağı sizin için önemliyse."
+    "metin": "Telefonunu dört yıldan uzun kullanan, düzenli güncelleme ve yaygın servis isteyenler için."
    },
    {
     "urun": "p_mid_03",
-    "metin": "Çok hızlı şarj, keskin ekran ve yüksek çözünürlüklü kamera istiyorsanız; fiyatı da A37'nin altındaysa."
+    "metin": "512 GB alan, keskin ekran ve 120 W şarj isteyenler için."
    }
   ],
-  "sonuc": "Uzun vadeli kullanım için Galaxy A37, aynı paraya daha fazla donanım için Redmi Note 14 Pro+. Karar, telefonu kaç yıl kullanacağınıza bağlı."
+  "sonuc": "Bugünkü fiyatla Galaxy A37. Redmi Note 14 Pro+ ancak 512 GB'a gerçekten ihtiyacınız varsa mantıklı."
  },
  "redmi-note-15-pro-5g-2026|samsung-galaxy-a37-5g": {
   "tarih": "2026-10-18",
@@ -969,24 +984,28 @@
   "kisa": "Pad V9'un işlemcisi daha güçlü, RAM ve depolaması daha fazla, ama 24 Aralık 2026'da mağazalarda bulunmuyordu. Bugün alacaklar için doğru seçim, ekranı daha büyük olan HONOR Pad 20."
  },
  "n13|poco_pad_m1": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-26",
   "baslik": "Editör Değerlendirmesi: Redmi Pad 2 Pro mu, POCO Pad M1 mi?",
+  "seoTitle": "POCO Pad M1 mi Redmi Pad 2 Pro mu? Aynı Tablet mi?",
+  "seoDescription": "İki tabletin işlemcisi, ekranı, pili, hatta ölçüleri aynı. Kalan iki fark ve 26 Aralık 2026 fiyatlarıyla hangisini almak mantıklı?",
+  "kisa": "Donanımları neredeyse aynı, ucuz olanı alın. 26 Aralık 2026'da POCO Pad M1 16.149 TL'den, 25 Aralık'ta Redmi Pad 2 Pro 18.143 TL'den listeleniyordu. Sıçrama koruması istiyorsanız Redmi.",
   "metin": [
-   "Bu iki tablet aslında çok benzer: İkisi de 12,1 inç ekran, 12.000 mAh pil, Snapdragon 7s Gen 4 işlemci, 8 GB RAM ve 256 GB depolama sunuyor; ölçüleri ve 610 gramlık ağırlıkları da aynı. İkisi de Xiaomi'nin şemsiyesi altından çıkıyor.",
-   "Farklar küçük ayrıntılarda. Redmi Pad 2 Pro'da IP54 sıçrama dayanıklılığı belirtiliyor. Ekran çözünürlükleri ve 120 Hz yenileme hızları aynı. Kalem ve klavye desteği ikisinde de var.",
-   "Pratikte karar fiyat, renk ve kampanyaya göre verilmeli. Aradaki fark birkaç yüz lirayı geçmiyorsa sıçrama dayanıklılığı nedeniyle Redmi Pad 2 Pro'yu tercih edebilirsiniz."
+   "Teknik tabloda fark aramayın. İkisinde de Snapdragon 7s Gen 4, 8 GB RAM, 256 GB depolama, 12,1 inç 2560 x 1600 ekran, 120 Hz ve 12.000 mAh pil var. Ölçüler milimetresine kadar tutuyor: 279,8 x 181,65 x 7,5 mm. Ağırlık da aynı, 610 gram.",
+   "Parlaklık ikisinde de 500 nit, güneşli modda 600 nit. Kart yuvası ikisinde de 2 TB'a kadar destekliyor. Şarj 33 W, yani bu kadar büyük bir pili geceye bırakmak en rahatı.",
+   "Ayrılan nokta dayanıklılık. Redmi Pad 2 Pro'nun IP54 sertifikası var, mutfakta ya da çocuğun elinde su sıçramasına karşı güvence veriyor. POCO'nun resmî özellik sayfasında böyle bir sertifika yazmıyor.",
+   "İkinci fark kutu. POCO'nun küresel sayfasında adaptör kutu içeriğinde görünüyor, Xiaomi ise Redmi'nin kutusuna adaptör koymadığını belirtiyor. Evde 33 W ve üzeri, PD destekli bir adaptör yoksa Redmi'nin fiyatına onu da ekleyin. Türkiye paketini satıcıya sormak iyi olur."
   ],
   "secim": [
    {
-    "urun": "n13",
-    "metin": "IP54 sıçrama dayanıklılığı ve renk seçenekleri isteyenler için."
+    "urun": "poco_pad_m1",
+    "metin": "Aynı donanımı daha az paraya isteyenler için. Bugünkü fiyatla ilk tercih bu."
    },
    {
-    "urun": "poco_pad_m1",
-    "metin": "Aynı donanımı daha uygun fiyata bulursanız."
+    "urun": "n13",
+    "metin": "Mutfakta, çocuk odasında ya da dışarıda kullanacaklar için. IP54 burada işe yarıyor."
    }
   ],
-  "sonuc": "Neredeyse aynı tabletler. Hangisi daha ucuzsa onu alın."
+  "sonuc": "2.000 TL farkla POCO Pad M1. Fark 500 TL'nin altına inerse IP54 için Redmi Pad 2 Pro."
  },
  "tv5|y60": {
   "tarih": "2026-12-08",
@@ -1009,24 +1028,29 @@
   "sonuc": "Uygulama çeşitliliği ve fiyat/performans için iFFALCON 55U95A, bağlantı zenginliği için Hisense 55U7."
  },
  "hon_pad20|hon_pad20_pro_paper": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-26",
   "baslik": "Editör Değerlendirmesi: HONOR Pad 20 mi, Pad 20 Pro Paperlike mı?",
+  "seoTitle": "HONOR Pad 20 mi Pad 20 Pro Paperlike mı? 16 Bin TL Fark",
+  "seoDescription": "Mat ekran, 165 Hz ve iki kat depolama 16 bin TL eder mi? HONOR Pad 20 ile Pad 20 Pro Paperlike farkları ve arada kalan üçüncü seçenek.",
+  "kisa": "Film, ders ve internet için HONOR Pad 20 yeter. Çizim, uzun not ve oyun için Pad 20 Pro Paperlike. 26 Aralık 2026'da Pad 20 17.499 TL'den, Pro Paperlike 33.320 TL'den listeleniyordu.",
   "metin": [
-   "İkisi de 12,1 inç 3000x1872 ekran ve 10.100 mAh pil kullanıyor. Pro Paperlike ise üç noktada fark yaratıyor: ekran yüzeyi, işlemci ve hafıza.",
-   "Paperlike ekran mat bir yüzeye sahip; yansımaları azaltıyor ve kalemle yazarken kâğıda yakın bir sürtünme hissi veriyor. Yenileme hızı da 120 Hz'ten 165 Hz'e çıkıyor. İşlemci Snapdragon 7 Gen 3'ten Snapdragon 8s Gen 4'e yükseliyor; oyunda ve ağır uygulamalarda belirgin fark.",
-   "Hafıza tarafında Pro Paperlike 8 GB RAM ve 256 GB depolamayla geliyor; standart Pad 20'nin Türkiye sürümü 6 GB ve 128 GB. Mat ekranın tek dezavantajı, renklerin parlak ekranlara göre biraz daha soluk görünebilmesi."
+   "Gövdeleri birbirine çok benziyor. İkisi de 6,29 mm ince, Pad 20 525 gram, Pro Paperlike 537 gram. 12,1 inç 3000 x 1872 ekran, 700 nit parlaklık ve 10.100 mAh pil ikisinde ortak. Yani 16 bin TL'lik fark dışarıdan görünmüyor.",
+   "Fark dokununca ortaya çıkıyor. Paperlike'ın yüzeyi mat, lamba ve pencere yansımasını dağıtıyor, kalem camda kaymıyor. Karşılığında renkler parlak ekrandaki kadar canlı görünmeyebilir. Ağırlıklı olarak dizi izleyen biri için mat yüzey kazanç sayılmaz.",
+   "İşlemci farkı daha net. Pad 20'de Snapdragon 7 Gen 3, Pro'da Snapdragon 8s Gen 4 var. Ağır oyun ve çok katmanlı çizimde Pro öne geçiyor. Yenileme hızı 120 Hz'e karşı 165 Hz. Pad 20'nin Türkiye sürümü 6 GB RAM ve 128 GB, Pro 8 GB ve 256 GB.",
+   "Arada üçüncü bir model var: Pad 20 Paperlike. Mat ekranı alıyorsunuz, işlemci Pad 20 ile aynı kalıyor. 256 GB sürümü aynı gün 24.499 TL'den listeleniyordu. Yalnızca not almak için mat ekran isteyenlere en mantıklı yol bu.",
+   "Kalem ve klavye hiçbirinin kutusunda standart değil. HONOR aksesuarların ayrı satıldığını yazıyor. Mat ekranı kalem için alacaksanız kalem fiyatını da hesaba katın."
   ],
   "secim": [
    {
     "urun": "hon_pad20",
-    "metin": "Video ve günlük kullanım için iyi bir ekran isteyen, bütçeyi önemseyenler için."
+    "metin": "Dizi, ders videosu, tarayıcı ve belge okuma için."
    },
    {
     "urun": "hon_pad20_pro_paper",
-    "metin": "Not alan, çizim yapan, oyun oynayan ve bol depolama isteyenler için."
+    "metin": "Her gün çizim yapan, oyun oynayan ve 256 GB depolama isteyenler için."
    }
   ],
-  "sonuc": "Kalemle çok çalışıyorsanız Pro Paperlike'ın mat ekranı ve güçlü işlemcisi fiyat farkını hak ediyor. Ağırlıklı olarak video izleyecekseniz standart Pad 20 yeterli."
+  "sonuc": "Çoğu kişiye HONOR Pad 20. Yalnızca mat ekran çekici geliyorsa Pad 20 Paperlike'a bakın, güç de istiyorsanız Pro Paperlike'a çıkın."
  },
  "n51|n74": {
   "tarih": "2026-12-08",
@@ -1843,22 +1867,29 @@
   "sonuc": "Satın alacağınız gün fiyata bakın. Eşit fiyatta C6, ciddi indirimde C5."
  },
  "poco-f9-pro-2026|poco_f8_pro": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-26",
+  "baslik": "Editör Değerlendirmesi: POCO F8 Pro mu, F9 Pro mu?",
+  "seoTitle": "POCO F8 Pro mu F9 Pro mu? 14 Bin TL Fark Neye Gidiyor",
+  "seoDescription": "F9 Pro 200 MP kamera, 185 Hz ekran ve 50 W kablosuz şarj ekliyor. F8 Pro ile arasındaki 14 bin TL kime mantıklı, kime değil?",
+  "kisa": "Oyun ve hız için POCO F8 Pro yeter. Kamera ve kablosuz şarj istiyorsanız F9 Pro. 512 GB sürümlerde F8 Pro 55.944 TL'den (24 Aralık 2026), F9 Pro 69.999 TL'den (26 Aralık 2026) listeleniyordu.",
   "metin": [
-   "F9 Pro çok daha pahalı. Karşılığında bir nesil yeni işlemci, 200 MP ana kamera, 32 MP ön kamera ve 185 Hz ekran geliyor. Ekran boyutu, RAM, depolama ve pil ise neredeyse aynı.",
-   "F8 Pro'nun Snapdragon 8 Elite işlemcisi hâlâ bugünkü oyunların istediğinden fazlasını veriyor. 185 Hz'i destekleyen oyun sayısı da az. Bu yüzden F9 Pro'nun gerçek kazancı kamera tarafında ve bir yıl daha uzun yazılım desteğinde. Fotoğraf çekmeyi sevmiyorsanız aradaki parayı cebinizde tutmak daha mantıklı."
+   "İkisi kardeş gibi. 6,59 inç, 2510 x 1156 çözünürlük, 12 GB RAM, 100 W kablolu şarj ve IP68 ortak. Pil 6.210 mAh'ye karşı 6.330 mAh, yani pratikte aynı. Ağırlık 199 ve 206 gram.",
+   "14 bin TL'nin büyük kısmı kameraya gidiyor. F9 Pro'nun ana kamerası 200 MP, F8 Pro'nunki 50 MP. İkisinde de 60 mm eşdeğeri 50 MP telefoto var, F9 Pro'nunki f/2.0 ile daha fazla ışık alıyor. Ultra geniş ikisinde de 8 MP, burada ilerleme yok. Ön kamera 20 MP'den 32 MP'ye çıktı.",
+   "Kablosuz şarj F9 Pro'nun günlük hayatta en çok fark edilecek yeniliği. 50 W destekliyor, kulaklık gibi cihazlara kablosuz güç de verebiliyor. F8 Pro'nun resmî sayfasında kablosuz şarj yazmıyor.",
+   "İşlemcide F8 Pro Snapdragon 8 Elite, F9 Pro Snapdragon 8 Elite Gen 5 ailesinden bir sürüm kullanıyor. Bugünkü oyunlarda F8 Pro'yu zorlayan bir şey bulmak kolay değil. 185 Hz ekran da ancak oyununuz bunu destekliyorsa işe yarıyor, F8 Pro 120 Hz.",
+   "256 GB yetiyorsa F9 Pro 63.999 TL'ye iniyor. Bu durumda fark 8 bin TL'ye düşüyor, ama F8 Pro'nun iki katı depolamasından vazgeçiyorsunuz."
   ],
   "secim": [
    {
     "urun": "poco_f8_pro",
-    "metin": "Üst seviye hızı daha az paraya isteyenler, oyuncular."
+    "metin": "Oyun, hız ve büyük depolama isteyen, kablosuz şarj aramayanlar için."
    },
    {
     "urun": "poco-f9-pro-2026",
-    "metin": "Kamerayı sık kullananlar, telefonunu dört yıl ve üzeri tutmayı planlayanlar."
+    "metin": "Sık fotoğraf çekenler, masasında kablosuz şarj kullananlar ve telefonu uzun tutacaklar için."
    }
   ],
-  "sonuc": "Fiyatlar bu haldeyken F8 Pro. F9 Pro'yu indirimde yeniden değerlendirin."
+  "sonuc": "Çoğu kişi için F8 Pro. F9 Pro'nun 512 GB'lık sürümü 60 bin TL'ye yaklaşırsa denge değişir."
  },
  "p_new_015|p_new_052": {
   "tarih": "2026-12-23",
@@ -1969,22 +2000,29 @@
   "sonuc": "Oyun, ders notu ve depolama önemliyse Pad X1 farkına değer. Evde video izlenecekse Pad M1 yeter."
  },
  "n11|t30": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-26",
+  "baslik": "Editör Değerlendirmesi: Galaxy Tab S10 FE+ mı, Xiaomi Pad 8 Pro mu?",
+  "seoTitle": "Galaxy Tab S10 FE+ mı Xiaomi Pad 8 Pro mu? Not mu, Oyun mu",
+  "seoDescription": "Biri 13,1 inç ekran ve kutudan çıkan S Pen, diğeri Snapdragon 8 Elite ve 144 Hz. Kalem dahil hesapla hangisi daha mantıklı?",
+  "kisa": "Not almak ve belge okumak için Galaxy Tab S10 FE+, oyun ve kurgu için Xiaomi Pad 8 Pro. Samsung 28.750 TL'den (24 Aralık 2026), Xiaomi 33.504 TL'den (26 Aralık 2026) listeleniyordu. Xiaomi'ye kalem ayrıca ekleniyor.",
   "metin": [
-   "Tab S10 FE+ 13,1 inç ekranı, IP68 koruması ve kutudan çıkan S Pen ile çalışma tableti. Xiaomi Pad 8 Pro ise bu fiyata bulunabilecek en hızlı tabletlerden biri ve 512 GB depolama ile geliyor.",
-   "Samsung'un işlemcisi günlük işler için yeterli, oyun ve ağır kurgu için değil. Xiaomi'de kalem ayrı satılıyor, bunu fiyata ekleyince aradaki fark kapanabilir, hatta tersine dönebilir. 664 gramlık S10 FE+ elde uzun süre tutulacak bir tablet değil, masada klavyeyle rahat eder. Pad 8 Pro 515 gramla çok daha taşınabilir."
+   "Kalem hesabı işi baştan değiştiriyor. S Pen, Samsung'un kutusundan çıkıyor. Xiaomi'nin Focus Pen Pro kalemi ayrı satılıyor. Zaten 4.750 TL olan fark kalemle birlikte daha da açılıyor.",
+   "Tab S10 FE+ büyük bir çalışma yüzeyi. 13,1 inçte bir PDF'i A4'e yakın boyutta okuyup kenarına not düşebiliyorsunuz. IP68 koruması ve 2 TB'a kadar hafıza kartı desteği var. Zayıf yanı Exynos 1580 ve 90 Hz ekran, ağır oyunda sınırını gösterir.",
+   "Pad 8 Pro'nun gücü Snapdragon 8 Elite. 12 GB RAM ve 512 GB depolamayla video kurgu ve oyunda bu ikilinin açık ara hızlısı. Ekranı 11,2 inç, 3200 x 2136 ve 144 Hz. Suya dayanıklılık sertifikası resmî sayfasında yer almıyor, kart yuvası da yok.",
+   "Taşırken fark büyük: 485 grama karşı 664 gram. Pad 8 Pro otobüste elde tutulur, Tab S10 FE+ masa ister. Şarj Xiaomi'de 67 W, Samsung'da 45 W.",
+   "Mat ekran isteyenler için Pad 8 Pro'nun mat camlı ayrı bir sürümü de var, 494 gram. Türkiye'de bulunup bulunmadığını satıcıya sorun."
   ],
   "secim": [
    {
     "urun": "n11",
-    "metin": "Kalemle not alan, büyük ekranda belge okuyan, su koruması isteyenler."
+    "metin": "Öğrenciler, belge okuyanlar ve kalemi her gün kullanacaklar için."
    },
    {
     "urun": "t30",
-    "metin": "Oyun, video kurgu ve hızlı çoklu görev arayanlar."
+    "metin": "Oyun oynayan, video kurgulayan ve tableti yanında taşıyanlar için."
    }
   ],
-  "sonuc": "Not ve belge için Samsung, performans için Xiaomi."
+  "sonuc": "Kalem kullanacaksanız Samsung, kullanmayacaksanız Xiaomi. İkisini de laptop yerine düşünüyorsanız klavye fiyatını eklemeden karar vermeyin."
  },
  "apple-iphone-17-pro|s2": {
   "tarih": "2026-12-23",

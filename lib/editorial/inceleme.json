@@ -349,16 +349,90 @@
   "sonKarar": "POCO X7 Pro, fiyat/performans arayanlar için alınır. Satın almadan önce POCO'nun daha yeni modelleriyle fiyat farkını da kontrol edin."
  },
  "samsung-galaxy-s25": {
-  "tarih": "2026-11-19",
-  "kisa": "Galaxy S25, 6,2 inç kompakt gövdesi, Snapdragon 8 Elite for Galaxy işlemcisi ve IP68 korumasıyla küçük ama güçlü bir amiral gemisi arayanlara hitap ediyor. Pili 4.000 mAh'de kaldığı için ağır kullanımda şarj kaygısı yaşatabilir.",
-  "metin": [
-   "Galaxy S25'in en belirgin özelliği boyutu: 6,2 inç ekran, 70,5 mm genişlik, 7,2 mm kalınlık ve 162 gram ağırlıkla tek elle rahat kullanılan, hafif bir amiral gemisi. Ekran Dynamic AMOLED 2X, 120 Hz yenileme hızıyla geliyor; 2340x1080 çözünürlük günlük kullanımda yeterince keskin.",
-   "Performans tarafında Snapdragon 8 Elite for Galaxy işlemcisi ve 12 GB RAM var. Bu kombinasyon oyunlarda, çoklu görevde ve yapay zeka özelliklerinde sınıfının üst seviyesinde. Wi-Fi 7, Bluetooth 5.4, NFC ve çift SIM desteği, ultrasonik ekran içi parmak izi okuyucu ve IP68 su ve toz koruması da eksiksiz. Arkada üç kamera bulunuyor; ana kamera 50 MP ve ön kamera 12 MP.",
-   "Dikkat edilecek iki nokta var. Birincisi pil: 4.000 mAh, aynı yılın büyük modellerinin gerisinde. Gün boyu yoğun kullananlar için bu sınırlayıcı olabilir. İkincisi depolama: katalogdaki sürüm 128 GB, ve microSD yuvası yok. Fotoğraf ve video çekmeyi seven biri için 256 GB seçeneği daha mantıklı olur."
+  "tarih": "2026-12-26",
+  "seoTitle": "Galaxy S25 Hâlâ Alınır mı? S26 Farkı ve Pil Durumu",
+  "seoDescription": "Galaxy S25, S26'dan yaklaşık 14 bin TL ucuz. 4.000 mAh pil ve 25 W şarj kime yeter, 128 GB neden az kalır, kim S26 almalı?",
+  "kisa": "Küçük telefon seviyorsanız Galaxy S25 hâlâ alınır. 256 GB'lık sürüm 24 Aralık 2026'da 49.798 TL'den, S26 ise 63.569 TL'den listeleniyordu. Pil sizin için kritikse ikisini de geçip daha büyük bir modele bakın.",
+  "bolumler": [
+   {
+    "h": "S25 ile S26 arasında ne değişti?",
+    "p": [
+     "Beklenenden az. Ekran 6,2 inçten 6,3 inçe, pil 4.000 mAh'den 4.300 mAh'ye çıktı. Şarj hızı ikisinde de aynı: 25 W kablolu, 15 W kablosuz. Üç arka kameranın çözünürlüğü de değişmedi.",
+     "S26'nın başlangıç depolaması 256 GB. S25'te 128 GB'lık sürüm de var ve hafıza kartı takılamıyor. Fark yaklaşık 14 bin TL iken 256 GB'lık S25 daha mantıklı duruyor."
+    ]
+   },
+   {
+    "h": "Pil gerçekten sorun mu?",
+    "p": [
+     "Kullanıma bağlı. 4.000 mAh, 2026 sonunda satılan telefonlar arasında küçük kalıyor. Mesajlaşma, harita ve biraz video için bir gün çıkar. Uzun oyun, sürekli mobil veri ve kamera kullanımı varsa akşamı prizle karşılarsınız.",
+     "Şarj da hızlı değil. Samsung'un 25 W sınırı, 100 W'a çıkan Çinli rakiplerin çok gerisinde. Masasında şarj aleti olan biri için önemsiz, yolda yaşayan biri için can sıkıcı."
+    ]
+   },
+   {
+    "h": "Boyut asıl satış nedeni",
+    "p": [
+     "162 gram ve 7,2 mm. Tek elle yazılabilen, ince kot cebinde unutulan bir telefon. Bu ölçüde Snapdragon 8 Elite for Galaxy ve 12 GB RAM bulmak kolay değil.",
+     "Kamerada 50 MP ana, 12 MP ultra geniş ve 10 MP 3x telefoto var. Çocuk, evcil hayvan ve seyahat fotoğrafı için dengeli bir üçlü."
+    ]
+   },
+   {
+    "h": "Kaç yıl güncelleme alacak?",
+    "p": [
+     "Samsung, S25 serisine yedi yıl işletim sistemi ve güvenlik güncellemesi sözü verdi. Telefon 2025 başında çıktığı için bu süre 2032 başına uzanıyor. İkinci yılında almak uzun kullanım planını bozmuyor."
+    ]
+   }
   ],
-  "kimlerAlmali": "Kompakt ve hafif bir amiral gemisi isteyenler, uzun yıllar güncelleme alacak güçlü bir Samsung arayanlar, yapay zeka özelliklerini ve kamera performansını önemseyen ama büyük telefon istemeyenler.",
-  "kimlerAlmamali": "Pil ömrünü her şeyin önünde tutanlar ve büyük ekranda içerik tüketmeyi sevenler. Bu kişiler için Plus ve Ultra modelleri veya iki günlük pil sunan orta segment telefonlar daha uygun olur.",
-  "sonKarar": "Galaxy S25 alınır, ama fiyatı kendi sınıfındaki rakiplerle karşılaştırın. Küçük gövdede en güçlü donanımı arayanlar için seçeneklerin başında; pil beklentisi yüksekse daha büyük modelleri düşünün."
+  "kimlerAlmali": "Hafif ve küçük bir amiral gemisi isteyenler, telefonunu dört beş yıl kullananlar.",
+  "kimlerAlmamali": "Yoğun oyun oynayanlar, gün boyu dışarıda olanlar ve büyük ekranda film izleyenler.",
+  "sonKarar": "256 GB sürümü 50 bin TL altında bulursanız alın. 128 GB'a yönelmeyin, birkaç yıl sonra ilk dert depolama olur.",
+  "artilar": [
+   "162 gram, 6,2 inç",
+   "Snapdragon 8 Elite for Galaxy",
+   "3x telefoto kamera",
+   "2032'ye uzanan güncelleme sözü"
+  ],
+  "eksiler": [
+   "4.000 mAh pil",
+   "25 W şarj",
+   "Hafıza kartı yuvası yok"
+  ],
+  "rakipler": [
+   "samsung-galaxy-s26",
+   "samsung-galaxy-s25-fe",
+   "n6"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Kamera (MP)",
+   "Pil (mAh)",
+   "Ekran (inç)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "Galaxy S25 mi S26 mı alınmalı?",
+    "a": "Aradaki fark 10 bin TL'nin üzerindeyse S25. Fark kapanırsa daha büyük pil ve bir yıl daha uzun destek için S26."
+   },
+   {
+    "q": "Galaxy S25 kaç watt şarj oluyor?",
+    "a": "25 W kablolu, 15 W kablosuz. S25+ ve S25 Ultra 45 W destekliyor."
+   },
+   {
+    "q": "Galaxy S25'e hafıza kartı takılıyor mu?",
+    "a": "Hayır, microSD yuvası yok. Depolamayı alırken seçmeniz gerekiyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Samsung: S26 ve S25 karşılaştırması",
+    "url": "https://www.samsung.com/au/mobile/buying-guide/s26-vs-s25/"
+   },
+   {
+    "ad": "Samsung: Galaxy S modelleri arasındaki farklar",
+    "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-the-difference-between-the-galaxy-s-models/"
+   }
+  ]
  },
  "p_mid_01": {
   "tarih": "2026-11-19",
@@ -671,16 +745,87 @@
   "sonKarar": "JBL Tune Buds 2 alınır, uygun fiyatlı ve uzun pilli bir ANC kulaklık için iyi bir seçim."
  },
  "p_new_045": {
-  "tarih": "2026-11-20",
-  "kisa": "COROS Pace 3, 30 gram ağırlığı, çift frekanslı GPS'i ve yaklaşık 15 günlük pil ömrüyle koşucular için hafif ve odaklı bir spor saati. Akıllı saat özellikleri sınırlı; NFC ödeme yok.",
-  "metin": [
-   "COROS Pace 3, 1,2 inç MIP ekranlı (240x240) bir spor saati. MIP ekran güneş altında okunaklıdır ve çok az enerji harcar; AMOLED kadar canlı değildir ama spor kullanımında pratiktir. 30 gram ağırlık ve fiber takviyeli polimer kasa sayesinde koşarken bilekte neredeyse hissedilmez.",
-   "En güçlü yanı GPS: çift frekanslı (çok bantlı) GPS, şehirde binalar arasında ve ormanda konum doğruluğunu artırır. Barometre, pusula, harita ve navigasyon desteği var; sensörler arasında optik kalp, SpO2 ve sıcaklık bulunuyor. Bluetooth, Wi-Fi ve ANT+ bağlantısı spor ekipmanlarıyla uyumu kolaylaştırır. Su geçirmezlik 5 ATM.",
-   "Pil süresi katalogda yaklaşık 15 gün olarak geçiyor. NFC ödeme bilgisi yok, uygulama mağazası olan bir akıllı saat değil; bildirimleri gösterir ama Wear OS veya watchOS esnekliği beklenmemeli."
+  "tarih": "2026-12-26",
+  "seoTitle": "COROS Pace 3 Alınır mı? Pil, GPS ve Harita Gerçeği",
+  "seoDescription": "COROS Pace 3, 30 gram ağırlık ve 38 saat GPS süresi sunuyor. Haritası var mı, müzik çalıyor mu, kime uygun, kim Pace 4'e bakmalı?",
+  "kisa": "Koşu, yüzme ve bisiklet için hafif ve uzun pilli bir saat arıyorsanız COROS Pace 3 alınır. Ekranında harita yok, yalnızca rota çizgisi ve dönüş uyarısı gösterir. Temassız ödeme ve uygulama mağazası da beklemeyin.",
+  "bolumler": [
+   {
+    "h": "Pil süresi",
+    "p": [
+     "COROS günlük kullanım için 15 gün, sürekli GPS için 38 saat veriyor. 10 saatlik GPS kaydından sonra pilin yüzde 76'sı kalıyor. Haftada dört beş antrenman yapan biri saati haftada bir takmayı alışkanlık edinse yeter.",
+     "Çift frekanslı GPS'i açınca süre belirgin düşüyor. Tom's Guide bu modda 15 saat yazmış. Açık alanda standart mod, gökdelenlerin arasında ya da sık ormanda çift frekans mantıklı."
+    ]
+   },
+   {
+    "h": "Haritası var mı?",
+    "p": [
+     "En çok karıştırılan konu bu. Pace 3'e uygulamadan rota yüklüyorsunuz, saat rotayı çizgi olarak gösteriyor, dönüşleri ve rotadan çıktığınızı haber veriyor. Sokak ya da arazi haritası görüntüsü yok.",
+     "Yabancı şehirde koşan ya da patikada yön bulan biri için bu fark önemli. Haritalı ekran istiyorsanız COROS tarafında Pace Pro'ya çıkmak gerekiyor."
+    ]
+   },
+   {
+    "h": "Bilekte nasıl?",
+    "p": [
+     "Naylon kayışla 30 gram, silikon kayışla yaklaşık 36 gram. Gece takıp uyku takibi yapmak için ağırlık sorun olmaz. 1,2 inçlik MIP ekran güneşte çok rahat okunuyor, evde ise AMOLED saatlerin yanında soluk kalıyor.",
+     "Müzik dosyası atıp Bluetooth kulaklıkla dinleyebiliyorsunuz. Spotify gibi servislerden indirme yok."
+    ]
+   },
+   {
+    "h": "Türkiye'de bulmak",
+    "p": [
+     "26 Aralık 2026'da Akakçe'de Pace 3 için sıfır saat ilanı göremedik, listelenenler kordon ve ekran koruyucuydu. Halefi Pace 4 ise 22.309 TL'den başlıyordu. Pace 3'ü mağaza stoğunda bulursanız fiyatı bu rakamla kıyaslayın."
+    ]
+   }
   ],
-  "kimlerAlmali": "Koşu ve dayanıklılık sporları yapanlar, doğru GPS ve uzun pil isteyenler.",
-  "kimlerAlmamali": "Temassız ödeme, uygulamalar ve şık AMOLED ekran isteyenler.",
-  "sonKarar": "COROS Pace 3 alınır, özellikle koşucular için fiyatına göre çok güçlü bir spor saati."
+  "kimlerAlmali": "Koşucular, triatlon yapanlar ve saatini sık şarj etmek istemeyenler.",
+  "kimlerAlmamali": "Ekranda harita, temassız ödeme, sesli arama ya da canlı AMOLED ekran isteyenler.",
+  "sonKarar": "Antrenman için fazlasını, günlük akıllı saat işi için azını veriyor. Pace 4'ün belirgin altında bir fiyata bulursanız alın.",
+  "artilar": [
+   "30 gram",
+   "38 saat GPS süresi",
+   "Çift frekanslı konum",
+   "Telefonsuz müzik"
+  ],
+  "eksiler": [
+   "Harita görüntüsü yok",
+   "Temassız ödeme yok",
+   "Soluk ekran",
+   "Türkiye'de stok az"
+  ],
+  "rakipler": [
+   "p_new_046",
+   "x33",
+   "p_suunto_030"
+  ],
+  "sss": [
+   {
+    "q": "COROS Pace 3 müzik çalıyor mu?",
+    "a": "Evet. MP3 dosyalarını saate atıp Bluetooth kulaklıkla dinliyorsunuz. Yayın servisi desteği yok."
+   },
+   {
+    "q": "COROS Pace 3 ile yüzülür mü?",
+    "a": "5 ATM suya dayanıklı ve havuz ile açık su yüzme modları var. Dalış için uygun değil."
+   },
+   {
+    "q": "Pace 3 mü Pace 4 mü?",
+    "a": "Pace 4'te AMOLED ekran var. COROS günlük kullanım süresini de 15 günden 19 güne çıkardı. Fiyatlar yakınsa Pace 4, belirgin indirim varsa Pace 3."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "COROS Pace 3 resmî sayfası",
+    "url": "https://coros.com/pace3"
+   },
+   {
+    "ad": "Tom's Guide: Pace 3 incelemesi",
+    "url": "https://malaysia.news.yahoo.com/coros-pace-3-review-great-093050956.html"
+   },
+   {
+    "ad": "the5krunner: Pace 3 özellikleri",
+    "url": "https://the5krunner.com/specs/coros/pace-3/"
+   }
+  ]
  },
  "p_new_006": {
   "tarih": "2026-11-20",
@@ -1109,15 +1254,91 @@
   "sonKarar": "Ancak X8 Pro'dan belirgin şekilde ucuza bulunursa mantıklı."
  },
  "poco-x8-pro-2026": {
-  "tarih": "2026-11-24",
-  "kisa": "POCO X8 Pro, 6.500 mAh batarya, IP68 dayanıklılık ve güçlü Dimensity 8500-Ultra işlemcisiyle X6 Pro'ya göre her alanda bir adım ileride.",
-  "metin": [
-   "X8 Pro'nun en çok hissedilen farkı pil ömrü. 6.500 mAh batarya, yoğun kullanımda bile bir buçuk günü rahat çıkarıyor. IP68 sertifikası, orta segmentte hâlâ nadir bir özellik. Dimensity 8500-Ultra işlemci oyunlarda yüksek kare hızlarını uzun süre koruyor.",
-   "6,59 inç AMOLED ekran X6 Pro'dan biraz küçük; tek elle kullanım daha rahat. Ağırlık 201 gram ile büyük bataryaya rağmen makul. HyperOS içindeki gereksiz uygulamalar kurulum sırasında kaldırılabiliyor."
+  "tarih": "2026-12-26",
+  "seoTitle": "POCO X8 Pro Alınır mı? 100 W Şarj, Pil ve Kamera",
+  "seoDescription": "POCO X8 Pro'nun 6.500 mAh pili 48 dakikada doluyor, IP68 var, telefoto yok. 26 Aralık 2026 fiyatı ve X8 Pro Max ile farkı.",
+  "kisa": "POCO X8 Pro oyun, pil ve hızlı şarj için alınır, kamera için alınmaz. 512 GB'lık sürüm 26 Aralık 2026'da 35.499 TL'den listeleniyordu. 7.000 TL daha verebiliyorsanız 8.500 mAh pilli X8 Pro Max'e de bakın.",
+  "bolumler": [
+   {
+    "h": "Pil ve şarj",
+    "p": [
+     "Telefonun en güçlü yanı burası. 6.500 mAh silikon karbon pil, 201 gramlık bir gövdeye sığmış. 100 W şarjla POCO'nun kendi ölçümünde yüzde 1'den yüzde 100'e 48 dakikada çıkıyor. PPS desteklediği için başka markaların uyumlu adaptörleriyle de hızlı doluyor.",
+     "USB-C'den 27 W ters şarj da var, yani kulaklığı ya da ikinci bir telefonu buradan doldurabilirsiniz. Kablosuz şarj ise yok. POCO, pilin 1.600 döngü sonunda kapasitesinin en az yüzde 80'ini koruduğunu söylüyor."
+    ]
+   },
+   {
+    "h": "Oyun performansı",
+    "p": [
+     "Dimensity 8500-Ultra, UFS 4.1 depolama ve 5.300 mm² soğutma alanı var. Popüler oyunların hepsi için bol güç demek. Ekran 6,59 inç, 1,5K çözünürlükte ve 120 Hz. Bugünkü birçok büyük telefondan küçük, oyunda iki elle tutması kolay.",
+     "8 GB RAM'li sürümler de satılıyor. İlan karşılaştırırken RAM miktarını okuyun, ucuz görünen fiyat çoğu zaman 8 GB'lık modele ait oluyor."
+    ]
+   },
+   {
+    "h": "Kamera beklentisi",
+    "p": [
+     "Ana kamera 50 MP Sony IMX882, optik sabitlemesi var ve 4K 60 fps video çekiyor. Gündüz ve sosyal medya için yeterli. Yanındaki 8 MP ultra geniş ise bu fiyatın zayıf halkası. Telefoto olmadığı için uzaktaki konuya yaklaşınca ayrıntı kayboluyor.",
+     "Ön kamera 1080p'de kalıyor. Kendini çekip video yayımlayanlar bunu bilerek alsın."
+    ]
+   },
+   {
+    "h": "X8 Pro mu, X8 Pro Max mi?",
+    "p": [
+     "Max'te 8.500 mAh pil var, buna karşılık 218 gram. 26 Aralık'ta 512 GB'lık siyah sürümü 42.950 TL'den listeleniyordu. İki gün priz görmeyenlere Max, cebinde ağırlık istemeyenlere X8 Pro uyar."
+    ]
+   }
   ],
-  "kimlerAlmali": "Uzun pil ömrü ve oyun performansı isteyen, bütçesini aşmak istemeyenler.",
-  "kimlerAlmamali": "Kamerada amiral gemisi kalitesi bekleyenler.",
-  "sonKarar": "Orta segmentte fiyat/performansın en iyi örneklerinden biri."
+  "kimlerAlmali": "Oyun oynayanlar, telefonu kısa sürede doldurmak isteyenler ve fazla büyük telefon sevmeyenler.",
+  "kimlerAlmamali": "Zoomlu fotoğraf çekenler, 4K selfie videosu isteyenler ve kablosuz şarj kullananlar.",
+  "sonKarar": "35 bin TL civarında hız ve pil arayan biri için güçlü bir seçim. Kamera ilk üç önceliğinizdeyse başka telefona bakın.",
+  "artilar": [
+   "6.500 mAh pil, 100 W şarj",
+   "IP68 suya dayanıklılık",
+   "UFS 4.1 depolama",
+   "27 W ters şarj"
+  ],
+  "eksiler": [
+   "Telefoto kamera yok",
+   "8 MP ultra geniş zayıf",
+   "Ön kamera 1080p ile sınırlı",
+   "Kablosuz şarj yok"
+  ],
+  "rakipler": [
+   "poco-x8-pro-max-2026",
+   "redmi-note-15-pro-plus-5g-2026",
+   "samsung-galaxy-a37-5g"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "RAM (GB)",
+   "Kamera (MP)",
+   "Pil (mAh)",
+   "Ekran (inç)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "POCO X8 Pro kablosuz şarj destekliyor mu?",
+    "a": "Hayır. Resmî özellik sayfasında yalnızca 100 W kablolu ve 27 W ters kablolu şarj yazıyor."
+   },
+   {
+    "q": "POCO X8 Pro suya dayanıklı mı?",
+    "a": "IP68 sertifikalı. Test koşulu 1,5 metre tatlı suda 30 dakika. Deniz ve havuz için uygun değil."
+   },
+   {
+    "q": "Kutudan şarj adaptörü çıkıyor mu?",
+    "a": "POCO'nun küresel sayfasında adaptör kutu içeriğinde görünüyor, ama içeriğin ülkeye göre değiştiği de yazıyor. Siparişten önce satıcıya sorun."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "POCO X8 Pro resmî özellikleri",
+    "url": "https://www.mi.com/global/poco-x8-pro/specs/"
+   },
+   {
+    "ad": "POCO X8 Pro tanıtım sayfası",
+    "url": "https://www.mi.com/ae-en/product/poco-x8-pro/"
+   }
+  ]
  },
  "n48": {
   "tarih": "2026-11-24",

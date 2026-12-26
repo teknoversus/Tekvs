@@ -172,10 +172,29 @@
   ]
  },
  "yuksek-mp-telefon": {
-  "tarih": "2026-11-25",
+  "tarih": "2026-12-26",
+  "seoTitle": "200 MP Kameralı Telefonlar: En Ucuzu ve En İyisi 2026",
+  "seoDesc": "200 MP kamera 19.695 TL'den başlıyor. Ucuz 200 MP ile pahalısı arasındaki fark ne, hangi telefonda işe yarıyor, hangisinde etiket?",
+  "kisa": "Yeni alınabilecek en uygun 200 MP'li telefonlar Redmi Note 13 Pro (19.695 TL) ve Redmi Note 14 Pro (20.142 TL). Kamera için para harcayacaksanız Galaxy S25 Ultra (75.999 TL) hem 200 MP'yi hem de gerçek telefoto lensleri veriyor.",
   "metin": [
-   "100 megapiksel ve üzeri kameralı telefonlar kataloğumuzda 30 model ve fiyatlar 10.000 TL ile 133.000 TL arasında geniş bir yelpazede, ortanca 35.000 TL. Samsung sekiz modelle önde, Xiaomi altı, HONOR ve Tecno da listede. Üst uçta Galaxy S26 Ultra ve vivo X300 Ultra 130.000 TL civarında, alt uçta ise Infinix Note 40 ve Realme C67 gibi 10.000-12.000 TL telefonlar duruyor.",
-   "Megapiksel sayısı tek başına kamera kalitesini göstermez. Aynı 200 MP sensör bir amiral gemisinde ve bir orta sınıf telefonda çok farklı sonuç verir; asıl belirleyici sensör boyutu, lens, görüntü işleme yazılımı ve sabitleme. Yüksek MP'nin gerçek avantajı kırpma ve zoom'da ortaya çıkıyor: sensörün bir kısmını kullanarak yakınlaştırma yapılabiliyor. Düşük bütçe modellerinde bu sayı daha çok pazarlama amaçlı; örnek fotoğraflara bakmak daha güvenilir."
+   "Önce hayal kırıklığını söyleyelim: 200 MP'lik telefon varsayılan ayarda 200 MP fotoğraf çekmez. Telefon 16 pikseli birleştirip 12,5 MP'lik bir kare kaydeder. Tam çözünürlük için ayrı bir mod açmanız gerekir ve o dosya çok yer kaplar.",
+   "Peki neye yarıyor? Kırpmaya. Sensörün ortasını kullanarak 2x ve 4x yakınlaştırmada ayrıntıyı koruyabiliyor. Telefoto lensi olmayan 20-30 bin TL'lik telefonlarda 200 MP'nin asıl faydası bu.",
+   "108 MP'li modeller 10-18 bin TL bandında. Redmi Note 14 (18.231 TL) ve Redmi Note 13 (16.850 TL) burada. Bu fiyatta optik sabitleme olup olmadığına bakın, akşam fotoğrafını megapiksel değil o kurtarıyor.",
+   "25-40 bin TL arasında Redmi Note 15 Pro+ 5G (28.949 TL) ile HONOR 600 (34.828 TL) öne çıkıyor. 60 bin TL üzerinde ise sayıya değil yanındaki lenslere para veriyorsunuz: HONOR 600 Pro 3,5x periskop, Galaxy S25 Ultra 3x ve 5x telefoto taşıyor. Yazıdaki fiyatlar kataloğumuzdaki Aralık 2026 fiyatları."
+  ],
+  "sss": [
+   {
+    "q": "200 MP mi 50 MP mi daha iyi?",
+    "a": "Tek başına sayı karar vermez. Büyük sensörlü 50 MP bir amiral gemisi, küçük sensörlü 200 MP bir orta sınıftan daha iyi gece fotoğrafı çekebilir."
+   },
+   {
+    "q": "200 MP fotoğraf ne kadar yer kaplar?",
+    "a": "Sahneye göre değişir, çoğu zaman onlarca megabayt. 128 GB'lık bir telefonda bu modu sürekli açık tutmayın."
+   },
+   {
+    "q": "En ucuz 200 MP'li telefon hangisi?",
+    "a": "Kataloğumuzda Redmi Note 13 Pro, 19.695 TL. Hemen üstünde 20.142 TL ile Redmi Note 14 Pro var, daha yeni olduğu için onu öneririz."
+   }
   ]
  },
  "120hz-televizyon": {

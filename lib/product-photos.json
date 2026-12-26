@@ -2983,5 +2983,60 @@
     "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp14-spaceblack-select-202410?wid=1200&hei=1000&fmt=jpeg&qlt=90",
     "credit": "Apple",
     "trim": true
+  },
+  "p_samsung_2023_samsung_galaxy_watch6": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2307/gallery/tr-galaxy-watch6-r945-sm-r940nzkatur-537416372?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_samsung_2023_samsung_galaxy_watch6_classi": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2307/gallery/tr-galaxy-watch6-classic-r965-sm-r960nzkatur-537416813?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_samsung_2022_samsung_galaxy_watch5_pro": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/2208/gallery/tr-galaxy-watch5-pro-sm-r920nzkatur-533193748?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_samsung_2024_samsung_galaxy_watch_fe": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/sm-r861nzkatur/gallery/tr-galaxy-watch-fe-r861-sm-r861nzkatur-542431465?$720_576_JPG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "p_new_024": {
+    "url": "https://cdn.shopify.com/s/files/1/0406/4500/1379/files/PP-Black_fa4855b6-0a7f-4acd-ba91-7bbd2f6bc148.png",
+    "credit": "Amazfit",
+    "trim": true
+  },
+  "p_new_055": {
+    "url": "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/oppo-watch-x2/navigation/blue-440-440.png",
+    "credit": "OPPO",
+    "trim": true
+  },
+  "n40": {
+    "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MX723?wid=1200&hei=1200&fmt=jpeg&qlt=90",
+    "credit": "Apple",
+    "trim": true
+  },
+  "final08": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/0cef4bb349916455b7ca65136c8cfcb2@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "act06": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/b5cd64336de7be5af17c2b2634ab8efb@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "add19": {
+    "url": "https://www-cdn.djiits.com/cms/uploads/7eb0793bd25680509afcd4515ec614a2@374*374.png",
+    "credit": "DJI",
+    "trim": true
+  },
+  "add18": {
+    "url": "https://res.kandaovr.com/official/uploads/qoocam_3_ultra_section6_1bde6be7f6.jpg",
+    "credit": "Kandao",
+    "trim": true
   }
 }

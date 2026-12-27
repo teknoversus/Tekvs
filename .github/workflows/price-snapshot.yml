@@ -6,8 +6,7 @@ name: Fiyat geçmişi anlık görüntüsü (haftalık)
 # edilmiş grafiği göstermeye devam eder (bkz. shared.js/product.js).
 #
 # Bu workflow SİTEYİ DEPLOY ETMEZ — sadece veri kaydeder. Fiyat
-# grafiği zaten client-side (tarayıcıda) Supabase'den canlı okunuyor,
-# ayrı bir build/deploy tetiklemeye gerek yok.
+# grafiğinin verisi (assets/fiyat-gecmisi.json) bir sonraki build'de yenilenir.
 on:
   schedule:
     # Her Pazartesi 06:00 UTC (Türkiye saatiyle 09:00)

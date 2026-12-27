@@ -90,7 +90,10 @@ function sbHeaders(extra){
   }, extra || {});
 }
 
+// 27 Aralık 2026 (KVKK 9): veritabanına yalnızca yönetim paneli bağlanır. Ziyaretçi sayfaları
+// kataloğu, fiyat geçmişini ve sayaçları kendi sunucumuzdan okur.
 async function sbFetch(path, options){
+  if(!TV_IS_ADMIN_PAGE) return { ok: false, status: 0, data: null };
   try{
     const res = await fetch(SUPABASE_URL + path, Object.assign({}, options, { headers: sbHeaders(options && options.headers) }));
     const text = await res.text();
@@ -295,139 +298,41 @@ async function deleteNewsShared(id){
 }
 
 // ---- Görüntülenmeler ----
-async function getViews(id){
-  const r = await sbFetch('/rest/v1/views?product_id=eq.'+encodeURIComponent(id)+'&select=count');
-  return (r.ok && r.data && r.data.length) ? r.data[0].count : 0;
+// Sayaç kendi sunucumuzdaki sayac.php'de tutulur; ürün/haber başına tek bir sayıdır.
+// PHP çalışmıyorsa ya da yanıt bozuksa null/boş döner, sayfada sayı gösterilmez.
+const _sayacIstek = {};
+function sayacOku(tur){
+  if(!_sayacIstek[tur]) _sayacIstek[tur] = fetch('/sayac.php?tur=' + tur)
+    .then(r => r.ok ? r.json() : null).catch(() => null);
+  return _sayacIstek[tur];
 }
-
-// Sayaç sunucuda atomik artırılır (increment_product_view RPC'si, 6 Aralık 2026).
-// Ziyaretçi artık sayaca keyfi bir değer yazamaz; sadece +1 isteyebilir.
-async function incrementViews(id){
-  const r = await sbFetch('/rest/v1/rpc/increment_product_view', {
-    method: 'POST',
-    body: JSON.stringify({ pid: id })
-  });
-  return (r.ok && typeof r.data === 'number') ? r.data : null;
+async function sayacArtir(tur, id){
+  try{
+    const r = await fetch('/sayac.php?tur=' + tur, { method: 'POST', body: new URLSearchParams({ id: String(id) }) });
+    const d = r.ok ? await r.json() : null;
+    return (d && typeof d.sayi === 'number') ? d.sayi : null;
+  }catch(e){ return null; }
 }
-
-// ---- Haber görüntülenmeleri (ürünlerdeki 'views' ile aynı desen, ayrı tablo) ----
-async function getNewsViews(newsId){
-  const r = await sbFetch('/rest/v1/news_views?news_id=eq.'+encodeURIComponent(newsId)+'&select=count');
-  return (r.ok && r.data && r.data.length) ? r.data[0].count : 0;
-}
-
-async function incrementNewsViews(newsId){
-  const r = await sbFetch('/rest/v1/rpc/increment_news_view', {
-    method: 'POST',
-    body: JSON.stringify({ nid: newsId })
-  });
-  return (r.ok && typeof r.data === 'number') ? r.data : null;
-}
+async function getViews(id){ const m = await sayacOku('urun'); return (m && m[id]) || 0; }
+async function incrementViews(id){ return sayacArtir('urun', id); }
+async function incrementNewsViews(newsId){ return sayacArtir('haber', newsId); }
 
 async function getAllNewsViewCounts(){
-  const out = {};
-  const r = await sbFetch('/rest/v1/news_views?select=news_id,count');
-  if(r.ok && r.data) r.data.forEach(row => { out[row.news_id] = row.count; });
-  Object.defineProperty(out, '_ok', { value: r.ok, enumerable: false });
+  const m = await sayacOku('haber');
+  const out = Object.assign({}, m || {});
+  Object.defineProperty(out, '_ok', { value: !!m, enumerable: false });
   return out;
 }
 
 async function getAllViewCounts(products){
+  const m = await sayacOku('urun');
   const out = {};
-  products.forEach(p => out[p.id] = 0);
-  const r = await sbFetch('/rest/v1/views?select=product_id,count');
-  if(r.ok && r.data) r.data.forEach(row => { out[row.product_id] = row.count; });
-  Object.defineProperty(out, '_ok', { value: r.ok, enumerable: false });
+  products.forEach(p => out[p.id] = (m && m[p.id]) || 0);
+  Object.defineProperty(out, '_ok', { value: !!m, enumerable: false });
   return out;
 }
 
-// ---- Puan / yorum ----
-// Tüm ürünlerin puan özetini TEK sorguda çeker (kart rozetleri için —
-// her kart için ayrı sorgu atmak yerine, tek seferde tüm onaylı yorumları
-// çekip ürün bazında grupluyoruz).
-async function getAllRatingsSummary(){
-  const r = await sbFetch('/rest/v1/ratings?approved=eq.true&select=product_id,stars');
-  if(!r.ok || !r.data) return {};
-  const byProduct = {};
-  r.data.forEach(row => {
-    if(!byProduct[row.product_id]) byProduct[row.product_id] = [];
-    byProduct[row.product_id].push(row.stars);
-  });
-  const summary = {};
-  Object.entries(byProduct).forEach(([pid, stars]) => {
-    const count = stars.length;
-    const avg = stars.reduce((a,b) => a+b, 0) / count;
-    summary[pid] = { count, average: Math.round(avg * 10) / 10 };
-  });
-  return summary;
-}
-
-async function getRatings(id){
-  // Halka açık sayfalarda sadece ONAYLANMIŞ yorumlar gösterilir.
-  const r = await sbFetch('/rest/v1/ratings?product_id=eq.'+encodeURIComponent(id)+'&approved=eq.true&select=*&order=created_at.asc');
-  if(r.ok && r.data) return r.data.map(row => ({ stars: row.stars, name: row.name, comment: row.comment, date: row.created_at }));
-  return [];
-}
-
-async function addRating(id, stars, name, comment){
-  await sbFetch('/rest/v1/ratings', {
-    method: 'POST',
-    headers: { 'Prefer': 'return=minimal' },
-    body: JSON.stringify({
-      product_id: id,
-      stars: Math.max(1, Math.min(5, stars|0)),
-      name: (name||'Anonim').slice(0,40),
-      comment: (comment||'').slice(0,400)
-      // approved sütunu veritabanında varsayılan olarak false — admin onaylamadan görünmez.
-    })
-  });
-  return await getRatings(id); // sadece onaylı olanları döndürür (yenisi henüz onaysızdır)
-}
-
-// ---- Admin — yorum moderasyonu (sadece giriş yapmış admin görebilir/işlem yapabilir) ----
-// ============================================================
-// Kataloğa girmeyen ("bulunamadı") arama talepleri
-// ============================================================
-// Site içi arama kaydı (21 Kasım 2026): admin paneldeki "En çok arananlar" için.
-// Sadece aranan kelime, sonuç sayısı ve sayfa türü yazılır; kişiyi tanıtan bilgi yok.
-// search_logs tablosu yoksa (arama-kayitlari.sql çalıştırılmadıysa) sessizce geçer.
-async function logSiteSearch(query, results, page){
-  try{
-    const q = (query||'').trim().slice(0,200);
-    if(!q) return;
-    await sbFetch('/rest/v1/search_logs', {
-      method: 'POST',
-      headers: { 'Prefer': 'return=minimal' },
-      body: JSON.stringify({ query: q, results: Math.max(0, results|0), page: (page||'anasayfa').slice(0,40) })
-    });
-  }catch(e){}
-}
-async function logMissedSearch(query){
-  try{
-    await sbFetch('/rest/v1/product_requests', {
-      method: 'POST',
-      headers: { 'Prefer': 'return=minimal' },
-      body: JSON.stringify({ query: (query||'').slice(0,200) })
-    });
-  }catch(e){}
-}
-
-async function getProductRequests(){
-  const r = await sbFetch('/rest/v1/product_requests?resolved=eq.false&select=*&order=created_at.desc');
-  return (r.ok && r.data) ? r.data : [];
-}
-
-async function resolveProductRequest(id){
-  const r = await sbFetch('/rest/v1/product_requests?id=eq.'+id, {
-    method: 'PATCH', headers: { 'Prefer': 'return=minimal' }, body: JSON.stringify({ resolved: true })
-  });
-  return r.ok;
-}
-
-async function deleteProductRequest(id){
-  const r = await sbFetch('/rest/v1/product_requests?id=eq.'+id, { method: 'DELETE', headers: { 'Prefer': 'return=minimal' } });
-  return r.ok;
-}
+// Site içi arama tarayıcıda çalışır; aranan kelimeler hiçbir yere kaydedilmez (27 Aralık 2026).
 
 // Arama hiçbir şey bulamazsa, en azından alakalı olabilecek ürünleri öner.
 // Sorguda bir kategori adı geçiyorsa o kategoriden, geçmiyorsa genel en yüksek skorlulardan seçer.
@@ -437,28 +342,6 @@ function suggestFallbackProducts(query, products, scores){
   let pool = products.filter(p => !p.upcoming);
   if(catMatch) pool = pool.filter(p => p.cat === catMatch);
   return pool.sort((a,b) => (scores[b.id]||0) - (scores[a.id]||0)).slice(0,4);
-}
-
-async function getAllRatingsForAdmin(){
-  const r = await sbFetch('/rest/v1/ratings?select=*&order=created_at.desc');
-  return (r.ok && r.data) ? r.data : [];
-}
-
-async function approveRating(ratingId){
-  const r = await sbFetch('/rest/v1/ratings?id=eq.'+ratingId, {
-    method: 'PATCH',
-    headers: { 'Prefer': 'return=minimal' },
-    body: JSON.stringify({ approved: true })
-  });
-  return r.ok;
-}
-
-async function deleteRating(ratingId){
-  const r = await sbFetch('/rest/v1/ratings?id=eq.'+ratingId, {
-    method: 'DELETE',
-    headers: { 'Prefer': 'return=minimal' }
-  });
-  return r.ok;
 }
 
 // ============================================================
@@ -1316,19 +1199,25 @@ function computePerfScores(products){
 // ============================================================
 // Fiyat geçmişi
 // ============================================================
-// Gerçek fiyat geçmişini Supabase'den çeker (price_history tablosu,
-// haftalık kaydedilir — bkz. scripts/record-price-snapshots.js).
-// Yeterli veri yoksa (2'den az kayıt) null döner; grafik alanı gösterilmez.
+// Gerçek fiyat geçmişi: build'in yazdığı /assets/fiyat-gecmisi.json (price_history tablosu,
+// haftalık kaydedilir; bkz. build.js fiyatGecmisi). Biçim: g = tarihler, u[id] = her tarihin
+// fiyatı; 0 = öncekiyle aynı, null = o gün kayıt yok. 2'den az kayıtta grafik gösterilmez.
+let _fiyatGecmisi = null;
 async function loadRealPriceHistory(productId){
-  const r = await sbFetch('/rest/v1/price_history?product_id=eq.'+encodeURIComponent(productId)+'&select=price,recorded_at&order=recorded_at.asc');
-  if(!r.ok || !r.data || r.data.length < 2) return null;
+  if(!_fiyatGecmisi) _fiyatGecmisi = fetch('/assets/fiyat-gecmisi.json').then(r => r.ok ? r.json() : null).catch(() => null);
+  const f = await _fiyatGecmisi;
+  const seri = f && f.u && f.u[productId];
+  if(!seri) return null;
   const shortDate = iso => { try{ return new Date(iso).toLocaleDateString('tr-TR', {day:'numeric', month:'short'}); } catch(e){ return iso; } };
-  return {
-    labels: r.data.map(row => shortDate(row.recorded_at)),
-    data: r.data.map(row => Math.round(row.price)),
-    currency: '₺',
-    isReal: true
-  };
+  const labels = [], data = [];
+  let son = null;
+  seri.forEach((v, i) => {
+    if(v === null) return;
+    if(v !== 0) son = v;
+    if(son === null) return;
+    labels.push(shortDate(f.g[i])); data.push(son);
+  });
+  return data.length < 2 ? null : { labels, data, currency: '₺', isReal: true };
 }
 
 // Fiyat geçmişi grafiği için tek giriş noktası.

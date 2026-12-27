@@ -2,7 +2,7 @@
 // ------------------------------------------------------------
 // BİLİNÇLİ KISITLAMA: Bu service worker SADECE değişmeyen statik
 // varlıkları (CSS, JS, ikonlar) önbelleğe alır. HTML sayfalarını ve
-// Supabase API çağrılarını ASLA önbelleklemez — çünkü ürün fiyatları,
+// sayaç/katalog verisini ASLA önbelleklemez — çünkü ürün fiyatları,
 // stok durumu ve yorumlar sürekli güncellenen canlı veriler. Bunları
 // önbelleklemek, kullanıcıya eski/yanlış fiyat göstermek gibi ciddi
 // bir güven sorununa yol açar.
@@ -10,7 +10,7 @@
 // Tek istisna: internet yokken bir sayfa açılmaya çalışılırsa, tarayıcının
 // hata ekranı yerine /offline.html gösterilir (sayfa yine ağdan istenir,
 // yalnızca istek başarısız olursa devreye girer).
-const CACHE_NAME = 'teknoversus-static-v5';
+const CACHE_NAME = 'teknoversus-static-v6';
 const OFFLINE_URL = '/offline.html';
 const STATIC_ASSETS = [
   '/styles.css',

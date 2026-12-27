@@ -494,17 +494,15 @@ async function runSmartSearch(){
     const results = filterAndRankProducts(criteria, products, scores);
     searchIds = results.map(p => p.id);
     currentPage = 1;
-    try{ if(typeof logSiteSearch === 'function') logSiteSearch(q, searchIds.length, 'kategori:' + CATEGORY_FIXED); }catch(e){}
     if(searchIds.length){
       statusEl.innerHTML = `"${q}" için ${searchIds.length} sonuç bulundu. <button onclick="clearSmartSearch()">Aramayı temizle</button>`;
     } else {
-      logMissedSearch(q);
       statusEl.innerHTML = `Aradığınız kriterlere uygun ürün bulunamadı. <button onclick="clearSmartSearch()">Aramayı temizle</button>`;
     }
   }catch(e){
     // Ham JS/teknik hata kullanıcıya ASLA gösterilmez, temiz bir
     // mesajla, arama öncesi duruma güvenle dönülür (index.html ile
-    // birebir aynı davranış, teknik hata product_requests'e yazılmaz).
+    // birebir aynı davranış).
     searchIds = null;
     lastSearchCriteria = null;
     currentPage = 1;

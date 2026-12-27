@@ -57,14 +57,14 @@ Options -Indexes
   # alan adları), ama img-src/frame-src 'https:' kabul ediyor çünkü reklam
   # görselleri ve iframe'leri rastgele reklamveren alan adlarından geliyor ve
   # önceden listelenemiyor. Görsel/iframe kod çalıştırmadığı için risk düşük.
-  # cdnjs (Chart.js), Google Fonts, Google Analytics, Unsplash (kategori
-  # banner görselleri), Supabase (admin.html girişi + Amazon linkleri).
+  # Chart.js ve yazı tipi kendi sunucumuzdan gelir; Supabase izni yalnızca admin.html'de.
+  # Google Fonts izni reklam betiği için duruyor.
   # 'unsafe-inline' script-src'te var çünkü site build sürecinde sayfa
   # başına inline <script> kullanıyor (nonce/hash sistemi yok) — bu, tam
   # bir CSP'nin sağladığı XSS korumasını biraz azaltıyor ama diğer başlıklar
   # (clickjacking, MIME sniffing, HSTS) tam korumada; ilerde script'leri
   # ayrı .js dosyalarına taşırsak 'unsafe-inline' kaldırılıp sıkılaştırılabilir.
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://adservice.google.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' https:; connect-src 'self' https://qsetmleywkhjcntajphx.supabase.co https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://csi.gstatic.com https://fundingchoicesmessages.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://adservice.google.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' https:; connect-src 'self' https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://csi.gstatic.com https://fundingchoicesmessages.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
 
   # Admin sayfasını arama motorlarından gizle — netlify.toml'daki ölü
   # ayarın YERİNE gerçek, çalışan bir koruma (bkz. AUTOMATION.md notu).
@@ -81,6 +81,8 @@ Options -Indexes
   # her deploy'dan sonra sert yenileme (Ctrl+Shift+R) ile açmak gerekir.
   <FilesMatch "^admin\.html$">
     Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+    # Veritabanına yalnızca yönetim paneli bağlanabilir (27 Aralık 2026).
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://adservice.google.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src 'self' https:; connect-src 'self' https://qsetmleywkhjcntajphx.supabase.co https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://csi.gstatic.com https://fundingchoicesmessages.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
     Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
     Header always set Pragma "no-cache"
   </FilesMatch>
@@ -111,6 +113,7 @@ Redirect 301 /kategori/dslr.html /kategori/aynasiz-kamera.html
   ExpiresActive On
   ExpiresByType text/css "access plus 1 month"
   ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType image/png "access plus 1 year"
   ExpiresByType image/webp "access plus 1 year"
   ExpiresByType image/svg+xml "access plus 1 month"

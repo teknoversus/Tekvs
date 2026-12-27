@@ -192,30 +192,34 @@ async function fetchNewsFromSupabase(){
   return rows.map(rowToNews);
 }
 
-// Onaylanmış (approved=true) yorumlardan ürün başına {count, average} özeti çıkarır.
-// GERÇEK kullanıcı verisi olmadan AggregateRating YAZILMAZ — hiç yorumu olmayan
-// bir ürün için schema.org AggregateRating eklemek yanıltıcı/kural ihlali olur.
-async function fetchRatingsSummary(){
-  const res = await fetch(`${SUPABASE_URL}/rest/v1/ratings?approved=eq.true&select=product_id,stars`, {
-    headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` }
-  });
-  if(!res.ok){
-    console.warn('UYARI: Supabase\'den yorum verisi çekilemedi — AggregateRating eklenmeyecek.');
-    return {};
+// Fiyat grafiğinin verisi (27 Aralık 2026): ziyaretçi veritabanına bağlanmasın diye build sırasında
+// tek dosyaya yazılır. Biçim shared.js loadRealPriceHistory'de anlatılıyor.
+async function fiyatGecmisi(ids){
+  const rows = [];
+  for(let off = 0; off < 1e6; off += 1000){
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/price_history?select=product_id,price,recorded_at&order=recorded_at.asc,id.asc`, {
+      headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, 'Range-Unit': 'items', Range: `${off}-${off + 999}` }
+    });
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const part = await res.json();
+    rows.push(...part);
+    if(part.length < 1000) break;
   }
-  const rows = await res.json();
-  const byProduct = {};
+  const g = [...new Set(rows.map(r => String(r.recorded_at).slice(0, 10)))].sort();
+  const sira = Object.fromEntries(g.map((x, i) => [x, i]));
+  const ham = {};
   rows.forEach(r => {
-    if(!byProduct[r.product_id]) byProduct[r.product_id] = [];
-    byProduct[r.product_id].push(r.stars);
+    const fiyat = Math.round(Number(r.price));
+    if(!ids.has(r.product_id) || !(fiyat > 0)) return;
+    (ham[r.product_id] = ham[r.product_id] || Array(g.length).fill(null))[sira[String(r.recorded_at).slice(0, 10)]] = fiyat;
   });
-  const summary = {};
-  Object.entries(byProduct).forEach(([pid, stars]) => {
-    const count = stars.length;
-    const avg = stars.reduce((a,b) => a+b, 0) / count;
-    summary[pid] = { count, average: Math.round(avg * 10) / 10 };
+  const u = {};
+  Object.keys(ham).sort().forEach(id => {
+    if(ham[id].filter(v => v !== null).length < 2) return;
+    let son = null;
+    u[id] = ham[id].map(v => { if(v === null) return null; if(v === son) return 0; son = v; return v; });
   });
-  return summary;
+  return { g, u };
 }
 
 async function main(){
@@ -250,8 +254,6 @@ async function main(){
   const FAZ2_TARGET_IDS = products.filter(p => !p.upcoming).map(p => p.id);
   const FAZ3_TARGET_IDS = FAZ2_TARGET_IDS;
   const subcatMap = buildSubcatMap(products);
-  console.log('→ Onaylanmış yorum özeti çekiliyor (AggregateRating için)...');
-  const ratingsSummary = await fetchRatingsSummary();
   setProductPhotos(await buildProductPhotos({ products, rootDir }));
   // Kategori kartı görselleri ürüne ve tarayıcının okuduğu kataloğa eklenir.
   try{
@@ -264,8 +266,16 @@ async function main(){
   // ürün sayfalarından ÖNCE çekilir (sayfaların kendisi yine aşağıda üretilir).
   console.log('→ Supabase\'den haber verisi çekiliyor...');
   const news = await fetchNewsFromSupabase();
+  try{
+    const f = await fiyatGecmisi(new Set(products.map(p => p.id)));
+    fs.writeFileSync(path.join(rootDir, 'assets', 'fiyat-gecmisi.json'), JSON.stringify(f));
+    console.log(`→ Fiyat geçmişi: ${Object.keys(f.u).length} ürün, ${f.g.length} tarih`);
+  }catch(e){ console.warn('UYARI: fiyat geçmişi yazılamadı:', e.message); }
+  // sayac.php yalnızca bu listedeki kimlikleri sayar (uydurma kimlikle dosya şişirilemesin).
+  fs.writeFileSync(path.join(rootDir, 'assets', 'sayac-kimlikler.json'), JSON.stringify({
+    urun: products.map(p => p.id).sort(), haber: (news || []).map(n => n.id).sort() }));
   generateSite({ products, ...helpers, rootDir,
-    reviewedIds: new Set(FAZ3_TARGET_IDS), guidedIds: new Set(FAZ2_TARGET_IDS), subcatMap, ratingsSummary, news: news || [] });
+    reviewedIds: new Set(FAZ3_TARGET_IDS), guidedIds: new Set(FAZ2_TARGET_IDS), subcatMap, news: news || [] });
   // Not: helpers içinde prosConsFor zaten var (loadHelpers'ta çıkarılıyor),
   // spread ile generateSite'a otomatik geçiyor.
 

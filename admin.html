@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>TeknoVersus — Yönetim Paneli</title>
 <meta name="robots" content="noindex, nofollow" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="/assets/vendor/papaparse-5.4.1.min.js"></script>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/inter-latin-ext.woff2') format('woff2');unicode-range:U+0,U+20,U+A0,U+100-130,U+132-148,U+14A-151,U+154-1C3,U+1C5-254,U+256-27B,U+27E-284,U+286-290,U+292-2A4,U+2A6-2BA,U+2BC-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-301,U+303-304,U+308-309,U+323,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF;}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/fonts/inter-latin.woff2') format('woff2');unicode-range:U+0,U+20-7E,U+A0-AC,U+AE-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1DE-1DF,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2002,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FEFF;}
   :root{
     --bg:#fafaf9; --surface:#FFFFFF; --ink:#1c1917; --ink-soft:#57534e; --yellow:#EFB123;
     --line:#e7e5e4; --line-strong:#C9D2C4;
@@ -145,9 +146,6 @@
   <div class="admin-tabs">
     <div class="admin-tab active" id="tabProducts" role="tab" tabindex="0" onclick="switchAdminTab('products')" onkeydown="if(event.key==='Enter')switchAdminTab('products')">Ürünler</div>
     <div class="admin-tab" id="tabNews" role="tab" tabindex="0" onclick="switchAdminTab('news')" onkeydown="if(event.key==='Enter')switchAdminTab('news')">Haberler<span class="badge" id="newsPendingBadge" style="display:none;">0</span></div>
-    <div class="admin-tab" id="tabReviews" role="tab" tabindex="0" onclick="switchAdminTab('reviews')" onkeydown="if(event.key==='Enter')switchAdminTab('reviews')">Yorumlar<span class="badge" id="pendingBadge" style="display:none;">0</span></div>
-    <div class="admin-tab" id="tabRequests" role="tab" tabindex="0" onclick="switchAdminTab('requests')" onkeydown="if(event.key==='Enter')switchAdminTab('requests')">Talepler<span class="badge" id="requestsBadge" style="display:none;">0</span></div>
-    <div class="admin-tab" id="tabSearches" role="tab" tabindex="0" onclick="switchAdminTab('searches')" onkeydown="if(event.key==='Enter')switchAdminTab('searches')">Aramalar</div>
     <div class="admin-tab" id="tabCsv" role="tab" tabindex="0" onclick="switchAdminTab('csv')" onkeydown="if(event.key==='Enter')switchAdminTab('csv')">CSV</div>
   </div>
 
@@ -181,25 +179,6 @@
     <div id="adminNewsList"></div>
   </div>
 
-
-  <div id="reviewsPanel" style="display:none;">
-    <div id="reviewsList"></div>
-  </div>
-
-  <div id="requestsPanel" style="display:none;">
-    <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:14px;">
-      Ziyaretçilerin arayıp kataloğunda bulamadığı ürün istekleri — hangi ürünleri eklemen gerektiğine dair fikir verir.
-    </p>
-    <div id="requestsList"></div>
-  </div>
-
-  <div id="searchesPanel" style="display:none;">
-    <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:14px;">
-      Son 30 günde sitede en çok aranan kelimeler (bulunan ve bulunamayan aramaların hepsi). "Sonuçsuz" sütunu,
-      kataloğa eklenmesi ya da rehberi yazılması gereken konuları gösterir. Kişisel bilgi tutulmaz.
-    </p>
-    <div id="searchesList"></div>
-  </div>
 
   <div id="csvPanel" style="display:none;">
     <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:14px;">
@@ -756,7 +735,6 @@ async function init(){
   renderStats();
   renderCatChips();
   renderAdminList();
-  refreshPendingBadge();
   updateNewsPendingBadge();
 }
 
@@ -766,100 +744,16 @@ function updateNewsPendingBadge(){
   if(pendingNews.length){ b.style.display = ''; b.textContent = pendingNews.length; } else { b.style.display = 'none'; }
 }
 
-async function refreshPendingBadge(){
-  const all = await getAllRatingsForAdmin();
-  updatePendingBadge(all.filter(r => !r.approved).length);
-}
-
-function updatePendingBadge(n){
-  const b = document.getElementById('pendingBadge');
-  if(n > 0){ b.style.display = ''; b.textContent = n; } else { b.style.display = 'none'; }
-}
-
 function switchAdminTab(tab){
   adminTab = tab;
   document.getElementById('tabProducts').classList.toggle('active', tab === 'products');
   document.getElementById('tabNews').classList.toggle('active', tab === 'news');
-  document.getElementById('tabReviews').classList.toggle('active', tab === 'reviews');
-  document.getElementById('tabRequests').classList.toggle('active', tab === 'requests');
   document.getElementById('tabCsv').classList.toggle('active', tab === 'csv');
-  document.getElementById('tabSearches').classList.toggle('active', tab === 'searches');
-  document.getElementById('searchesPanel').style.display = tab === 'searches' ? '' : 'none';
-  if(tab === 'searches') renderSearchesPanel();
   document.getElementById('productsPanel').style.display = tab === 'products' ? '' : 'none';
   document.getElementById('newsPanel').style.display = tab === 'news' ? '' : 'none';
-  document.getElementById('reviewsPanel').style.display = tab === 'reviews' ? '' : 'none';
-  document.getElementById('requestsPanel').style.display = tab === 'requests' ? '' : 'none';
   document.getElementById('csvPanel').style.display = tab === 'csv' ? '' : 'none';
   if(tab === 'news') renderAdminNewsList();
-  if(tab === 'reviews') renderReviewsPanel();
-  if(tab === 'requests') renderRequestsPanel();
   if(tab === 'csv') renderCategoryCsvButtons();
-}
-
-async function renderSearchesPanel(){
-  const box = document.getElementById('searchesList');
-  box.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Yükleniyor…</p>';
-  let rows = [];
-  try{
-    const r = await sbFetch('/rest/v1/search_top_30d?select=*&limit=200');
-    if(!r.ok){
-      box.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Arama kayıtları okunamadı. Supabase\'de <strong>arama-kayitlari.sql</strong> çalıştırıldı mı? (HTTP ' + r.status + ')</p>';
-      return;
-    }
-    rows = Array.isArray(r.data) ? r.data : [];
-  }catch(e){
-    box.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Arama kayıtları okunamadı.</p>';
-    return;
-  }
-  if(!rows.length){
-    box.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Son 30 günde kayıtlı arama yok.</p>';
-    return;
-  }
-  const fmt = iso => { try{ return new Date(iso).toLocaleString('tr-TR', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }); }catch(e){ return ''; } };
-  const th = 'text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:12px;color:var(--ink-soft);font-weight:600;';
-  const td = 'padding:8px 10px;border-bottom:1px solid var(--line);font-size:14px;';
-  box.innerHTML = `<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:8px;">
-    <thead><tr><th style="${th}">Aranan</th><th style="${th}text-align:right;">Aranma</th><th style="${th}text-align:right;">Sonuçsuz</th><th style="${th}">Son arama</th></tr></thead>
-    <tbody>${rows.map(r => `<tr><td style="${td}">${esc(r.query)}</td><td style="${td}text-align:right;font-weight:600;">${r.aranma}</td><td style="${td}text-align:right;${r.sonucsuz ? 'color:var(--bad);font-weight:600;' : 'color:var(--ink-soft);'}">${r.sonucsuz}</td><td style="${td}color:var(--ink-soft);font-size:13px;">${fmt(r.son_arama)}</td></tr>`).join('')}</tbody>
-  </table></div>`;
-}
-
-async function renderRequestsPanel(){
-  const list = document.getElementById('requestsList');
-  list.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Yükleniyor…</p>';
-  const requests = await getProductRequests();
-  updateRequestsBadge(requests.length);
-
-  if(!requests.length){
-    list.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Henüz bir talep yok.</p>';
-    return;
-  }
-
-  list.innerHTML = requests.map(r => `
-    <div class="review-row">
-      <div class="meta">"${esc(r.query)}" · ${new Date(r.created_at).toLocaleDateString('tr-TR')}</div>
-      <div class="review-actions">
-        <button class="btn btn-dark" onclick="doResolveRequest(${r.id})">Ele Alındı</button>
-        <button class="admin-remove" onclick="doDeleteRequest(${r.id})">Kaldır</button>
-      </div>
-    </div>`).join('');
-}
-
-function updateRequestsBadge(n){
-  const b = document.getElementById('requestsBadge');
-  if(n > 0){ b.style.display = ''; b.textContent = n; } else { b.style.display = 'none'; }
-}
-
-async function doResolveRequest(id){
-  await resolveProductRequest(id);
-  renderRequestsPanel();
-}
-
-async function doDeleteRequest(id){
-  if(!confirm('Bu talebi kaldırmak istediğine emin misin?')) return;
-  await deleteProductRequest(id);
-  renderRequestsPanel();
 }
 
 function renderCatChips(){
@@ -1375,53 +1269,6 @@ function renderAdminList(){
 }
 
 // ---- Yorum moderasyonu ----
-async function renderReviewsPanel(){
-  const list = document.getElementById('reviewsList');
-  list.innerHTML = '<p style="color:var(--ink-soft);font-size:13px;">Yükleniyor…</p>';
-
-  const all = await getAllRatingsForAdmin();
-  updatePendingBadge(all.filter(r => !r.approved).length);
-
-  const byId = {};
-  products.forEach(p => byId[p.id] = p);
-
-  function reviewRowHTML(r, pending){
-    const p = byId[r.product_id];
-    const pname = esc(p ? p.name : `(ürün silinmiş: ${r.product_id})`);
-    const stars = '★'.repeat(r.stars) + '☆'.repeat(5-r.stars);
-    const date = r.created_at ? new Date(r.created_at).toLocaleDateString('tr-TR') : '';
-    return `
-      <div class="review-row">
-        <div class="meta"><span class="stars">${stars}</span> — <b>${pname}</b> · ${esc(r.name || 'Anonim')} · ${date}</div>
-        ${r.comment ? `<div class="txt">${esc(r.comment)}</div>` : ''}
-        <div class="review-actions">
-          ${pending ? `<button class="btn btn-dark" onclick="doApproveReview(${r.id})">Onayla</button>` : ''}
-          <button class="admin-remove" onclick="doDeleteReview(${r.id})">${pending ? 'Reddet' : 'Kaldır'}</button>
-        </div>
-      </div>`;
-  }
-
-  const pending = all.filter(r => !r.approved);
-  const approved = all.filter(r => r.approved);
-
-  let html = `<h3 style="font-size:15px;margin-bottom:12px;">Onay Bekleyenler (${pending.length})</h3>`;
-  html += pending.length ? pending.map(r=>reviewRowHTML(r,true)).join('') : '<p style="color:var(--ink-soft);font-size:13px;margin-bottom:20px;">Bekleyen yorum yok.</p>';
-  html += `<h3 style="font-size:15px;margin:26px 0 12px;">Yayında Olanlar (${approved.length})</h3>`;
-  html += approved.length ? approved.map(r=>reviewRowHTML(r,false)).join('') : '<p style="color:var(--ink-soft);font-size:13px;">Henüz yayında yorum yok.</p>';
-
-  list.innerHTML = html;
-}
-
-async function doApproveReview(id){
-  await approveRating(id);
-  renderReviewsPanel();
-}
-
-async function doDeleteReview(id){
-  if(!confirm('Bu yorumu kaldırmak istediğine emin misin?')) return;
-  await deleteRating(id);
-  renderReviewsPanel();
-}
 
 async function adminRemoveProduct(id){
   if(!confirm('Bu ürünü kataloğdan kaldırmak istediğine emin misin?')) return;

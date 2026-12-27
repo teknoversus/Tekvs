@@ -490,8 +490,7 @@
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function norm(s){ return String(s||'').toLocaleLowerCase('tr-TR').replace(/[^a-z0-9çğıöşü\s]/g,' ').replace(/\s+/g,' ').trim(); }
   function priceOf(p){ var raw=p&&p.specs?p.specs['Fiyat (₺)']:null; var n=parseFloat(String(raw==null?'':raw).replace(/[^\d.,]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.')); return isFinite(n)&&n>0?n:0; }
-  function logSearch(q,count){
-    try{ if(typeof logSiteSearch==='function') logSiteSearch(q,count,'anasayfa'); }catch(e){}
+  function logSearch(q){
     try{ if(typeof gtag==='function') gtag('event','search',{search_term:q}); }catch(e){}
   }
   function search(list,q){
@@ -513,7 +512,7 @@
   function render(q,res){
     var rows=res.slice(0,12).map(function(p){ var pr=priceOf(p); var url=(typeof productSlug==='function')?'urun/'+productSlug(p)+'.html':'#';
       return '<a class="tvh-r" href="'+esc(url)+'"><span><b>'+esc(p.name)+'</b><small>'+esc(p.cat)+'</small></span><span class="p">'+(pr?Math.round(pr).toLocaleString('tr-TR')+' TL':'')+'</span></a>'; }).join('');
-    var head = res.length ? '<span>"'+esc(q)+'" için '+res.length+' sonuç'+(res.length>12?' (ilk 12)':'')+'</span>' : '<span>"'+esc(q)+'" kataloğumuzda yok. Aramanı not aldık; ürün eklenirse burada görünecek.</span>';
+    var head = res.length ? '<span>"'+esc(q)+'" için '+res.length+' sonuç'+(res.length>12?' (ilk 12)':'')+'</span>' : '<span>"'+esc(q)+'" kataloğumuzda yok. Yazımı kontrol et ya da yalnızca marka adıyla ara.</span>';
     box.innerHTML='<div class="tvh-rhead">'+head+'<button type="button" id="homeSearchClear">Temizle</button></div>'+(rows?'<div class="tvh-rlist">'+rows+'</div>':'');
     box.hidden=false;
     document.getElementById('homeSearchClear').addEventListener('click',function(){ box.hidden=true; box.innerHTML=''; input.value=''; input.focus(); });
@@ -532,7 +531,7 @@
           return (filterAndRankProducts(c,list,sc)||[]).filter(function(p){ return !p.upcoming; });
         }catch(e){ return []; }
       });
-      next.then(function(r){ render(q,r); logSearch(q,r.length); if(!r.length && typeof logMissedSearch==='function') logMissedSearch(q); });
+      next.then(function(r){ render(q,r); logSearch(q); });
     });
   });
   if(input) input.addEventListener('focus',function(){ loadProducts(); },{once:true});

@@ -995,11 +995,14 @@ h25|p_new_042	apple-watch-series-9-vs-suunto-race-s-1bb9fb046088.html
 p_new_033|p_new_048	apple-watch-ultra-2-vs-coros-vertix-2s-e7c0d32c51c7.html
 p_new_033|p_new_038	apple-watch-ultra-2-vs-garmin-enduro-3-593b6c1cc389.html
 p_new_033|p_new_039	apple-watch-ultra-2-vs-garmin-epix-pro-gen-2-8721a416dae5.html
+p_new_033|p_new_040	apple-watch-ultra-2-vs-garmin-forerunner-955-solar-4cb531855725.html
 p_new_033|p_new_035	apple-watch-ultra-2-vs-garmin-venu-3-8fae59126573.html
+p_new_033|p_new_037	apple-watch-ultra-2-vs-garmin-venu-x1-7de58d6c0a9c.html
 p_new_033|p_new_044	apple-watch-ultra-2-vs-suunto-ocean-a7c0ba1dcdeb.html
 p_new_033|p_recent_2026_008	apple-watch-ultra-2-vs-xiaomi-watch-s5-ef36dc952fc6.html
 p_1787255590831|p_apple_2026_apple_watch_ultra_4	apple-watch-ultra-3-vs-apple-watch-ultra-4-f848ff8b9166.html
 p_1787255590831|p_recent_2026_010	apple-watch-ultra-3-vs-garmin-f-nix-8-pro-5e075257f9d6.html
+p_1787255590831|p_new_018	apple-watch-ultra-3-vs-garmin-forerunner-570-50a996837abd.html
 p_1787255590831|p_garmin_011	apple-watch-ultra-3-vs-garmin-forerunner-965-42e37e2fc82d.html
 p_1787255590831|p_garmin_042	apple-watch-ultra-3-vs-garmin-tactix-8-f4fa9d6b21c8.html
 p_1787255590831|p_new_003	apple-watch-ultra-3-vs-garmin-venu-4-2d6d41c76437.html
@@ -2455,6 +2458,7 @@ p_garmin_037|p_recent_2026_010	garmin-enduro-2-vs-garmin-f-nix-8-pro-9824f3c3bfb
 p_garmin_037|p_new_020	garmin-enduro-2-vs-garmin-forerunner-265-af94e5e90e54.html
 p_garmin_037|p_huawei_2025_huawei_watch_5	garmin-enduro-2-vs-huawei-watch-5-9e5fa55e184d.html
 p_garmin_037|p_new_011	garmin-enduro-2-vs-samsung-galaxy-watch9-44mm-d4c0859337ff.html
+p_new_038|p_new_039	garmin-enduro-3-vs-garmin-epix-pro-gen-2-2cdab7f072e8.html
 p_new_038|p_new_040	garmin-enduro-3-vs-garmin-forerunner-955-solar-e0a495df1791.html
 p_new_038|p_new_044	garmin-enduro-3-vs-suunto-ocean-4489d273b2f2.html
 p_garmin_036|p_garmin_039	garmin-enduro-vs-garmin-epix-4e21a2e5ee3a.html
@@ -2538,6 +2542,7 @@ p_new_020|p_new_040	garmin-forerunner-265-vs-garmin-forerunner-955-solar-6b58742
 p_new_020|p_new_035	garmin-forerunner-265-vs-garmin-venu-3-64549a54f2c6.html
 p_new_020|p_new_043	garmin-forerunner-265-vs-suunto-vertical-fc8fbca8021f.html
 p_new_020|p_new_056	garmin-forerunner-265-vs-ticwatch-pro-5-72f771614b8e.html
+p_garmin_001|p_new_033	garmin-forerunner-45-vs-apple-watch-ultra-2-136c843d460f.html
 p_garmin_001|p_new_070	garmin-forerunner-45-vs-fitbit-versa-4-428b0fe62b91.html
 p_garmin_001|p_garmin_040	garmin-forerunner-45-vs-garmin-epix-pro-634a62d69306.html
 p_garmin_001|p_new_020	garmin-forerunner-45-vs-garmin-forerunner-265-a416b63d9673.html
@@ -2585,6 +2590,7 @@ p_new_017|p_new_036	garmin-forerunner-970-vs-garmin-vivoactive-6-8010ad1d425b.ht
 p_garmin_028|p_garmin_030	garmin-instinct-2-vs-garmin-instinct-crossover-f7cc0dda5c6d.html
 p_garmin_028|p_garmin_031	garmin-instinct-2-vs-garmin-lily-17bf0bab5c23.html
 p_garmin_028|p_garmin_034	garmin-instinct-2-vs-garmin-v-vomove-trend-7a6e4c4acdb6.html
+p_new_007|p_new_033	garmin-instinct-3-amoled-vs-apple-watch-ultra-2-aefef1a58265.html
 p_new_007|p_new_038	garmin-instinct-3-amoled-vs-garmin-enduro-3-6df17a4624ba.html
 p_new_007|p_new_019	garmin-instinct-3-amoled-vs-garmin-fenix-8-85590aef9506.html
 p_new_007|p_new_020	garmin-instinct-3-amoled-vs-garmin-forerunner-265-3c14cc1e4f02.html
@@ -2706,6 +2712,7 @@ p_new_003|p_new_018	garmin-venu-4-vs-garmin-forerunner-570-51ed9f1ebd38.html
 p_new_003|p_new_017	garmin-venu-4-vs-garmin-forerunner-970-fe6d4a1a2f71.html
 p_new_003|p_new_016	garmin-venu-4-vs-huawei-watch-ultimate-2-83e05122ecec.html
 p_new_003|p_new_012	garmin-venu-4-vs-samsung-galaxy-watch-ultra-2-f1ccd9d7fc37.html
+p_new_003|p_suunto_028	garmin-venu-4-vs-suunto-race-2-57591bf76f74.html
 p_garmin_016|p_garmin_017	garmin-venu-vs-garmin-venu-2-22180c5398e9.html
 p_garmin_016|p_garmin_018	garmin-venu-vs-garmin-venu-2-plus-29e648a84474.html
 p_new_037|p_new_038	garmin-venu-x1-vs-garmin-enduro-3-0f98e83e92d8.html
@@ -2784,6 +2791,7 @@ p_new_001|p_new_033	google-pixel-watch-4-vs-apple-watch-ultra-2-c9b0f6a6339b.htm
 p_new_001|p_new_038	google-pixel-watch-4-vs-garmin-enduro-3-806fba34eb5e.html
 p_new_001|p_new_019	google-pixel-watch-4-vs-garmin-fenix-8-18bbd458197d.html
 p_new_001|p_new_018	google-pixel-watch-4-vs-garmin-forerunner-570-41264ab7026e.html
+p_new_001|p_new_035	google-pixel-watch-4-vs-garmin-venu-3-9affdbee9e0e.html
 p_new_001|p_new_003	google-pixel-watch-4-vs-garmin-venu-4-31d9186be5b4.html
 p_new_001|p_new_016	google-pixel-watch-4-vs-huawei-watch-ultimate-2-b512fd559308.html
 p_new_001|p_new_012	google-pixel-watch-4-vs-samsung-galaxy-watch-ultra-2-67422d399a6c.html
@@ -4133,6 +4141,7 @@ p_new_065|p_suunto_030	huawei-watch-4-vs-suunto-run-2-adc61540d76f.html
 p_huawei_2025_huawei_watch_5|p_new_024	huawei-watch-5-vs-amazfit-t-rex-ultra-2-5415d4a10026.html
 p_huawei_2025_huawei_watch_5|p_new_081	huawei-watch-5-vs-garmin-forerunner-55-a17fbf756094.html
 p_huawei_2025_huawei_watch_5|p_huawei_2026_huawei_watch_gt_runner_2	huawei-watch-5-vs-huawei-watch-gt-runner-2-e118824e5626.html
+p_huawei_2025_huawei_watch_5|p_new_012	huawei-watch-5-vs-samsung-galaxy-watch-ultra-2-8bacbc6e1f4e.html
 p_huawei_2025_huawei_watch_5|p_new_011	huawei-watch-5-vs-samsung-galaxy-watch9-44mm-277569d14f91.html
 p_huawei_2025_huawei_watch_5|p_suunto_021	huawei-watch-5-vs-suunto-7-0b7f429ff857.html
 p_huawei_2025_huawei_watch_5|p_suunto_024	huawei-watch-5-vs-suunto-9-peak-pro-d15ea7f3d460.html
@@ -9175,6 +9184,8 @@ p_samsung_2019_samsung_galaxy_watch_active2|p_samsung_2021_samsung_galaxy_watch4
 p_samsung_2024_samsung_galaxy_watch_fe|p_suunto_025	samsung-galaxy-watch-fe-vs-suunto-5-peak-ebded4f874a9.html
 p_samsung_2024_samsung_galaxy_watch_fe|p_suunto_002	samsung-galaxy-watch-fe-vs-suunto-core-4e871bb28393.html
 p_samsung_2024_samsung_galaxy_watch_fe|p_zeblaze_014	samsung-galaxy-watch-fe-vs-zeblaze-ares-3-pro-c8547b1bfac0.html
+p_new_012|p_new_024	samsung-galaxy-watch-ultra-2-vs-amazfit-t-rex-ultra-2-d8553c9f5553.html
+p_new_012|s6	samsung-galaxy-watch-ultra-2-vs-apple-watch-series-11-42mm-f40680ab6b33.html
 p_new_012|p_new_018	samsung-galaxy-watch-ultra-2-vs-garmin-forerunner-570-59ecbd88029d.html
 p_new_012|p_new_016	samsung-galaxy-watch-ultra-2-vs-huawei-watch-ultimate-2-e62edf479735.html
 p_new_012|p_suunto_028	samsung-galaxy-watch-ultra-2-vs-suunto-race-2-7ac98dc30543.html
@@ -9245,6 +9256,7 @@ p_new_002|p_new_063	samsung-galaxy-watch8-vs-xiaomi-watch-2-c2bf5b175ecf.html
 p_new_002|p_new_005	samsung-galaxy-watch8-vs-xiaomi-watch-5-072ffc038795.html
 p_new_011|p_new_024	samsung-galaxy-watch9-44mm-vs-amazfit-t-rex-ultra-2-989a05a13360.html
 p_new_011|s6	samsung-galaxy-watch9-44mm-vs-apple-watch-series-11-42mm-010515f7532d.html
+p_new_011|p_new_012	samsung-galaxy-watch9-44mm-vs-samsung-galaxy-watch-ultra-2-6779fb52c190.html
 p_new_011|p_suunto_024	samsung-galaxy-watch9-44mm-vs-suunto-9-peak-pro-f9be1fa0c112.html
 p_zflip7|z1	samsung-galaxy-z-flip7-vs-honor-magic8-pro-1c3037d19f0c.html
 p_zflip7|samsung-galaxy-note-20	samsung-galaxy-z-flip7-vs-samsung-galaxy-note-20-51bc8aa611d7.html

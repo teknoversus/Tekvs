@@ -54,7 +54,11 @@ async function init(){
   // durduruyor, diğer BAĞIMSIZ adımlar yine de çalışıyor. Önceden TEK bir
   // yakalanmamış hata init()'in TAMAMINI durduruyordu.
   try{ products = await loadSharedProducts(); }catch(e){ console.error('loadSharedProducts() başarısız:', e); products = products || []; }
+  // Uzun işi parçalara böl: tarayıcı aralarda dokunuşa ve çizime yanıt verebilsin (29 Aralık 2026).
+  const nefes = () => new Promise(r => setTimeout(r));
+  await nefes();
   try{ scores = computeScores(products); }catch(e){ console.error('computeScores() başarısız:', e); scores = scores || {}; }
+  await nefes();
   try{ favorites = await getFavorites(); }catch(e){ console.error('getFavorites() başarısız:', e); favorites = favorites || []; }
   try{ handleShareLinkFromURL(); }catch(e){ console.error('handleShareLinkFromURL() başarısız:', e); }
   // Varsayılan sıralama HTML'deki seçimden gelir; tarayıcının hatırladığı eski seçim de geçerlidir.
@@ -67,6 +71,7 @@ async function init(){
   // 15 Aralık 2026: menüdeki "Bulucu" artık aynı sayfaya `?finder=1` ile dönüyor;
   // JS bağlantıyı yakalayamadan tıklanırsa sayfa bu parametreyle yeniden açılır.
   try{ if(new URLSearchParams(location.search).get('finder') === '1'){ openFinder(); try{ history.replaceState(null, '', location.pathname + location.hash); }catch(e){} } }catch(e){ console.error('finder=1 otomatik açılış başarısız:', e); }
+  await nefes();
   try{ render(); }catch(e){ console.error('render() başarısız:', e); }
   try{ renderRecentlyViewedInto('recentlyViewedStrip', products, null); }catch(e){ console.error('renderRecentlyViewedInto() başarısız:', e); }
 }

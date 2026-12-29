@@ -29,6 +29,16 @@ function pdUpdateFavBtn(btn, isFav){
   btn.classList.toggle('btn-outline', !isFav);
 }
 
+// Grafik kütüphanesi (200 KB) yalnızca fiyat geçmişi varsa ve grafik ekrana yaklaşınca yüklenir (29 Aralık 2026).
+function grafikHazir(kutu){
+  const yukle = () => window.Chart ? Promise.resolve(true) : new Promise(r => {
+    const s = document.createElement('script'); s.src = '/assets/vendor/chart-4.4.1.min.js';
+    s.onload = () => r(!!window.Chart); s.onerror = () => { if(kutu) kutu.style.display = 'none'; r(false); }; document.head.appendChild(s);
+  });
+  if(!('IntersectionObserver' in window) || !kutu) return yukle();
+  return new Promise(r => { const g = new IntersectionObserver(e => { if(e.some(x => x.isIntersecting)){ g.disconnect(); yukle().then(r); } }, { rootMargin: '300px' }); g.observe(kutu); });
+}
+
 async function initProductPage(){
   const products = await loadSharedProducts();
   const p = products.find(x => x.id === PRODUCT_ID);
@@ -78,7 +88,8 @@ async function initProductPage(){
   const chartWrap = canvas ? canvas.closest('.chart-wrap') : null;
   if(chartWrap) chartWrap.style.display = hist ? '' : 'none';
   if(noteEl && hist) noteEl.textContent = 'Gerçek fiyat geçmişi — TeknoVersus tarafından haftalık kaydedilen fiyat verisine dayanır.';
-  if(hist && canvas && window.Chart){
+  if(hist && canvas) grafikHazir(chartWrap).then(hazir => {
+    if(!hazir) return;
     const color = colorFor(p.cat);
     const ctx = canvas.getContext('2d');
     pdChart = new Chart(ctx, {
@@ -91,7 +102,7 @@ async function initProductPage(){
         scales: { y: { ticks: { callback: v => hist.currency + v, font: { size: 10 } } }, x: { ticks: { font: { size: 10 } } } }
       }
     });
-  }
+  });
 
   // Artı / eksi kutusu — kategori ortalamasına göre veriden hesaplanır
   const catProducts = products.filter(x => x.cat === p.cat);

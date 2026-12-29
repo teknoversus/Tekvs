@@ -1,0 +1,285 @@
+# Katalogdan kaldırılan ürünler (29 Aralık 2026, products.deleted). Biçim: eski-slug<TAB>yerine geçen ürün kimliği (boşsa karşılığı yok).
+# Karşılığı olmayan adres 410 döner, aynı ürünün ikinci kaydıysa 301 ile duran kayda gider (lib/yonlendirme-iyilestir.js).
+bilicra-connect-p_child_011	
+bilicra-mini-p_child_012	
+bilicra-round-p_child_010	
+bilicra-vision-p_child_009	
+cmf-watch-3-pro-p_new_059	
+cmf-watch-pro-p_new_060	
+cmf-watch-pro-2-p_new_058	
+fitbit-charge-6-y52	
+fitbit-inspire-3-p_new_071	
+fitbit-sense-2-p_new_029	
+fitbit-versa-4-p_new_070	
+havit-kw11-p_child_018	
+havit-kw12-p_child_019	
+havit-kw15-p_child_020	
+haylou-gst-p_haylou_009	
+haylou-gst-lite-p_haylou_010	
+haylou-iron-n1-p_haylou_019	
+haylou-iron-neo-p_haylou_028	
+haylou-ls01-p_haylou_001	
+haylou-ls02-p_haylou_002	
+haylou-rs3-p_haylou_005	
+haylou-rs4-p_haylou_006	
+haylou-rs4-max-p_haylou_015	
+haylou-rs4-plus-p_haylou_007	
+haylou-rs5-p_haylou_014	
+haylou-rt-ls05s-p_haylou_004	
+haylou-solar-p_haylou_003	
+haylou-solar-5-p_haylou_020	
+haylou-solar-lite-p_haylou_011	
+haylou-solar-lite-2-p_haylou_025	
+haylou-solar-neo-p_haylou_018	
+haylou-solar-neo-2-p_haylou_024	
+haylou-solar-plus-rt3-p_haylou_008	
+haylou-solar-pro-p_haylou_016	
+haylou-watch-2-pro-p_haylou_013	
+haylou-watch-3-p_haylou_021	
+haylou-watch-4-p_haylou_022	
+haylou-watch-4s-p_haylou_023	
+haylou-watch-faro-p_haylou_026	
+haylou-watch-hyper-p_haylou_027	
+haylou-watch-r8-p_haylou_012	
+haylou-watch-s6-p_haylou_029	
+haylou-watch-s8-p_haylou_017	
+mibro-a1-p_mibro_002	
+mibro-a2-p_mibro_017	
+mibro-a3-p_mibro_018	
+mibro-air-p_mibro_001	
+mibro-c2-p_mibro_003	
+mibro-c4-p_mibro_019	
+mibro-fit-p_mibro_015	
+mibro-gs-p_mibro_006	
+mibro-gs-active-p_mibro_007	
+mibro-gs-active2-p_mibro_024	
+mibro-gs-explorer-p_mibro_022	
+mibro-gs-explorer-s-p_mibro_023	
+mibro-gs-explorer-s-ti-premium-p_mibro_026	
+mibro-gs-explorer-s-ti-standard-p_mibro_025	
+mibro-gs-pro-p_mibro_020	
+mibro-gs-pro2-p_mibro_021	
+mibro-gt-p_mibro_016	
+mibro-kids-p6-p_mibro_009	
+mibro-kids-s1-p_mibro_010	
+mibro-kids-z3-p_mibro_011	
+mibro-kids-z5-p_mibro_012	
+mibro-lite-3-p_mibro_013	
+mibro-lite-3-pro-p_mibro_014	
+mibro-lite2-p_mibro_004	
+mibro-t1-p_mibro_008	
+mibro-x1-p_mibro_005	
+philips-f1-max-p_child_025	
+polar-grit-x2-p_new_009	
+polar-ignite-3-p_new_050	
+polar-pacer-pro-p_new_049	
+polar-vantage-m3-p_new_010	
+polar-vantage-v3-y56	
+ticwatch-atlas-p_new_074	
+ticwatch-pro-5-p_new_056	
+ticwatch-pro-5-enduro-p_new_057	
+wiky-watch-4s-p_child_008	
+wiky-watch-5-p_child_006	
+wiky-watch-5s-p_child_007	
+withings-scanwatch-2-p_new_030	
+withings-scanwatch-light-p_new_073	
+withings-scanwatch-nova-p_new_072	
+zeblaze-ares-p_zeblaze_011	
+zeblaze-ares-2-p_zeblaze_012	
+zeblaze-ares-3-p_zeblaze_013	
+zeblaze-ares-3-plus-p_zeblaze_015	
+zeblaze-ares-3-pro-p_zeblaze_014	
+zeblaze-ares-gps-p_zeblaze_016	
+zeblaze-beyond-p_zeblaze_017	
+zeblaze-beyond-2-p_zeblaze_018	
+zeblaze-beyond-3-plus-p_zeblaze_020	
+zeblaze-beyond-3-pro-p_zeblaze_019	
+zeblaze-btalk-p_zeblaze_033	
+zeblaze-btalk-2-p_zeblaze_035	
+zeblaze-btalk-2-lite-p_zeblaze_036	
+zeblaze-btalk-3-p_zeblaze_037	
+zeblaze-btalk-3-gps-p_zeblaze_038	
+zeblaze-btalk-3-plus-p_zeblaze_039	
+zeblaze-btalk-3-pro-p_zeblaze_040	
+zeblaze-btalk-4-pro-p_zeblaze_043	
+zeblaze-btalk-lite-p_zeblaze_034	
+zeblaze-btalk-plus-p_zeblaze_041	
+zeblaze-btalk-pro-p_zeblaze_042	
+zeblaze-crystal-2-p_zeblaze_069	
+zeblaze-crystal-3-p_zeblaze_070	
+zeblaze-gtr-p_zeblaze_021	
+zeblaze-gtr-2-p_zeblaze_022	
+zeblaze-gtr-3-p_zeblaze_023	
+zeblaze-gtr-3-pro-p_zeblaze_024	
+zeblaze-gts-p_zeblaze_025	
+zeblaze-gts-2-p_zeblaze_027	
+zeblaze-gts-3-p_zeblaze_028	
+zeblaze-gts-3-gps-p_zeblaze_029	
+zeblaze-gts-3-plus-p_zeblaze_030	
+zeblaze-gts-3-pro-p_zeblaze_031	
+zeblaze-gts-4-p_zeblaze_032	
+zeblaze-gts-pro-p_zeblaze_026	
+zeblaze-hybrid-p_zeblaze_071	
+zeblaze-hybrid-2-p_zeblaze_072	
+zeblaze-lily-p_zeblaze_044	
+zeblaze-lily-2-p_zeblaze_045	
+zeblaze-meteor-p_zeblaze_073	
+zeblaze-neo-p_zeblaze_074	
+zeblaze-neo-2-p_zeblaze_075	
+zeblaze-neo-3-p_zeblaze_076	
+zeblaze-q01-p_recent_2026_031	
+zeblaze-stratos-p_zeblaze_001	
+zeblaze-stratos-2-p_zeblaze_002	
+zeblaze-stratos-2-lite-p_zeblaze_003	
+zeblaze-stratos-2-plus-p_zeblaze_004	
+zeblaze-stratos-2-ultra-p_zeblaze_005	
+zeblaze-stratos-3-p_zeblaze_006	
+zeblaze-stratos-3-pro-p_zeblaze_007	
+zeblaze-stratos-3-ultra-p_zeblaze_008	
+zeblaze-stratos-4-p_zeblaze_009	
+zeblaze-stratos-4-pro-p_zeblaze_010	
+zeblaze-swim-p_zeblaze_077	
+zeblaze-thor-4-p_zeblaze_060	
+zeblaze-thor-4-dual-p_zeblaze_061	
+zeblaze-thor-4-plus-p_zeblaze_062	
+zeblaze-thor-4-pro-p_zeblaze_063	
+zeblaze-thor-5-p_zeblaze_064	
+zeblaze-thor-5-pro-p_zeblaze_065	
+zeblaze-thor-6-p_zeblaze_066	
+zeblaze-thor-sq-p_zeblaze_067	
+zeblaze-thor-ultra-p_zeblaze_068	
+zeblaze-vibe-3-ecg-p_zeblaze_047	
+zeblaze-vibe-3-gps-p_zeblaze_048	
+zeblaze-vibe-3-pro-p_zeblaze_049	
+zeblaze-vibe-3s-p_zeblaze_050	
+zeblaze-vibe-3s-hd-p_zeblaze_051	
+zeblaze-vibe-4-hybrid-p_zeblaze_052	
+zeblaze-vibe-5-p_zeblaze_053	
+zeblaze-vibe-5-pro-p_zeblaze_054	
+zeblaze-vibe-6-p_zeblaze_055	
+zeblaze-vibe-7-p_zeblaze_056	
+zeblaze-vibe-7-lite-p_zeblaze_057	
+zeblaze-vibe-7-pro-p_zeblaze_058	
+zeblaze-vibe-8-p_zeblaze_059	
+zeblaze-vibe-lite-p_zeblaze_046	
+apple-macbook-pro-14-m6-u3	
+asus-rog-zephyrus-tuf-yeni-nesil-amd-intel-cipli-modeller-p_1787255555718	
+casper-excalibur-g870-1362-bejoa-c-comp_20260924_03	
+dell-vostro-3520-n2062pvnb3520u-comp_20260924_16	
+lenovo-legion-5-82jh002ftx-comp_20260924_04	
+lenovo-thinkpad-e15-g4-21e6006vtx1053-comp_20260924_17	
+apple-airpods-5-new_20261020_headphones_001	p14
+bose-noise-cancelling-wired-earbuds-new_20261020_headphones_002	
+sennheiser-momentum-true-wireless-5-new_20261020_headphones_004	
+sony-wh-ch730n-new_20261020_headphones_003	
+apple-iphone-se-2022-p_apple_iphone_se_2022	y1
+google-pixel-8-p_google_pixel_8	y2
+huawei-nova-12-p_huawei_nova_12	x19
+huawei-p60-pro-p_huawei_p60_pro	y8
+infinix-note-40-p_infinix_note_40	y12
+motorola-edge-50-pro-p_motorola_edge_50_pro	y4
+nothing-phone-2-p_nothing_phone_2	y5
+nubia-red-magic-10-pro-p_nubia_red_magic_10_pro	z15
+oneplus-12-p_oneplus_12	y3
+oppo-reno11-p_oppo_reno_11	y7
+poco-f8-poco_f8	
+poco-x6-pro-p_poco_x6_pro	x2
+realme-12-pro-p_realme_12_pro_plus	x20
+redmi-13c-p_1787680633621_82	
+redmi-15c-5g-redmi-15c-5g	
+reeder-p13-blue-max-p_reeder_p13_blue_max	x3
+samsung-galaxy-a55-p_samsung_galaxy_a55	x18
+samsung-galaxy-s21-ultra-p_samsung_s21_ultra	h9
+samsung-galaxy-s22-ultra-p_samsung_s22_ultra	h7
+samsung-galaxy-s23-ultra-p_samsung_s23_ultra	h5
+samsung-galaxy-s24-p_samsung_s24	s7
+samsung-galaxy-s24-ultra-p_samsung_s24_ultra	h3
+samsung-galaxy-s25-ultra-p_samsung_s25_ultra	h2
+samsung-galaxy-z-flip6-p_samsung_z_flip_6	y9
+samsung-galaxy-z-fold6-p_samsung_z_fold_6	y10
+tecno-camon-30-p_tecno_camon_30	y13
+vivo-v29-p_vivo_v29	y6
+xiaomi-14-p_xiaomi_14	y14
+xiaomi-redmi-13c-p_xiaomi_redmi_13c	y11
+xiaomi-redmi-note-13-pro-p_xiaomi_redmi_note_13_pro	x1
+iphone-11-p_iphone_11	n1
+iphone-12-p_iphone_12	h10
+iphone-13-p_iphone_13	n2
+iphone-13-pro-p_iphone_13_pro	h8
+iphone-14-p_iphone_14	n3
+iphone-14-pro-p_iphone_14_pro	h6
+iphone-15-p_iphone_15	n4
+iphone-15-pro-p_iphone_15_pro	h4
+iphone-16-p_iphone_16	n5
+iphone-16-pro-p_iphone_16_pro	h1
+iqoo-16-iqoo-16	
+altus-al43-uhd-9825-tvsearch057	
+altus-al50-uhd-9823-tvsearch056	
+altus-al50-uhd-9825-tvsearch054	
+altus-al55-b-860-5b-tvbrand011	
+altus-al55-uhd-9823-tvsearch055	
+altus-al55-uhd-9825-tvsearch053	
+altus-al55l-8960-5b-tvbrand012	
+altus-al65-uhd-9823-tvsearch052	
+altus-al65-uhd-9825-tvsearch051	
+altus-al75-uhd-9825-tvsearch050	
+arcelik-a-1065-c-ai-tvbrand002	
+arcelik-a-43k-790g-tvsearch015	
+arcelik-a-43k-791g-tvsearch014	
+arcelik-a-50-974-b-tvsearch016	
+arcelik-a-50k-790g-tvsearch013	
+arcelik-a-55k-790g-tvsearch012	
+arcelik-a-65k-790g-tvsearch011	
+arcelik-a-755-c-tvbrand001	
+arcelik-a-975-c-tvsearch010	
+arcelik-a-975-c-ai-tvsearch009	
+blaupunkt-bl43u800g-tvsearch146	
+blaupunkt-bl43u845g-tvsearch142	
+blaupunkt-bl50u800g-tvsearch144	
+blaupunkt-bl50u845g-tvbrand038	
+blaupunkt-bl55qled-tvsearch147	
+blaupunkt-bl55u800g-tvsearch143	
+blaupunkt-bl55u845g-tvbrand037	
+blaupunkt-bl65qled-tvsearch148	
+blaupunkt-bl65u800g-tvsearch145	
+blaupunkt-bl65u845g-tvsearch141	
+grundig-55-gjq-9100-tvbrand008	
+grundig-55-gku-700-tvbrand007	
+grundig-55-go-990a-tvsearch041	
+grundig-55-gq-850a-tv39	
+grundig-55-gua-9200-y61	
+grundig-65-ggo-9900-b-tvsearch042	
+grundig-65-go-975a-tvsearch040	
+grundig-65-gq-850a-tv17	
+grundig-65-gq-950a-tv43	
+grundig-75-gq-850a-tv40	
+profilo-43pa515esg-tvsearch036	
+profilo-43pa525esg-tvsearch039	
+profilo-50pa515esg-tvsearch033	
+profilo-50pa545eqg-tvsearch035	
+profilo-55pa515eg-tvsearch032	
+profilo-55pa525esg-tvsearch038	
+profilo-55pa535esg-tvbrand006	
+profilo-55pa545eqg-tvbrand005	
+profilo-65pa535esg-tvsearch037	
+profilo-65pa545eqg-tvsearch034	
+saba-sb43300-tvsearch095	
+saba-sb43350-tvsearch091	
+saba-sb50300-tvsearch092	
+saba-sb50350-tvsearch090	
+saba-sb50350s-tvsearch096	
+saba-sb55300-tvsearch093	
+saba-sb55500-tvsearch089	
+saba-sb55f350-tvbrand023	
+saba-sb65300-tvsearch094	
+saba-sb65350-tvbrand024	
+telefunken-43tu8500-tvsearch072	
+telefunken-43tu9080ua-tvsearch068	
+telefunken-43tu9090-tvsearch065	
+telefunken-50tu8500-tvsearch071	
+telefunken-50tu9090ua-tvsearch067	
+telefunken-55tu8500-tvsearch069	
+telefunken-55tu9080ua-tvbrand017	
+telefunken-55tu9090ua-tvbrand018	
+telefunken-65tu8500-tvsearch070	
+telefunken-65tu9090ua-tvsearch066	

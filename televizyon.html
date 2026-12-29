@@ -126,6 +126,7 @@
         </div>
       </aside>
       <div>
+    <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0;">Modeller</h2>
     <div class="grid" id="mainGrid">
 <!-- KARTLAR_START -->
   <div class="card" onclick="openDetail('y59')">
@@ -519,8 +520,8 @@
     <a class="chip-filter" href="tablet.html">Tablet</a>
     <a class="chip-filter" href="televizyon.html">Televizyon</a>
   </div>
-  TeknoVersus, gerçek ürünlerle çalışan karşılaştırma kataloğu. Fiyatlar Aralık 2026 itibarıyla fiyat karşılaştırma
-  sitelerinde bulunan en düşük değerlerin bir anlık görüntüsüdür, canlı güncellenmez. Artık satışta olmayan eski modellerin fiyatı, güncel Türkiye piyasasındaki (yenilenmiş/ikinci el dahil) karşılaştırılabilir satış fiyatlarına dayalı bir tahmindir; gerçek zamanlı değildir. Skorlar otomatik hesaplanır
+  TeknoVersus, gerçek ürünlerle çalışan karşılaştırma kataloğu. Fiyatlar sıfır ürünün fiyat karşılaştırma
+  sitelerinde bulduğumuz en düşük fiyatıdır, canlı güncellenmez; son kontrol günü fiyatın altında yazar. İkinci el ve yenilenmiş ilanlar alınmaz. Kontrol günü yazmayan fiyatlar henüz yenilenmemiş eski kayıtlardır, bir kısmı satıştan kalkmış modellerin tahmini fiyatıdır. Skorlar otomatik hesaplanır
   ve bağımsız bir benchmark değildir.
   <div style="margin-top:10px;"><a href="hakkimizda.html" style="color:inherit;">Hakkımızda</a> · <a href="iletisim.html" style="color:inherit;">İletişim</a> · <a href="gizlilik-politikasi.html" style="color:inherit;">Gizlilik Politikası</a> · <a href="kullanim-kosullari.html" style="color:inherit;">Kullanım Koşulları</a> · <a href="cerez-politikasi.html" style="color:inherit;">Çerez Politikası</a></div>
 </footer>
@@ -602,8 +603,8 @@
     return next();
   }
   function tvFinish(){
-    if(typeof init === 'function') init();
     if(typeof renderCookieBanner === 'function') renderCookieBanner('gizlilik-politikasi.html');
+    if(typeof init === 'function') init();
   }
   function tvBoot(){
     tvLoadAll().then(function(ok){

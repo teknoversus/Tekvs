@@ -26,6 +26,14 @@ const aktif = U.filter(p => !p.upcoming), ad = p => `${p.name} [${p.id}]`;
   Object.values(g).filter(l => l.length > 1).forEach(l => ekle('mukerrer-urun', 'uyari', l.map(ad).join(' = '), 'Aynı ad, RAM ve depolama')); }
 { const g = {}; aktif.forEach(p => { const b = f1('brandFor', p), k = p.cat + '|' + V('markaAnahtar')(b); (g[k] = g[k] || new Set()).add(b); });
   Object.entries(g).filter(([, s]) => s.size > 1).forEach(([k, s]) => ekle('mukerrer-marka', 'kritik', k, [...s].join(' / '))); }
+// Aynı ürünün ikinci kaydı: marka adı ve kasa ölçüsü atılınca aynı kalan adlar ("Galaxy Watch9" = "Samsung Galaxy Watch9 44mm").
+{ const g = {}; aktif.forEach(p => { const m = f1('brandFor', p) || '', k = p.cat + '|' + V('markaAnahtar')(m) + '|' + p.name.toLocaleLowerCase('tr-TR').replace(m.toLocaleLowerCase('tr-TR'), '').replace(/\(?\b\d{2}\s?mm\b\)?/g, '').replace(/[^a-z0-9+]/g, ''); (g[k] = g[k] || []).push(p); });
+  Object.values(g).filter(l => l.length > 1 && new Set(l.map(p => p.name)).size > 1 && l.some(p => !/\d{2}\s?mm/i.test(p.name)) && l[0].cat === 'Akıllı Saat').forEach(l => ekle('olasi-cift-kayit', 'uyari', l.map(ad).join(' = '), 'Kasa ölçüsü dışında aynı ad; biri ölçüsüz')); }
+// Pil süresi çelişkileri veritabanındaki HAM değerlere bakar (sitede çelişen alan gösterilmez, kaydın düzeltilmesi gerekir).
+c.HAM.filter(p => !p.upcoming).forEach(p => { const s = p.specs || {}, h = sayi(s['Pil (saat)']), g = sayi(s['Pil Süresi (Gün)']), k = sayi(s['Pil Süresi, AOD Kapalı (saat)']), a = sayi(s['Pil Süresi, AOD Açık (saat)']), kulak = sayi(s['Pil Ömrü (Kulaklık)']);
+  if(p.cat === 'Akıllı Saat' && h && g && Math.abs(h / 24 - g) / Math.max(h / 24, g) > 0.12) ekle('pil-celiskisi', 'uyari', ad(p), `Pil (saat) ${s['Pil (saat)']}, Pil Süresi (Gün) ${s['Pil Süresi (Gün)']}; resmî değer teyit edilmeli`);
+  if(k && a && a > k) ekle('pil-celiskisi', 'kritik', ad(p), `AOD açık (${a} saat) kapalıdan (${k} saat) uzun olamaz`);
+  if(p.cat === 'Kulaklık' && h && kulak && h !== kulak && !s['Pil Ömrü (Kutu ile Toplam)']) ekle('pil-alani-belirsiz', 'bilgi', ad(p), `Pil (saat) ${s['Pil (saat)']}, kulaklık ${s['Pil Ömrü (Kulaklık)']}; hangisinin kutu dahil olduğu yazmıyor`); });
 const ARALIK = [[/^Pil \(mAh\)/, { Telefon:[800,12000], Tablet:[2000,20000] }], [/^RAM \(GB\)/, { '*':[0.25,256] }], [/^Ekran \(inç\)/, { Telefon:[2.5,9], Tablet:[6,20], 'Dizüstü':[10,19], Televizyon:[19,120] }], [/^Yenileme Hızı \(Hz\)/, { '*':[1,600] }], [/^Ürünün Ağırlığı \(g\)/, { Telefon:[90,450], Tablet:[200,1500], 'Dizüstü':[600,6000], 'Kulaklık':[2,700], 'Akıllı Saat':[8,160], Kamera:[30,3500] }], [/^Kalınlık \(mm\)/, { Telefon:[3.5,20], Tablet:[3.5,20], 'Dizüstü':[8,60] }], [/^Piksel Yoğunluğu \(PPI\)/, { '*':[90,900] }], [/^Fiyat \(₺\)/, { '*':[200,1500000] }]];
 aktif.forEach(p => {
   Object.keys(p.specs).forEach(k => ARALIK.forEach(([re, a]) => { if(!re.test(k)) return; const r = a[p.cat] || a['*'], n = sayi(p.specs[k]); if(!r) return; if(n == null) ekle('gecersiz-deger', 'uyari', ad(p), `${k}: "${p.specs[k]}" sayı değil`); else if(n < r[0] || n > r[1]) ekle('olcu-birimi', 'uyari', ad(p), `${k}: ${p.specs[k]} (beklenen ${r[0]}-${r[1]})`); }));
@@ -62,6 +70,7 @@ if(!arg.includes('--kritik')) fs.writeFileSync(onceki, JSON.stringify(simdi));
 
 // ---- 2) SAYFALAR ----
 const html = {}; (function yuru(d){ for(const e of fs.readdirSync(d, { withFileTypes: true })){ if(e.name.startsWith('.') || ['node_modules','lib','scripts','docs','rapor','test','sql-haber'].includes(e.name)) continue; const p = path.join(d, e.name); if(e.isDirectory()) yuru(p); else if(e.name.endsWith('.html')) html[path.relative(site, p).split(path.sep).join('/')] = fs.readFileSync(p, 'utf8'); } })(site);
+const gelenHer = {}, yonl = {}, ONE_CIKAN = new Set(['index.html', 'populer-karsilastirmalar.html', 'turkiyede-en-populer.html', ...['telefon','dizustu','tablet','kulaklik','akilli-saat','televizyon','kamera'].map(x => x + '.html')]);
 const DIS = new Set(['admin.html', 'offline.html', '404.html']), gelen = {}, bas = {}, ack = {}, say = { sayfa: 0, indeksli: 0 };
 const m1 = (h, re) => ((h.match(re) || [])[1] || '').trim(), noindex = h => /<meta\s+name="robots"[^>]*noindex/i.test(h);
 const smler = fs.readdirSync(site).filter(f => /^sitemap.*\.xml$/.test(f)), sm = new Set(); smler.forEach(f => [...fs.readFileSync(path.join(site, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].forEach(m => { const u = m[1].replace(URL0, ''); if(!u.endsWith('.xml')) sm.add(u); }));
@@ -70,6 +79,7 @@ for(const [u, h] of Object.entries(html)){
   const idx = !noindex(h); if(idx) say.indeksli++;
   const t = m1(h, /<title>([\s\S]*?)<\/title>/i), d = m1(h, /<meta name="description" content="([^"]*)"/i), can = m1(h, /<link rel="canonical" href="([^"]*)"/i), h1 = (h.match(/<h1[\s>]/g) || []).length, kendi = URL0 + (u === 'index.html' ? '' : u);
   if(idx){
+    { const b = h.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').match(/.{0,40}\b(?:undefined|NaN)\b.{0,30}/); if(b) ekle('bozuk-metin', 'kritik', u, b[0]); }
     if(!t) ekle('baslik-yok', 'kritik', u, ''); else (bas[t] = bas[t] || []).push(u);
     if(!d) ekle('aciklama-yok', 'uyari', u, ''); else (ack[d] = ack[d] || []).push(u);
     const uz = x => x.replace(/&(amp|quot|#39|lt|gt);/g, "'").length;
@@ -81,21 +91,26 @@ for(const [u, h] of Object.entries(html)){
     if(can === kendi && !sm.has(u === 'index.html' ? '' : u)) ekle('sitemap', 'uyari', u, 'İndekslenebilir ama sitemap\'te yok');
     const govde = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ').split(/\s+/).length; if(govde < 180) ekle('bos-sayfa', 'uyari', u, govde + ' kelime');
   }
+  let gorunen = null;
   for(const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){ let j; try{ j = JSON.parse(m[1]); }catch(e){ ekle('schema', 'kritik', u, 'JSON-LD bozuk: ' + e.message.slice(0, 80)); continue; }
-    [].concat(j['@graph'] || j).forEach(x => { if(x['@type'] === 'Product' && !(x.offers || x.review || x.aggregateRating)) ekle('schema', 'uyari', u, 'Product: offers/review/aggregateRating yok'); if(x['@type'] === 'Review') ekle('schema', 'kritik', u, 'Review işaretlemesi (gerçek yorum olmadan kullanılmaz)'); if(x['@type'] === 'FAQPage' && idx) (x.mainEntity || []).slice(0, 1).forEach(q => { const duz = s => String(s).replace(/<[^>]+>/g, '').replace(/&quot;|&#39;|["'’]/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); if(!duz(h.replace(/<script[\s\S]*?<\/script>/g, '')).includes(duz(q.name).slice(0, 40))) ekle('schema', 'uyari', u, 'SSS işaretli ama sayfada görünmüyor: ' + q.name.slice(0, 60)); }); }); }
+    [].concat(j['@graph'] || j).forEach(x => { if(x['@type'] === 'Product' && !(x.offers || x.review || x.aggregateRating)) ekle('schema', 'uyari', u, 'Product: offers/review/aggregateRating yok'); if(x['@type'] === 'Review') ekle('schema', 'kritik', u, 'Review işaretlemesi (gerçek yorum olmadan kullanılmaz)'); if(x['@type'] === 'FAQPage' && idx) (x.mainEntity || []).forEach(q => { const duz = s => String(s).replace(/<[^>]+>/g, '').replace(/&quot;|&#39;|["'’]/g, '').replace(/&amp;/g, '&').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/\s+/g, ' ').trim(); const govde = gorunen || (gorunen = duz(h.replace(/<(script|style)[\s\S]*?<\/\1>/g, ''))), cv = duz((q.acceptedAnswer || {}).text || ''); if(!govde.includes(duz(q.name).slice(0, 40))) ekle('schema', 'uyari', u, 'SSS işaretli ama sayfada görünmüyor: ' + q.name.slice(0, 60)); else if(cv && !govde.includes(cv.slice(0, 60))) ekle('schema-cevap', 'uyari', u, 'SSS cevabı görünür metinle aynı değil: ' + cv.slice(0, 80)); }); if(idx && /Article$/.test(x['@type']) && x.headline){ const b = s => String(s).replace(/<[^>]+>/g, '').replace(/&[a-z#0-9]+;|[^\p{L}\p{N}]+/gu, '').toLowerCase(); if(b(m1(h, /<h1[^>]*>([\s\S]*?)<\/h1>/)).slice(0, 40) !== b(x.headline).slice(0, 40)) ekle('schema-baslik', 'uyari', u, 'Schema başlığı H1 ile aynı değil: ' + x.headline.slice(0, 70)); } }); }
   const dir = path.posix.dirname(u);
   const g2 = h.replace(/<script[\s\S]*?<\/script>/g, '');
   for(const m of g2.matchAll(/<a\b[^>]*?href="([^"#?]+)(?:[#?][^"]*)?"([^>]*)>/g)){ let x = m[1]; if(/^(mailto|tel|javascript):/i.test(x)) continue; if(/^https?:/i.test(x)){ if(/amazon\.com\.tr/.test(x) && !/rel="[^"]*sponsored/.test(m[0])) ekle('affiliate-rel', 'kritik', u, x.slice(0, 90)); if(!x.startsWith(URL0)) continue; x = '/' + x.slice(URL0.length); }
     let y = decodeURI(x.startsWith('/') ? x.slice(1) : path.posix.normalize(path.posix.join(dir, x))); if(y === '' || y === './') y = 'index.html'; if(y.endsWith('/')) y += 'index.html';
-    if(!html[y] && !fs.existsSync(path.join(site, y))) ekle('kirik-baglanti', 'kritik', u, y); else if(y !== u && html[y] && idx) gelen[y] = (gelen[y] || 0) + 1; }
+    if(!html[y] && !fs.existsSync(path.join(site, y))) ekle('kirik-baglanti', 'kritik', u, y); else if(y !== u && html[y]){ gelenHer[y] = (gelenHer[y] || 0) + 1; if(idx) gelen[y] = (gelen[y] || 0) + 1;
+      // Öne çıkarılan karşılaştırma Google'a kapalı olamaz (ana sayfa, kategori sayfaları, popüler listeler).
+      if(ONE_CIKAN.has(u) && /^karsilastir\//.test(y) && noindex(html[y])) ekle('one-cikan-noindex', 'kritik', u, y); }
+    if(!html[y]) (yonl['/' + y] = yonl['/' + y] || new Set()).add(u); }
   for(const m of g2.matchAll(/<img\b[^>]*>/g)){ const src = (m[0].match(/\bsrc="([^"]*)"/) || [])[1] || ''; if(!/\balt="/.test(m[0])) ekle('gorsel-alt', 'uyari', u, src.slice(0, 90)); if(!/\bwidth="?\d/.test(m[0]) && !/style="[^"]*(width|aspect)/.test(m[0])) ekle('gorsel-boyut', 'uyari', u, src.slice(0, 90)); if(src && !/^(https?:|data:)/.test(src)){ const y = decodeURI(src.startsWith('/') ? src.slice(1) : path.posix.normalize(path.posix.join(dir, src))).split('?')[0]; if(!fs.existsSync(path.join(site, y))) ekle('eksik-gorsel', 'kritik', u, y); } }
 }
 Object.entries(bas).filter(([, l]) => l.length > 1).forEach(([t, l]) => ekle('yinelenen-baslik', 'uyari', l.slice(0, 5).join(' , '), t));
 Object.entries(ack).filter(([, l]) => l.length > 1).forEach(([t, l]) => ekle('yinelenen-aciklama', 'uyari', l.slice(0, 5).join(' , '), t));
 sm.forEach(u => { const k = u || 'index.html'; if(!html[k]) ekle('sitemap', 'kritik', k, 'Sitemap\'te var, dosya yok'); else if(noindex(html[k])) ekle('sitemap', 'kritik', k, 'Sitemap\'te ama noindex'); });
-Object.entries(html).forEach(([u, h]) => { if(!DIS.has(u) && !noindex(h) && u !== 'index.html' && !gelen[u]) ekle('yetim-sayfa', 'uyari', u, 'İndeksli sayfalardan bağlantı almıyor'); });
+Object.entries(html).forEach(([u, h]) => { if(!DIS.has(u) && !noindex(h) && u !== 'index.html' && !gelen[u]) ekle('yetim-sayfa', 'uyari', u, 'İndeksli sayfalardan bağlantı almıyor'); else if(!DIS.has(u) && noindex(h) && !gelenHer[u]) ekle('yetim-noindex', 'bilgi', u, 'Hiçbir sayfadan bağlantı almıyor (noindex)'); });
 // yönlendirme zinciri
 { const y = {}; (function gez(d){ for(const e of fs.readdirSync(d, { withFileTypes: true })){ const p = path.join(d, e.name); if(e.isDirectory() && !e.name.startsWith('.') && !['node_modules','lib','docs'].includes(e.name)) gez(p); else if(e.name === '.htaccess') [...fs.readFileSync(p, 'utf8').matchAll(/^Redirect 301 (\S+) (\S+)/gm)].forEach(m => { y[m[1]] = m[2].replace(URL0, '/'); }); } })(site);
+  Object.keys(yonl).filter(a => y[a]).forEach(a => ekle('yonlendirilen-baglanti', 'uyari', [...yonl[a]].slice(0, 3).join(' , '), `${a} -> ${y[a]}`));
   say.yonlendirme = Object.keys(y).length; Object.entries(y).forEach(([a, b]) => { if(y[b] && y[b] !== b) ekle('yonlendirme-zinciri', 'uyari', a, `${b} -> ${y[b]}`); else if(b.startsWith('/') && b !== '/' && !html[b.slice(1).split('#')[0]] && !fs.existsSync(path.join(site, b.slice(1).split('#')[0]))) ekle('yonlendirme-hedefi', 'kritik', a, b); }); }
 
 // ---- 3) RAPOR ----

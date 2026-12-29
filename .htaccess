@@ -93,6 +93,7 @@ ServerSignature Off
 
 # Özel 404 sayfası
 ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
 
 # --- Kalıcı yönlendirmeler ---
 # Marka karşılaştırma URL'leri artık alfabetik sırayla üretiliyor

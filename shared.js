@@ -904,7 +904,7 @@ const SCORE_FEATURES = {
     { k:/^Hızlı Şarj/i, w:0.5, x:scoreFastCharge, s:'log' }
   ],
   'Akıllı Saat': [
-    { k:/^Pil \(saat\)/i, w:1.5, s:'log' },
+    { k:/^Pil Süresi \(Gün\)/i, w:1.5, s:'log' },
     { k:/^İşletim Sistemi/i, krit:1, w:1.5, x:scoreWatchOs, s:'abs' },
     { k:/^GPS/i, w:1.5, x:scoreGps, s:'abs' },
     { k:/^Sensörler/i, w:1.5, x:scoreSensors, s:'abs' },
@@ -1136,7 +1136,7 @@ function computeScoreDetails(products){
   Object.keys(byCat).forEach(cat => {
     const list = byCat[cat];
     // Fiyat: 0 ve altı "bilinmiyor" sayılır.
-    list.forEach(p => { const f = fiyatBilgisi(p); p.__price = f.price_status === 'estimated' ? null : f.price; });
+    list.forEach(p => { const f = fiyatBilgisi(p); p.__price = /^(Sıfır|Kontrol edilmemiş)$/.test(f.price_type) ? f.price : null; });
     const perf = SCORE_FEATURES[cat] ? scoreWeightedPerf(list, SCORE_FEATURES[cat]) : scoreGenericPerf(list);
 
     // Çip nesli olmayan kategorilerde eski güncellik indirimi korunur (kategorinin en yenisine göre).
@@ -1355,8 +1355,11 @@ function fiyatBilgisi(p, bugun){
   const ay = m ? TV_AYLAR.indexOf(m[2]) : -1;
   const kontrol = ay >= 0 ? `${m[3]}-${String(ay + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}` : null;
   const gun = kontrol ? Math.max(0, Math.floor((new Date(bugun || Date.now()) - new Date(kontrol + 'T00:00:00+03:00')) / 864e5)) : null;
-  const tur = String(s['Fiyat Türü'] || 'Sıfır').trim();
-  const tahmini = /tahmin|beklenen/i.test(kaynakHam + ' ' + tur);
+  // Fiyat türleri birbirine karışmaz: sıfır / ikinci el / yenilenmiş / tahmini / kontrol edilmemiş.
+  // Kontrol günü olmayan fiyata "sıfır" denmez, çünkü hangi ilandan geldiği bilinmiyor.
+  const turHam = String(s['Fiyat Türü'] || '').trim() + ' ' + kaynakHam;
+  const tur = /[iİ]kinci el|2\. ?el/i.test(turHam) ? 'İkinci el' : /yen[iİ]lenm[iİ]ş|refurb/i.test(turHam) ? 'Yenilenmiş' : /tahmin|beklenen/i.test(turHam) ? 'Tahmini' : kontrol ? 'Sıfır' : 'Kontrol edilmemiş';
+  const tahmini = tur === 'Tahmini';
   const kalkti = /satıştan kalktı|üretimi durdu|satışta değil/i.test(String(s['Satış Durumu'] || ''));
   let status = 'unavailable';
   if(price != null) status = tahmini ? 'estimated' : (gun != null && gun <= FIYAT_ESIK.uyari ? 'current' : 'outdated');
@@ -1372,9 +1375,10 @@ function fiyatDurumMetni(p, bugun){
   const f = fiyatBilgisi(p, bugun);
   if(f.price == null) return f.price_status === 'discontinued' ? 'Satıştan kalktı' : '';
   if(f.price_status === 'estimated') return 'Tahmini fiyat';
-  if(!f.price_checked_at) return 'Kontrol tarihi yok';
+  if(!f.price_checked_at) return 'Eski kayıt, kontrol günü yok';
   const d = f.price_checked_at, t = `${+d.slice(8, 10)} ${TV_AYLAR[+d.slice(5, 7) - 1].charAt(0).toLocaleUpperCase('tr-TR') + TV_AYLAR[+d.slice(5, 7) - 1].slice(1)}`;
-  return f.tazelik === 'eski' ? `${t} fiyatı, güncel olmayabilir` : f.tazelik === 'uyari' ? `${t} fiyatı, kontrol edin` : `Son kontrol: ${t}`;
+  const on = f.price_type === 'İkinci el' || f.price_type === 'Yenilenmiş' ? f.price_type + ' fiyatı. ' : '';
+  return on + (f.tazelik === 'eski' ? `${t} fiyatı, güncel olmayabilir` : f.tazelik === 'uyari' ? `${t} fiyatı, kontrol edin` : `Son kontrol: ${t}`);
 }
 
 function parsePrice(p){
@@ -1439,7 +1443,7 @@ const CARD_SPEC_PRIORITY = {
   'Telefon': [/^İşlemci/i, /^RAM \(GB\)/i, /^Depolama/i, /^Pil \(mAh\)/i, /^(Arka )?Kamera \(MP\)/i, /^Ekran \(inç\)/i],
   'Tablet': [/^İşlemci/i, /^RAM \(GB\)/i, /^Depolama/i, /^Ekran \(inç\)/i, /^Pil \(mAh\)/i],
   'Kulaklık': [/Gürültü Engelleme|ANC/i, /^Pil \(saat\)/i, /^Bluetooth Versiyonu/i, /^Bluetooth$/i, /^Su\/Ter Direnci|^Su Geçirmezlik/i],
-  'Akıllı Saat': [/^Pil \(saat\)/i, /^GPS/i, /^Su Geçirmezlik/i, /^Ekran Türü/i],
+  'Akıllı Saat': [/^Pil Süresi \(Gün\)/i, /^GPS/i, /^Su Geçirmezlik/i, /^Ekran Türü/i],
   'Televizyon': [/^Ekran \(inç\)/i, /^Ekran Türü/i, /^Yenileme Hızı/i, /^HDR/i],
   'Kamera': [/^Sensör Boyutu/i, /^Çözünürlük \(MP\)/i, /^Video/i]
 };
@@ -1610,10 +1614,22 @@ function cleanBlurb(p){
   return sentences.join(' ').trim();
 }
 
+// Akıllı saatlerde pil süresinin TEK alanı 'Pil Süresi (Gün)' (29 Aralık 2026). Toplu aktarımda gelen 'Pil (saat)'
+// kimi üründe normal kullanımı, kiminde GPS süresini tutuyordu; aynı sayfada 32 saat, 40 saat ve 1,67 gün çıkıyordu.
+// Üretici her zaman açık ekran (AOD) için iki değer veriyorsa ikisi ayrı alanda durur, gün değeri AOD kapalıdan hesaplanır.
+const PIL_AOD_KAPALI = 'Pil Süresi, AOD Kapalı (saat)', PIL_AOD_ACIK = 'Pil Süresi, AOD Açık (saat)';
+function saatPilDuzenle(specs){
+  const kapali = fiyatSayi(specs[PIL_AOD_KAPALI]), gun = fiyatSayi(specs['Pil Süresi (Gün)']);
+  if(kapali) specs['Pil Süresi (Gün)'] = String(Math.round(kapali / 24 * 10) / 10);
+  if(kapali || gun) delete specs['Pil (saat)'];
+  return specs;
+}
+
 function prepareProduct(p){
   if(!p) return p;
   const q = Object.assign({}, p);
   q.specs = sanitizeSpecs(p.specs);
+  if(p.cat === 'Akıllı Saat') saatPilDuzenle(q.specs);
   // Fiyat anahtarı her zaman ilk sırada: kodun birçok yeri "adında fiyat geçen ilk
   // anahtarı" kullanıyor. jsonb anahtarları uzunluğa göre sıraladığı için 'Fiyat Notu'
   // ('12 GB + 512 GB … 134.999 TL' gibi sayı içeren metin) 'Fiyat (₺)'nin önüne geçip

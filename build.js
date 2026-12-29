@@ -281,6 +281,7 @@ async function main(){
 
   const categories = [...new Set(products.filter(p => !p.upcoming).map(p => p.cat))];
   // Daha önce yayınlanmış karşılaştırmalar korunur / yönlendirilir (lib/pair-registry.js).
+  console.log('→ Görüntülenme sayıları:', await require('./lib/populer-ciftler').sayacYukle(rootDir));
   const pairPlan = planFromRegistry({ rootDir, catalog: products.filter(p => !p.upcoming),
     productUrl: p => `/urun/${helpers.productSlug(p)}.html` });
   let lastGeneratedPairs = [];
@@ -368,7 +369,7 @@ async function main(){
   applyOrphanLinks({ rootDir, products, productSlug: helpers.productSlug });
 
   // ---- Yönlendirmeler açık sayfalara; açık incelemesi olan "alınır mı" -> inceleme (hiçbir noindex sayfa açılmaz) ----
-  applyRedirectImprovements({ rootDir });
+  applyRedirectImprovements({ rootDir, products, productSlug: helpers.productSlug });
 
   // ---- 65 karakteri aşan başlıklar (lib/baslik-kisalt.js) ----
   applyTitleLimit({ rootDir });

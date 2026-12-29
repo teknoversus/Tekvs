@@ -1,0 +1,16 @@
+{
+ "ayAdi": "Aralık 2026",
+ "seo": "Türkiye Teknoloji Fiyatları Araştırması, Aralık 2026",
+ "h1": "Türkiye'de teknoloji fiyatları: Aralık 2026 raporu",
+ "desc": "Yedi kategoride 709 ürünün Aralık 2026 fiyatı: ortalama, ortanca, örneklem sayısı ve hesaplama yöntemi. Telefonun ortancası 39.024 TL, dizüstünün 88.999 TL.",
+ "kisa": "Aralık 2026'da telefonların ortanca fiyatı 39.024 TL, dizüstülerin 88.999 TL, televizyonların 57.006 TL. En ulaşılabilir kategori 5.699 TL ortancayla kulaklık.",
+ "giris": [
+  "Mağazaya girmeden önce \"bu paraya normalde ne alınır\" diye soranlar için yedi kategorinin fiyat seviyesini tek tabloda topladık. Rakamlar 709 ürünün Aralık ayında kontrol edilmiş fiyatından geliyor.",
+  "Tabloda iki değer yan yana duruyor çünkü ortalama tek başına yanıltıyor. Televizyonda ortalama 115.707 TL, ortanca ise yarısı kadar. Aradaki farkı 97 inç ve üstü birkaç dev ekran yaratıyor. Bütçe yaparken ortancaya bakın: listedeki ürünlerin yarısı ondan ucuz, yarısı pahalı."
+ ],
+ "bolum": [
+  ["Ürünlerin çoğu hangi aralıkta?", ["Uçtaki fiyatlar merak uyandırıyor ama alışverişte işe yarayan, ortadaki yarının nerede toplandığı. Telefonların yarısı 20.308 ile 63.808 TL arasında. Dizüstüde bu aralık 59.999 TL'den başlıyor, yani 60.000 TL'nin altında seçenekler hızla azalıyor.", "Kulaklık ve akıllı saatte tablo daha rahat. 2.837 TL'ye kadar kulaklıkların dörtte biri, 7.269 TL'ye kadar saatlerin dörtte biri var. Tablette 15.000 TL civarı alt sınır gibi duruyor, altında kalanlar daha çok küçük ekranlı ya da eski modeller."]],
+  ["En geniş makas televizyon ve kamerada", ["8.900 TL'ye televizyon da var, 1.200.000 TL'ye de. Kamerada şipşak bir Instax 5.399 TL iken orta format bir Fujifilm 421.189 TL. Bu iki kategoride \"ortalama fiyat\" sormak pek anlamlı değil, önce boyutu ya da sensör türünü seçmek gerekiyor. Ayrıntısını aşağıdaki araştırmalarda türlere göre ayırdık."]],
+  ["Gelecek ay ne değişecek?", ["Bu, aynı yöntemle hazırlanan ilk aylık rapor. O yüzden \"fiyatlar şu kadar arttı\" demiyoruz, elimizde karşılaştıracak eş bir ay yok. Ocak raporunda yalnızca iki ayda da fiyatı olan aynı ürünleri yan yana koyacağız. Böylece listeye yeni giren pahalı bir model, zam olmuş gibi görünmeyecek."]]
+ ]
+}

@@ -1842,6 +1842,30 @@ z10|z6	casper-via-x40-vs-general-mobile-gm-era-50-8d418cbaeb77.html
 n32|p18	cloud-iii-wireless-vs-honor-choice-earbuds-clip-2-pro-75e372ce34cb.html
 n32|rz01	cloud-iii-wireless-vs-razer-blackshark-v3-x-hyperspeed-a388894a6971.html
 n32|x22	cloud-iii-wireless-vs-soundcore-r50i-nc-02368e0afc87.html
+n42|p24	cmf-buds-2-vs-anker-soundcore-p40i-6d60f1b6acd8.html
+n42|n58	cmf-buds-2-vs-jbl-tune-770nc-5d469ef75dbc.html
+n42|n54	cmf-buds-2-vs-nothing-ear-anc-f365f86c4406.html
+n42|rz06	cmf-buds-2-vs-razer-barracuda-pro-9566b45ee104.html
+n42|rz10	cmf-buds-2-vs-razer-kraken-kitty-v3-pro-a3262fd7e2a1.html
+n42|rz11	cmf-buds-2-vs-razer-kraken-kitty-v3-x-b029827d3904.html
+n42|rz09	cmf-buds-2-vs-razer-kraken-v4-x-b2ca5adcc461.html
+n42|n47	cmf-buds-2-vs-samsung-galaxy-buds-fe-ad6428b267b8.html
+n42|n62	cmf-buds-2-vs-soundcore-life-q30-ea40f4a916d1.html
+n42|x22	cmf-buds-2-vs-soundcore-r50i-nc-191e79e524dc.html
+n42|n60	cmf-buds-2-vs-soundcore-space-one-551640ae0a72.html
+n42|ss07	cmf-buds-2-vs-steelseries-arctis-nova-5-wireless-d5f5ab9e8f76.html
+n44|p11	cmf-buds-pro-2-vs-jbl-endurance-peak-4-b559b8793e87.html
+n44|n58	cmf-buds-pro-2-vs-jbl-tune-770nc-c4dd45ea8581.html
+n44|p09	cmf-buds-pro-2-vs-jbl-tune-beam-2-4c18abbb6fa4.html
+n44|n53	cmf-buds-pro-2-vs-nothing-ear-a-3e2fcec31a29.html
+n44|n54	cmf-buds-pro-2-vs-nothing-ear-anc-a9bca41dae4d.html
+n44|rz01	cmf-buds-pro-2-vs-razer-blackshark-v3-x-hyperspeed-630dede9d1ef.html
+n44|n47	cmf-buds-pro-2-vs-samsung-galaxy-buds-fe-51e124405937.html
+n44|n62	cmf-buds-pro-2-vs-soundcore-life-q30-73867b2c732f.html
+n44|x22	cmf-buds-pro-2-vs-soundcore-r50i-nc-6baa4732b8ac.html
+n44|n60	cmf-buds-pro-2-vs-soundcore-space-one-c8e53dac3776.html
+n44|n70	cmf-buds-pro-2-vs-soundpeats-capsule3-pro-f5b8ac54e99a.html
+n44|p01	cmf-buds-pro-2-vs-xiaomi-redmi-buds-8-pro-e341b91adf1a.html
 p_new_059|y52	cmf-watch-3-pro-vs-fitbit-charge-6-22392df92ebb.html
 p_new_059|p_new_071	cmf-watch-3-pro-vs-fitbit-inspire-3-78b920b509cb.html
 p_new_058|p_samsung_2024_samsung_galaxy_watch_fe	cmf-watch-pro-2-vs-samsung-galaxy-watch-fe-cc2438b4b2ae.html
@@ -2211,6 +2235,7 @@ p_new_070|p_zeblaze_010	fitbit-versa-4-vs-zeblaze-stratos-4-pro-c1e1a831e5a8.htm
 freebuds-7i-vs-razer-kraken-kitty-v3-x-dd6a60c0f85a.html
 n14|n42	freebuds-pro-5-vs-buds-2-a77316d5c468.html
 n14|y32	freebuds-pro-5-vs-buds-4-5d4d710f39fe.html
+n14|n42	freebuds-pro-5-vs-cmf-buds-2-a77316d5c468.html
 n14|p12	freebuds-pro-5-vs-jbl-soundgear-clips-61e0d0858a79.html
 n14|n41	freebuds-pro-5-vs-liberty-4-pro-ef128501e733.html
 n14|rz06	freebuds-pro-5-vs-razer-barracuda-pro-4dbddb490b39.html
@@ -2219,6 +2244,7 @@ n14|rz08	freebuds-pro-5-vs-razer-kraken-v4-a63bfb2a304d.html
 n14|x5	freebuds-pro-5-vs-redmi-buds-5-1531a9f80b1b.html
 n14|n34	freebuds-pro-5-vs-rog-pelta-95c022235aa1.html
 n14|y32	freebuds-pro-5-vs-samsung-galaxy-buds-4-5d4d710f39fe.html
+n14|n60	freebuds-pro-5-vs-soundcore-space-one-caf0cd47a4e7.html
 n14|ss04	freebuds-pro-5-vs-steelseries-arctis-nova-3-wireless-1e8dccbe65fe.html
 n14|ss07	freebuds-pro-5-vs-steelseries-arctis-nova-5-wireless-93eee3548870.html
 retro08|retro15	fujifilm-finepix-f30-vs-canon-eos-rebel-t7-67fb648f10fb.html
@@ -2318,6 +2344,7 @@ n01|y28	galaxy-buds-4-pro-vs-airpods-4-8ecd38aa8afe.html
 n01|s5	galaxy-buds-4-pro-vs-airpods-pro-3-57b2028c1efc.html
 n01|p24	galaxy-buds-4-pro-vs-anker-soundcore-p40i-b103bfa8a4f9.html
 n01|n42	galaxy-buds-4-pro-vs-buds-2-cbf960df97f5.html
+n01|n42	galaxy-buds-4-pro-vs-cmf-buds-2-cbf960df97f5.html
 n01|n37	galaxy-buds-4-pro-vs-ear-3-ea04739698d7.html
 n01|n14	galaxy-buds-4-pro-vs-freebuds-pro-5-be89a97749a7.html
 n01|n41	galaxy-buds-4-pro-vs-liberty-4-pro-50e55aa22548.html
@@ -2325,6 +2352,7 @@ n01|rz02	galaxy-buds-4-pro-vs-razer-blackshark-v3-x-hyperspeed-f-8011544fd0b3.ht
 n01|rz15	galaxy-buds-4-pro-vs-razer-hammerhead-pro-hyperspeed-8a0d80237605.html
 n01|rz10	galaxy-buds-4-pro-vs-razer-kraken-kitty-v3-pro-8282b0290db1.html
 n01|rz08	galaxy-buds-4-pro-vs-razer-kraken-v4-8b85c8348e1e.html
+n01|n47	galaxy-buds-4-pro-vs-samsung-galaxy-buds-fe-42181e04807a.html
 n01|n09	galaxy-buds-4-pro-vs-soundcore-liberty-5-pro-e5b79c5a93d8.html
 n01|n62	galaxy-buds-4-pro-vs-soundcore-life-q30-2582c5420af4.html
 n01|n60	galaxy-buds-4-pro-vs-soundcore-space-one-5351514d7a3e.html
@@ -2336,6 +2364,7 @@ galaxy-buds-4-vs-redmi-buds-8-pro-a1f17c6af75b.html
 n02|p13	galaxy-buds-4-vs-sony-wh-ch520-001dad202aa9.html
 n04|p02	galaxy-buds-core-vs-anker-soundcore-p31i-r60i-9b04c7eddd9c.html
 n04|n44	galaxy-buds-core-vs-buds-pro-2-3438b17cf35f.html
+n04|n44	galaxy-buds-core-vs-cmf-buds-pro-2-3438b17cf35f.html
 n04|p25	galaxy-buds-core-vs-jbl-tune-660nc-b8b32bc3332c.html
 n04|p07	galaxy-buds-core-vs-jbl-tune-680bt-nc-79eb20e78b3c.html
 n04|n58	galaxy-buds-core-vs-jbl-tune-770nc-22178eafeadf.html
@@ -2348,6 +2377,7 @@ n04|n70	galaxy-buds-core-vs-soundpeats-capsule3-pro-36f5d922022d.html
 n04|ss04	galaxy-buds-core-vs-steelseries-arctis-nova-3-wireless-9c932c6622ff.html
 n04|ss07	galaxy-buds-core-vs-steelseries-arctis-nova-5-wireless-873e45b8c82a.html
 n04|x21	galaxy-buds-core-vs-tune-510bt-14ded1ae8438.html
+n04|p01	galaxy-buds-core-vs-xiaomi-redmi-buds-8-pro-acf2206a9ac3.html
 x23|y28	galaxy-buds3-vs-airpods-4-d99e4374dfc7.html
 x23|y30	galaxy-buds3-vs-live-pro-2-2e9225eed29c.html
 x23|x24	galaxy-buds3-vs-wf-c510-07adbdd11660.html
@@ -2900,6 +2930,7 @@ g43|p24	havit-gamenote-fuxi-h7-vs-anker-soundcore-p40i-882596081b76.html
 g43|g49	havit-gamenote-fuxi-h7-vs-asus-tuf-gaming-h3-c1f4daac7501.html
 g43|n21	havit-gamenote-fuxi-h7-vs-bass-bp1-pro-f15b4c9bdf40.html
 g43|n42	havit-gamenote-fuxi-h7-vs-buds-2-76f16291b56e.html
+g43|n42	havit-gamenote-fuxi-h7-vs-cmf-buds-2-76f16291b56e.html
 g43|p16	havit-gamenote-fuxi-h7-vs-earfun-air-pro-4i-f2bd5edd7426.html
 g43|p17	havit-gamenote-fuxi-h7-vs-honor-choice-earbuds-x7-43cce2c8201e.html
 g43|n74	havit-gamenote-fuxi-h7-vs-huawei-freebuds-se-2-1fd5edb422eb.html
@@ -2912,6 +2943,7 @@ g43|p23	havit-gamenote-fuxi-h7-vs-qcy-t20-ailypods-7c909a85c91e.html
 g43|n62	havit-gamenote-fuxi-h7-vs-soundcore-life-q30-bd49cb64bbf5.html
 g43|y36	havit-gamenote-fuxi-h7-vs-x3-a7f1bf6132fa.html
 g36|n44	havit-gamenote-h2015-pro-vs-buds-pro-2-c0cfc1f2a1e9.html
+g36|n44	havit-gamenote-h2015-pro-vs-cmf-buds-pro-2-c0cfc1f2a1e9.html
 g36|n04	havit-gamenote-h2015-pro-vs-galaxy-buds-core-4a6cee725e46.html
 g36|p25	havit-gamenote-h2015-pro-vs-jbl-tune-660nc-565303042aca.html
 g36|p07	havit-gamenote-h2015-pro-vs-jbl-tune-680bt-nc-36778fd17cce.html
@@ -4345,6 +4377,7 @@ p_huawei_2015_huawei_watch|p_huawei_2018_huawei_watch_gt	huawei-watch-vs-huawei-
 p_huawei_2015_huawei_watch|p_huawei_2018_huawei_watch_magic	huawei-watch-vs-huawei-watch-magic-fec538955290.html
 g12|g16	hyperx-cloud-alpha-2-wireless-vs-asus-rog-delta-ii-f92ed9341c5c.html
 g12|n44	hyperx-cloud-alpha-2-wireless-vs-buds-pro-2-9534c3fb9213.html
+g12|n44	hyperx-cloud-alpha-2-wireless-vs-cmf-buds-pro-2-9534c3fb9213.html
 g12|g19	hyperx-cloud-alpha-2-wireless-vs-corsair-hs80-max-wireless-727262a87db0.html
 g12|g18	hyperx-cloud-alpha-2-wireless-vs-corsair-virtuoso-max-wireless-81e41dc74042.html
 g12|n03	hyperx-cloud-alpha-2-wireless-vs-galaxy-buds-3-fe-1949fe2d5140.html
@@ -4879,6 +4912,7 @@ g45|n20	jbl-quantum-100m2-vs-t13-pro-3d66edaa74a7.html
 g33|n43	jbl-quantum-360-wireless-vs-air-pro-4-7c569805cac2.html
 g33|p02	jbl-quantum-360-wireless-vs-anker-soundcore-p31i-r60i-285f6c5e609f.html
 g33|n42	jbl-quantum-360-wireless-vs-buds-2-f09631f32e31.html
+g33|n42	jbl-quantum-360-wireless-vs-cmf-buds-2-f09631f32e31.html
 g33|p16	jbl-quantum-360-wireless-vs-earfun-air-pro-4i-bb5a8176b706.html
 g33|g43	jbl-quantum-360-wireless-vs-havit-gamenote-fuxi-h7-65a58f647f36.html
 g33|n52	jbl-quantum-360-wireless-vs-huawei-freebuds-se-3-f572cfbd32c4.html
@@ -4907,6 +4941,7 @@ g24|g25	jbl-quantum-810-wireless-vs-turtle-beach-stealth-600-gen-3-d3ab69bf6908.
 g23|p24	jbl-quantum-910-wireless-vs-anker-soundcore-p40i-7719ee86b65a.html
 g23|n66	jbl-quantum-910-wireless-vs-bose-quietcomfort-ultra-headphones-eeeff28bc88b.html
 g23|n42	jbl-quantum-910-wireless-vs-buds-2-73c5dc19cbb8.html
+g23|n42	jbl-quantum-910-wireless-vs-cmf-buds-2-73c5dc19cbb8.html
 g23|p12	jbl-quantum-910-wireless-vs-jbl-soundgear-clips-eb9d1895a313.html
 g23|g40	jbl-quantum-910-wireless-vs-mchose-x9-mc-x9-a74d83bced1b.html
 g23|rz06	jbl-quantum-910-wireless-vs-razer-barracuda-pro-6f6c2b66f361.html
@@ -5788,6 +5823,7 @@ g31|n70	logitech-g321-lightspeed-vs-soundpeats-capsule3-pro-dd20d040feb4.html
 g09|g13	logitech-g522-lightspeed-vs-audeze-maxwell-2-60ef8e0b77ec.html
 g09|n42	logitech-g522-lightspeed-vs-buds-2-55747632480e.html
 g09|y32	logitech-g522-lightspeed-vs-buds-4-c66d51b263b6.html
+g09|n42	logitech-g522-lightspeed-vs-cmf-buds-2-55747632480e.html
 g09|n37	logitech-g522-lightspeed-vs-ear-3-480a10c70ffc.html
 g09|n01	logitech-g522-lightspeed-vs-galaxy-buds-4-pro-cfb2f82afdb5.html
 g09|n58	logitech-g522-lightspeed-vs-jbl-tune-770nc-31aa717d600b.html
@@ -5804,6 +5840,7 @@ g09|ss04	logitech-g522-lightspeed-vs-steelseries-arctis-nova-3-wireless-de0141d4
 g09|g29	logitech-g522-lightspeed-vs-steelseries-arctis-nova-3x-wireles-3f861658547a.html
 g09|g21	logitech-g522-lightspeed-vs-turtle-beach-atlas-air-bef6e670ff3b.html
 g30|n44	logitech-g733-lightspeed-vs-buds-pro-2-549db3273e7f.html
+g30|n44	logitech-g733-lightspeed-vs-cmf-buds-pro-2-549db3273e7f.html
 g30|n04	logitech-g733-lightspeed-vs-galaxy-buds-core-4c6116e2b512.html
 g30|p12	logitech-g733-lightspeed-vs-jbl-soundgear-clips-6466a1af7c11.html
 g30|p09	logitech-g733-lightspeed-vs-jbl-tune-beam-2-e7726e2ad465.html
@@ -7336,6 +7373,7 @@ g26|g47	razer-blackshark-v2-x-vs-steelseries-tusq-4049192dd034.html
 g26|y36	razer-blackshark-v2-x-vs-x3-777d2ba85604.html
 g05|g13	razer-blackshark-v3-pro-vs-audeze-maxwell-2-aee008d07acc.html
 g05|n44	razer-blackshark-v3-pro-vs-buds-pro-2-8585d45924df.html
+g05|n44	razer-blackshark-v3-pro-vs-cmf-buds-pro-2-8585d45924df.html
 g05|p11	razer-blackshark-v3-pro-vs-jbl-endurance-peak-4-708ae52c7178.html
 g05|g24	razer-blackshark-v3-pro-vs-jbl-quantum-810-wireless-ee5d89290027.html
 g05|rz04	razer-blackshark-v3-pro-vs-razer-blackshark-v2-hyperspeed-7bbfe91a3b37.html
@@ -7391,6 +7429,7 @@ rz01|x21	razer-blackshark-v3-x-hyperspeed-vs-tune-510bt-c430be6fc28f.html
 g42|p02	razer-hammerhead-hyperspeed-tws-vs-anker-soundcore-p31i-r60i-398621ae702f.html
 g42|y32	razer-hammerhead-hyperspeed-tws-vs-buds-4-6a149fa25a52.html
 g42|n44	razer-hammerhead-hyperspeed-tws-vs-buds-pro-2-66c7a113811c.html
+g42|n44	razer-hammerhead-hyperspeed-tws-vs-cmf-buds-pro-2-66c7a113811c.html
 g42|n37	razer-hammerhead-hyperspeed-tws-vs-ear-3-87f71c6755aa.html
 g42|n51	razer-hammerhead-hyperspeed-tws-vs-huawei-freebuds-se-4-anc-0824f44ca4ea.html
 g42|p11	razer-hammerhead-hyperspeed-tws-vs-jbl-endurance-peak-4-7d7507355801.html
@@ -9555,6 +9594,7 @@ n09|n36	soundcore-liberty-5-pro-vs-wf-1000xm6-d3b715ebef07.html
 n09|x24	soundcore-liberty-5-pro-vs-wf-c510-d66c0da2ae90.html
 n07|p24	soundcore-liberty-5-vs-anker-soundcore-p40i-9bd356b03761.html
 n07|n42	soundcore-liberty-5-vs-buds-2-e804434cc35b.html
+n07|n42	soundcore-liberty-5-vs-cmf-buds-2-e804434cc35b.html
 n07|n14	soundcore-liberty-5-vs-freebuds-pro-5-d5014ffe8b97.html
 n07|p18	soundcore-liberty-5-vs-honor-choice-earbuds-clip-2-pro-6837e9d0bc40.html
 n07|n52	soundcore-liberty-5-vs-huawei-freebuds-se-3-d3acace2cb5c.html
@@ -9626,6 +9666,7 @@ g28|x22	steelseries-arctis-nova-3p-wireles-vs-soundcore-r50i-nc-190ef48fb1de.htm
 g28|x21	steelseries-arctis-nova-3p-wireles-vs-tune-510bt-203030e33e97.html
 g28|p01	steelseries-arctis-nova-3p-wireles-vs-xiaomi-redmi-buds-8-pro-65c11fde41b3.html
 g29|n44	steelseries-arctis-nova-3x-wireles-vs-buds-pro-2-8473fc36e2d9.html
+g29|n44	steelseries-arctis-nova-3x-wireles-vs-cmf-buds-pro-2-8473fc36e2d9.html
 g29|g36	steelseries-arctis-nova-3x-wireles-vs-havit-gamenote-h2015-pro-2a930d77bfec.html
 g29|p18	steelseries-arctis-nova-3x-wireles-vs-honor-choice-earbuds-clip-2-pro-4086d3012101.html
 g29|n58	steelseries-arctis-nova-3x-wireles-vs-jbl-tune-770nc-e0efb87e0927.html

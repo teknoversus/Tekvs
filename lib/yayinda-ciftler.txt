@@ -2,6 +2,7 @@
 n24|n26	accentum-anc-vs-eah-az100-b51a25eb8385.html
 n24|y33	accentum-anc-vs-freebuds-pro-3-6eb43c52b040.html
 n24|n33	accentum-anc-vs-g-pro-x-2-lightspeed-7cd167160c25.html
+n24|x23	accentum-anc-vs-galaxy-buds3-0431522554ed.html
 n24|y30	accentum-anc-vs-live-pro-2-dfdb78aec592.html
 n24|y34	accentum-anc-vs-minor-iii-fa07ceb019d2.html
 n24|n69	accentum-anc-vs-shokz-opendots-one-0bacca79a022.html
@@ -32,6 +33,7 @@ ac10|n71	acer-nitro-gaming-headset-ii-nhw20-vs-jbl-tune-520bt-f3ca6d6c6f62.html
 ac10|p05	acer-nitro-gaming-headset-ii-nhw20-vs-jbl-tune-525bt-e8ee34a89d81.html
 ac10|p04	acer-nitro-gaming-headset-ii-nhw20-vs-jbl-tune-530bt-d48775a4b479.html
 ac10|p06	acer-nitro-gaming-headset-ii-nhw20-vs-jbl-tune-730bt-43424f9b2966.html
+ac10|n73	acer-nitro-gaming-headset-ii-nhw20-vs-qcy-buds-anc-ht15-c4214e0c5284.html
 ac10|n19	acer-nitro-gaming-headset-ii-nhw20-vs-t13-anc-ec8cba223792.html
 ac10|n20	acer-nitro-gaming-headset-ii-nhw20-vs-t13-pro-ec816e5d34df.html
 ac10|x21	acer-nitro-gaming-headset-ii-nhw20-vs-tune-510bt-dfc400fbe01f.html
@@ -56,6 +58,7 @@ amazon_20260924_014|monster_20260902	acer-nitro-v15-nh-qz7ey-005-vs-monster-abra
 amazon_20260924_014|amazon_20260924_latest_028	acer-nitro-v15-nh-qz7ey-005-vs-msi-vector-16-hx-ai-a2xwhg-091xtr-bf78571d7425.html
 amazon_20260924_014|y22	acer-nitro-v15-nh-qz7ey-005-vs-samsung-galaxy-book4-15-6-np750xgj-0d6f56dc26bd.html
 ac07|ac08	acer-predator-galea-311-vs-acer-predator-galea-315-cb0f8cbe9fca.html
+ac07|g19	acer-predator-galea-311-vs-corsair-hs80-max-wireless-9b30b5d9486b.html
 ac07|n04	acer-predator-galea-311-vs-galaxy-buds-core-e92d7fe542a1.html
 ac07|g36	acer-predator-galea-311-vs-havit-gamenote-h2015-pro-f85b332444b3.html
 ac07|n51	acer-predator-galea-311-vs-huawei-freebuds-se-4-anc-a1ab467f8fd6.html
@@ -63,6 +66,7 @@ ac07|g48	acer-predator-galea-311-vs-hyperx-cloud-earbuds-iii-s-3385a2c54200.html
 ac07|g32	acer-predator-galea-311-vs-hyperx-cloud-jet-c00b8314fa8a.html
 ac07|p25	acer-predator-galea-311-vs-jbl-tune-660nc-8ec414cc36c5.html
 ac07|p07	acer-predator-galea-311-vs-jbl-tune-680bt-nc-6097605e45f6.html
+ac07|p06	acer-predator-galea-311-vs-jbl-tune-730bt-f228594d6ac4.html
 ac07|n49	acer-predator-galea-311-vs-jbl-tune-buds-2-e93e3f3a406f.html
 ac07|p10	acer-predator-galea-311-vs-jbl-wave-beam-2-5f2f0d95713d.html
 ac07|n72	acer-predator-galea-311-vs-jbl-wave-flex-399d2b7a2709.html
@@ -88,6 +92,7 @@ ac09|p21	acer-predator-galea-330-vs-baseus-bowie-ma10-f1b0177de6a7.html
 ac09|n02	acer-predator-galea-330-vs-galaxy-buds-4-84c90c26c2e3.html
 ac09|n52	acer-predator-galea-330-vs-huawei-freebuds-se-3-d2a92211e4fb.html
 ac09|n51	acer-predator-galea-330-vs-huawei-freebuds-se-4-anc-e4c6a7cb3c3f.html
+ac09|g48	acer-predator-galea-330-vs-hyperx-cloud-earbuds-iii-s-d867cb70b8b2.html
 ac09|g33	acer-predator-galea-330-vs-jbl-quantum-360-wireless-1cda820892fb.html
 ac09|n71	acer-predator-galea-330-vs-jbl-tune-520bt-6835bc7a7593.html
 ac09|n49	acer-predator-galea-330-vs-jbl-tune-buds-2-7c9669ce3632.html
@@ -106,6 +111,7 @@ ac06|g24	acer-predator-galea-350-vs-jbl-quantum-810-wireless-c019c470d04a.html
 ac06|p25	acer-predator-galea-350-vs-jbl-tune-660nc-6d0086dcae5e.html
 ac06|p07	acer-predator-galea-350-vs-jbl-tune-680bt-nc-a73eca2bc414.html
 ac06|p03	acer-predator-galea-350-vs-qcy-melobuds-pro-ht08-d28ca12932ea.html
+ac06|g27	acer-predator-galea-350-vs-razer-barracuda-x-4855efdeaa41.html
 ac06|n70	acer-predator-galea-350-vs-soundpeats-capsule3-pro-b85d05a8af04.html
 ac06|ss06	acer-predator-galea-350-vs-steelseries-arctis-nova-1-9065851363d7.html
 ac06|g03	acer-predator-galea-350-vs-steelseries-arctis-nova-5-wireless-11eaa16e74c3.html
@@ -120,6 +126,7 @@ ac05|g24	acer-predator-galea-365-vs-jbl-quantum-810-wireless-622cc3be412b.html
 ac05|n63	acer-predator-galea-365-vs-marshall-major-v-7f030886faec.html
 ac05|p03	acer-predator-galea-365-vs-qcy-melobuds-pro-ht08-6916e27dabe1.html
 ac05|g27	acer-predator-galea-365-vs-razer-barracuda-x-4a583ff49eb0.html
+ac05|g42	acer-predator-galea-365-vs-razer-hammerhead-hyperspeed-tws-835a730c28c0.html
 ac05|n70	acer-predator-galea-365-vs-soundpeats-capsule3-pro-936b4132352b.html
 ac05|ss06	acer-predator-galea-365-vs-steelseries-arctis-nova-1-6b248b3739a8.html
 ac05|g28	acer-predator-galea-365-vs-steelseries-arctis-nova-3p-wireles-cf6439933bc9.html
@@ -132,6 +139,7 @@ ac04|g32	acer-predator-galea-370-vs-hyperx-cloud-jet-a3ad4daa25b8.html
 ac04|p25	acer-predator-galea-370-vs-jbl-tune-660nc-349bac826d89.html
 ac04|p07	acer-predator-galea-370-vs-jbl-tune-680bt-nc-702d3882eed6.html
 ac04|g27	acer-predator-galea-370-vs-razer-barracuda-x-4aafbdb75c19.html
+ac04|rz04	acer-predator-galea-370-vs-razer-blackshark-v2-hyperspeed-41e7b8a6d045.html
 ac04|rz02	acer-predator-galea-370-vs-razer-blackshark-v3-x-hyperspeed-f-061f67d12dba.html
 ac04|rz11	acer-predator-galea-370-vs-razer-kraken-kitty-v3-x-b7c335e56088.html
 ac04|rz08	acer-predator-galea-370-vs-razer-kraken-v4-a8e8b873ecc2.html
@@ -208,6 +216,7 @@ n43|p04	air-pro-4-vs-jbl-tune-530bt-f0dafbe07f92.html
 n43|p06	air-pro-4-vs-jbl-tune-730bt-2547cfa5ce5c.html
 n43|p08	air-pro-4-vs-jbl-wave-buds-2-cdb2f2d841cf.html
 n43|n72	air-pro-4-vs-jbl-wave-flex-1cc56f3daf04.html
+n43|ss06	air-pro-4-vs-steelseries-arctis-nova-1-c25d6f00d331.html
 n43|x21	air-pro-4-vs-tune-510bt-c1a699d4e38a.html
 n05|y28	airpods-4-anc-vs-airpods-4-c7f59e6a9e83.html
 n05|n26	airpods-4-anc-vs-eah-az100-5a4f15516489.html
@@ -312,6 +321,7 @@ p_new_022|p_suunto_027	amazfit-active-2-vs-suunto-run-988a0ab12752.html
 p_new_022|p_new_073	amazfit-active-2-vs-withings-scanwatch-light-47e765df5ddf.html
 p_new_022|p_xiaomi_009	amazfit-active-2-vs-xiaomi-watch-s3-3db077898f40.html
 p_new_022|p_new_025	amazfit-active-2-vs-xiaomi-watch-s4-b4c03a3336ac.html
+p_new_022|p_xiaomi_015	amazfit-active-2-vs-xiaomi-watch-s5-46mm-f0ec3be9cf13.html
 p_new_076|y53	amazfit-active-3-premium-vs-google-pixel-watch-2-7f5265dc1a1b.html
 p_amazfit_041|p_amazfit_043	amazfit-active-edge-vs-amazfit-active-2-square-ef3026e995cb.html
 p_amazfit_041|p_amazfit_050	amazfit-active-edge-vs-amazfit-cheetah-5e0a74e6dec2.html
@@ -322,6 +332,7 @@ p_amazfit_044|p_child_011	amazfit-active-max-vs-bilicra-connect-1cb0e2ffe311.htm
 p_amazfit_044|p_google_pixel_watch_001	amazfit-active-max-vs-google-pixel-watch-19be7fc92a80.html
 p_amazfit_044|p_google_pixel_watch_003	amazfit-active-max-vs-google-pixel-watch-3-cb7f8466e44b.html
 p_amazfit_044|p_google_pixel_watch_005	amazfit-active-max-vs-google-pixel-watch-5-3be7ad025a12.html
+p_amazfit_044|p_new_053	amazfit-active-max-vs-honor-watch-4-pro-d0ccb9986209.html
 p_amazfit_044|p_samsung_2018_samsung_galaxy_watch	amazfit-active-max-vs-samsung-galaxy-watch-31564e456ff2.html
 p_amazfit_044|p_samsung_2020_samsung_galaxy_watch3	amazfit-active-max-vs-samsung-galaxy-watch3-ab975ace41ad.html
 p_amazfit_044|p_child_022	amazfit-active-max-vs-xiaomi-mibro-z5-c87e771539be.html
@@ -364,10 +375,12 @@ p_amazfit_049|p_garmin_010	amazfit-balance-ultra-vs-garmin-forerunner-955-423dc1
 p_amazfit_049|p_huawei_2026_huawei_watch_buds_2	amazfit-balance-ultra-vs-huawei-watch-buds-2-84c514629e63.html
 p_amazfit_049|p_huawei_2023_huawei_watch_buds	amazfit-balance-ultra-vs-huawei-watch-buds-d4f37a77b80c.html
 p_amazfit_049|p_huawei_2025_huawei_watch_gt_7_pro	amazfit-balance-ultra-vs-huawei-watch-gt-7-pro-e324a62933db.html
+p_amazfit_049|p_huawei_2026_huawei_watch_gt_runner_2	amazfit-balance-ultra-vs-huawei-watch-gt-runner-2-48d8f705c5b1.html
 p_amazfit_049|p_huawei_2026_huawei_watch_kids_x1	amazfit-balance-ultra-vs-huawei-watch-kids-x1-f89ad3a679f7.html
 p_amazfit_049|p_huawei_2023_huawei_watch_ultimate	amazfit-balance-ultra-vs-huawei-watch-ultimate-25de2d7f198c.html
 p_amazfit_049|p_huawei_2023_huawei_watch_ultimate_design	amazfit-balance-ultra-vs-huawei-watch-ultimate-design-ccd97a17b252.html
 p_amazfit_049|p_xiaomi_005	amazfit-balance-ultra-vs-xiaomi-watch-s1-d95274b23725.html
+p_amazfit_046|p_new_068	amazfit-balance-vs-amazfit-gtr-4-fb8788619928.html
 p_amazfit_046|p_child_013	amazfit-balance-vs-dijikid-4-5g-66ac1d0f4b04.html
 p_amazfit_046|p_child_018	amazfit-balance-vs-havit-kw11-3a90791b7d89.html
 p_amazfit_046|p_child_020	amazfit-balance-vs-havit-kw15-cae74cf9660a.html
@@ -390,6 +403,10 @@ p_amazfit_029|p_amazfit_030	amazfit-bip-3-pro-vs-amazfit-bip-5-4aa505611643.html
 p_amazfit_029|p_amazfit_031	amazfit-bip-3-pro-vs-amazfit-bip-5-unity-653ea9c0b8f0.html
 p_amazfit_028|p_amazfit_029	amazfit-bip-3-vs-amazfit-bip-3-pro-7244d86106e8.html
 p_amazfit_028|p_amazfit_030	amazfit-bip-3-vs-amazfit-bip-5-a346339a3180.html
+p_amazfit_028|p_xiaomi_026	amazfit-bip-3-vs-redmi-watch-6-active-3909f2a0a8a9.html
+p_amazfit_028|p_xiaomi_016	amazfit-bip-3-vs-redmi-watch-a078cf00ca78.html
+p_amazfit_028|p_suunto_007	amazfit-bip-3-vs-suunto-ambit3-sport-ab09c0d792ff.html
+p_amazfit_028|y51	amazfit-bip-3-vs-xiaomi-smart-band-8-62e23c109023.html
 p_amazfit_031|p_amazfit_033	amazfit-bip-5-unity-vs-amazfit-t-rex-8a8b67b7e377.html
 p_amazfit_031|p_amazfit_034	amazfit-bip-5-unity-vs-amazfit-t-rex-pro-29c65ec7320e.html
 p_amazfit_030|p_amazfit_031	amazfit-bip-5-vs-amazfit-bip-5-unity-4b25f43710d0.html
@@ -413,6 +430,7 @@ p_amazfit_026|p_haylou_014	amazfit-bip-u-vs-haylou-rs5-ba9d87ca8b1d.html
 p_amazfit_026|p_honor_015	amazfit-bip-u-vs-honor-watch-x5i-405a6d9c60aa.html
 p_amazfit_026|p_huawei_2025_huawei_band_10	amazfit-bip-u-vs-huawei-band-10-59602bf79ca0.html
 p_amazfit_026|p_mibro_018	amazfit-bip-u-vs-mibro-a3-4810c969fa3b.html
+p_amazfit_026|p_xiaomi_016	amazfit-bip-u-vs-redmi-watch-f3c82d02a1ec.html
 p_amazfit_026|p_suunto_007	amazfit-bip-u-vs-suunto-ambit3-sport-5563ad54560c.html
 p_amazfit_026|p_zeblaze_028	amazfit-bip-u-vs-zeblaze-gts-3-8440bacab3c5.html
 p_amazfit_022|p_amazfit_023	amazfit-bip-vs-amazfit-bip-lite-24584925de25.html
@@ -445,6 +463,8 @@ p_amazfit_010|p_child_013	amazfit-gtr-3-vs-dijikid-4-5g-978aa769cbf0.html
 p_amazfit_010|p_haylou_005	amazfit-gtr-3-vs-haylou-rs3-c007ed0c5874.html
 p_amazfit_010|p_haylou_018	amazfit-gtr-3-vs-haylou-solar-neo-ca8f1d42cba6.html
 p_amazfit_010|p_recent_2026_020	amazfit-gtr-3-vs-honor-choice-watch-2-pro-4679dfda7bc0.html
+p_amazfit_010|p_new_051	amazfit-gtr-3-vs-honor-watch-5-ultra-cc9b48dc3224.html
+p_amazfit_010|p_huawei_2026_huawei_band_11	amazfit-gtr-3-vs-huawei-band-11-58564ef6d11a.html
 p_amazfit_010|p_huawei_2025_huawei_watch_fit_4	amazfit-gtr-3-vs-huawei-watch-fit-4-70b376889396.html
 p_amazfit_010|p_huawei_2022_huawei_watch_gt_3_se	amazfit-gtr-3-vs-huawei-watch-gt-3-se-fcb6027eb833.html
 p_amazfit_010|p_xiaomi_020	amazfit-gtr-3-vs-redmi-watch-3-active-802de503d06d.html
@@ -460,6 +480,7 @@ p_amazfit_058|p_amazfit_060	amazfit-gtr-4-pro-vs-amazfit-band-7-51c18b560fbb.htm
 p_new_068|x7	amazfit-gtr-4-vs-amazfit-gts-4-a5cd9dd9ea2c.html
 p_new_068|y50	amazfit-gtr-4-vs-apple-watch-se-2-nesil-3ae4e27ad903.html
 p_new_068|p_samsung_2018_samsung_galaxy_watch	amazfit-gtr-4-vs-samsung-galaxy-watch-00726fb6a043.html
+p_new_068|p_suunto_027	amazfit-gtr-4-vs-suunto-run-344709b461e4.html
 p_new_068|p_xiaomi_005	amazfit-gtr-4-vs-xiaomi-watch-s1-ebbf170c8ae2.html
 p_new_068|p_recent_2026_008	amazfit-gtr-4-vs-xiaomi-watch-s5-9a9c6a46c2ef.html
 p_new_068|p_zeblaze_007	amazfit-gtr-4-vs-zeblaze-stratos-3-pro-efa67ac50b2b.html
@@ -469,6 +490,7 @@ p_new_069|p_new_070	amazfit-gtr-mini-vs-fitbit-versa-4-928287ed37aa.html
 p_new_069|p_recent_2026_021	amazfit-gtr-mini-vs-honor-choice-kids-watch-plus-35b2512e51eb.html
 p_new_069|y55	amazfit-gtr-mini-vs-honor-watch-gs-4-eef8ba124d25.html
 p_new_069|x32	amazfit-gtr-mini-vs-huawei-watch-gt-5-4133b949dceb.html
+p_new_069|p_tcl_003	amazfit-gtr-mini-vs-tcl-kids-watch-k5-c6b874d17aa9.html
 p_new_069|p_zeblaze_007	amazfit-gtr-mini-vs-zeblaze-stratos-3-pro-eafdf08771f7.html
 p_new_069|p_zeblaze_009	amazfit-gtr-mini-vs-zeblaze-stratos-4-d84e49ea2090.html
 p_new_069|p_zeblaze_010	amazfit-gtr-mini-vs-zeblaze-stratos-4-pro-3049cf1afe1f.html
@@ -481,6 +503,7 @@ p_amazfit_017|p_amazfit_040	amazfit-gts-2-vs-amazfit-active-c59608049ad1.html
 p_amazfit_017|p_honor_018	amazfit-gts-2-vs-honor-watch-5-racing-5a9a751bba7b.html
 p_amazfit_017|p_mibro_023	amazfit-gts-2-vs-mibro-gs-explorer-s-468ba31799be.html
 p_amazfit_017|p_new_075	amazfit-gts-2-vs-oppo-watch-free-dce7e7ae4479.html
+p_amazfit_017|p_new_061	amazfit-gts-2-vs-redmi-watch-4-a979b23d609b.html
 p_amazfit_017|p_xiaomi_022	amazfit-gts-2-vs-redmi-watch-5-52c3ad2ddc26.html
 p_amazfit_017|p_child_017	amazfit-gts-2-vs-reeder-kiddo-2-05b098cfed8e.html
 p_amazfit_017|p_child_016	amazfit-gts-2-vs-reeder-kiddo-3f090d3e2291.html
@@ -539,6 +562,7 @@ p_new_024|s6	amazfit-t-rex-ultra-2-vs-apple-watch-series-11-42mm-1d85693a4402.ht
 p_amazfit_036|p_amazfit_044	amazfit-t-rex-ultra-vs-amazfit-active-max-c1c3d2c8c353.html
 p_amazfit_036|p_amazfit_046	amazfit-t-rex-ultra-vs-amazfit-balance-0b01ee732ae9.html
 p_amazfit_036|p_new_068	amazfit-t-rex-ultra-vs-amazfit-gtr-4-57abe7a2ffd2.html
+p_amazfit_036|x7	amazfit-t-rex-ultra-vs-amazfit-gts-4-10ac1b4ee880.html
 p_amazfit_036|p_new_029	amazfit-t-rex-ultra-vs-fitbit-sense-2-832bc374d5bd.html
 p_amazfit_036|p_huawei_2026_huawei_watch_buds_2	amazfit-t-rex-ultra-vs-huawei-watch-buds-2-1d19d8bbb721.html
 p_amazfit_036|p_huawei_2023_huawei_watch_gt_4	amazfit-t-rex-ultra-vs-huawei-watch-gt-4-0ce2151e14cb.html
@@ -571,6 +595,7 @@ p02|p13	anker-soundcore-p31i-r60i-vs-sony-wh-ch520-fb8b26a28740.html
 p24|p25	anker-soundcore-p40i-vs-jbl-tune-660nc-3ec551648d55.html
 p24|rz01	anker-soundcore-p40i-vs-razer-blackshark-v3-x-hyperspeed-17c76d2394c0.html
 p24|x22	anker-soundcore-p40i-vs-soundcore-r50i-nc-4ea0ff52d944.html
+p24|ss04	anker-soundcore-p40i-vs-steelseries-arctis-nova-3-wireless-e75e5d3007e8.html
 p24|x21	anker-soundcore-p40i-vs-tune-510bt-9b418e093e49.html
 p15|p19	apple-airpods-5-ve-kablosuz-sarj-k-vs-jabra-evolve2-85-usb-a-663554729468.html
 p15|rz15	apple-airpods-5-ve-kablosuz-sarj-k-vs-razer-hammerhead-pro-hyperspeed-fe1d2c6f3699.html
@@ -641,6 +666,7 @@ apple-ipad-air-3-nesil|apple-ipad-pro-12-9-4-nesil	apple-ipad-air-3-nesil-vs-app
 apple-ipad-air-3-nesil|xiaomi-pad-5-pro-12-4	apple-ipad-air-3-nesil-vs-xiaomi-pad-5-pro-12-4-98b5d4eaf2f3.html
 apple-ipad-air-3-nesil|xiaomi-pad-6-pro	apple-ipad-air-3-nesil-vs-xiaomi-pad-6-pro-58a4d12ec397.html
 h23|y44	apple-ipad-air-4-nesil-vs-apple-ipad-10-nesil-2961bf4d3fa9.html
+h23|t21	apple-ipad-air-4-nesil-vs-apple-ipad-11-a16-b06c8d98d2df.html
 h23|y45	apple-ipad-air-4-nesil-vs-apple-ipad-mini-7-nesil-eb30f4dd11db.html
 h23|s3	apple-ipad-air-4-nesil-vs-apple-ipad-pro-m5-11-10582fbd7257.html
 h23|n9	apple-ipad-air-4-nesil-vs-honor-magicpad-4-1505d25be8ea.html
@@ -657,6 +683,10 @@ apple-ipad-mini-5-nesil|xiaomi-pad-4	apple-ipad-mini-5-nesil-vs-xiaomi-pad-4-f43
 apple-ipad-mini-5-nesil|xiaomi-pad-5-pro-12-4	apple-ipad-mini-5-nesil-vs-xiaomi-pad-5-pro-12-4-cf12a85f5a41.html
 apple-ipad-mini-5-nesil|xiaomi-pad-6-pro	apple-ipad-mini-5-nesil-vs-xiaomi-pad-6-pro-63ba221fa29a.html
 y45|y48	apple-ipad-mini-7-nesil-vs-huawei-matepad-pro-13-2-11d3fb3af8f3.html
+apple-ipad-mini-8-oled|huawei_matepad_pro_max_132	apple-ipad-mini-8-nesil-oled-vs-huawei-matepad-pro-max-13-2-0fd6257762a1.html
+apple-ipad-mini-8-oled|t38	apple-ipad-mini-8-nesil-oled-vs-samsung-galaxy-tab-s10-94697c13d981.html
+apple-ipad-mini-8-oled|sam_s8plus	apple-ipad-mini-8-nesil-oled-vs-samsung-galaxy-tab-s8-63a00741717a.html
+apple-ipad-mini-8-oled|t41	apple-ipad-mini-8-nesil-oled-vs-samsung-galaxy-tab-s9-c5063925f78e.html
 apple-ipad-pro-11-2-nesil|apple-ipad-pro-12-9-3-nesil	apple-ipad-pro-11-2-nesil-vs-apple-ipad-pro-12-9-3-nesil-f42277fac295.html
 apple-ipad-pro-11-2-nesil|apple-ipad-pro-12-9-4-nesil	apple-ipad-pro-11-2-nesil-vs-apple-ipad-pro-12-9-4-nesil-766e2e2d51a4.html
 apple-ipad-pro-11-2-nesil|lenovo-tab-m8-4th-gen	apple-ipad-pro-11-2-nesil-vs-lenovo-tab-m8-4th-gen-8544115b432a.html
@@ -679,6 +709,7 @@ h21|t22	apple-ipad-pro-m2-11-vs-apple-ipad-air-11-m3-47460bdd9f01.html
 h21|h23	apple-ipad-pro-m2-11-vs-apple-ipad-air-4-nesil-46b9cf93063b.html
 h21|h22	apple-ipad-pro-m2-11-vs-apple-ipad-pro-m1-11-545406c333f8.html
 h21|s3	apple-ipad-pro-m2-11-vs-apple-ipad-pro-m5-11-152c0a43f9c0.html
+h21|n9	apple-ipad-pro-m2-11-vs-honor-magicpad-4-a6707710c16c.html
 h21|hua12x8	apple-ipad-pro-m2-11-vs-huawei-matepad-12-x-b117a2571fbc.html
 h21|t39	apple-ipad-pro-m2-11-vs-samsung-galaxy-tab-s10-ultra-a58c5ff6bed1.html
 h21|n12	apple-ipad-pro-m2-11-vs-samsung-galaxy-tab-s11-ultra-2177761a56cf.html
@@ -817,7 +848,14 @@ p_2026090501|trend_2026090564	apple-macbook-pro-14-m5-vs-game-garaj-slayer-r9m3d
 p_2026090501|trend_2026090528	apple-macbook-pro-14-m5-vs-game-garaj-slayer-r9t-5070ti-c2-652836e1d0d9.html
 p_2026090501|trend_2026090508	apple-macbook-pro-14-m5-vs-hp-omen-16-am0044nt-cd8m2ea-7f8ae98b120f.html
 p_2026090501|x16	apple-macbook-pro-14-m5-vs-monster-abra-a5-v21-6-9d0eb47bf16d.html
+apple-macbook-pro-14-m6|comp_20260924_11	apple-macbook-pro-14-m6-vs-dell-pro-15-essential-pv15250-rplu-8f043e440fc6.html
+apple-macbook-pro-14-m6|comp_20260924_15	apple-macbook-pro-14-m6-vs-lenovo-ideapad-gaming-3-82sa0063tx-b89a8f43dc26.html
+apple-macbook-pro-14-m6|trend_2026090530	apple-macbook-pro-14-m6-vs-lenovo-thinkbook-16p-g6-21u00014tx-813028c3cafe.html
+apple-macbook-pro-14-proled-m5-pro|x13	apple-macbook-pro-14-proled-xdr-m5-vs-asus-rog-strix-g16-f8bb79fe5d80.html
+apple-macbook-pro-14-proled-m5-pro|laptop_20260924_009	apple-macbook-pro-14-proled-xdr-m5-vs-casper-excalibur-g915-356h-ef60a-c-b97c9d7c72fc.html
+apple-macbook-pro-14-proled-m5-pro|y26	apple-macbook-pro-14-proled-xdr-m5-vs-hp-elitebook-840-g10-66861a4fb3b7.html
 y21|y26	apple-macbook-pro-16-m3-pro-vs-hp-elitebook-840-g10-33e7780b452f.html
+amazon_20260924_007|apple-macbook-pro-14-proled-m5-pro	apple-macbook-pro-laptop-m5-pro-ci-vs-apple-macbook-pro-14-proled-xdr-m5-2bc0ecc6a4a8.html
 amazon_20260924_007|laptop_20260924_017	apple-macbook-pro-laptop-m5-pro-ci-vs-asus-rog-strix-g18-g815lr-tt341w-54e5ca79e17f.html
 amazon_20260924_007|laptop_20260924_009	apple-macbook-pro-laptop-m5-pro-ci-vs-casper-excalibur-g915-356h-ef60a-c-b0298a01e647.html
 amazon_20260924_007|laptop_20260924_019	apple-macbook-pro-laptop-m5-pro-ci-vs-casper-excalibur-g915-356h-en60a-c-5b3fad511de4.html
@@ -878,6 +916,8 @@ p_new_032|p_new_044	apple-watch-series-10-46mm-vs-suunto-ocean-230ed831ba7b.html
 p_new_032|p_new_074	apple-watch-series-10-46mm-vs-ticwatch-atlas-904f031551fb.html
 p_new_032|p_new_057	apple-watch-series-10-46mm-vs-ticwatch-pro-5-enduro-e0fa20678080.html
 h24|p_new_076	apple-watch-series-10-vs-amazfit-active-3-premium-74391e0ae786.html
+h24|p_new_006	apple-watch-series-10-vs-amazfit-balance-2-f9c67bea2b74.html
+h24|p_new_067	apple-watch-series-10-vs-amazfit-cheetah-pro-2a100bb436ef.html
 h24|y50	apple-watch-series-10-vs-apple-watch-se-2-nesil-26dbb655fd8c.html
 h24|p_new_032	apple-watch-series-10-vs-apple-watch-series-10-46mm-1f9fb7210da5.html
 h24|s6	apple-watch-series-10-vs-apple-watch-series-11-42mm-095449d2ffdc.html
@@ -950,20 +990,25 @@ p_apple_2019_apple_watch_series_5|p_zeblaze_055	apple-watch-series-5-vs-zeblaze-
 h29|p_new_034	apple-watch-series-6-vs-apple-watch-se-2-nesil-44mm-9a4797393f07.html
 h29|y50	apple-watch-series-6-vs-apple-watch-se-2-nesil-4aed1f50917b.html
 h29|p_apple_2026_apple_watch_series_12	apple-watch-series-6-vs-apple-watch-series-12-2916887d47b7.html
+h29|p_new_045	apple-watch-series-6-vs-coros-pace-3-03217c800fa7.html
 h29|p_new_070	apple-watch-series-6-vs-fitbit-versa-4-e315577b1f15.html
 h29|p_garmin_029	apple-watch-series-6-vs-garmin-instinct-3-61297527e617.html
 h29|p_garmin_032	apple-watch-series-6-vs-garmin-lily-2-d6882d5dabcd.html
 h29|p_new_065	apple-watch-series-6-vs-huawei-watch-4-25ca989a9a53.html
 h29|p_huawei_2025_huawei_watch_5	apple-watch-series-6-vs-huawei-watch-5-3f2657427985.html
+h29|p_huawei_2025_huawei_watch_gt_7	apple-watch-series-6-vs-huawei-watch-gt-7-6aff661537c1.html
 h29|p_new_050	apple-watch-series-6-vs-polar-ignite-3-2efc88081a3a.html
 h29|p_new_049	apple-watch-series-6-vs-polar-pacer-pro-d8d85257b84b.html
 h29|p_samsung_2018_samsung_galaxy_watch	apple-watch-series-6-vs-samsung-galaxy-watch-8c741d5b8978.html
 h29|p_samsung_2024_samsung_galaxy_watch_fe	apple-watch-series-6-vs-samsung-galaxy-watch-fe-2bda6926a535.html
 h29|p_samsung_2022_samsung_galaxy_watch5_pro	apple-watch-series-6-vs-samsung-galaxy-watch5-pro-6312ddbd6e9a.html
 h29|p_samsung_2023_samsung_galaxy_watch6	apple-watch-series-6-vs-samsung-galaxy-watch6-3304ac78adf0.html
+h29|p_suunto_025	apple-watch-series-6-vs-suunto-5-peak-4189dfa2ced9.html
+h29|p_new_063	apple-watch-series-6-vs-xiaomi-watch-2-646fddf4dc8c.html
 h29|p_xiaomi_005	apple-watch-series-6-vs-xiaomi-watch-s1-023fed58204a.html
 h29|p_zeblaze_043	apple-watch-series-6-vs-zeblaze-btalk-4-pro-7f2fdc2501b3.html
 h28|p_amazfit_049	apple-watch-series-7-vs-amazfit-balance-ultra-e69db8551e20.html
+h28|y50	apple-watch-series-7-vs-apple-watch-se-2-nesil-4420961cd5d2.html
 h28|h29	apple-watch-series-7-vs-apple-watch-series-6-7a2ae0bdd9d6.html
 h28|p_garmin_032	apple-watch-series-7-vs-garmin-lily-2-bf4d29b2c21a.html
 h28|p_huawei_2023_huawei_watch_buds	apple-watch-series-7-vs-huawei-watch-buds-7ad8303da8d3.html
@@ -974,6 +1019,7 @@ h28|p_samsung_2024_samsung_galaxy_watch_fe	apple-watch-series-7-vs-samsung-galax
 h28|p_samsung_2023_samsung_galaxy_watch6	apple-watch-series-7-vs-samsung-galaxy-watch6-bd09ba60c4f3.html
 h27|p_amazfit_049	apple-watch-series-8-vs-amazfit-balance-ultra-ae61ed60b475.html
 h27|p_new_034	apple-watch-series-8-vs-apple-watch-se-2-nesil-44mm-5ae2314dd641.html
+h27|y50	apple-watch-series-8-vs-apple-watch-se-2-nesil-487f1b93b23f.html
 h27|h29	apple-watch-series-8-vs-apple-watch-series-6-fe073cff0127.html
 h27|h28	apple-watch-series-8-vs-apple-watch-series-7-fe8931ba6b26.html
 h27|p_new_065	apple-watch-series-8-vs-huawei-watch-4-e6a73ccf15a0.html
@@ -982,10 +1028,13 @@ h27|p_new_054	apple-watch-series-8-vs-oneplus-watch-2r-bc514c03f181.html
 h27|p_new_049	apple-watch-series-8-vs-polar-pacer-pro-daf632766e95.html
 h27|p_new_042	apple-watch-series-8-vs-suunto-race-s-2ebac04e38ce.html
 h25|p_new_067	apple-watch-series-9-vs-amazfit-cheetah-pro-18139c4a3b4b.html
+h25|p_new_034	apple-watch-series-9-vs-apple-watch-se-2-nesil-44mm-f2a3c7e50d20.html
+h25|y50	apple-watch-series-9-vs-apple-watch-se-2-nesil-9d1313beb4c5.html
 h25|s6	apple-watch-series-9-vs-apple-watch-series-11-42mm-11969e4c3419.html
 h25|h28	apple-watch-series-9-vs-apple-watch-series-7-8b27d92fe893.html
 h25|h27	apple-watch-series-9-vs-apple-watch-series-8-05f211b1ba1e.html
 h25|p_new_035	apple-watch-series-9-vs-garmin-venu-3-267db9858943.html
+h25|y53	apple-watch-series-9-vs-google-pixel-watch-2-621323d9732b.html
 h25|p_new_064	apple-watch-series-9-vs-huawei-watch-4-pro-4f292eabe50a.html
 h25|y54	apple-watch-series-9-vs-oneplus-watch-2-d8c393fa36c4.html
 h25|p_new_054	apple-watch-series-9-vs-oneplus-watch-2r-916575a496f1.html
@@ -1028,6 +1077,7 @@ h26|y50	apple-watch-ultra-vs-apple-watch-se-2-nesil-4664dde606a8.html
 h26|p_new_033	apple-watch-ultra-vs-apple-watch-ultra-2-18b980903c6f.html
 h26|p_apple_2026_apple_watch_ultra_4	apple-watch-ultra-vs-apple-watch-ultra-4-e7fcc6f9cdce.html
 h26|p_new_047	apple-watch-ultra-vs-coros-apex-2-pro-c252f7729c9d.html
+h26|p_new_048	apple-watch-ultra-vs-coros-vertix-2s-58c7b8d25846.html
 h26|p_garmin_040	apple-watch-ultra-vs-garmin-epix-pro-2f86e420273c.html
 h26|p_new_039	apple-watch-ultra-vs-garmin-epix-pro-gen-2-c402e727bb26.html
 h26|x33	apple-watch-ultra-vs-garmin-forerunner-165-1f94188c4158.html
@@ -1153,6 +1203,7 @@ g16|g35	asus-rog-delta-ii-vs-sony-pulse-3d-e14237a1ff78.html
 g16|n62	asus-rog-delta-ii-vs-soundcore-life-q30-d3716b274dfa.html
 g16|x22	asus-rog-delta-ii-vs-soundcore-r50i-nc-b82f888339b7.html
 g16|g21	asus-rog-delta-ii-vs-turtle-beach-atlas-air-5a2310a8f313.html
+comp_20260924_18|p_2026090508	asus-rog-flow-z13-gz302ea-ru004w-vs-asus-proart-p16-h7606wp-5feed2b76538.html
 comp_20260924_18|trend_2026090501	asus-rog-flow-z13-gz302ea-ru004w-vs-asus-rog-strix-g16-g614pr-rv052-5fbb97f26dd9.html
 comp_20260924_18|trend_2026090543	asus-rog-flow-z13-gz302ea-ru004w-vs-casper-excalibur-g915-356h-ex70a-c-68cd8aa5cd53.html
 comp_20260924_18|trend_2026090568	asus-rog-flow-z13-gz302ea-ru004w-vs-lenovo-legion-5-15iax10-83f0008btr-e679ed1736c5.html
@@ -1489,6 +1540,7 @@ g39|p06	baseus-z1-aequr-gh02-vs-jbl-tune-730bt-5545af9d8682.html
 g39|n72	baseus-z1-aequr-gh02-vs-jbl-wave-flex-e96bac4cd813.html
 g39|p23	baseus-z1-aequr-gh02-vs-qcy-t20-ailypods-37441b427bdc.html
 g39|g47	baseus-z1-aequr-gh02-vs-steelseries-tusq-c93b5217b45a.html
+g39|n19	baseus-z1-aequr-gh02-vs-t13-anc-46dee4081b93.html
 g39|x21	baseus-z1-aequr-gh02-vs-tune-510bt-1a9528c04fc5.html
 n21|n43	bass-bp1-pro-vs-air-pro-4-ea4f41b98e09.html
 n21|n75	bass-bp1-pro-vs-anker-soundcore-k20i-8ac6cb0076a0.html
@@ -1499,6 +1551,7 @@ n21|n74	bass-bp1-pro-vs-huawei-freebuds-se-2-d5c62950b70c.html
 n21|p06	bass-bp1-pro-vs-jbl-tune-730bt-b03447482f98.html
 n21|p22	bass-bp1-pro-vs-qcy-t13-anc-2-680da4bb45d0.html
 n21|p23	bass-bp1-pro-vs-qcy-t20-ailypods-c661ee9c784f.html
+n21|ss06	bass-bp1-pro-vs-steelseries-arctis-nova-1-dce7ccbaf1fe.html
 n21|y36	bass-bp1-pro-vs-x3-fb35f0c86dcd.html
 n64|p15	beats-studio-pro-vs-apple-airpods-5-ve-kablosuz-sarj-k-73a7e20c22d4.html
 n64|n65	beats-studio-pro-vs-bose-quietcomfort-headphones-9074a09d6d07.html
@@ -1639,6 +1692,7 @@ c16|s17	canon-eos-r1-vs-sony-alpha-9-iii-b22c54c8e3d5.html
 c16|final04	canon-eos-r1-vs-sony-fx5-32c9f19275fa.html
 c16|trend06	canon-eos-r1-vs-sony-rx10-v-2d482ac368e7.html
 c16|s19	canon-eos-r1-vs-sony-rx1r-iii-3024dffcf754.html
+add14|retro02	canon-eos-r10-vs-canon-powershot-sx740-hs-75d1b5aeae59.html
 add14|add23	canon-eos-r10-vs-canon-powershot-v1-a67451ddd38f.html
 add14|y42	canon-eos-r10-vs-dji-osmo-pocket-3-391ab9ad5938.html
 add14|trend04	canon-eos-r10-vs-dji-osmo-pocket-4-befb6e407ec0.html
@@ -1815,6 +1869,7 @@ laptop_20260924_020|trend_2026090537	casper-excalibur-g915-356h-ex60a-c-vs-msi-s
 laptop_20260924_020|trend_2026090544	casper-excalibur-g915-356h-ex60a-c-vs-msi-stealth-a16-ai-b3wi-003tr-54304ffdeb81.html
 trend_2026090543|x17	casper-excalibur-g915-356h-ex70a-c-vs-casper-excalibur-g915-1362-8n70a-c-3d7dbd6976e4.html
 trend_2026090543|x17	casper-excalibur-g915-356h-ex70a-c-vs-casper-excalibur-g915-1362-cq70a-c-3d7dbd6976e4.html
+trend_2026090543|trend_2026090569	casper-excalibur-g915-356h-ex70a-c-vs-msi-cyborg-17-b13wfkga94-092xtra94-7db89cebc120.html
 comp_20260924_06|x14	casper-nirvana-c550-1235-8v00t-g-f-vs-acer-aspire-5-a515-56g-nx-at1ey-00-4bf6e2882cb0.html
 comp_20260924_06|trend_2026090519	casper-nirvana-c550-1235-8v00t-g-f-vs-asus-tuf-gaming-a16-fa607nuq-rl048-22cec58ea201.html
 comp_20260924_06|comp_20260924_09	casper-nirvana-c550-1235-8v00t-g-f-vs-dell-alienware-16-aurora-ac16250-r-db06bae9f0ad.html
@@ -1887,6 +1942,7 @@ p_new_045|y53	coros-pace-3-vs-google-pixel-watch-2-044284f4dbf4.html
 p_new_045|p_new_065	coros-pace-3-vs-huawei-watch-4-6854aeeeb1d6.html
 p_new_045|p_new_050	coros-pace-3-vs-polar-ignite-3-46c3ad2b2525.html
 p_new_045|p_samsung_2018_samsung_galaxy_watch	coros-pace-3-vs-samsung-galaxy-watch-17b190305161.html
+p_new_045|p_suunto_025	coros-pace-3-vs-suunto-5-peak-82517e0093ec.html
 p_new_045|p_new_063	coros-pace-3-vs-xiaomi-watch-2-91c856cfb74c.html
 p_new_045|p_new_062	coros-pace-3-vs-xiaomi-watch-2-pro-8b64b0f5a8a7.html
 p_new_046|p_new_055	coros-pace-pro-vs-oppo-watch-x2-9e01f6c34b9b.html
@@ -1905,6 +1961,7 @@ g19|p07	corsair-hs80-max-wireless-vs-jbl-tune-680bt-nc-4d7f0a297259.html
 g19|p06	corsair-hs80-max-wireless-vs-jbl-tune-730bt-bd13e27d7b1b.html
 g19|p10	corsair-hs80-max-wireless-vs-jbl-wave-beam-2-f9aaff5a804b.html
 g19|p08	corsair-hs80-max-wireless-vs-jbl-wave-buds-2-762e0f6f6956.html
+g19|n72	corsair-hs80-max-wireless-vs-jbl-wave-flex-c47b04d75660.html
 g19|g31	corsair-hs80-max-wireless-vs-logitech-g321-lightspeed-0c4140316f06.html
 g19|g27	corsair-hs80-max-wireless-vs-razer-barracuda-x-7d476d5fa08c.html
 g19|ss06	corsair-hs80-max-wireless-vs-steelseries-arctis-nova-1-b470e8252075.html
@@ -2046,7 +2103,9 @@ p_child_013|p_new_060	dijikid-4-5g-vs-cmf-watch-pro-890c39ced63a.html
 p_child_013|p_child_018	dijikid-4-5g-vs-havit-kw11-8b6e2f88fa0c.html
 p_child_013|p_child_020	dijikid-4-5g-vs-havit-kw15-5e73d6abf353.html
 p_child_013|p_haylou_013	dijikid-4-5g-vs-haylou-watch-2-pro-cfbdcb622d02.html
+p_child_013|p_huawei_2026_huawei_band_11_pro	dijikid-4-5g-vs-huawei-band-11-pro-2d41cab69b33.html
 p_child_013|p_huawei_2025_huawei_watch_fit_4	dijikid-4-5g-vs-huawei-watch-fit-4-41db2afc8000.html
+p_child_013|p_xiaomi_019	dijikid-4-5g-vs-redmi-watch-3-17f218c8a424.html
 p_child_013|p_new_061	dijikid-4-5g-vs-redmi-watch-4-fe4833b07774.html
 p_child_013|p_new_079	dijikid-4-5g-vs-redmi-watch-5-lite-b481ffa101bc.html
 p_child_013|p_xiaomi_027	dijikid-4-5g-vs-redmi-watch-6-lite-01848dd22090.html
@@ -2204,6 +2263,7 @@ n37|n57	ear-3-vs-sony-wh-ch720n-be1cf98793b8.html
 n37|n61	ear-3-vs-soundcore-space-q45-49b715c96aad.html
 n37|ss03	ear-3-vs-steelseries-arctis-nova-pro-402607368cf7.html
 n37|n39	ear-3-vs-tour-pro-3-b0d9f7551a83.html
+p16|ss06	earfun-air-pro-4i-vs-steelseries-arctis-nova-1-510f08692a5b.html
 p16|x21	earfun-air-pro-4i-vs-tune-510bt-11f014160874.html
 laptop_20260924_015|trend_2026090547	erazer-beast-16-x10-md600093-vs-asus-rog-strix-scar-18-g835lxg-tq3-a8039a1f7435.html
 laptop_20260924_015|trend_2026090541	erazer-beast-16-x10-md600093-vs-asus-rog-strix-scar-18-g835lxg-tq5-446b95c9a4eb.html
@@ -2487,6 +2547,7 @@ p_garmin_025|p_new_040	garmin-f-nix-8-vs-garmin-forerunner-955-solar-f64a8634446
 p_garmin_025|p_garmin_029	garmin-f-nix-8-vs-garmin-instinct-3-bb69326e8fa6.html
 p_garmin_025|p_garmin_030	garmin-f-nix-8-vs-garmin-instinct-crossover-55cfae3da8be.html
 p_garmin_025|p_garmin_042	garmin-f-nix-8-vs-garmin-tactix-8-cb2834f94a76.html
+p_garmin_025|p_new_037	garmin-f-nix-8-vs-garmin-venu-x1-dfc4177a6205.html
 p_garmin_025|p_new_001	garmin-f-nix-8-vs-google-pixel-watch-4-8e0e118287ba.html
 p_garmin_025|p_new_011	garmin-f-nix-8-vs-samsung-galaxy-watch9-44mm-9048003d4e01.html
 p_garmin_025|p_recent_2026_008	garmin-f-nix-8-vs-xiaomi-watch-s5-e72e165ddd9f.html
@@ -2501,6 +2562,7 @@ p_new_019|p_new_044	garmin-fenix-8-vs-suunto-ocean-dc9a1d56d1ca.html
 p_new_019|p_recent_2026_008	garmin-fenix-8-vs-xiaomi-watch-s5-9c6106c57255.html
 x33|x7	garmin-forerunner-165-vs-amazfit-gts-4-d1cf1b89c545.html
 x33|y54	garmin-forerunner-165-vs-oneplus-watch-2-20157cd20b5f.html
+p_garmin_004|p_recent_2026_003	garmin-forerunner-170-vs-galaxy-watch9-917fbf3f52d1.html
 p_garmin_004|p_garmin_029	garmin-forerunner-170-vs-garmin-instinct-3-fd4ffc20bf6f.html
 p_garmin_004|p_garmin_050	garmin-forerunner-170-vs-garmin-swim-2-17d9f282d778.html
 p_garmin_004|p_garmin_015	garmin-forerunner-170-vs-garmin-v-voactive-6-ab6cf973a194.html
@@ -2525,6 +2587,8 @@ p_garmin_005|p_garmin_032	garmin-forerunner-245-vs-garmin-lily-2-b73932605d19.ht
 p_garmin_005|p_huawei_2023_huawei_watch_buds	garmin-forerunner-245-vs-huawei-watch-buds-1eac86111cec.html
 p_garmin_005|p_huawei_2025_huawei_watch_gt_7_pro	garmin-forerunner-245-vs-huawei-watch-gt-7-pro-d39893a561f0.html
 p_garmin_005|p_suunto_029	garmin-forerunner-245-vs-suunto-vertical-2-2dfa326fd86c.html
+p_garmin_006|p_garmin_047	garmin-forerunner-255-vs-garmin-descent-g1-bdd2603f5554.html
+p_garmin_006|p_garmin_025	garmin-forerunner-255-vs-garmin-f-nix-8-1b8390e98091.html
 p_garmin_006|p_new_081	garmin-forerunner-255-vs-garmin-forerunner-55-4a44f2901102.html
 p_garmin_006|p_garmin_010	garmin-forerunner-255-vs-garmin-forerunner-955-201384e70407.html
 p_garmin_006|p_garmin_011	garmin-forerunner-255-vs-garmin-forerunner-965-ca8e9ea886fd.html
@@ -2533,6 +2597,7 @@ p_garmin_006|p_garmin_042	garmin-forerunner-255-vs-garmin-tactix-8-ef55da26ba3e.
 p_garmin_006|p_huawei_2023_huawei_watch_ultimate_design	garmin-forerunner-255-vs-huawei-watch-ultimate-design-62ff9b9f4fb1.html
 p_garmin_006|p_huawei_2023_huawei_watch_ultimate	garmin-forerunner-255-vs-huawei-watch-ultimate-e78eeec2c35e.html
 p_garmin_006|p_suunto_029	garmin-forerunner-255-vs-suunto-vertical-2-b7e3c9457cff.html
+p_garmin_006|p_recent_2026_008	garmin-forerunner-255-vs-xiaomi-watch-s5-aaa2ee9d1246.html
 p_new_020|p_new_033	garmin-forerunner-265-vs-apple-watch-ultra-2-9a3dc44fa4c3.html
 p_new_020|p_new_047	garmin-forerunner-265-vs-coros-apex-2-pro-9c478c93bc42.html
 p_new_020|p_new_038	garmin-forerunner-265-vs-garmin-enduro-3-0785fe72e3df.html
@@ -2544,6 +2609,7 @@ p_new_020|p_new_043	garmin-forerunner-265-vs-suunto-vertical-fc8fbca8021f.html
 p_new_020|p_new_056	garmin-forerunner-265-vs-ticwatch-pro-5-72f771614b8e.html
 p_garmin_001|p_new_033	garmin-forerunner-45-vs-apple-watch-ultra-2-136c843d460f.html
 p_garmin_001|p_new_070	garmin-forerunner-45-vs-fitbit-versa-4-428b0fe62b91.html
+p_garmin_001|p_recent_2026_003	garmin-forerunner-45-vs-galaxy-watch9-d37740d97959.html
 p_garmin_001|p_garmin_040	garmin-forerunner-45-vs-garmin-epix-pro-634a62d69306.html
 p_garmin_001|p_new_020	garmin-forerunner-45-vs-garmin-forerunner-265-a416b63d9673.html
 p_garmin_001|p_new_040	garmin-forerunner-45-vs-garmin-forerunner-955-solar-72aee7afc389.html
@@ -2552,12 +2618,15 @@ p_garmin_001|p_garmin_029	garmin-forerunner-45-vs-garmin-instinct-3-b883e2a00c71
 p_garmin_001|p_garmin_050	garmin-forerunner-45-vs-garmin-swim-2-803ec1c43a06.html
 p_garmin_001|p_huawei_2025_huawei_watch_gt_7_pro	garmin-forerunner-45-vs-huawei-watch-gt-7-pro-566900577f55.html
 p_garmin_001|p_huawei_2026_huawei_watch_gt_runner_2	garmin-forerunner-45-vs-huawei-watch-gt-runner-2-9e0e5ca44b08.html
+p_garmin_001|p_huawei_2023_huawei_watch_ultimate	garmin-forerunner-45-vs-huawei-watch-ultimate-4063dfb9a1c3.html
 p_garmin_001|p_new_050	garmin-forerunner-45-vs-polar-ignite-3-1fe2bfebe61e.html
 p_garmin_001|p_samsung_2018_samsung_galaxy_watch	garmin-forerunner-45-vs-samsung-galaxy-watch-66c4f8caf3c6.html
 p_garmin_001|p_samsung_2024_samsung_galaxy_watch_ultra	garmin-forerunner-45-vs-samsung-galaxy-watch-ultra-195522f38c58.html
 p_garmin_001|p_suunto_028	garmin-forerunner-45-vs-suunto-race-2-b2dc0d9de19b.html
 p_new_081|x33	garmin-forerunner-55-vs-garmin-forerunner-165-6143bbbd67ff.html
 p_new_081|p_suunto_024	garmin-forerunner-55-vs-suunto-9-peak-pro-73bb8fb8c58d.html
+p_new_081|p_suunto_030	garmin-forerunner-55-vs-suunto-run-2-78327d59be12.html
+p_new_018|p_new_048	garmin-forerunner-570-vs-coros-vertix-2s-1c448506ccc0.html
 p_new_018|p_new_037	garmin-forerunner-570-vs-garmin-venu-x1-b3fa8df234e4.html
 p_garmin_008|p_garmin_009	garmin-forerunner-745-vs-garmin-forerunner-945-424f0be78994.html
 p_garmin_008|p_garmin_014	garmin-forerunner-745-vs-garmin-v-voactive-5-19fa7c1835c3.html
@@ -2572,6 +2641,7 @@ p_garmin_009|p_garmin_016	garmin-forerunner-945-vs-garmin-venu-f758f6dcc291.html
 p_garmin_009|p_xiaomi_020	garmin-forerunner-945-vs-redmi-watch-3-active-8410b040224c.html
 p_garmin_009|p_xiaomi_004	garmin-forerunner-945-vs-xiaomi-watch-color-2-5fe20ace657b.html
 p_garmin_010|p_garmin_011	garmin-forerunner-955-vs-garmin-forerunner-965-406f8801b7a1.html
+p_garmin_010|p_garmin_050	garmin-forerunner-955-vs-garmin-swim-2-5609cc2b7b21.html
 p_garmin_010|p_garmin_042	garmin-forerunner-955-vs-garmin-tactix-8-ba6950cb07bf.html
 p_garmin_010|p_garmin_014	garmin-forerunner-955-vs-garmin-v-voactive-5-d9419e77aa32.html
 p_garmin_010|p_huawei_2023_huawei_watch_ultimate	garmin-forerunner-955-vs-huawei-watch-ultimate-b3e994304d91.html
@@ -2584,13 +2654,17 @@ p_garmin_011|p_huawei_2023_huawei_watch_ultimate	garmin-forerunner-965-vs-huawei
 p_garmin_011|p_huawei_2023_huawei_watch_ultimate_design	garmin-forerunner-965-vs-huawei-watch-ultimate-design-69a06ea847bb.html
 p_garmin_011|p_suunto_021	garmin-forerunner-965-vs-suunto-7-dab73142a986.html
 p_garmin_011|p_suunto_028	garmin-forerunner-965-vs-suunto-race-2-55d7cb36173e.html
+p_new_017|p_new_033	garmin-forerunner-970-vs-apple-watch-ultra-2-e909620dfffb.html
+p_new_017|p_new_048	garmin-forerunner-970-vs-coros-vertix-2s-b5150f9f2e93.html
 p_new_017|p_new_018	garmin-forerunner-970-vs-garmin-forerunner-570-6caf374d7199.html
 p_new_017|p_new_037	garmin-forerunner-970-vs-garmin-venu-x1-d6abc106a56d.html
 p_new_017|p_new_036	garmin-forerunner-970-vs-garmin-vivoactive-6-8010ad1d425b.html
 p_garmin_028|p_garmin_030	garmin-instinct-2-vs-garmin-instinct-crossover-f7cc0dda5c6d.html
 p_garmin_028|p_garmin_031	garmin-instinct-2-vs-garmin-lily-17bf0bab5c23.html
 p_garmin_028|p_garmin_034	garmin-instinct-2-vs-garmin-v-vomove-trend-7a6e4c4acdb6.html
+p_new_007|p_new_032	garmin-instinct-3-amoled-vs-apple-watch-series-10-46mm-59f3b3c28b83.html
 p_new_007|p_new_033	garmin-instinct-3-amoled-vs-apple-watch-ultra-2-aefef1a58265.html
+p_new_007|p_new_046	garmin-instinct-3-amoled-vs-coros-pace-pro-c0421fb76734.html
 p_new_007|p_new_038	garmin-instinct-3-amoled-vs-garmin-enduro-3-6df17a4624ba.html
 p_new_007|p_new_019	garmin-instinct-3-amoled-vs-garmin-fenix-8-85590aef9506.html
 p_new_007|p_new_020	garmin-instinct-3-amoled-vs-garmin-forerunner-265-3c14cc1e4f02.html
@@ -2598,8 +2672,11 @@ p_new_007|p_new_040	garmin-instinct-3-amoled-vs-garmin-forerunner-955-solar-e82e
 p_new_007|p_new_017	garmin-instinct-3-amoled-vs-garmin-forerunner-970-06b04effca65.html
 p_new_007|p_new_037	garmin-instinct-3-amoled-vs-garmin-venu-x1-04cfd88a1932.html
 p_new_007|p_new_036	garmin-instinct-3-amoled-vs-garmin-vivoactive-6-57ed0f10fd94.html
+p_new_007|p_new_016	garmin-instinct-3-amoled-vs-huawei-watch-ultimate-2-b62db7360d23.html
+p_new_007|p_new_055	garmin-instinct-3-amoled-vs-oppo-watch-x2-bae5fe2b9a95.html
 p_new_007|p_new_009	garmin-instinct-3-amoled-vs-polar-grit-x2-fdea7d5c0f37.html
 p_new_007|p_new_010	garmin-instinct-3-amoled-vs-polar-vantage-m3-441a7c523159.html
+p_garmin_029|p_recent_2026_003	garmin-instinct-3-vs-galaxy-watch9-3225de1f9360.html
 p_garmin_029|p_garmin_037	garmin-instinct-3-vs-garmin-enduro-2-1bbdb1318cbc.html
 p_garmin_029|p_new_040	garmin-instinct-3-vs-garmin-forerunner-955-solar-6d1859253b42.html
 p_garmin_029|p_garmin_030	garmin-instinct-3-vs-garmin-instinct-crossover-f0a8b1ae0fd0.html
@@ -2681,6 +2758,7 @@ p_garmin_015|p_huawei_2025_huawei_watch_gt_7_pro	garmin-v-voactive-6-vs-huawei-w
 p_garmin_015|p_huawei_2026_huawei_watch_gt_runner_2	garmin-v-voactive-6-vs-huawei-watch-gt-runner-2-4f7c3f2ad9be.html
 p_garmin_015|p_new_016	garmin-v-voactive-6-vs-huawei-watch-ultimate-2-600090b41309.html
 p_garmin_015|p_huawei_2023_huawei_watch_ultimate	garmin-v-voactive-6-vs-huawei-watch-ultimate-8a59ab0debd8.html
+p_garmin_015|p_new_012	garmin-v-voactive-6-vs-samsung-galaxy-watch-ultra-2-e8426a020d5b.html
 p_garmin_015|p_samsung_2024_samsung_galaxy_watch_ultra	garmin-v-voactive-6-vs-samsung-galaxy-watch-ultra-bc79e93597eb.html
 p_garmin_015|p_suunto_023	garmin-v-voactive-6-vs-suunto-9-peak-db3b242e868e.html
 p_garmin_015|p_suunto_024	garmin-v-voactive-6-vs-suunto-9-peak-pro-2fb2a586842b.html
@@ -2703,6 +2781,7 @@ p_new_035|p_new_048	garmin-venu-3-vs-coros-vertix-2s-f9e304c4ddec.html
 p_new_035|p_new_038	garmin-venu-3-vs-garmin-enduro-3-1b43ca0fe20e.html
 p_new_035|p_new_039	garmin-venu-3-vs-garmin-epix-pro-gen-2-5fbf34a2ed3a.html
 p_new_035|x33	garmin-venu-3-vs-garmin-forerunner-165-8564b1cd7031.html
+p_new_035|p_new_037	garmin-venu-3-vs-garmin-venu-x1-7e3e8ab5e2d7.html
 p_new_035|p_new_036	garmin-venu-3-vs-garmin-vivoactive-6-5bcb7980d72f.html
 p_new_035|p_new_064	garmin-venu-3-vs-huawei-watch-4-pro-1492ddb8fe6a.html
 p_new_035|y56	garmin-venu-3-vs-polar-vantage-v3-e2cb8513ec25.html
@@ -2793,6 +2872,7 @@ p_new_001|p_new_019	google-pixel-watch-4-vs-garmin-fenix-8-18bbd458197d.html
 p_new_001|p_new_018	google-pixel-watch-4-vs-garmin-forerunner-570-41264ab7026e.html
 p_new_001|p_new_035	google-pixel-watch-4-vs-garmin-venu-3-9affdbee9e0e.html
 p_new_001|p_new_003	google-pixel-watch-4-vs-garmin-venu-4-31d9186be5b4.html
+p_new_001|p_new_037	google-pixel-watch-4-vs-garmin-venu-x1-f3d5b27f0b37.html
 p_new_001|p_new_016	google-pixel-watch-4-vs-huawei-watch-ultimate-2-b512fd559308.html
 p_new_001|p_new_012	google-pixel-watch-4-vs-samsung-galaxy-watch-ultra-2-67422d399a6c.html
 p_google_pixel_watch_005|p_new_076	google-pixel-watch-5-vs-amazfit-active-3-premium-b0f172604860.html
@@ -2801,6 +2881,7 @@ p_google_pixel_watch_005|p_huawei_2026_huawei_watch_buds_2	google-pixel-watch-5-
 p_google_pixel_watch_005|p_huawei_2025_huawei_watch_gt_7	google-pixel-watch-5-vs-huawei-watch-gt-7-f1bd01102dfd.html
 p_google_pixel_watch_005|p_huawei_2026_huawei_watch_kids_x1	google-pixel-watch-5-vs-huawei-watch-kids-x1-d3d3b5fb21e2.html
 p_google_pixel_watch_005|p_samsung_2024_samsung_galaxy_watch_ultra	google-pixel-watch-5-vs-samsung-galaxy-watch-ultra-c35899b2f034.html
+p_google_pixel_watch_005|p_suunto_021	google-pixel-watch-5-vs-suunto-7-e22f2923560a.html
 p_google_pixel_watch_005|p_new_005	google-pixel-watch-5-vs-xiaomi-watch-5-64356efb8c96.html
 p_google_pixel_watch_001|p_new_031	google-pixel-watch-vs-apple-watch-se-3-43440f9fdd8e.html
 p_google_pixel_watch_001|p_google_pixel_watch_003	google-pixel-watch-vs-google-pixel-watch-3-12c11bb37113.html
@@ -2926,6 +3007,7 @@ g37|p24	havit-gamenote-fuxi-h3-vs-anker-soundcore-p40i-6c2dbeefb25d.html
 g37|n21	havit-gamenote-fuxi-h3-vs-bass-bp1-pro-763b2938beb7.html
 g37|n01	havit-gamenote-fuxi-h3-vs-galaxy-buds-4-pro-484615243f01.html
 g37|g45	havit-gamenote-fuxi-h3-vs-jbl-quantum-100m2-a42c3eaf9e7b.html
+g37|g46	havit-gamenote-fuxi-h3-vs-jbl-quantum-50-type-c-43971242ec62.html
 g37|n71	havit-gamenote-fuxi-h3-vs-jbl-tune-520bt-20dff32ad124.html
 g37|p04	havit-gamenote-fuxi-h3-vs-jbl-tune-530bt-767ee870708e.html
 g37|n73	havit-gamenote-fuxi-h3-vs-qcy-buds-anc-ht15-46efe9f4969a.html
@@ -2972,8 +3054,10 @@ g44|g45	havit-gamenote-h2040d-vs-jbl-quantum-100m2-f5c59c63879b.html
 g44|g46	havit-gamenote-h2040d-vs-jbl-quantum-50-type-c-9a1314ba2eb3.html
 g44|n73	havit-gamenote-h2040d-vs-qcy-buds-anc-ht15-456bc84cbe1e.html
 havit-gamenote-h2040d-vs-redmi-buds-8-lite-3b2191316885.html
+g44|n20	havit-gamenote-h2040d-vs-t13-pro-f007391be1dd.html
 p20|p22	havit-h652bt-vs-qcy-t13-anc-2-8bcd3fe7a0d6.html
 p20|p23	havit-h652bt-vs-qcy-t20-ailypods-34ddecb47f6d.html
+p20|ss06	havit-h652bt-vs-steelseries-arctis-nova-1-898b30bf1c1e.html
 p20|y36	havit-h652bt-vs-x3-581ba9227e7c.html
 p_child_018|p_new_058	havit-kw11-vs-cmf-watch-pro-2-ee65d80458cf.html
 p_child_018|p_child_020	havit-kw11-vs-havit-kw15-4e4ebf90da17.html
@@ -3292,6 +3376,7 @@ honor-600|samsung-galaxy-s25	honor-600-vs-samsung-galaxy-s25-534444ce7b1a.html
 honor-600|samsung-galaxy-s25-fe	honor-600-vs-samsung-galaxy-s25-fe-c0524de871d4.html
 honor-600|redmi-15-5g-2026	honor-600-vs-xiaomi-redmi-15-5g-4776935223d5.html
 honor-600|redmi-note-15-5g-2026	honor-600-vs-xiaomi-redmi-note-15-5g-7dee594701e8.html
+p18|p24	honor-choice-earbuds-clip-2-pro-vs-anker-soundcore-p40i-4ca3652b9d6c.html
 p18|rz04	honor-choice-earbuds-clip-2-pro-vs-razer-blackshark-v2-hyperspeed-03687582bb21.html
 p18|rz01	honor-choice-earbuds-clip-2-pro-vs-razer-blackshark-v3-x-hyperspeed-80f1127b08d8.html
 p18|rz02	honor-choice-earbuds-clip-2-pro-vs-razer-blackshark-v3-x-hyperspeed-f-39cbb6acd1ec.html
@@ -3335,6 +3420,7 @@ p_1787680633621_70|s7	honor-magic7-pro-vs-samsung-galaxy-s24-79d48e2371c5.html
 p_1787680633621_70|samsung-galaxy-s25	honor-magic7-pro-vs-samsung-galaxy-s25-cdc4add87058.html
 p_1787680633621_70|samsung-galaxy-s25-fe	honor-magic7-pro-vs-samsung-galaxy-s25-fe-07414afad82e.html
 p_1787680633621_70|xiaomi-15t-pro-2025	honor-magic7-pro-vs-xiaomi-15t-pro-5ca112420123.html
+p_1787680633621_70|x_17t	honor-magic7-pro-vs-xiaomi-17t-331b7368d18d.html
 p_1787680633621_70|x_17t_pro	honor-magic7-pro-vs-xiaomi-17t-pro-d3180cbea426.html
 p_1787680633621_70|z14	honor-magic7-pro-vs-zte-red-magic-11-air-a2e6d66f3e0e.html
 z3|z4	honor-magic8-lite-vs-general-mobile-gm-26-pro-5g-e52f93702449.html
@@ -3364,6 +3450,7 @@ p_honor_005|p_suunto_016	honor-magicwatch-2-42mm-vs-suunto-spartan-sport-wrist-h
 p_honor_005|p_zeblaze_012	honor-magicwatch-2-42mm-vs-zeblaze-ares-2-c8bcc4e4f871.html
 p_honor_006|p_honor_007	honor-magicwatch-2-46mm-vs-honor-watch-es-ff32b621f000.html
 p_honor_006|p_honor_008	honor-magicwatch-2-46mm-vs-honor-watch-gs-pro-e05f04f7c769.html
+t32|t49	honor-pad-10-vs-honor-pad-x9a-cc293b968322.html
 t32|t34	honor-pad-10-vs-huawei-matepad-11-5-s-2026-af36cf270e61.html
 t32|t54	honor-pad-10-vs-huawei-matepad-11-5-s-papermatte-46417bef5384.html
 t32|t52	honor-pad-10-vs-lenovo-idea-tab-pro-7a98d1d9e2f7.html
@@ -3385,6 +3472,8 @@ hon_pad20_paper|x28	honor-pad-20-paperlike-edition-vs-samsung-galaxy-tab-s9-fe-b
 hon_pad20_paper|tcl_10gen2	honor-pad-20-paperlike-edition-vs-tcl-tab-10-gen-2-3a79402d156a.html
 hon_pad20_paper|t28	honor-pad-20-paperlike-edition-vs-xiaomi-pad-7-pro-6b45f25d02a5.html
 hon_pad20_paper|t30	honor-pad-20-paperlike-edition-vs-xiaomi-pad-8-pro-5e22e56036af.html
+hon_pad20_paper|xia_redmipro	honor-pad-20-paperlike-edition-vs-xiaomi-redmi-pad-pro-4728a78744c5.html
+hon_pad20_paper|xia_redmise87	honor-pad-20-paperlike-edition-vs-xiaomi-redmi-pad-se-8-7-09f51a7af033.html
 hon_pad20_pro_paper|t21	honor-pad-20-pro-paperlike-edition-vs-apple-ipad-11-a16-1376c0598375.html
 hon_pad20_pro_paper|t33	honor-pad-20-pro-paperlike-edition-vs-honor-pad-v9-ad1dd12ed35e.html
 hon_pad20_pro_paper|t54	honor-pad-20-pro-paperlike-edition-vs-huawei-matepad-11-5-s-papermatte-7e6b71bf0239.html
@@ -3395,10 +3484,12 @@ hon_pad20_pro_paper|ree_a11s	honor-pad-20-pro-paperlike-edition-vs-reeder-a11s-5
 hon_pad20_pro_paper|n11	honor-pad-20-pro-paperlike-edition-vs-samsung-galaxy-tab-s10-fe-4dba3d23c705.html
 hon_pad20_pro_paper|t37	honor-pad-20-pro-paperlike-edition-vs-samsung-galaxy-tab-s10-lite-940eb3aa9c98.html
 hon_pad20_pro_paper|x28	honor-pad-20-pro-paperlike-edition-vs-samsung-galaxy-tab-s9-fe-48b33cd3d64c.html
+hon_pad20_pro_paper|tcl_10gen2	honor-pad-20-pro-paperlike-edition-vs-tcl-tab-10-gen-2-db41fff3dfb7.html
 hon_pad20_pro_paper|t27	honor-pad-20-pro-paperlike-edition-vs-xiaomi-pad-7-680c11888da1.html
 hon_pad20|hon_pad20_paper	honor-pad-20-vs-honor-pad-20-paperlike-edition-ffb82a5401ad.html
 hon_pad20|hon_pad20_pro_paper	honor-pad-20-vs-honor-pad-20-pro-paperlike-edition-5b12fa9f37a3.html
 hon_pad20|t33	honor-pad-20-vs-honor-pad-v9-db3e18b79b50.html
+hon_pad20|hua_m115_2025	honor-pad-20-vs-huawei-matepad-11-5-2025-fda247b94e9c.html
 hon_pad20|t34	honor-pad-20-vs-huawei-matepad-11-5-s-2026-6984bb590646.html
 hon_pad20|hua12x8	honor-pad-20-vs-huawei-matepad-12-x-baab14de4294.html
 hon_pad20|huawei-matepad-air-z	honor-pad-20-vs-huawei-matepad-air-z-653b97fa0bc7.html
@@ -3409,6 +3500,7 @@ hon_pad20|poco_pad_m1	honor-pad-20-vs-poco-pad-m1-188ebc0bd45f.html
 hon_pad20|t36	honor-pad-20-vs-samsung-galaxy-tab-a11-7dc1d814a58a.html
 hon_pad20|sam_a8	honor-pad-20-vs-samsung-galaxy-tab-a8-3ea97112115c.html
 hon_pad20|n10	honor-pad-20-vs-samsung-galaxy-tab-s10-fe-79301ae0d293.html
+hon_pad20|tcl_10l2	honor-pad-20-vs-tcl-tab-10l-gen-2-02c495e32516.html
 hon_pad20|n13	honor-pad-20-vs-xiaomi-redmi-pad-2-pro-ac603fc4f3ba.html
 hon_pad20|xia_redmise87	honor-pad-20-vs-xiaomi-redmi-pad-se-8-7-4ab2962b5e88.html
 t50|y46	honor-pad-9-vs-samsung-galaxy-tab-a9-d8023c8680ee.html
@@ -3431,6 +3523,7 @@ hon_x8a|tcl_11gen2	honor-pad-x8a-vs-tcl-tab-11-gen2-2e7ae2145569.html
 hon_x8a|t28	honor-pad-x8a-vs-xiaomi-pad-7-pro-09275e5858be.html
 hon_x8a|n13	honor-pad-x8a-vs-xiaomi-redmi-pad-2-pro-c2c151ab0f7a.html
 hon_x8a|xia_redmise87	honor-pad-x8a-vs-xiaomi-redmi-pad-se-8-7-46dfd9a64e18.html
+hon_x8c|y49	honor-pad-x8c-vs-amazon-fire-hd-10-41dfaf3d8b5d.html
 hon_x8c|t49	honor-pad-x8c-vs-honor-pad-x9a-71ca95c37351.html
 hon_x8c|huase11wifi8	honor-pad-x8c-vs-huawei-matepad-se-11-d0e2650a807e.html
 hon_x8c|t51	honor-pad-x8c-vs-lenovo-idea-tab-c3d6997e1b83.html
@@ -3444,16 +3537,19 @@ t49|tr_samsung_tab_a11_plus	honor-pad-x9a-vs-samsung-galaxy-tab-a11-plus-51d5a94
 t49|tcl_11gen2	honor-pad-x9a-vs-tcl-tab-11-gen2-a8a28f86fa20.html
 hon_pad20|hon_pad_x9b_max	honor-pad-x9b-max-vs-honor-pad-20-25c419bd99ba.html
 hon_pad_x9b_max|t50	honor-pad-x9b-max-vs-honor-pad-9-90c1bcbf6fa6.html
+hon_pad_x9b_max|hua1152025pm	honor-pad-x9b-max-vs-huawei-matepad-11-5-2025-papermatt-ba2f2486eca3.html
 hon_pad_x9b_max|huase11lte	honor-pad-x9b-max-vs-huawei-matepad-se-11-lte-13d30760561a.html
 hon_pad_x9b_max|t53	honor-pad-x9b-max-vs-lenovo-tab-k11-gen-2-12d0fe3177ee.html
 hon_pad_x9b_max|poco_pad_c1	honor-pad-x9b-max-vs-poco-pad-c1-173f5dab3c1b.html
 hon_pad_x9b_max|poco_pad_m1	honor-pad-x9b-max-vs-poco-pad-m1-8ed01c5241e8.html
 hon_pad_x9b_max|ree_m10blue	honor-pad-x9b-max-vs-reeder-m10-blue-max-lte-bdb3ab5eb389.html
+hon_pad_x9b_max|ree_t71	honor-pad-x9b-max-vs-reeder-t71-4660ff7bce9f.html
 hon_pad_x9b_max|tr_samsung_tab_a11_plus	honor-pad-x9b-max-vs-samsung-galaxy-tab-a11-plus-e9b4d095e2ef.html
 hon_pad_x9b_max|sam_a8	honor-pad-x9b-max-vs-samsung-galaxy-tab-a8-9de7a56efc15.html
 hon_pad_x9b_max|y46	honor-pad-x9b-max-vs-samsung-galaxy-tab-a9-f0005114861e.html
 hon_pad_x9b_max|tcl_10l2	honor-pad-x9b-max-vs-tcl-tab-10l-gen-2-8fc3a58fde13.html
 hon_pad_x9b_max|t29	honor-pad-x9b-max-vs-xiaomi-pad-8-dd136b1c7cf6.html
+hon_pad_x9b_max|t47	honor-pad-x9b-max-vs-xiaomi-redmi-pad-2-6f46c51c9e1f.html
 hon_pad_x9b_max|n13	honor-pad-x9b-max-vs-xiaomi-redmi-pad-2-pro-03af3fd9d174.html
 hon_pad_x9b_max|xia_redmise87	honor-pad-x9b-max-vs-xiaomi-redmi-pad-se-8-7-4a071bafd36d.html
 honor-turbo|poco-c81-pro	honor-turbo-vs-poco-c81-pro-06f10959f3c8.html
@@ -3467,6 +3563,7 @@ honor-turbo|samsung-galaxy-a07-5g	honor-turbo-vs-samsung-galaxy-a07-5g-86a710790
 honor-turbo|samsung-galaxy-a27-5g	honor-turbo-vs-samsung-galaxy-a27-5g-9ec6a998d706.html
 honor-turbo|samsung-galaxy-a37-5g	honor-turbo-vs-samsung-galaxy-a37-5g-b1ae3afd2cbc.html
 honor-turbo|redmi-note-15-pro-plus-5g-2026	honor-turbo-vs-xiaomi-redmi-note-15-pro-5g-0ee1a3d11151.html
+p_new_053|p_samsung_2018_samsung_galaxy_watch	honor-watch-4-pro-vs-samsung-galaxy-watch-b654b85b9786.html
 p_new_053|p_samsung_2023_samsung_galaxy_watch6_classi	honor-watch-4-pro-vs-samsung-galaxy-watch6-classic-741abd72fc48.html
 p_new_053|x31	honor-watch-4-pro-vs-samsung-galaxy-watch7-873db1487e45.html
 p_new_053|p_suunto_025	honor-watch-4-pro-vs-suunto-5-peak-df811f41c722.html
@@ -3479,6 +3576,7 @@ p_honor_018|p_new_075	honor-watch-5-racing-vs-oppo-watch-free-bdf144f1d958.html
 p_honor_018|p_new_061	honor-watch-5-racing-vs-redmi-watch-4-7669e8fe49d6.html
 p_honor_018|p_xiaomi_022	honor-watch-5-racing-vs-redmi-watch-5-da8a3a9b443c.html
 p_honor_018|p_new_080	honor-watch-5-racing-vs-samsung-galaxy-fit3-fc91c7a20c2e.html
+p_honor_018|xiaomi-smart-band-11	honor-watch-5-racing-vs-xiaomi-smart-band-11-b1a6f4f85797.html
 p_honor_018|p_zeblaze_024	honor-watch-5-racing-vs-zeblaze-gtr-3-pro-2846f3332e9c.html
 p_new_051|p_recent_2026_020	honor-watch-5-ultra-vs-honor-choice-watch-2-pro-6cf9f69df5b9.html
 p_new_051|p_xiaomi_020	honor-watch-5-ultra-vs-redmi-watch-3-active-08d4ea720801.html
@@ -3489,7 +3587,9 @@ p_new_052|p_new_059	honor-watch-5-vs-cmf-watch-3-pro-65641948b4e6.html
 p_new_052|y52	honor-watch-5-vs-fitbit-charge-6-ab866e525947.html
 p_new_052|p_new_071	honor-watch-5-vs-fitbit-inspire-3-825e5a627cb8.html
 p_new_052|p_new_075	honor-watch-5-vs-oppo-watch-free-a61810650c3e.html
+p_new_052|p_new_080	honor-watch-5-vs-samsung-galaxy-fit3-0824356ad497.html
 p_new_052|p_samsung_2020_samsung_galaxy_watch3	honor-watch-5-vs-samsung-galaxy-watch3-2c15cddaf164.html
+p_new_052|p_suunto_002	honor-watch-5-vs-suunto-core-c6ff0c983499.html
 p_new_052|p_zeblaze_043	honor-watch-5-vs-zeblaze-btalk-4-pro-85cf1b61f5c4.html
 p_honor_014|p_new_023	honor-watch-6-vs-amazfit-bip-6-c67582b50eb0.html
 p_honor_014|p_recent_2026_021	honor-watch-6-vs-honor-choice-kids-watch-plus-b6b156e47acd.html
@@ -3529,6 +3629,7 @@ p_honor_016|p_suunto_001	honor-watch-x5-play-vs-suunto-vector-0e77a44bcdeb.html
 p_honor_015|p_huawei_2025_huawei_band_10	honor-watch-x5i-vs-huawei-band-10-ffcbf5ffd337.html
 p_honor_015|p_mibro_018	honor-watch-x5i-vs-mibro-a3-aaf03f341270.html
 p_honor_015|p_mibro_007	honor-watch-x5i-vs-mibro-gs-active-dcd50075d31a.html
+p_honor_015|p_xiaomi_016	honor-watch-x5i-vs-redmi-watch-2ea7b4939945.html
 p_honor_015|p_xiaomi_026	honor-watch-x5i-vs-redmi-watch-6-active-9c66c2faea04.html
 p_honor_015|p_suunto_007	honor-watch-x5i-vs-suunto-ambit3-sport-fc03d853d994.html
 p_honor_015|p_zeblaze_028	honor-watch-x5i-vs-zeblaze-gts-3-534676f5f2a4.html
@@ -3619,6 +3720,9 @@ trend_2026090557|trend_2026090558	hp-omen-gaming-16-ap00014nta40-vs-hp-omen-gami
 trend_2026090557|trend_2026090573	hp-omen-gaming-16-ap00014nta40-vs-hp-omen-gaming-16-ap00014nta64-7bd09064c8ef.html
 trend_2026090557|trend_2026090566	hp-omen-gaming-16-ap00014nta40-vs-msi-katana-17-hx-b14wgk-048xtr-fr3-02e31807c6b5.html
 trend_2026090554|trend_2026090568	hp-omen-gaming-16-ap00014nta56-vs-lenovo-legion-5-15iax10-83f0008btr-e200de66c168.html
+trend_2026090555|x13	hp-omen-gaming-16-ap00014nta60-vs-asus-rog-strix-g16-113ed7261ba7.html
+trend_2026090555|y26	hp-omen-gaming-16-ap00014nta60-vs-hp-elitebook-840-g10-2469caed1fd2.html
+trend_2026090555|trend_2026090568	hp-omen-gaming-16-ap00014nta60-vs-lenovo-legion-5-15iax10-83f0008btr-9aa15e5c4658.html
 trend_2026090555|trend_2026090567	hp-omen-gaming-16-ap00014nta60-vs-lenovo-legion-pro-5-83f3008btr-c6bad5040776.html
 trend_2026090555|trend_2026090570	hp-omen-gaming-16-ap00014nta60-vs-msi-cyborg-17-b13wfkg-091xtr-k34-28146325199f.html
 trend_2026090555|trend_2026090566	hp-omen-gaming-16-ap00014nta60-vs-msi-katana-17-hx-b14wgk-048xtr-fr3-df26cec9873e.html
@@ -3640,12 +3744,16 @@ trend_2026090532|trend_2026090560	hp-victus-gaming-15-fb3038nt-bx9u9-vs-lenovo-y
 trend_2026090532|y23	hp-victus-gaming-15-fb3038nt-bx9u9-vs-lg-gram-16-c1de6819955d.html
 p_huawei_2025_huawei_band_10|p_huawei_2026_huawei_band_11	huawei-band-10-vs-huawei-band-11-91dd88841fa8.html
 p_huawei_2025_huawei_band_10|p_mibro_015	huawei-band-10-vs-mibro-fit-82fd54213a6c.html
+p_huawei_2025_huawei_band_10|p_xiaomi_018	huawei-band-10-vs-redmi-watch-2-lite-8f949dfadce6.html
+p_huawei_2025_huawei_band_10|p_xiaomi_020	huawei-band-10-vs-redmi-watch-3-active-6e092b3a6ac8.html
 p_huawei_2025_huawei_band_10|p_new_078	huawei-band-10-vs-redmi-watch-5-active-be74617c8f6d.html
 p_huawei_2025_huawei_band_10|p_new_079	huawei-band-10-vs-redmi-watch-5-lite-409dccac077c.html
 p_huawei_2025_huawei_band_10|p_new_080	huawei-band-10-vs-samsung-galaxy-fit3-a5f773094117.html
 p_huawei_2025_huawei_band_10|y51	huawei-band-10-vs-xiaomi-smart-band-8-1dabc2a7f8ea.html
 p_huawei_2025_huawei_band_10|p_zeblaze_031	huawei-band-10-vs-zeblaze-gts-3-pro-ede6e9f331a6.html
+p_huawei_2026_huawei_band_11_pro|p_xiaomi_027	huawei-band-11-pro-vs-redmi-watch-6-lite-ff33b923dc41.html
 p_huawei_2026_huawei_band_11_pro|p_samsung_2019_samsung_galaxy_fit_e	huawei-band-11-pro-vs-samsung-galaxy-fit-e-81a0c92a9fd9.html
+p_huawei_2026_huawei_band_11_pro|p_new_027	huawei-band-11-pro-vs-xiaomi-redmi-watch-6-e33b2a442d50.html
 p_huawei_2026_huawei_band_11_pro|p_zeblaze_005	huawei-band-11-pro-vs-zeblaze-stratos-2-ultra-673532bb88bb.html
 p_huawei_2026_huawei_band_11_pro|p_zeblaze_060	huawei-band-11-pro-vs-zeblaze-thor-4-c7379d6ac9a2.html
 p_huawei_2026_huawei_band_11_pro|p_zeblaze_061	huawei-band-11-pro-vs-zeblaze-thor-4-dual-adbb127808e3.html
@@ -3710,6 +3818,9 @@ n51|p10	huawei-freebuds-se-4-anc-vs-jbl-wave-beam-2-be720cd94796.html
 n51|n72	huawei-freebuds-se-4-anc-vs-jbl-wave-flex-e2d2ab5ec9a9.html
 n51|n73	huawei-freebuds-se-4-anc-vs-qcy-buds-anc-ht15-995d0ecdf354.html
 n51|p03	huawei-freebuds-se-4-anc-vs-qcy-melobuds-pro-ht08-76aa6bb26dae.html
+huawei-freeclip-2-s|y35	huawei-freeclip-2-s-vs-indy-d71c111391b8.html
+huawei-freeclip-2-s|n59	huawei-freeclip-2-s-vs-jbl-live-770nc-b9e58437de70.html
+huawei-freeclip-2-s|ss05	huawei-freeclip-2-s-vs-steelseries-arctis-nova-7x-wireles-a929114835f4.html
 n50|y35	huawei-freeclip-2-vs-indy-30caf9851123.html
 n50|n59	huawei-freeclip-2-vs-jbl-live-770nc-6a2627f26ece.html
 n50|y34	huawei-freeclip-2-vs-minor-iii-161ee5426718.html
@@ -3775,10 +3886,12 @@ hua1152025pm|n13	huawei-matepad-11-5-2025-papermatt-vs-xiaomi-redmi-pad-2-pro-15
 hua_m115_2025|y49	huawei-matepad-11-5-2025-vs-amazon-fire-hd-10-6b4af5b31037.html
 hua_m115_2025|x29	huawei-matepad-11-5-2025-vs-huawei-matepad-11-5-a4e30dd2df08.html
 hua_m115_2025|huase11wifi8	huawei-matepad-11-5-2025-vs-huawei-matepad-se-11-7ca7b11b6984.html
+hua_m115_2025|huase11lte	huawei-matepad-11-5-2025-vs-huawei-matepad-se-11-lte-65fc00300147.html
 hua_m115_2025|poco_pad_c1	huawei-matepad-11-5-2025-vs-poco-pad-c1-6eb38b6c9fca.html
 hua_m115_2025|t36	huawei-matepad-11-5-2025-vs-samsung-galaxy-tab-a11-170920db2982.html
 hua_m115_2025|t26	huawei-matepad-11-5-2025-vs-samsung-galaxy-tab-a11-e7fca6aeed0c.html
 hua_m115_2025|sam_a7lite	huawei-matepad-11-5-2025-vs-samsung-galaxy-tab-a7-lite-f48b952f62a6.html
+hua_m115_2025|tcl_10l2	huawei-matepad-11-5-2025-vs-tcl-tab-10l-gen-2-3827b9a78dd7.html
 hua_m115_2025|tcl_11gen2	huawei-matepad-11-5-2025-vs-tcl-tab-11-gen2-be1926445615.html
 hua_m115_2025|t47	huawei-matepad-11-5-2025-vs-xiaomi-redmi-pad-2-63af40441d97.html
 t34|x29	huawei-matepad-11-5-s-2026-vs-huawei-matepad-11-5-d111fc30dea0.html
@@ -3841,17 +3954,22 @@ huawei-matepad-pro-11-2022|xiaomi-pad-6-pro	huawei-matepad-pro-11-2022-vs-xiaomi
 huawei-pro122-2025|t21	huawei-matepad-pro-12-2-2025-vs-apple-ipad-11-a16-efa1a51c89d3.html
 huawei-pro122-2025|n9	huawei-matepad-pro-12-2-2025-vs-honor-magicpad-4-a3d9394839ac.html
 huawei-pro122-2025|t50	huawei-matepad-pro-12-2-2025-vs-honor-pad-9-2cad8e3c4fc8.html
+huawei-pro122-2025|sam_a8	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-a8-dea0f8cf99e6.html
 huawei-pro122-2025|n11	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s10-fe-10166dbe83f1.html
 huawei-pro122-2025|t40	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s9-0a890d6590f4.html
 huawei-pro122-2025|t41	huawei-matepad-pro-12-2-2025-vs-samsung-galaxy-tab-s9-4f4568dd419f.html
 huawei_matepad_pro_12_2026|t22	huawei-matepad-pro-12-2026-vs-apple-ipad-air-11-m3-eff66c2a5956.html
+huawei_matepad_pro_12_2026|t44	huawei-matepad-pro-12-2026-vs-apple-ipad-air-11-m4-8e495a501208.html
 huawei_matepad_pro_12_2026|t23	huawei-matepad-pro-12-2026-vs-apple-ipad-air-13-m3-f0c83aee29d5.html
 huawei_matepad_pro_12_2026|t45	huawei-matepad-pro-12-2026-vs-apple-ipad-air-13-m4-72560f969973.html
 huawei_matepad_pro_12_2026|huawei_matepad_pro_max_132	huawei-matepad-pro-12-2026-vs-huawei-matepad-pro-max-13-2-97aee3c0ed4b.html
 huawei_matepad_pro_12_2026|sam_active5	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-active5-5g-e512c85e47b2.html
 huawei_matepad_pro_12_2026|t39	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s10-ultra-d07d0b739438.html
+huawei_matepad_pro_12_2026|t25	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s11-6d826ea07e7b.html
+huawei_matepad_pro_12_2026|sam_s12plus	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s12-c57857f2c6b5.html
 huawei_matepad_pro_12_2026|sam_s12ultra	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s12-ultra-5ce7fc87e17c.html
 huawei_matepad_pro_12_2026|sam_s7fe	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s7-fe-32d51ed3d959.html
+huawei_matepad_pro_12_2026|sam_s8ultra	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s8-ultra-848c036cb13c.html
 huawei_matepad_pro_12_2026|t42	huawei-matepad-pro-12-2026-vs-samsung-galaxy-tab-s9-ultra-af1c236ca21d.html
 huawei-matepad-pro-12-6-2021|huawei-mediapad-m5-lite	huawei-matepad-pro-12-6-2021-vs-huawei-mediapad-m5-lite-37adb2ec1fca.html
 huawei-matepad-pro-12-6-2021|lenovo-tab-m8-4th-gen	huawei-matepad-pro-12-6-2021-vs-lenovo-tab-m8-4th-gen-3744e56660b5.html
@@ -3862,6 +3980,7 @@ huawei_matepad_pro_max_132|t23	huawei-matepad-pro-max-13-2-vs-apple-ipad-air-13-
 huawei_matepad_pro_max_132|t45	huawei-matepad-pro-max-13-2-vs-apple-ipad-air-13-m4-31cc93e8f63d.html
 huawei_matepad_pro_max_132|y48	huawei-matepad-pro-max-13-2-vs-huawei-matepad-pro-13-2-fa5cc415067f.html
 huawei_matepad_pro_max_132|lenovo-p12	huawei-matepad-pro-max-13-2-vs-lenovo-tab-p12-4bd4eea59f02.html
+huawei_matepad_pro_max_132|t38	huawei-matepad-pro-max-13-2-vs-samsung-galaxy-tab-s10-53deab5bc7d2.html
 huawei_matepad_pro_max_132|n12	huawei-matepad-pro-max-13-2-vs-samsung-galaxy-tab-s11-ultra-c5e33943d1ae.html
 huawei_matepad_pro_max_132|sam_s12plus	huawei-matepad-pro-max-13-2-vs-samsung-galaxy-tab-s12-439c14391930.html
 huawei_matepad_pro_max_132|sam_s12ultra	huawei-matepad-pro-max-13-2-vs-samsung-galaxy-tab-s12-ultra-bd36d7e0b481.html
@@ -3870,7 +3989,9 @@ huawei_matepad_pro_max_132|sam_s8ultra	huawei-matepad-pro-max-13-2-vs-samsung-ga
 huawei_matepad_pro_max_132|t41	huawei-matepad-pro-max-13-2-vs-samsung-galaxy-tab-s9-cb9322ea0e6f.html
 huase11lte|t32	huawei-matepad-se-11-lte-vs-honor-pad-10-392b42fef625.html
 huase11lte|t54	huawei-matepad-se-11-lte-vs-huawei-matepad-11-5-s-papermatte-4471038d4558.html
+huase11lte|huawei-matepad-air-z	huawei-matepad-se-11-lte-vs-huawei-matepad-air-z-6c5596cd0f3a.html
 huase11lte|t53	huawei-matepad-se-11-lte-vs-lenovo-tab-k11-gen-2-84664de9f7d9.html
+huase11lte|poco_pad_m1	huawei-matepad-se-11-lte-vs-poco-pad-m1-b9d2153006f4.html
 huase11lte|ree_t71	huawei-matepad-se-11-lte-vs-reeder-t71-c9f5db3ff1a5.html
 huase11lte|sam_a8	huawei-matepad-se-11-lte-vs-samsung-galaxy-tab-a8-1e8555d0ed1f.html
 huase11lte|tcl_10l2	huawei-matepad-se-11-lte-vs-tcl-tab-10l-gen-2-10152479976c.html
@@ -3881,6 +4002,7 @@ huase11wifi8|y49	huawei-matepad-se-11-vs-amazon-fire-hd-10-33a64a9014b1.html
 huase11wifi8|t49	huawei-matepad-se-11-vs-honor-pad-x9a-90c067ca6046.html
 huase11wifi8|t51	huawei-matepad-se-11-vs-lenovo-idea-tab-30a328115fba.html
 huase11wifi8|y47	huawei-matepad-se-11-vs-lenovo-yoga-tab-11-f7ccfcd1a533.html
+huase11wifi8|poco_pad_c1	huawei-matepad-se-11-vs-poco-pad-c1-efe8b46ca60f.html
 huase11wifi8|ree_m11pro	huawei-matepad-se-11-vs-reeder-m11-pro-max-176c75b8c6d2.html
 huase11wifi8|ree_t71	huawei-matepad-se-11-vs-reeder-t71-c290c0a18cb0.html
 huase11wifi8|t26	huawei-matepad-se-11-vs-samsung-galaxy-tab-a11-be64ce283a75.html
@@ -4033,6 +4155,7 @@ huawei-p40|p_mid_01	huawei-p40-vs-samsung-galaxy-a56-5g-fc61f8ba280d.html
 huawei-p40|samsung-a57-5g-2026	huawei-p40-vs-samsung-galaxy-a57-5g-41d4a2a5ee21.html
 huawei-p40|samsung-galaxy-s21	huawei-p40-vs-samsung-galaxy-s21-487f9b21ae8f.html
 huawei-p40|xiaomi-11t-pro	huawei-p40-vs-xiaomi-11t-pro-dc498c55ddd4.html
+y8|z5	huawei-p60-pro-vs-general-mobile-gm-fenix-ii-pro-5g-b1dcf4d231a3.html
 y8|z2	huawei-p60-pro-vs-honor-600-pro-6e0e0e6ca133.html
 y8|z15	huawei-p60-pro-vs-nubia-red-magic-10-pro-8423204976e3.html
 y8|z14	huawei-p60-pro-vs-zte-red-magic-11-air-d67c631bf706.html
@@ -4134,6 +4257,7 @@ p_huawei_2021_huawei_watch_3|p_huawei_2022_huawei_watch_gt_cyber	huawei-watch-3-
 p_huawei_2021_huawei_watch_3|p_huawei_2021_huawei_watch_gt_runner	huawei-watch-3-vs-huawei-watch-gt-runner-3c6659b9153c.html
 p_new_064|p_new_067	huawei-watch-4-pro-vs-amazfit-cheetah-pro-e8e5249fd862.html
 p_new_064|p_new_065	huawei-watch-4-pro-vs-huawei-watch-4-9df44df552db.html
+p_new_064|y54	huawei-watch-4-pro-vs-oneplus-watch-2-ea99792741ab.html
 p_new_064|p_suunto_030	huawei-watch-4-pro-vs-suunto-run-2-7975b4bd4b31.html
 p_new_065|p_new_067	huawei-watch-4-vs-amazfit-cheetah-pro-036cf26bdf21.html
 p_new_065|y53	huawei-watch-4-vs-google-pixel-watch-2-77c498b6e317.html
@@ -4145,6 +4269,7 @@ p_huawei_2025_huawei_watch_5|p_new_012	huawei-watch-5-vs-samsung-galaxy-watch-ul
 p_huawei_2025_huawei_watch_5|p_new_011	huawei-watch-5-vs-samsung-galaxy-watch9-44mm-277569d14f91.html
 p_huawei_2025_huawei_watch_5|p_suunto_021	huawei-watch-5-vs-suunto-7-0b7f429ff857.html
 p_huawei_2025_huawei_watch_5|p_suunto_024	huawei-watch-5-vs-suunto-9-peak-pro-d15ea7f3d460.html
+p_huawei_2025_huawei_watch_5|p_suunto_030	huawei-watch-5-vs-suunto-run-2-4a59fa5ceca1.html
 p_huawei_2026_huawei_watch_6_pro|p_xiaomi_001	huawei-watch-6-pro-vs-xiaomi-mi-watch-aab003851104.html
 p_huawei_2026_huawei_watch_6_pro|p_xiaomi_002	huawei-watch-6-pro-vs-xiaomi-mi-watch-lite-84e859ba7e65.html
 p_huawei_2026_huawei_watch_6_pro|p_xiaomi_007	huawei-watch-6-pro-vs-xiaomi-watch-s1-pro-5c43dd712f1a.html
@@ -4155,8 +4280,13 @@ p_huawei_2026_huawei_watch_6|p_xiaomi_007	huawei-watch-6-vs-xiaomi-watch-s1-pro-
 p_huawei_2026_huawei_watch_6|p_xiaomi_008	huawei-watch-6-vs-xiaomi-watch-s2-d747a34c2081.html
 p_huawei_2026_huawei_watch_6|p_zeblaze_008	huawei-watch-6-vs-zeblaze-stratos-3-ultra-9f525ca733b1.html
 p_huawei_2026_huawei_watch_6|p_zeblaze_065	huawei-watch-6-vs-zeblaze-thor-5-pro-e00cbfc0627b.html
+huawei-watch-air|p_new_047	huawei-watch-air-vs-coros-apex-2-pro-984d39b140b2.html
+huawei-watch-air|p_new_081	huawei-watch-air-vs-garmin-forerunner-55-86550538a659.html
+huawei-watch-air|p_suunto_024	huawei-watch-air-vs-suunto-9-peak-pro-a851849ec8af.html
+huawei-watch-air|p_suunto_030	huawei-watch-air-vs-suunto-run-2-c22bfdca9fd6.html
 p_huawei_2026_huawei_watch_buds_2|p_huawei_2026_huawei_watch_gt_runner_2	huawei-watch-buds-2-vs-huawei-watch-gt-runner-2-cbd602fe291b.html
 p_huawei_2026_huawei_watch_buds_2|p_huawei_2026_huawei_watch_kids_x1	huawei-watch-buds-2-vs-huawei-watch-kids-x1-aa4b25e2d44d.html
+p_huawei_2026_huawei_watch_buds_2|p_samsung_2022_samsung_galaxy_watch5_pro	huawei-watch-buds-2-vs-samsung-galaxy-watch5-pro-d32285dc7b97.html
 p_huawei_2026_huawei_watch_buds_2|p_suunto_021	huawei-watch-buds-2-vs-suunto-7-bc2fda8054d9.html
 p_huawei_2026_huawei_watch_buds_2|p_suunto_030	huawei-watch-buds-2-vs-suunto-run-2-396db1fdca08.html
 p_huawei_2026_huawei_watch_buds_2|p_suunto_027	huawei-watch-buds-2-vs-suunto-run-2c1512506f73.html
@@ -4184,15 +4314,18 @@ p_huawei_2025_huawei_watch_d3|p_xiaomi_006	huawei-watch-d3-vs-xiaomi-watch-s1-ac
 p_huawei_2025_huawei_watch_d3|p_xiaomi_007	huawei-watch-d3-vs-xiaomi-watch-s1-pro-2945a99c018b.html
 p_huawei_2022_huawei_watch_fit_2|p_recent_2026_020	huawei-watch-fit-2-vs-honor-choice-watch-2-pro-b99000cd123f.html
 p_huawei_2022_huawei_watch_fit_2|p_new_051	huawei-watch-fit-2-vs-honor-watch-5-ultra-815b31aa4b3c.html
+p_huawei_2022_huawei_watch_fit_2|p_xiaomi_019	huawei-watch-fit-2-vs-redmi-watch-3-fd4391344188.html
 p_huawei_2022_huawei_watch_fit_2|p_new_061	huawei-watch-fit-2-vs-redmi-watch-4-73d1e51aa256.html
 p_huawei_2022_huawei_watch_fit_2|p_xiaomi_027	huawei-watch-fit-2-vs-redmi-watch-6-lite-e251aea704a9.html
 p_huawei_2022_huawei_watch_fit_2|p_new_080	huawei-watch-fit-2-vs-samsung-galaxy-fit3-7d65872745a7.html
+p_huawei_2022_huawei_watch_fit_2|p_new_026	huawei-watch-fit-2-vs-xiaomi-smart-band-10-74fde31767cd.html
 p_huawei_2022_huawei_watch_fit_2|p_xiaomi_009	huawei-watch-fit-2-vs-xiaomi-watch-s3-5278bfac221f.html
 p_huawei_2022_huawei_watch_fit_2|p_zeblaze_036	huawei-watch-fit-2-vs-zeblaze-btalk-2-lite-eafb04727e48.html
 p_huawei_2022_huawei_watch_fit_2|p_zeblaze_039	huawei-watch-fit-2-vs-zeblaze-btalk-3-plus-887240287a5e.html
 p_huawei_2024_huawei_watch_fit_3|p_new_023	huawei-watch-fit-3-vs-amazfit-bip-6-209f09157e23.html
 p_huawei_2024_huawei_watch_fit_3|y52	huawei-watch-fit-3-vs-fitbit-charge-6-84aa15f9bcd9.html
 p_huawei_2024_huawei_watch_fit_3|p_new_071	huawei-watch-fit-3-vs-fitbit-inspire-3-303c95c59166.html
+p_huawei_2024_huawei_watch_fit_3|p_recent_2026_021	huawei-watch-fit-3-vs-honor-choice-kids-watch-plus-c656fbe65297.html
 p_huawei_2024_huawei_watch_fit_3|p_mibro_024	huawei-watch-fit-3-vs-mibro-gs-active2-7b8d227b481b.html
 p_huawei_2024_huawei_watch_fit_3|p_new_078	huawei-watch-fit-3-vs-redmi-watch-5-active-dd0785afdb81.html
 p_huawei_2024_huawei_watch_fit_3|p_samsung_2023_samsung_galaxy_watch6	huawei-watch-fit-3-vs-samsung-galaxy-watch6-88e8870f3cc0.html
@@ -4201,6 +4334,7 @@ p_huawei_2024_huawei_watch_fit_3|p_new_008	huawei-watch-fit-3-vs-xiaomi-redmi-wa
 p_huawei_2024_huawei_watch_fit_3|p_zeblaze_037	huawei-watch-fit-3-vs-zeblaze-btalk-3-40f08f1c87b0.html
 p_huawei_2024_huawei_watch_fit_3|p_zeblaze_057	huawei-watch-fit-3-vs-zeblaze-vibe-7-lite-4167488495fa.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_new_022	huawei-watch-fit-4-pro-vs-amazfit-active-2-376f22f241d0.html
+p_huawei_2025_huawei_watch_fit_4_pro|x32	huawei-watch-fit-4-pro-vs-huawei-watch-gt-5-a0990b19c33a.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_samsung_2024_samsung_galaxy_watch_fe	huawei-watch-fit-4-pro-vs-samsung-galaxy-watch-fe-1921c4893474.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_suunto_002	huawei-watch-fit-4-pro-vs-suunto-core-db7b958c7c4c.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_suunto_027	huawei-watch-fit-4-pro-vs-suunto-run-099d0bb62e01.html
@@ -4208,6 +4342,7 @@ p_huawei_2025_huawei_watch_fit_4_pro|p_suunto_030	huawei-watch-fit-4-pro-vs-suun
 p_huawei_2025_huawei_watch_fit_4_pro|p_new_073	huawei-watch-fit-4-pro-vs-withings-scanwatch-light-220b4d47a7fd.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_xiaomi_009	huawei-watch-fit-4-pro-vs-xiaomi-watch-s3-3c7186a6ffd0.html
 p_huawei_2025_huawei_watch_fit_4_pro|p_xiaomi_015	huawei-watch-fit-4-pro-vs-xiaomi-watch-s5-46mm-ba46f01eca5d.html
+p_huawei_2025_huawei_watch_fit_4|p_new_022	huawei-watch-fit-4-vs-amazfit-active-2-454be84d2ac4.html
 p_huawei_2025_huawei_watch_fit_4|p_new_069	huawei-watch-fit-4-vs-amazfit-gtr-mini-bc0802e1c922.html
 p_huawei_2025_huawei_watch_fit_4|p_recent_2026_021	huawei-watch-fit-4-vs-honor-choice-kids-watch-plus-21c2ba2c4244.html
 p_huawei_2025_huawei_watch_fit_4|y55	huawei-watch-fit-4-vs-honor-watch-gs-4-aa9c814563b7.html
@@ -4215,22 +4350,26 @@ p_huawei_2025_huawei_watch_fit_4|p_new_015	huawei-watch-fit-4-vs-huawei-watch-fi
 p_huawei_2025_huawei_watch_fit_4|p_new_079	huawei-watch-fit-4-vs-redmi-watch-5-lite-83d7cbd80122.html
 p_huawei_2025_huawei_watch_fit_4|p_xiaomi_025	huawei-watch-fit-4-vs-redmi-watch-6-65f691ab13ff.html
 p_huawei_2025_huawei_watch_fit_4|p_new_026	huawei-watch-fit-4-vs-xiaomi-smart-band-10-bec5cb10d24e.html
+p_huawei_2025_huawei_watch_fit_4|p_new_025	huawei-watch-fit-4-vs-xiaomi-watch-s4-b54aa8017354.html
 p_huawei_2025_huawei_watch_fit_4|p_zeblaze_039	huawei-watch-fit-4-vs-zeblaze-btalk-3-plus-5c14a9794209.html
 p_huawei_2025_huawei_watch_fit_4|p_zeblaze_007	huawei-watch-fit-4-vs-zeblaze-stratos-3-pro-d89cd772c9a1.html
 p_huawei_2025_huawei_watch_fit_4|p_zeblaze_059	huawei-watch-fit-4-vs-zeblaze-vibe-8-bb66d17686a9.html
 p_new_014|p_new_068	huawei-watch-fit-5-pro-vs-amazfit-gtr-4-523ed48514a8.html
 p_new_014|x7	huawei-watch-fit-5-pro-vs-amazfit-gts-4-3bc344f28711.html
 p_new_014|y50	huawei-watch-fit-5-pro-vs-apple-watch-se-2-nesil-27132560fd0e.html
+p_new_014|p_new_053	huawei-watch-fit-5-pro-vs-honor-watch-4-pro-842a9ec322ce.html
 p_new_014|p_samsung_2023_samsung_galaxy_watch6_classi	huawei-watch-fit-5-pro-vs-samsung-galaxy-watch6-classic-5c3bad185758.html
 p_new_014|x31	huawei-watch-fit-5-pro-vs-samsung-galaxy-watch7-75d6ecb37085.html
 p_new_014|p_suunto_025	huawei-watch-fit-5-pro-vs-suunto-5-peak-d0b283edc13d.html
 p_new_014|p_suunto_023	huawei-watch-fit-5-pro-vs-suunto-9-peak-06afc8ce5464.html
 p_new_014|p_new_063	huawei-watch-fit-5-pro-vs-xiaomi-watch-2-c7788b73afa5.html
 p_new_014|p_new_062	huawei-watch-fit-5-pro-vs-xiaomi-watch-2-pro-987154921e95.html
+p_new_014|xiaomi-watch-s5-41mm	huawei-watch-fit-5-pro-vs-xiaomi-watch-s5-41mm-a5e64a0974f2.html
 p_new_015|p_new_022	huawei-watch-fit-5-vs-amazfit-active-2-503fd01f538a.html
 p_new_015|p_new_069	huawei-watch-fit-5-vs-amazfit-gtr-mini-1e3043b940e0.html
 p_new_015|p_recent_2026_021	huawei-watch-fit-5-vs-honor-choice-kids-watch-plus-de27a47f8f8d.html
 p_new_015|p_new_052	huawei-watch-fit-5-vs-honor-watch-5-7bd0a387c3b0.html
+p_new_015|y55	huawei-watch-fit-5-vs-honor-watch-gs-4-254d6ecb05aa.html
 p_new_015|x32	huawei-watch-fit-5-vs-huawei-watch-gt-5-c22b2a891e83.html
 p_new_015|p_suunto_027	huawei-watch-fit-5-vs-suunto-run-0176fa7f41b3.html
 p_new_015|p_suunto_030	huawei-watch-fit-5-vs-suunto-run-2-e6eb99774c3a.html
@@ -4266,6 +4405,7 @@ p_huawei_2022_huawei_watch_gt_3_pro|p_new_073	huawei-watch-gt-3-pro-vs-withings-
 p_huawei_2022_huawei_watch_gt_3_pro|p_xiaomi_009	huawei-watch-gt-3-pro-vs-xiaomi-watch-s3-69d356c98426.html
 p_huawei_2022_huawei_watch_gt_3_pro|p_xiaomi_011	huawei-watch-gt-3-pro-vs-xiaomi-watch-s4-41mm-b1aaa14d1e14.html
 p_huawei_2022_huawei_watch_gt_3_pro|p_new_025	huawei-watch-gt-3-pro-vs-xiaomi-watch-s4-485be99d61cd.html
+p_huawei_2022_huawei_watch_gt_3_pro|p_xiaomi_015	huawei-watch-gt-3-pro-vs-xiaomi-watch-s5-46mm-d221e133aafc.html
 p_huawei_2022_huawei_watch_gt_3_pro|p_zeblaze_040	huawei-watch-gt-3-pro-vs-zeblaze-btalk-3-pro-4580dcba5e6d.html
 p_huawei_2022_huawei_watch_gt_3_pro|p_zeblaze_009	huawei-watch-gt-3-pro-vs-zeblaze-stratos-4-d0da37c7571c.html
 p_huawei_2022_huawei_watch_gt_3_pro|p_zeblaze_010	huawei-watch-gt-3-pro-vs-zeblaze-stratos-4-pro-d3c57c5d24b7.html
@@ -4285,6 +4425,7 @@ p_huawei_2022_huawei_watch_gt_3_se|p_zeblaze_014	huawei-watch-gt-3-se-vs-zeblaze
 p_huawei_2022_huawei_watch_gt_3_se|p_zeblaze_010	huawei-watch-gt-3-se-vs-zeblaze-stratos-4-pro-99980f7a5930.html
 p_huawei_2023_huawei_watch_gt_4|p_new_022	huawei-watch-gt-4-vs-amazfit-active-2-7b3bc250f3c2.html
 p_huawei_2023_huawei_watch_gt_4|p_new_023	huawei-watch-gt-4-vs-amazfit-bip-6-917e5b598f91.html
+p_huawei_2023_huawei_watch_gt_4|x7	huawei-watch-gt-4-vs-amazfit-gts-4-522f686f7966.html
 p_huawei_2023_huawei_watch_gt_4|p_huawei_2025_huawei_watch_fit_4_pro	huawei-watch-gt-4-vs-huawei-watch-fit-4-pro-6be715c24658.html
 p_huawei_2023_huawei_watch_gt_4|p_new_014	huawei-watch-gt-4-vs-huawei-watch-fit-5-pro-e209e67c5b33.html
 p_huawei_2023_huawei_watch_gt_4|x32	huawei-watch-gt-4-vs-huawei-watch-gt-5-44771203a7c2.html
@@ -4301,10 +4442,13 @@ p_new_013|p_new_076	huawei-watch-gt-6-pro-vs-amazfit-active-3-premium-4a4e4b9f01
 p_new_013|p_new_031	huawei-watch-gt-6-pro-vs-apple-watch-se-3-eb738dbc655b.html
 p_new_013|p_new_066	huawei-watch-gt-6-pro-vs-huawei-watch-d2-9905c827f384.html
 p_new_013|p_new_054	huawei-watch-gt-6-pro-vs-oneplus-watch-2r-43656f48e70e.html
+p_new_013|p_new_063	huawei-watch-gt-6-pro-vs-xiaomi-watch-2-2012437cac5c.html
 p_new_004|x7	huawei-watch-gt-6-vs-amazfit-gts-4-bc36758373db.html
 p_new_004|y50	huawei-watch-gt-6-vs-apple-watch-se-2-nesil-949a07450340.html
+p_new_004|p_new_053	huawei-watch-gt-6-vs-honor-watch-4-pro-e13ccc9932d7.html
 p_new_004|p_new_077	huawei-watch-gt-6-vs-honor-watch-5-ultra-64425da36611.html
 p_new_004|p_new_014	huawei-watch-gt-6-vs-huawei-watch-fit-5-pro-472d19d9cdd8.html
+p_new_004|p_samsung_2018_samsung_galaxy_watch	huawei-watch-gt-6-vs-samsung-galaxy-watch-f1f397233eb0.html
 p_new_004|p_samsung_2023_samsung_galaxy_watch6	huawei-watch-gt-6-vs-samsung-galaxy-watch6-44682d232614.html
 p_new_004|p_samsung_2023_samsung_galaxy_watch6_classi	huawei-watch-gt-6-vs-samsung-galaxy-watch6-classic-e460cb73818f.html
 p_new_004|x31	huawei-watch-gt-6-vs-samsung-galaxy-watch7-0a20d618c96b.html
@@ -4316,6 +4460,7 @@ p_huawei_2025_huawei_watch_gt_7_pro|p_new_081	huawei-watch-gt-7-pro-vs-garmin-fo
 p_huawei_2025_huawei_watch_gt_7_pro|p_new_065	huawei-watch-gt-7-pro-vs-huawei-watch-4-ddfb456a62e0.html
 p_huawei_2025_huawei_watch_gt_7_pro|p_new_064	huawei-watch-gt-7-pro-vs-huawei-watch-4-pro-e319653ff48a.html
 p_huawei_2025_huawei_watch_gt_7_pro|p_huawei_2026_huawei_watch_gt_runner_2	huawei-watch-gt-7-pro-vs-huawei-watch-gt-runner-2-9c9f930325ae.html
+p_huawei_2025_huawei_watch_gt_7_pro|p_huawei_2026_huawei_watch_kids_x1	huawei-watch-gt-7-pro-vs-huawei-watch-kids-x1-70314d32e798.html
 p_huawei_2025_huawei_watch_gt_7_pro|p_suunto_021	huawei-watch-gt-7-pro-vs-suunto-7-6558f47fa76c.html
 p_huawei_2025_huawei_watch_gt_7_pro|p_suunto_030	huawei-watch-gt-7-pro-vs-suunto-run-2-db0407ae8f15.html
 p_huawei_2025_huawei_watch_gt_7_pro|p_xiaomi_005	huawei-watch-gt-7-pro-vs-xiaomi-watch-s1-5cb77a89fcc0.html
@@ -4350,6 +4495,7 @@ p_huawei_2021_huawei_watch_gt_runner|p_suunto_014	huawei-watch-gt-runner-vs-suun
 p_huawei_2018_huawei_watch_gt|p_huawei_2024_huawei_band_9	huawei-watch-gt-vs-huawei-band-9-eada984c0c6f.html
 p_huawei_2018_huawei_watch_gt|p_huawei_2019_huawei_watch_gt_2	huawei-watch-gt-vs-huawei-watch-gt-2-6870dcdf076a.html
 p_huawei_2018_huawei_watch_gt|p_huawei_2020_huawei_watch_gt_2e	huawei-watch-gt-vs-huawei-watch-gt-2e-b812a3dd373b.html
+p_huawei_2026_huawei_watch_kids_x1|p_new_065	huawei-watch-kids-x1-vs-huawei-watch-4-1339e0c135bd.html
 p_huawei_2026_huawei_watch_kids_x1|p_new_015	huawei-watch-kids-x1-vs-huawei-watch-fit-5-925f55837781.html
 p_huawei_2026_huawei_watch_kids_x1|p_suunto_021	huawei-watch-kids-x1-vs-suunto-7-628b58c769bb.html
 p_huawei_2026_huawei_watch_kids_x1|p_new_005	huawei-watch-kids-x1-vs-xiaomi-watch-5-6e98be915d88.html
@@ -4370,7 +4516,10 @@ p_new_016|p_samsung_2024_samsung_galaxy_watch_ultra	huawei-watch-ultimate-2-vs-s
 p_huawei_2023_huawei_watch_ultimate_design|p_huawei_2025_huawei_watch_5	huawei-watch-ultimate-design-vs-huawei-watch-5-70f4c10a0c4f.html
 p_huawei_2023_huawei_watch_ultimate_design|p_huawei_2026_huawei_watch_buds_2	huawei-watch-ultimate-design-vs-huawei-watch-buds-2-80c440ff2bf6.html
 p_huawei_2023_huawei_watch_ultimate_design|p_new_012	huawei-watch-ultimate-design-vs-samsung-galaxy-watch-ultra-2-52050defed33.html
+p_huawei_2023_huawei_watch_ultimate_design|p_suunto_029	huawei-watch-ultimate-design-vs-suunto-vertical-2-ca94f404ef87.html
+p_huawei_2023_huawei_watch_ultimate|p_recent_2026_003	huawei-watch-ultimate-vs-galaxy-watch9-7877e64cc921.html
 p_huawei_2023_huawei_watch_ultimate|p_recent_2026_010	huawei-watch-ultimate-vs-garmin-f-nix-8-pro-781eb74d8e70.html
+p_huawei_2023_huawei_watch_ultimate|p_new_040	huawei-watch-ultimate-vs-garmin-forerunner-955-solar-0ae4f097ecd3.html
 p_huawei_2023_huawei_watch_ultimate|p_huawei_2025_huawei_watch_5	huawei-watch-ultimate-vs-huawei-watch-5-0d9e1c728efb.html
 p_huawei_2023_huawei_watch_ultimate|p_huawei_2026_huawei_watch_buds_2	huawei-watch-ultimate-vs-huawei-watch-buds-2-9cfb07d1d5eb.html
 p_huawei_2023_huawei_watch_ultimate|p_huawei_2023_huawei_watch_ultimate_design	huawei-watch-ultimate-vs-huawei-watch-ultimate-design-50e2f9509707.html
@@ -4401,6 +4550,7 @@ g12|ss04	hyperx-cloud-alpha-2-wireless-vs-steelseries-arctis-nova-3-wireless-7b9
 g12|x21	hyperx-cloud-alpha-2-wireless-vs-tune-510bt-cd9794d7438e.html
 g12|g25	hyperx-cloud-alpha-2-wireless-vs-turtle-beach-stealth-600-gen-3-e7715313beca.html
 g12|p01	hyperx-cloud-alpha-2-wireless-vs-xiaomi-redmi-buds-8-pro-84d533e75256.html
+g48|n52	hyperx-cloud-earbuds-iii-s-vs-huawei-freebuds-se-3-5029b210eb26.html
 g48|p07	hyperx-cloud-earbuds-iii-s-vs-jbl-tune-680bt-nc-3f1080fd85ae.html
 g48|p06	hyperx-cloud-earbuds-iii-s-vs-jbl-tune-730bt-b27baa21c624.html
 g48|p10	hyperx-cloud-earbuds-iii-s-vs-jbl-wave-beam-2-c1f7617cf7a2.html
@@ -4461,6 +4611,7 @@ g32|n49	hyperx-cloud-jet-vs-jbl-tune-buds-2-cca78fb60520.html
 g32|p03	hyperx-cloud-jet-vs-qcy-melobuds-pro-ht08-30878359e3bc.html
 g32|rz07	hyperx-cloud-jet-vs-razer-barracuda-fa9f4bfaf48b.html
 g32|rz05	hyperx-cloud-jet-vs-razer-barracuda-x-chroma-3b86aa812ea8.html
+g32|rz04	hyperx-cloud-jet-vs-razer-blackshark-v2-hyperspeed-10221a28de19.html
 g32|rz03	hyperx-cloud-jet-vs-razer-blackshark-v2-pro-2023-86e4090eb85e.html
 g32|g42	hyperx-cloud-jet-vs-razer-hammerhead-hyperspeed-tws-e1753b455e5a.html
 g32|rz13	hyperx-cloud-jet-vs-razer-kaira-hyperspeed-aa337a036e35.html
@@ -4556,6 +4707,7 @@ tvpop017|tvpop035	iffalcon-65u85a-vs-philips-55mled810-20e7e8e8441a.html
 tvpop017|tvsearch047	iffalcon-65u85a-vs-regal-43a11750-012fce5bfbdf.html
 tvpop017|x34	iffalcon-65u85a-vs-tcl-55c655-d4f3f161c54d.html
 tvpop017|tvsearch004	iffalcon-65u85a-vs-vestel-75ug9750-5a8d5d706eb4.html
+tvpop017|tvsearch060	iffalcon-65u85a-vs-xiaomi-tv-max-85-2025-2dedb5e45c7e.html
 n7|tvbrand027	iffalcon-65u95a-vs-axen-ax65qumln-w02m-bfa4924f8cc7.html
 n7|tvbrand029	iffalcon-65u95a-vs-hi-level-hl55quprl-w02s-fa41dde717a9.html
 n7|tvpop019	iffalcon-65u95a-vs-iffalcon-43u65-b0e701f3fefe.html
@@ -4637,13 +4789,17 @@ act07|add14	insta360-go-ultra-vs-canon-eos-r10-b20dc1e1c1eb.html
 act07|add34	insta360-go-ultra-vs-canon-eos-r3-d2d3a3ff2fae.html
 act07|trend07	insta360-go-ultra-vs-canon-eos-r6-v-ed3633bbfc0f.html
 act07|retro02	insta360-go-ultra-vs-canon-powershot-sx740-hs-788720ec86e5.html
+act07|y42	insta360-go-ultra-vs-dji-osmo-pocket-3-c2c2b5933a6b.html
 act07|trend04	insta360-go-ultra-vs-dji-osmo-pocket-4-7be7407bd13e.html
 act07|x27	insta360-go-ultra-vs-gopro-hero12-black-5b601d69d8b7.html
+act07|add18	insta360-go-ultra-vs-kandao-qoocam-3-ultra-f6408e4f5623.html
 act07|add32	insta360-go-ultra-vs-nikon-coolpix-p1100-044a012ab66e.html
 act07|add06	insta360-go-ultra-vs-nikon-z9-e5a8c37129af.html
 act07|finaladd07	insta360-go-ultra-vs-om-system-om-1-mark-ii-afb630effece.html
+act07|y39	insta360-go-ultra-vs-panasonic-lumix-g100-7da08e0dc661.html
 act07|finaladd02	insta360-go-ultra-vs-panasonic-lumix-gh7-e84d72256661.html
 act07|trend08	insta360-go-ultra-vs-sony-a7r-vi-7de8e3d7030a.html
+act07|x25	insta360-go-ultra-vs-sony-alpha-a6400-3484d0e3b5ae.html
 act07|s18	insta360-go-ultra-vs-sony-zv-e10-ii-e6dfae09c7c3.html
 add30|finaladd01	insta360-luna-pro-vs-panasonic-lumix-s1rii-1ea6a7b70f93.html
 final01|finaladd06	insta360-luna-ultra-vs-canon-eos-r5-c-08f8a28274a9.html
@@ -4677,6 +4833,7 @@ n1|n2	iphone-11-vs-iphone-13-74435c40ec63.html
 n1|n3	iphone-11-vs-iphone-14-ba6d4a73ad74.html
 n1|n5	iphone-11-vs-iphone-16-3463b590b0db.html
 n1|n6	iphone-11-vs-iphone-17-0ecaf747aaef.html
+n1|redmagic-12-pro	iphone-11-vs-nubia-red-magic-12-pro-bbc6258e1dd7.html
 n1|poco_x8	iphone-11-vs-poco-x8-8c0ded253b4e.html
 n1|redmi-17	iphone-11-vs-redmi-17-75f77540ebee.html
 n1|samsung-galaxy-note-10-lite	iphone-11-vs-samsung-galaxy-note-10-lite-4de866afe3fd.html
@@ -4751,6 +4908,7 @@ h6|y10	iphone-14-pro-vs-samsung-galaxy-z-fold6-0c0121bbfe05.html
 n3|n4	iphone-14-vs-iphone-15-76f8555a10c8.html
 n3|n5	iphone-14-vs-iphone-16-b964e87f4241.html
 n3|n6	iphone-14-vs-iphone-17-5d232034613b.html
+n3|redmagic-12-pro	iphone-14-vs-nubia-red-magic-12-pro-3cde75f2e5b3.html
 n3|oppo-find-x10	iphone-14-vs-oppo-find-x10-22926613f4c6.html
 n3|samsung-galaxy-note-20	iphone-14-vs-samsung-galaxy-note-20-4548902f181c.html
 n3|samsung-galaxy-note-20-ultra	iphone-14-vs-samsung-galaxy-note-20-ultra-b1fb4e4bbf23.html
@@ -4896,6 +5054,7 @@ p19|rz14	jabra-evolve2-85-usb-a-vs-razer-hammerhead-v3-f0ac518bc80d.html
 p19|ss01	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-elite-b92c56ed1093.html
 p19|ss02	jabra-evolve2-85-usb-a-vs-steelseries-arctis-nova-pro-omni-48f48157e85a.html
 p11|rz04	jbl-endurance-peak-4-vs-razer-blackshark-v2-hyperspeed-72297461c6e6.html
+p11|rz03	jbl-endurance-peak-4-vs-razer-blackshark-v2-pro-2023-8d108028ccfc.html
 p11|rz02	jbl-endurance-peak-4-vs-razer-blackshark-v3-x-hyperspeed-f-0299cd49d911.html
 p11|x22	jbl-endurance-peak-4-vs-soundcore-r50i-nc-bced7e61a11e.html
 n59|p14	jbl-live-770nc-vs-apple-airpods-5-fe354c8dd9a0.html
@@ -4925,6 +5084,7 @@ g33|n42	jbl-quantum-360-wireless-vs-cmf-buds-2-f09631f32e31.html
 g33|p16	jbl-quantum-360-wireless-vs-earfun-air-pro-4i-bb5a8176b706.html
 g33|g43	jbl-quantum-360-wireless-vs-havit-gamenote-fuxi-h7-65a58f647f36.html
 g33|n52	jbl-quantum-360-wireless-vs-huawei-freebuds-se-3-f572cfbd32c4.html
+g33|g48	jbl-quantum-360-wireless-vs-hyperx-cloud-earbuds-iii-s-e1efa3ea2674.html
 g33|n71	jbl-quantum-360-wireless-vs-jbl-tune-520bt-0f95fab26fa9.html
 g33|p05	jbl-quantum-360-wireless-vs-jbl-tune-525bt-b6a7fa8f8517.html
 g33|p08	jbl-quantum-360-wireless-vs-jbl-wave-buds-2-c287b0a34292.html
@@ -4937,11 +5097,13 @@ g33|x21	jbl-quantum-360-wireless-vs-tune-510bt-5b757d9e2ef2.html
 g46|n75	jbl-quantum-50-type-c-vs-anker-soundcore-k20i-1353bf2be10f.html
 g46|p20	jbl-quantum-50-type-c-vs-havit-h652bt-66bd5d16b92f.html
 g46|n73	jbl-quantum-50-type-c-vs-qcy-buds-anc-ht15-2f4b8eadc64e.html
+g46|p22	jbl-quantum-50-type-c-vs-qcy-t13-anc-2-38a5e09fa258.html
 g46|n19	jbl-quantum-50-type-c-vs-t13-anc-2fcedd49894e.html
 g46|n20	jbl-quantum-50-type-c-vs-t13-pro-131f3f2b830f.html
 g24|n63	jbl-quantum-810-wireless-vs-marshall-major-v-70220b48696a.html
 g24|g40	jbl-quantum-810-wireless-vs-mchose-x9-mc-x9-6be1438bff44.html
 g24|rz07	jbl-quantum-810-wireless-vs-razer-barracuda-8aa8c446735e.html
+g24|rz06	jbl-quantum-810-wireless-vs-razer-barracuda-pro-b9ade5c5daf4.html
 g24|rz03	jbl-quantum-810-wireless-vs-razer-blackshark-v2-pro-2023-d7e76e197a4c.html
 g24|rz13	jbl-quantum-810-wireless-vs-razer-kaira-hyperspeed-079613aec680.html
 g24|g28	jbl-quantum-810-wireless-vs-steelseries-arctis-nova-3p-wireles-4c2ab3b46ef4.html
@@ -4953,6 +5115,7 @@ g23|n42	jbl-quantum-910-wireless-vs-buds-2-73c5dc19cbb8.html
 g23|n42	jbl-quantum-910-wireless-vs-cmf-buds-2-73c5dc19cbb8.html
 g23|p12	jbl-quantum-910-wireless-vs-jbl-soundgear-clips-eb9d1895a313.html
 g23|g40	jbl-quantum-910-wireless-vs-mchose-x9-mc-x9-a74d83bced1b.html
+g23|n53	jbl-quantum-910-wireless-vs-nothing-ear-a-747612b64131.html
 g23|rz06	jbl-quantum-910-wireless-vs-razer-barracuda-pro-6f6c2b66f361.html
 g23|rz10	jbl-quantum-910-wireless-vs-razer-kraken-kitty-v3-pro-3e04730e0c0f.html
 g23|n62	jbl-quantum-910-wireless-vs-soundcore-life-q30-b0d8c7be3416.html
@@ -4986,12 +5149,14 @@ p04|p06	jbl-tune-530bt-vs-jbl-tune-730bt-25a770b42521.html
 p04|p08	jbl-tune-530bt-vs-jbl-wave-buds-2-25acf0f9aa10.html
 p04|p23	jbl-tune-530bt-vs-qcy-t20-ailypods-8b527a4064c3.html
 p04|y36	jbl-tune-530bt-vs-x3-e6029015759a.html
+p25|rz04	jbl-tune-660nc-vs-razer-blackshark-v2-hyperspeed-4a57a6b4491b.html
 p25|rz01	jbl-tune-660nc-vs-razer-blackshark-v3-x-hyperspeed-854cab9f46d5.html
 p25|rz11	jbl-tune-660nc-vs-razer-kraken-kitty-v3-x-6c74186a049f.html
 p25|rz08	jbl-tune-660nc-vs-razer-kraken-v4-7b87ac36cd73.html
 p07|p21	jbl-tune-680bt-nc-vs-baseus-bowie-ma10-ceb191f85df0.html
 p07|p25	jbl-tune-680bt-nc-vs-jbl-tune-660nc-5f5988fc05f3.html
 p07|p08	jbl-tune-680bt-nc-vs-jbl-wave-buds-2-1b42d3479e9f.html
+p07|rz04	jbl-tune-680bt-nc-vs-razer-blackshark-v2-hyperspeed-d44b774aeb3c.html
 p07|p13	jbl-tune-680bt-nc-vs-sony-wh-ch520-a72cfb49b49b.html
 p07|ss06	jbl-tune-680bt-nc-vs-steelseries-arctis-nova-1-f5029c6f2e6b.html
 p06|p08	jbl-tune-730bt-vs-jbl-wave-buds-2-1be86d389790.html
@@ -5007,6 +5172,7 @@ n58|x5	jbl-tune-770nc-vs-redmi-buds-5-4fcc11711ae2.html
 n58|ss10	jbl-tune-770nc-vs-steelseries-arctis-7x-wireless-c10e5ff1c778.html
 n58|ss07	jbl-tune-770nc-vs-steelseries-arctis-nova-5-wireless-be3225957e00.html
 p09|p24	jbl-tune-beam-2-vs-anker-soundcore-p40i-cc5fc2d3b773.html
+p09|p18	jbl-tune-beam-2-vs-honor-choice-earbuds-clip-2-pro-9e572147a772.html
 p09|p11	jbl-tune-beam-2-vs-jbl-endurance-peak-4-74c385befa01.html
 p09|rz07	jbl-tune-beam-2-vs-razer-barracuda-96f38430a541.html
 p09|rz03	jbl-tune-beam-2-vs-razer-blackshark-v2-pro-2023-f6b61a0f815b.html
@@ -5014,6 +5180,7 @@ p09|rz02	jbl-tune-beam-2-vs-razer-blackshark-v3-x-hyperspeed-f-47eddb7ace3c.html
 p09|rz13	jbl-tune-beam-2-vs-razer-kaira-hyperspeed-0e0e4bb76aef.html
 p09|rz08	jbl-tune-beam-2-vs-razer-kraken-v4-7ee190e3134d.html
 p09|ss10	jbl-tune-beam-2-vs-steelseries-arctis-7x-wireless-2e099b422551.html
+p09|ss04	jbl-tune-beam-2-vs-steelseries-arctis-nova-3-wireless-2e23f6b968f2.html
 p09|ss07	jbl-tune-beam-2-vs-steelseries-arctis-nova-5-wireless-cf96637fcdeb.html
 n49|p21	jbl-tune-buds-2-vs-baseus-bowie-ma10-5163e7f77d00.html
 n49|p16	jbl-tune-buds-2-vs-earfun-air-pro-4i-fc5f9326a7f8.html
@@ -5052,11 +5219,17 @@ add18|y37	kandao-qoocam-3-ultra-vs-sony-zv-e10-345bf964ed10.html
 add22|add38	kodak-pixpro-sp360-vs-fujifilm-instax-mini-13-kamera-ac7f33087f2e.html
 add22|retro06	kodak-pixpro-sp360-vs-sony-cyber-shot-dsc-tx9-0e36657601ab.html
 add22|final05	kodak-pixpro-sp360-vs-yashica-tank-f6d6e6a6a57a.html
+lenovo-idea-tab-pro-gen-2|ree_a11s	lenovo-idea-tab-pro-gen-2-vs-reeder-a11s-69b73c976a0a.html
+lenovo-idea-tab-pro-gen-2|sam_a9plus	lenovo-idea-tab-pro-gen-2-vs-samsung-galaxy-tab-a9-52928ac14c16.html
+lenovo-idea-tab-pro-gen-2|t29	lenovo-idea-tab-pro-gen-2-vs-xiaomi-pad-8-aad7e8505461.html
+lenovo-idea-tab-pro-gen-2|t48	lenovo-idea-tab-pro-gen-2-vs-xiaomi-redmi-pad-se-cfdaa18bae18.html
 t52|x29	lenovo-idea-tab-pro-vs-huawei-matepad-11-5-2d8c03bfe4e8.html
 t52|t54	lenovo-idea-tab-pro-vs-huawei-matepad-11-5-s-papermatte-37cede23c2c2.html
 t52|t53	lenovo-idea-tab-pro-vs-lenovo-tab-k11-gen-2-39545c69a311.html
 t52|y46	lenovo-idea-tab-pro-vs-samsung-galaxy-tab-a9-a7d688b0e9e9.html
 t52|tcl_10gen2	lenovo-idea-tab-pro-vs-tcl-tab-10-gen-2-61cd917af86d.html
+t52|xia_redmipro	lenovo-idea-tab-pro-vs-xiaomi-redmi-pad-pro-464ce5c2578e.html
+t52|xia_redmise87	lenovo-idea-tab-pro-vs-xiaomi-redmi-pad-se-8-7-8c2fcf209032.html
 t51|y49	lenovo-idea-tab-vs-amazon-fire-hd-10-5cf91f5c668b.html
 t51|y47	lenovo-idea-tab-vs-lenovo-yoga-tab-11-b890083c2bb4.html
 t51|tcl_11gen2	lenovo-idea-tab-vs-tcl-tab-11-gen2-ccae29563ff0.html
@@ -5385,6 +5558,7 @@ x30|xia_redmipro	lenovo-tab-m10-plus-vs-xiaomi-redmi-pad-pro-4c3acc729552.html
 lenovo-m11|t21	lenovo-tab-m11-vs-apple-ipad-11-a16-555404f261d7.html
 lenovo-m11|n9	lenovo-tab-m11-vs-honor-magicpad-4-db2c52a33a5c.html
 lenovo-m11|t32	lenovo-tab-m11-vs-honor-pad-10-6ebc93cc71c4.html
+lenovo-m11|t49	lenovo-tab-m11-vs-honor-pad-x9a-0742a16245d6.html
 lenovo-m11|x29	lenovo-tab-m11-vs-huawei-matepad-11-5-8d4f1eb49985.html
 lenovo-m11|t52	lenovo-tab-m11-vs-lenovo-idea-tab-pro-73e239092d60.html
 lenovo-m11|poco_pad_m1	lenovo-tab-m11-vs-poco-pad-m1-fbda5d91c8e9.html
@@ -5414,6 +5588,7 @@ lenovo-p12|t46	lenovo-tab-p12-vs-apple-ipad-pro-13-m4-d7a8bd34b7d9.html
 lenovo-p12|t35	lenovo-tab-p12-vs-huawei-matepad-pro-13-2-2025-6226f852b993.html
 lenovo-p12|y48	lenovo-tab-p12-vs-huawei-matepad-pro-13-2-bc49a3b8075d.html
 lenovo-p12|sam_active5pro	lenovo-tab-p12-vs-samsung-galaxy-tab-active5-pro-5g-074e73abf2b7.html
+lenovo-p12|t38	lenovo-tab-p12-vs-samsung-galaxy-tab-s10-07bfe8d7ac90.html
 lenovo-p12|n12	lenovo-tab-p12-vs-samsung-galaxy-tab-s11-ultra-fa9ed2757711.html
 amazon_20260924_034|trend_2026090547	lenovo-thinkbook-14-g7-21mr0095tr-vs-asus-rog-strix-scar-18-g835lxg-tq3-4c82391767de.html
 amazon_20260924_034|trend_2026090541	lenovo-thinkbook-14-g7-21mr0095tr-vs-asus-rog-strix-scar-18-g835lxg-tq5-0948c87fb46e.html
@@ -5555,14 +5730,17 @@ tv26|tv30	lg-55qned70b6c-vs-tcl-75c7l-85b8a8988cde.html
 tv26|tvpop012	lg-55qned70b6c-vs-tcl-75c8l-86580a211eef.html
 tv26|tv7	lg-55qned70b6c-vs-tcl-75p8l-76b3690f49e6.html
 tv26|tvpop011	lg-55qned70b6c-vs-tcl-85c6k-fffc51adbe70.html
+tv55qned7e|tvpop021	lg-55qned7eb3c-vs-iffalcon-85u95a-6cee8a083324.html
 tv55qned7e|tvpop029	lg-55qned7eb3c-vs-philips-75mled810-e31c5a0994e8.html
 tv55qned7e|tv6	lg-55qned7eb3c-vs-samsung-55qn70f-41e7142bddff.html
+tv55qned7e|tv65r85h	lg-55qned7eb3c-vs-samsung-65r85h-0676817461ff.html
 tv55qned7e|tvsearch060	lg-55qned7eb3c-vs-xiaomi-tv-max-85-2025-c6c88b20fb41.html
 tv15|tvsearch040	lg-55qned87b6a-vs-grundig-65-go-975a-dc658a5d03d6.html
 tv15|y60	lg-55qned87b6a-vs-hisense-55u7-b0610bb1cb3d.html
 tv15|tvpop018	lg-55qned87b6a-vs-iffalcon-75u85a-3e13161d22a4.html
 tv15|tvpop021	lg-55qned87b6a-vs-iffalcon-85u95a-9bffc33c9bda.html
 tv15|tv26	lg-55qned87b6a-vs-lg-55qned70b6c-d07931a667fb.html
+tv15|tv55qned7e	lg-55qned87b6a-vs-lg-55qned7eb3c-7182ecc9b1ed.html
 tv15|tv38	lg-55qned87b6a-vs-philips-55oled760-75e79bf694cf.html
 tv15|tvpop029	lg-55qned87b6a-vs-philips-75mled810-5ff06189da47.html
 tv15|tv6	lg-55qned87b6a-vs-samsung-55qn70f-441f72e7db71.html
@@ -5603,10 +5781,12 @@ tv28|tvpop018	lg-65qned93a6a-vs-iffalcon-75u85a-f2bdb53c7ff8.html
 tv28|tv55qned7e	lg-65qned93a6a-vs-lg-55qned7eb3c-8444c3b1590d.html
 tv28|tv38	lg-65qned93a6a-vs-philips-55oled760-01e3e359a44e.html
 tv28|tvpop030	lg-65qned93a6a-vs-philips-55pus9000-04a5dfc78f5a.html
+tv28|tvpop029	lg-65qned93a6a-vs-philips-75mled810-9bcad1062c61.html
 tv28|tv6	lg-65qned93a6a-vs-samsung-55qn70f-0a1e4edee148.html
 tv28|tv65m80h	lg-65qned93a6a-vs-samsung-65m80h-711f104f23d9.html
 tv28|tv48	lg-65qned93a6a-vs-samsung-65q7fa-52cd3b70e40d.html
 tv28|tv8	lg-65qned93a6a-vs-samsung-65qn70f-8d09e4eeb403.html
+tv28|tv65r85h	lg-65qned93a6a-vs-samsung-65r85h-caeaf47810bc.html
 tv28|tv47	lg-65qned93a6a-vs-tcl-65t61c-f007e1032382.html
 tv28|tv7	lg-65qned93a6a-vs-tcl-75p8l-6d01e6145fc2.html
 tvpop022|tvsearch017	lg-86qned87b6a-vs-beko-b65-oled-d-975-a-b25162d3dd7a.html
@@ -5748,13 +5928,16 @@ tv119|tv123	lg-oled83c64la-vs-samsung-85qn990f-2b0457cefae3.html
 tv119|tv124	lg-oled83c64la-vs-samsung-85r95h-f6f36d77ff01.html
 tv119|tv134	lg-oled83c64la-vs-tcl-85c7k-a260da1c7579.html
 tv110|tv136	lg-oled83g55lw-vs-lg-oled65g55lw-53006811c3a1.html
+tv110|tv117	lg-oled83g55lw-vs-lg-oled77g55lw-d10f0f0ef157.html
 tv110|tvpop024	lg-oled83g55lw-vs-lg-oled77w69la-6a3f0959b547.html
 tv110|tv126	lg-oled83g55lw-vs-lg-oled83c54la-2d53e41d0efd.html
 tv110|tv112	lg-oled83g55lw-vs-lg-oled83m59la-d339db5392f1.html
+tv110|tv111	lg-oled83g55lw-vs-samsung-77s95f-f8a1a5ced969.html
 tv110|tv123	lg-oled83g55lw-vs-samsung-85qn990f-1bf79ac14191.html
 tv110|tv124	lg-oled83g55lw-vs-samsung-85r95h-6a768ff94082.html
 tv110|tv122	lg-oled83g55lw-vs-samsung-98qn90f-81b21a19f986.html
 tv109|tvpop023	lg-oled83g64lw-vs-lg-100qned86a6-654aaefc32d6.html
+tv109|tv136	lg-oled83g64lw-vs-lg-oled65g55lw-e4169d70ff6e.html
 tv109|tv117	lg-oled83g64lw-vs-lg-oled77g55lw-469535a1689c.html
 tv109|tvpop024	lg-oled83g64lw-vs-lg-oled77w69la-f93e0997d63c.html
 tv109|tv110	lg-oled83g64lw-vs-lg-oled83g55lw-94b6c080c509.html
@@ -5772,6 +5955,7 @@ tv112|tv114	lg-oled83m59la-vs-tcl-98c8l-8794ba545ae9.html
 tv108|tvpop023	lg-oled83w69la-vs-lg-100qned86a6-f65a0536b9e2.html
 tv108|tv113	lg-oled83w69la-vs-lg-115qned93b6-a593fdbeaaa7.html
 tv108|tv117	lg-oled83w69la-vs-lg-oled77g55lw-91b4a4d59130.html
+tv108|tvpop024	lg-oled83w69la-vs-lg-oled77w69la-26a5b7540e65.html
 tv108|tv110	lg-oled83w69la-vs-lg-oled83g55lw-63d6048f880f.html
 tv108|tv109	lg-oled83w69la-vs-lg-oled83g64lw-b5374fd6101c.html
 tv108|tv123	lg-oled83w69la-vs-samsung-85qn990f-312387f26275.html
@@ -5827,7 +6011,9 @@ g31|n72	logitech-g321-lightspeed-vs-jbl-wave-flex-16ce590352d7.html
 g31|g40	logitech-g321-lightspeed-vs-mchose-x9-mc-x9-03b433893d6c.html
 g31|n54	logitech-g321-lightspeed-vs-nothing-ear-anc-e46ae39a3edc.html
 g31|rz04	logitech-g321-lightspeed-vs-razer-blackshark-v2-hyperspeed-1a5efb56c0fc.html
+g31|g42	logitech-g321-lightspeed-vs-razer-hammerhead-hyperspeed-tws-6a1078cd14d0.html
 g31|n47	logitech-g321-lightspeed-vs-samsung-galaxy-buds-fe-0f9a25e51769.html
+g31|p13	logitech-g321-lightspeed-vs-sony-wh-ch520-53d99d0a5263.html
 g31|n70	logitech-g321-lightspeed-vs-soundpeats-capsule3-pro-dd20d040feb4.html
 g09|g13	logitech-g522-lightspeed-vs-audeze-maxwell-2-60ef8e0b77ec.html
 g09|n42	logitech-g522-lightspeed-vs-buds-2-55747632480e.html
@@ -5848,6 +6034,7 @@ g09|ss09	logitech-g522-lightspeed-vs-steelseries-arctis-7p-wireless-a0fff6822f86
 g09|ss04	logitech-g522-lightspeed-vs-steelseries-arctis-nova-3-wireless-de0141d4e7d6.html
 g09|g29	logitech-g522-lightspeed-vs-steelseries-arctis-nova-3x-wireles-3f861658547a.html
 g09|g21	logitech-g522-lightspeed-vs-turtle-beach-atlas-air-bef6e670ff3b.html
+g09|xiaomi-clip	logitech-g522-lightspeed-vs-xiaomi-clip-35710d185c1e.html
 g30|n44	logitech-g733-lightspeed-vs-buds-pro-2-549db3273e7f.html
 g30|n44	logitech-g733-lightspeed-vs-cmf-buds-pro-2-549db3273e7f.html
 g30|n04	logitech-g733-lightspeed-vs-galaxy-buds-core-4c6116e2b512.html
@@ -6044,6 +6231,7 @@ x16|x17	monster-abra-a5-v21-6-vs-casper-excalibur-g915-1362-8n70a-c-d0b411f19a9a
 x16|x17	monster-abra-a5-v21-6-vs-casper-excalibur-g915-1362-cq70a-c-d0b411f19a9a.html
 monster_20260901|trend_2026090531	monster-abra-a5-v22-2-5-vs-acer-nitro-v-15-anv15-52a7-1090a926064e.html
 monster_20260901|trend_2026090522	monster-abra-a5-v22-2-5-vs-asus-rog-strix-g16-g614ph-rv036-baff82985ae3.html
+monster_20260901|trend_2026090516	monster-abra-a5-v22-2-5-vs-asus-tuf-gaming-f16-fx608jmr-rv024-55a42642d4bf.html
 monster_20260901|trend_2026090509	monster-abra-a5-v22-2-5-vs-dell-inspiron-3530-i35301018tu-09bc31a1d108.html
 monster_20260901|trend_2026090555	monster-abra-a5-v22-2-5-vs-hp-omen-gaming-16-ap00014nta60-9fb558ff1e72.html
 monster_20260901|monster_20260910	monster-abra-a5-v22-2-5-vs-monster-tulpar-t7-v26-2-2-090c84d77daf.html
@@ -6193,6 +6381,7 @@ amazon_20260924_latest_002|monster_20260901	msi-crosshair-a16-hx-e8wgxk-058xtr-v
 amazon_20260924_latest_002|amazon_20260924_latest_003	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-msi-cyborg-17-b13wfkg-092xtr-9d9f9ad38b96.html
 amazon_20260924_latest_002|amazon_20260924_latest_035	msi-crosshair-a16-hx-e8wgxk-058xtr-vs-msi-katana-17-hx-b14wfk-216xtr-cd1ce0d99177.html
 amazon_20260924_latest_005|amazon_20260924_latest_012	msi-cyborg-15-a13ve-1479xtr-vs-asus-expertbook-p5-p5405csa-i51651-da17aa456107.html
+amazon_20260924_latest_005|trend_2026090522	msi-cyborg-15-a13ve-1479xtr-vs-asus-rog-strix-g16-g614ph-rv036-2bbc23fcbd9b.html
 amazon_20260924_latest_005|trend_2026090516	msi-cyborg-15-a13ve-1479xtr-vs-asus-tuf-gaming-f16-fx608jmr-rv024-744d7f05a29a.html
 amazon_20260924_latest_005|x12	msi-cyborg-15-a13ve-1479xtr-vs-asus-vivobook-15-x1504va-nj009w-a3d22e8a9051.html
 amazon_20260924_latest_005|amazon_20260924_latest_011	msi-cyborg-15-a13ve-1479xtr-vs-dell-alienware-16x-aurora-ac16251-f26cb87c215e.html
@@ -6339,6 +6528,7 @@ amazon_20260924_027|amazon_20260924_latest_015	msi-katana-15-hx-b14wfk-448xtr-vs
 amazon_20260924_027|amazon_20260924_latest_002	msi-katana-15-hx-b14wfk-448xtr-vs-msi-crosshair-a16-hx-e8wgxk-058xtr-2e1435b06025.html
 x38|y16	msi-katana-15-vs-dell-xps-13-9340-a5bad29481b2.html
 amazon_20260924_latest_035|laptop_20260924_007	msi-katana-17-hx-b14wfk-216xtr-vs-acer-predator-helios-neo-16-ai-phn-282a81acf20e.html
+amazon_20260924_latest_035|apple-macbook-pro-14-m6	msi-katana-17-hx-b14wfk-216xtr-vs-apple-macbook-pro-14-m6-5ba6f7d0103d.html
 amazon_20260924_latest_035|trend_2026090509	msi-katana-17-hx-b14wfk-216xtr-vs-dell-inspiron-3530-i35301018tu-31933b8df6cf.html
 amazon_20260924_latest_035|comp_20260924_11	msi-katana-17-hx-b14wfk-216xtr-vs-dell-pro-15-essential-pv15250-rplu-44b1f6da0185.html
 amazon_20260924_latest_035|comp_20260924_15	msi-katana-17-hx-b14wfk-216xtr-vs-lenovo-ideapad-gaming-3-82sa0063tx-132a744250b3.html
@@ -6437,6 +6627,7 @@ amazon_20260924_latest_028|comp_20260924_02	msi-vector-16-hx-ai-a2xwhg-091xtr-vs
 amazon_20260924_latest_028|comp_20260924_19	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-dell-alienware-18-area-51-aa18250-dc0ba98bff50.html
 amazon_20260924_latest_028|trend_2026090565	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-game-garaj-slayer-r9t-5070-v2-c2-2d61d864b327.html
 amazon_20260924_latest_028|trend_2026090508	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-hp-omen-16-am0044nt-cd8m2ea-b3b0a14f122b.html
+amazon_20260924_latest_028|trend_2026090555	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-hp-omen-gaming-16-ap00014nta60-9ce5bd7af4ef.html
 amazon_20260924_latest_028|trend_2026090568	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-lenovo-legion-5-15iax10-83f0008btr-1d978f9421c4.html
 amazon_20260924_latest_028|trend_2026090505	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-lenovo-loq-15irx10-83je00k1tr-5650189af0cd.html
 amazon_20260924_latest_028|trend_2026090552	msi-vector-16-hx-ai-a2xwhg-091xtr-vs-lenovo-thinkbook-16p-g6-21u00013tx-49be4a7c5576.html
@@ -6496,6 +6687,7 @@ tv85idwp14|y59	next-ye-85idwp14-vs-tcl-65c655-a51ecfc7586a.html
 add32|x8	nikon-coolpix-p1100-vs-canon-eos-r50-1c8e4ee0646c.html
 add32|retro02	nikon-coolpix-p1100-vs-canon-powershot-sx740-hs-179f5b067a68.html
 add32|final08	nikon-coolpix-p1100-vs-dji-osmo-360-b2e48ec59f33.html
+add32|trend04	nikon-coolpix-p1100-vs-dji-osmo-pocket-4-9411864c23b7.html
 add32|f15	nikon-coolpix-p1100-vs-fujifilm-x-m5-c11c35d1f31f.html
 add32|x27	nikon-coolpix-p1100-vs-gopro-hero12-black-501ba4d6b8cc.html
 add32|trend02	nikon-coolpix-p1100-vs-insta360-x6-78a2553851ed.html
@@ -6565,6 +6757,7 @@ n54|rz01	nothing-ear-anc-vs-razer-blackshark-v3-x-hyperspeed-320e67cd8aa4.html
 n54|rz08	nothing-ear-anc-vs-razer-kraken-v4-35bf62d2d6c9.html
 n54|x5	nothing-ear-anc-vs-redmi-buds-5-5654c2301e2e.html
 n54|x22	nothing-ear-anc-vs-soundcore-r50i-nc-b5039f696dc4.html
+n54|xiaomi-clip	nothing-ear-anc-vs-xiaomi-clip-4b0cd5911e71.html
 y5|z5	nothing-phone-2-vs-general-mobile-gm-fenix-ii-pro-5g-f8161ac55571.html
 y5|y8	nothing-phone-2-vs-huawei-p60-pro-4196def942a4.html
 p_1787680633621_74|x19	nothing-phone-2a-vs-huawei-nova-12-96cdd5c92fa7.html
@@ -6577,6 +6770,8 @@ p_1787680633621_74|samsung-galaxy-j4-plus	nothing-phone-2a-vs-samsung-galaxy-j4-
 p_1787680633621_74|p_1787680633621_75	nothing-phone-2a-vs-tecno-camon-30-premier-ea2fdce2b528.html
 p_1787680633621_74|redmi-note-15-pro-plus-5g-2026	nothing-phone-2a-vs-xiaomi-redmi-note-15-pro-5g-a4f243789b4e.html
 z15|z4	nubia-red-magic-10-pro-vs-general-mobile-gm-26-pro-5g-d4fd2f3ee9d5.html
+redmagic-12-pro|s2	nubia-red-magic-12-pro-vs-samsung-galaxy-s26-ultra-dcd451712c41.html
+redmagic-12-pro|xiaomi-17-2026	nubia-red-magic-12-pro-vs-xiaomi-17-930529fb299e.html
 z13|z4	nubia-z80-ultra-vs-general-mobile-gm-26-pro-5g-54fc018ef54d.html
 z13|z5	nubia-z80-ultra-vs-general-mobile-gm-fenix-ii-pro-5g-facc4e3bac3f.html
 z13|z2	nubia-z80-ultra-vs-honor-600-pro-fe0c6681a2c1.html
@@ -6658,6 +6853,7 @@ tvbrand031|tvbrand036	onvo-55ovf5000aq-vs-seg-50sbu705-f6ccf6a66efa.html
 tvbrand031|tvsearch079	onvo-55ovf5000aq-vs-sunny-sn65fmn503-5ac22ab38ec9.html
 tvbrand031|y62	onvo-55ovf5000aq-vs-toshiba-50ua2263dg-fa63ebef278f.html
 tvbrand031|tvsearch005	onvo-55ovf5000aq-vs-vestel-55ug9760-53f5e85796dc.html
+tvbrand031|tvsearch063	onvo-55ovf5000aq-vs-xiaomi-tv-a-55-2026-ad09bb0a926f.html
 tvbrand031|tvsearch061	onvo-55ovf5000aq-vs-xiaomi-tv-a-pro-55-2026-74f74bc722f1.html
 tv32|tvsearch053	onvo-55vq90f3ua-vs-altus-al55-uhd-9825-eac5942c7656.html
 tv32|tvbrand022	onvo-55vq90f3ua-vs-dijitsu-50dg29000-f13aec63501f.html
@@ -6691,6 +6887,7 @@ tvsearch120|y62	onvo-65ovf9001uq-vs-toshiba-50ua2263dg-8a88b5cba6a5.html
 tv31|tvbrand028	onvo-65vq90f3ua-vs-axen-ax55quprl-w02m-855275995256.html
 tv31|tvsearch085	onvo-65vq90f3ua-vs-dijitsu-50dg22000-92f22bcd33a8.html
 tv31|y60	onvo-65vq90f3ua-vs-hisense-55u7-a31098ee298b.html
+tv31|y58	onvo-65vq90f3ua-vs-lg-43ur78-bc9b06ecd4d0.html
 tv31|tv9	onvo-65vq90f3ua-vs-next-ye-65idwp14-6f0fc72c8309.html
 tv31|tvsearch048	onvo-65vq90f3ua-vs-regal-43t01900-597de1978cc9.html
 tv31|tvsearch044	onvo-65vq90f3ua-vs-regal-50rt01900-466fd08964f2.html
@@ -6842,6 +7039,7 @@ tvpop033|y57	philips-50pus9000-vs-samsung-43q60d-f88cfe64a7cb.html
 tvpop033|tvsearch058	philips-50pus9000-vs-xiaomi-tv-max-100-2025-6de66ddb1c0a.html
 tvpop035|tvsearch047	philips-55mled810-vs-regal-43a11750-b3e98daac33d.html
 tvpop035|x34	philips-55mled810-vs-tcl-55c655-c651c56fc600.html
+tvpop035|tvsearch060	philips-55mled810-vs-xiaomi-tv-max-85-2025-a7e2901bfedb.html
 tvpop035|tvsearch059	philips-55mled810-vs-xiaomi-tv-s-pro-mini-led-75-2026-3ba7d5edc119.html
 tv38|tvsearch009	philips-55oled760-vs-arcelik-a-975-c-ai-32ff321a4354.html
 tv38|tvsearch017	philips-55oled760-vs-beko-b65-oled-d-975-a-5c66802ab361.html
@@ -6910,6 +7108,7 @@ tvpop029|tvpop030	philips-75mled810-vs-philips-55pus9000-10d0d5987717.html
 tvpop029|tvsearch060	philips-75mled810-vs-xiaomi-tv-max-85-2025-c7e65b48747c.html
 tvpop027|tvsearch017	philips-75mled910-vs-beko-b65-oled-d-975-a-50d02098c39f.html
 tvpop027|tvpop033	philips-75mled910-vs-philips-50pus9000-3f31f40f514f.html
+tvpop027|tvpop032	philips-75mled910-vs-philips-65mled810-d3b3230245be.html
 tvpop027|tvsearch025	philips-75mled910-vs-toshiba-70qa5d63dt-e915ed4cb2d9.html
 tv115|tvpop020	philips-77oled810-vs-iffalcon-98u95a-7517691e40e1.html
 tv115|tv116	philips-77oled810-vs-lg-oled77g64lw-7e6c42b4bbb0.html
@@ -7335,6 +7534,7 @@ n25|n39	quietcomfort-ultra-earbuds-gen-2-vs-tour-pro-3-046b130028ed.html
 n25|n36	quietcomfort-ultra-earbuds-gen-2-vs-wf-1000xm6-7538b3fdc59d.html
 n25|n29	quietcomfort-ultra-earbuds-gen-2-vs-wh-1000xm6-e97b6982f414.html
 y31|y33	quietcomfort-ultra-earbuds-vs-freebuds-pro-3-e3afd01c7352.html
+rz06|rz07	razer-barracuda-pro-vs-razer-barracuda-1d84064a094e.html
 rz06|rz15	razer-barracuda-pro-vs-razer-hammerhead-pro-hyperspeed-c081dc1e9833.html
 rz06|rz13	razer-barracuda-pro-vs-razer-kaira-hyperspeed-a0cc07319179.html
 rz06|rz10	razer-barracuda-pro-vs-razer-kraken-kitty-v3-pro-6c229a04985b.html
@@ -7353,6 +7553,7 @@ g27|n01	razer-barracuda-x-vs-galaxy-buds-4-pro-d7bf601c05c8.html
 g27|g37	razer-barracuda-x-vs-havit-gamenote-fuxi-h3-b6680099066e.html
 g27|g36	razer-barracuda-x-vs-havit-gamenote-h2015-pro-09d600b43c40.html
 g27|g48	razer-barracuda-x-vs-hyperx-cloud-earbuds-iii-s-fb1d47028d6f.html
+g27|g31	razer-barracuda-x-vs-logitech-g321-lightspeed-0366df911374.html
 g27|g42	razer-barracuda-x-vs-razer-hammerhead-hyperspeed-tws-5c4bee363905.html
 g27|rz11	razer-barracuda-x-vs-razer-kraken-kitty-v3-x-906d06443029.html
 g27|p13	razer-barracuda-x-vs-sony-wh-ch520-87fed03a55cc.html
@@ -7373,6 +7574,7 @@ g26|n21	razer-blackshark-v2-x-vs-bass-bp1-pro-e8604cbd4aaa.html
 g26|g43	razer-blackshark-v2-x-vs-havit-gamenote-fuxi-h7-be87733dc696.html
 g26|p17	razer-blackshark-v2-x-vs-honor-choice-earbuds-x7-2c5d28a3c16d.html
 g26|n52	razer-blackshark-v2-x-vs-huawei-freebuds-se-3-826d4386d4f3.html
+g26|g48	razer-blackshark-v2-x-vs-hyperx-cloud-earbuds-iii-s-232aaec90e7d.html
 g26|g33	razer-blackshark-v2-x-vs-jbl-quantum-360-wireless-529d51e94f73.html
 g26|p04	razer-blackshark-v2-x-vs-jbl-tune-530bt-2598529d279e.html
 g26|p06	razer-blackshark-v2-x-vs-jbl-tune-730bt-99ee4685dd49.html
@@ -7427,6 +7629,7 @@ g06|n60	razer-blackshark-v3-vs-soundcore-space-one-eb3d9f94e06c.html
 g06|n61	razer-blackshark-v3-vs-soundcore-space-q45-c0cc66e2c6a4.html
 g06|ss03	razer-blackshark-v3-vs-steelseries-arctis-nova-pro-73e6e3801901.html
 rz02|rz08	razer-blackshark-v3-x-hyperspeed-f-vs-razer-kraken-v4-f3a7fc3753fb.html
+rz02|ss04	razer-blackshark-v3-x-hyperspeed-f-vs-steelseries-arctis-nova-3-wireless-83ab467aa1db.html
 rz01|rz05	razer-blackshark-v3-x-hyperspeed-vs-razer-barracuda-x-chroma-9163ae5ff9a6.html
 rz01|rz02	razer-blackshark-v3-x-hyperspeed-vs-razer-blackshark-v3-x-hyperspeed-f-e12a63de91f8.html
 rz01|rz11	razer-blackshark-v3-x-hyperspeed-vs-razer-kraken-kitty-v3-x-47ccc0aee008.html
@@ -7916,6 +8119,7 @@ p_new_061|y52	redmi-watch-4-vs-fitbit-charge-6-189553f95b49.html
 p_new_061|p_xiaomi_027	redmi-watch-4-vs-redmi-watch-6-lite-0372d50d22f5.html
 p_new_061|p_samsung_2024_samsung_galaxy_watch_fe	redmi-watch-4-vs-samsung-galaxy-watch-fe-fe14ad49334d.html
 p_new_061|p_suunto_002	redmi-watch-4-vs-suunto-core-03d9ca9a470d.html
+p_new_061|xiaomi-smart-band-11	redmi-watch-4-vs-xiaomi-smart-band-11-2429a15f70b4.html
 p_new_061|p_xiaomi_011	redmi-watch-4-vs-xiaomi-watch-s4-41mm-19f7710da785.html
 p_new_061|p_zeblaze_058	redmi-watch-4-vs-zeblaze-vibe-7-pro-dbd949fecfaa.html
 p_new_078|p_xiaomi_026	redmi-watch-5-active-vs-redmi-watch-6-active-e65edb4ebfcf.html
@@ -7923,6 +8127,7 @@ p_new_078|p_new_080	redmi-watch-5-active-vs-samsung-galaxy-fit3-171bd79a75cd.htm
 p_new_078|y51	redmi-watch-5-active-vs-xiaomi-smart-band-8-b51bdcc6d3b1.html
 p_new_078|p_zeblaze_041	redmi-watch-5-active-vs-zeblaze-btalk-plus-0d948d847657.html
 p_new_079|p_recent_2026_020	redmi-watch-5-lite-vs-honor-choice-watch-2-pro-460e86f67b8a.html
+p_new_079|p_xiaomi_018	redmi-watch-5-lite-vs-redmi-watch-2-lite-6a32f1fcb965.html
 p_new_079|p_xiaomi_020	redmi-watch-5-lite-vs-redmi-watch-3-active-ba2316c774d8.html
 p_new_079|p_zeblaze_015	redmi-watch-5-lite-vs-zeblaze-ares-3-plus-54492388fc0d.html
 p_new_079|p_zeblaze_036	redmi-watch-5-lite-vs-zeblaze-btalk-2-lite-83e5fff317cd.html
@@ -7951,6 +8156,7 @@ p_child_017|p_honor_018	reeder-kiddo-2-vs-honor-watch-5-racing-9d9a0879e7cc.html
 p_child_017|p_new_061	reeder-kiddo-2-vs-redmi-watch-4-cc4864f2d18d.html
 p_child_017|p_xiaomi_022	reeder-kiddo-2-vs-redmi-watch-5-6a4c096dd422.html
 p_child_017|p_child_023	reeder-kiddo-2-vs-xiaomi-mibro-p5-729160467fb9.html
+p_child_017|xiaomi-smart-band-11	reeder-kiddo-2-vs-xiaomi-smart-band-11-9843b642a9f4.html
 p_child_017|p_zeblaze_024	reeder-kiddo-2-vs-zeblaze-gtr-3-pro-4025864d74ce.html
 p_child_016|p_haylou_018	reeder-kiddo-vs-haylou-solar-neo-54780e05c062.html
 p_child_016|p_haylou_023	reeder-kiddo-vs-haylou-watch-4s-9dfffe27d592.html
@@ -7958,12 +8164,15 @@ p_child_016|p_honor_018	reeder-kiddo-vs-honor-watch-5-racing-da50f3b41446.html
 p_child_016|p_huawei_2025_huawei_band_10	reeder-kiddo-vs-huawei-band-10-b18f6e4d0d14.html
 p_child_016|p_huawei_2026_huawei_band_11	reeder-kiddo-vs-huawei-band-11-953b3e7d1b87.html
 p_child_016|p_mibro_021	reeder-kiddo-vs-mibro-gs-pro2-dab2b1a59e42.html
+p_child_016|p_xiaomi_018	reeder-kiddo-vs-redmi-watch-2-lite-5892dfceed4e.html
 p_child_016|p_new_061	reeder-kiddo-vs-redmi-watch-4-da72c7129fde.html
 p_child_016|p_child_017	reeder-kiddo-vs-reeder-kiddo-2-ab4357802437.html
 p_child_016|p_child_023	reeder-kiddo-vs-xiaomi-mibro-p5-67f0e9513b50.html
+p_child_016|xiaomi-smart-band-11	reeder-kiddo-vs-xiaomi-smart-band-11-fe9020c33471.html
 p_child_016|p_zeblaze_024	reeder-kiddo-vs-zeblaze-gtr-3-pro-1708472459ec.html
 ree_m10blue|t32	reeder-m10-blue-max-lte-vs-honor-pad-10-4f0e047350a2.html
 ree_m10blue|t50	reeder-m10-blue-max-lte-vs-honor-pad-9-889223bd7340.html
+ree_m10blue|t49	reeder-m10-blue-max-lte-vs-honor-pad-x9a-d7b150a09adb.html
 ree_m10blue|x29	reeder-m10-blue-max-lte-vs-huawei-matepad-11-5-94e5344a3499.html
 ree_m10blue|t52	reeder-m10-blue-max-lte-vs-lenovo-idea-tab-pro-98ed3a8203a5.html
 ree_m10blue|x30	reeder-m10-blue-max-lte-vs-lenovo-tab-m10-plus-a9cc735096cd.html
@@ -8155,6 +8364,7 @@ tvbrand024|tvsearch152	saba-sb65350-vs-sony-xr-55a80k-8dac8f2466b5.html
 tv100m90h|tv18	samsung-100m90h-vs-lg-65qned70b6c-11f04d992cfd.html
 tv100m90h|tv28	samsung-100m90h-vs-lg-65qned93a6a-0dec5dd54927.html
 tv100m90h|tvpop030	samsung-100m90h-vs-philips-55pus9000-3914d24ae352.html
+tv100m90h|tvpop029	samsung-100m90h-vs-philips-75mled810-84f4ff15e62f.html
 tv100m90h|tv137	samsung-100m90h-vs-samsung-75m80h-95bcf9616ab2.html
 tv103|tvsearch126	samsung-115mr95-vs-awox-b225600uhd-s-v-f740cde70469.html
 tv103|tv45	samsung-115mr95-vs-hi-level-32hrt900-facda8cd4077.html
@@ -8188,6 +8398,7 @@ tv6|tvpop035	samsung-55qn70f-vs-philips-55mled810-844a995480c3.html
 tv6|tvpop030	samsung-55qn70f-vs-philips-55pus9000-b0949c0efb28.html
 tv6|tvpop029	samsung-55qn70f-vs-philips-75mled810-3047660089ba.html
 tv6|tv65m80h	samsung-55qn70f-vs-samsung-65m80h-c9393f112192.html
+tv6|tv65r85h	samsung-55qn70f-vs-samsung-65r85h-c6fbc3689c6f.html
 tv6|y59	samsung-55qn70f-vs-tcl-65c655-bb0c9ebef105.html
 tv6|x9	samsung-55qn70f-vs-xiaomi-tv-a-pro-55-41c4833a4b6c.html
 tv6|tvbrand016	samsung-55qn70f-vs-xiaomi-tv-a-pro-75-2026-71ae4c0b8378.html
@@ -8216,7 +8427,11 @@ tv2|tvsearch025	samsung-55qn80f-vs-toshiba-70qa5d63dt-8c4aa86ad4a4.html
 tv2|tvsearch004	samsung-55qn80f-vs-vestel-75ug9750-96d17ba02e80.html
 tv2|tvbrand015	samsung-55qn80f-vs-xiaomi-tv-a-65-2026-f59735150fc8.html
 tv2|x9	samsung-55qn80f-vs-xiaomi-tv-a-pro-55-3e86d8cd8f72.html
+tv55r85h|tvpop017	samsung-55r85h-vs-iffalcon-65u85a-7f8c818c14df.html
+tv55r85h|tvpop035	samsung-55r85h-vs-philips-55mled810-2e5d25fa1c9f.html
+tv55r85h|tv7	samsung-55r85h-vs-tcl-75p8l-b05c98c2015e.html
 tv55u8000f|tvpop017	samsung-55u8000f-vs-iffalcon-65u85a-dd76b4eff167.html
+tv55u8000f|tvpop018	samsung-55u8000f-vs-iffalcon-75u85a-8d1484e2ad60.html
 tv55u8000f|tvsearch004	samsung-55u8000f-vs-vestel-75ug9750-575e8150bf78.html
 tv65m80h|tvpop021	samsung-65m80h-vs-iffalcon-85u95a-0f9ad8e4e0f5.html
 tv65m80h|tvpop035	samsung-65m80h-vs-philips-55mled810-d396e52becaf.html
@@ -8259,6 +8474,7 @@ tvpop004|tvpop013	samsung-65qn80f-vs-tcl-98c6k-79e93912c481.html
 tvpop006|tvpop031	samsung-65qn90f-vs-philips-65pus8909-ffa4ba503f0a.html
 tvpop006|tvpop008	samsung-65qn90f-vs-samsung-65s90f-a60593a25f8d.html
 tvpop006|tvpop013	samsung-65qn90f-vs-tcl-98c6k-afc6e4a576f2.html
+tv65r85h|tvpop021	samsung-65r85h-vs-iffalcon-85u95a-ced2594977d2.html
 tvpop008|tvpop022	samsung-65s90f-vs-lg-86qned87b6a-30d434ac75c5.html
 tvpop008|tvpop031	samsung-65s90f-vs-philips-65pus8909-d73b9af098e7.html
 tvpop008|tvpop010	samsung-65s90f-vs-tcl-75c7k-c76a04e1882d.html
@@ -8326,6 +8542,7 @@ tv44|tvsearch017	samsung-75qn70f-vs-beko-b65-oled-d-975-a-dd30c8bd8858.html
 tv44|tvpop018	samsung-75qn70f-vs-iffalcon-75u85a-6cc662305566.html
 tv44|tvpop020	samsung-75qn70f-vs-iffalcon-98u95a-8927e503070f.html
 tv44|tvpop034	samsung-75qn70f-vs-philips-55pus8909-1779c48ef7c6.html
+tv44|tvpop032	samsung-75qn70f-vs-philips-65mled810-01b1fca8b6c4.html
 tv44|tvpop026	samsung-75qn70f-vs-philips-65oled760-168026df53fe.html
 tv44|tvpop028	samsung-75qn70f-vs-philips-65pus9000-12a9067c075c.html
 tv44|tvpop027	samsung-75qn70f-vs-philips-75mled910-d06357dbf8cc.html
@@ -8365,6 +8582,7 @@ tv135|tvpop025	samsung-77s90f-vs-philips-65oled808-9141aa4f0723.html
 tv135|tvpop031	samsung-77s90f-vs-philips-65pus8909-cdd8a9209b40.html
 tv135|tvpop005	samsung-77s90f-vs-samsung-75qn80f-6cc0a16a2993.html
 tv111|tvpop023	samsung-77s95f-vs-lg-100qned86a6-647cc26f3c0b.html
+tv111|tv136	samsung-77s95f-vs-lg-oled65g55lw-94450acf2656.html
 tv111|tv117	samsung-77s95f-vs-lg-oled77g55lw-b93b0b3215b6.html
 tv111|tv126	samsung-77s95f-vs-lg-oled83c54la-704c5b59527a.html
 tv111|tv112	samsung-77s95f-vs-lg-oled83m59la-a1ff175ca181.html
@@ -8428,6 +8646,7 @@ tv130|tv134	samsung-85qn900f-vs-tcl-85c7k-f8abce42f32f.html
 tv130|tvpop013	samsung-85qn900f-vs-tcl-98c6k-ff291bd39b29.html
 tv123|tvpop023	samsung-85qn990f-vs-lg-100qned86a6-1c8233229cf8.html
 tv123|tv136	samsung-85qn990f-vs-lg-oled65g55lw-9328517dd0a0.html
+tv123|tvpop024	samsung-85qn990f-vs-lg-oled77w69la-a781f71a684b.html
 tv123|tv131	samsung-85qn990f-vs-samsung-83s90f-eb3d375ccf66.html
 tv123|tv124	samsung-85qn990f-vs-samsung-85r95h-3caaa87164fb.html
 tv123|tv128	samsung-85qn990f-vs-samsung-98qn100b-6b29e190e70a.html
@@ -8629,6 +8848,7 @@ x18|y5	samsung-galaxy-a55-vs-nothing-phone-2-7a0c0f761119.html
 x18|y3	samsung-galaxy-a55-vs-oneplus-12-d2acb3ca5f89.html
 p_mid_01|z4	samsung-galaxy-a56-5g-vs-general-mobile-gm-26-pro-5g-5f8abf269a88.html
 p_mid_01|z5	samsung-galaxy-a56-5g-vs-general-mobile-gm-fenix-ii-pro-5g-810db342a105.html
+p_mid_01|y8	samsung-galaxy-a56-5g-vs-huawei-p60-pro-047262d13152.html
 p_mid_01|y5	samsung-galaxy-a56-5g-vs-nothing-phone-2-c22b72e76640.html
 p_mid_01|z15	samsung-galaxy-a56-5g-vs-nubia-red-magic-10-pro-f88152f317b0.html
 p_mid_01|z13	samsung-galaxy-a56-5g-vs-nubia-z80-ultra-e36d66f35814.html
@@ -8706,6 +8926,8 @@ p_samsung_2019_samsung_galaxy_fit|p_zeblaze_056	samsung-galaxy-fit-vs-zeblaze-vi
 p_samsung_2020_samsung_galaxy_fit2|p_samsung_2021_samsung_galaxy_watch4_classi	samsung-galaxy-fit2-vs-samsung-galaxy-watch4-classic-25e596cfe5f2.html
 p_samsung_2020_samsung_galaxy_fit2|p_samsung_2022_samsung_galaxy_watch5	samsung-galaxy-fit2-vs-samsung-galaxy-watch5-3e0f904bb1a6.html
 p_new_080|p_xiaomi_027	samsung-galaxy-fit3-vs-redmi-watch-6-lite-754744df8582.html
+p_new_080|p_samsung_2020_samsung_galaxy_watch3	samsung-galaxy-fit3-vs-samsung-galaxy-watch3-4bc36a4e1945.html
+p_new_080|p_suunto_002	samsung-galaxy-fit3-vs-suunto-core-c2520b997385.html
 p_new_080|p_zeblaze_057	samsung-galaxy-fit3-vs-zeblaze-vibe-7-lite-fa288c66f606.html
 p_samsung_2013_samsung_galaxy_gear|p_samsung_2019_samsung_galaxy_fit	samsung-galaxy-gear-vs-samsung-galaxy-fit-660b7eb9e40d.html
 p_samsung_2013_samsung_galaxy_gear|p_samsung_2015_samsung_gear_s2	samsung-galaxy-gear-vs-samsung-gear-s2-b5083cd2c748.html
@@ -8927,6 +9149,7 @@ samsung-galaxy-s25-edge|xiaomi-17-ultra-2026	samsung-galaxy-s25-edge-vs-xiaomi-1
 samsung-galaxy-s25-edge|x_17t	samsung-galaxy-s25-edge-vs-xiaomi-17t-f5e42a83a8da.html
 samsung-galaxy-s25-edge|x_17t_pro	samsung-galaxy-s25-edge-vs-xiaomi-17t-pro-1148aee48a46.html
 samsung-galaxy-s25-fe|z5	samsung-galaxy-s25-fe-vs-general-mobile-gm-fenix-ii-pro-5g-15200f3e4530.html
+samsung-galaxy-s25-fe|y8	samsung-galaxy-s25-fe-vs-huawei-p60-pro-49effe03d7ca.html
 samsung-galaxy-s25-fe|x18	samsung-galaxy-s25-fe-vs-samsung-galaxy-a55-c70d30d4109a.html
 samsung-galaxy-s25-fe|samsung-galaxy-s26-plus	samsung-galaxy-s25-fe-vs-samsung-galaxy-s26-ef81cfe4f75f.html
 samsung-galaxy-s25-fe|xiaomi-15t-pro-2025	samsung-galaxy-s25-fe-vs-xiaomi-15t-pro-b87fcec2cdd6.html
@@ -9038,6 +9261,7 @@ t36|xia_redmise87	samsung-galaxy-tab-a11-vs-xiaomi-redmi-pad-se-8-7-5e1411d24860
 sam_a7lite|y49	samsung-galaxy-tab-a7-lite-vs-amazon-fire-hd-10-76a07e3db4f7.html
 sam_a7lite|t49	samsung-galaxy-tab-a7-lite-vs-honor-pad-x9a-3a809c296606.html
 sam_a7lite|x29	samsung-galaxy-tab-a7-lite-vs-huawei-matepad-11-5-f6cdd0ba493f.html
+sam_a7lite|t52	samsung-galaxy-tab-a7-lite-vs-lenovo-idea-tab-pro-374aa7c54c30.html
 sam_a7lite|x30	samsung-galaxy-tab-a7-lite-vs-lenovo-tab-m10-plus-1ce942b0d005.html
 sam_a7lite|y46	samsung-galaxy-tab-a7-lite-vs-samsung-galaxy-tab-a9-9963965766b3.html
 sam_a7lite|xia_6spro	samsung-galaxy-tab-a7-lite-vs-xiaomi-pad-6s-pro-12-4-24ac492808e5.html
@@ -9060,6 +9284,7 @@ sam_a9plus|t48	samsung-galaxy-tab-a9-vs-xiaomi-redmi-pad-se-b651a6747345.html
 sam_active5|t22	samsung-galaxy-tab-active5-5g-vs-apple-ipad-air-11-m3-87e7f426ae1b.html
 sam_active5|t45	samsung-galaxy-tab-active5-5g-vs-apple-ipad-air-13-m4-af6bc6b7eb1d.html
 sam_active5|t25	samsung-galaxy-tab-active5-5g-vs-samsung-galaxy-tab-s11-87ef51966402.html
+sam_active5|sam_s12ultra	samsung-galaxy-tab-active5-5g-vs-samsung-galaxy-tab-s12-ultra-cf9098f61f23.html
 sam_active5|sam_s7fe	samsung-galaxy-tab-active5-5g-vs-samsung-galaxy-tab-s7-fe-34e91a1bc692.html
 sam_active5|sam_s8plus	samsung-galaxy-tab-active5-5g-vs-samsung-galaxy-tab-s8-8bc9c24f71df.html
 sam_active5|sam_s8ultra	samsung-galaxy-tab-active5-5g-vs-samsung-galaxy-tab-s8-ultra-dd8c568c22f1.html
@@ -9099,7 +9324,9 @@ n11|xia_redmipro	samsung-galaxy-tab-s10-fe-vs-xiaomi-redmi-pad-pro-3be0db5a1f6b.
 n10|t48	samsung-galaxy-tab-s10-fe-vs-xiaomi-redmi-pad-se-6ff424c64da1.html
 n10|xia_redmise87	samsung-galaxy-tab-s10-fe-vs-xiaomi-redmi-pad-se-8-7-70bfe012b141.html
 t37|t50	samsung-galaxy-tab-s10-lite-vs-honor-pad-9-8f7af2a4d210.html
+t37|t54	samsung-galaxy-tab-s10-lite-vs-huawei-matepad-11-5-s-papermatte-d7aa28ef4aa1.html
 t39|t42	samsung-galaxy-tab-s10-ultra-vs-samsung-galaxy-tab-s9-ultra-d26aaba598df.html
+t38|y48	samsung-galaxy-tab-s10-vs-huawei-matepad-pro-13-2-dec29139aa7c.html
 t38|t42	samsung-galaxy-tab-s10-vs-samsung-galaxy-tab-s9-ultra-580436506fde.html
 n12|t44	samsung-galaxy-tab-s11-ultra-vs-apple-ipad-air-11-m4-2863a0b76e5c.html
 n12|t45	samsung-galaxy-tab-s11-ultra-vs-apple-ipad-air-13-m4-68fe69ffddc4.html
@@ -9153,6 +9380,7 @@ sam_s8ultra|t23	samsung-galaxy-tab-s8-ultra-vs-apple-ipad-air-13-m3-31af121b4bbc
 sam_s8ultra|t45	samsung-galaxy-tab-s8-ultra-vs-apple-ipad-air-13-m4-acb28e508c90.html
 sam_s8ultra|t38	samsung-galaxy-tab-s8-ultra-vs-samsung-galaxy-tab-s10-32d47fa6dc8d.html
 sam_s8ultra|t25	samsung-galaxy-tab-s8-ultra-vs-samsung-galaxy-tab-s11-0cfc3123c922.html
+sam_s8ultra|sam_s9feplus	samsung-galaxy-tab-s8-ultra-vs-samsung-galaxy-tab-s9-fe-307cb53baaf9.html
 sam_s8plus|y44	samsung-galaxy-tab-s8-vs-apple-ipad-10-nesil-73cdc9545aab.html
 sam_s8|y44	samsung-galaxy-tab-s8-vs-apple-ipad-10-nesil-88294478143c.html
 sam_s8plus|t44	samsung-galaxy-tab-s8-vs-apple-ipad-air-11-m4-11e69e98d2fe.html
@@ -9188,6 +9416,8 @@ p_new_012|p_new_024	samsung-galaxy-watch-ultra-2-vs-amazfit-t-rex-ultra-2-d8553c
 p_new_012|s6	samsung-galaxy-watch-ultra-2-vs-apple-watch-series-11-42mm-f40680ab6b33.html
 p_new_012|p_new_018	samsung-galaxy-watch-ultra-2-vs-garmin-forerunner-570-59ecbd88029d.html
 p_new_012|p_new_016	samsung-galaxy-watch-ultra-2-vs-huawei-watch-ultimate-2-e62edf479735.html
+p_new_012|p_new_055	samsung-galaxy-watch-ultra-2-vs-oppo-watch-x2-21c72334e2f1.html
+p_new_012|p_samsung_2024_samsung_galaxy_watch_ultra	samsung-galaxy-watch-ultra-2-vs-samsung-galaxy-watch-ultra-7b6f9f17020b.html
 p_new_012|p_suunto_028	samsung-galaxy-watch-ultra-2-vs-suunto-race-2-7ac98dc30543.html
 p_samsung_2024_samsung_galaxy_watch_ultra|p_suunto_028	samsung-galaxy-watch-ultra-vs-suunto-race-2-3ec6690942ca.html
 p_samsung_2018_samsung_galaxy_watch|x7	samsung-galaxy-watch-vs-amazfit-gts-4-1394bea14b58.html
@@ -9220,32 +9450,39 @@ p_samsung_2023_samsung_galaxy_watch6_classi|p_zeblaze_040	samsung-galaxy-watch6-
 p_samsung_2023_samsung_galaxy_watch6_classi|p_zeblaze_043	samsung-galaxy-watch6-classic-vs-zeblaze-btalk-4-pro-f4f744583c5e.html
 p_samsung_2023_samsung_galaxy_watch6|p_samsung_2024_samsung_galaxy_watch_fe	samsung-galaxy-watch6-vs-samsung-galaxy-watch-fe-7b64b1a26b5c.html
 p_samsung_2023_samsung_galaxy_watch6|p_samsung_2023_samsung_galaxy_watch6_classi	samsung-galaxy-watch6-vs-samsung-galaxy-watch6-classic-7468a36840d5.html
+p_samsung_2023_samsung_galaxy_watch6|x31	samsung-galaxy-watch6-vs-samsung-galaxy-watch7-df28b0ea0d62.html
 p_samsung_2023_samsung_galaxy_watch6|p_suunto_031	samsung-galaxy-watch6-vs-suunto-core-2-84097c6c4dc2.html
 p_samsung_2023_samsung_galaxy_watch6|p_zeblaze_015	samsung-galaxy-watch6-vs-zeblaze-ares-3-plus-abcafe81f0a6.html
 p_samsung_2023_samsung_galaxy_watch6|p_zeblaze_043	samsung-galaxy-watch6-vs-zeblaze-btalk-4-pro-af1044d6bdc4.html
 p_samsung_2023_samsung_galaxy_watch6|p_zeblaze_059	samsung-galaxy-watch6-vs-zeblaze-vibe-8-009e2a8c5a8b.html
 x31|y53	samsung-galaxy-watch7-vs-google-pixel-watch-2-904ce25f2db8.html
 x31|y54	samsung-galaxy-watch7-vs-oneplus-watch-2-e05c926bc4e4.html
+x31|xiaomi-watch-s5-41mm	samsung-galaxy-watch7-vs-xiaomi-watch-s5-41mm-e251070d7c24.html
 p_1787255725941|p_new_024	samsung-galaxy-watch8-classic-vs-amazfit-t-rex-ultra-2-fb0208672f0f.html
 p_1787255725941|p_garmin_047	samsung-galaxy-watch8-classic-vs-garmin-descent-g1-89166f5a46a8.html
 p_1787255725941|p_garmin_037	samsung-galaxy-watch8-classic-vs-garmin-enduro-2-09d5e56c33c9.html
 p_1787255725941|p_new_053	samsung-galaxy-watch8-classic-vs-honor-watch-4-pro-eff6f37e1a09.html
 p_1787255725941|p_huawei_2025_huawei_watch_5	samsung-galaxy-watch8-classic-vs-huawei-watch-5-71f5971a5454.html
+p_1787255725941|p_huawei_2026_huawei_watch_buds_2	samsung-galaxy-watch8-classic-vs-huawei-watch-buds-2-ea9c933096ee.html
 p_1787255725941|p_new_014	samsung-galaxy-watch8-classic-vs-huawei-watch-fit-5-pro-41cebbb58a44.html
 p_1787255725941|p_new_004	samsung-galaxy-watch8-classic-vs-huawei-watch-gt-6-b4f75e009b8b.html
+p_1787255725941|p_new_013	samsung-galaxy-watch8-classic-vs-huawei-watch-gt-6-pro-576857deb377.html
 p_1787255725941|p_samsung_2022_samsung_galaxy_watch5_pro	samsung-galaxy-watch8-classic-vs-samsung-galaxy-watch5-pro-f1a2ae398cc0.html
 p_1787255725941|x31	samsung-galaxy-watch8-classic-vs-samsung-galaxy-watch7-07d8404ca6ea.html
 p_1787255725941|p_new_011	samsung-galaxy-watch8-classic-vs-samsung-galaxy-watch9-44mm-3cd9c13e8981.html
 p_1787255725941|p_suunto_025	samsung-galaxy-watch8-classic-vs-suunto-5-peak-2dec31cf9db3.html
 p_1787255725941|p_suunto_024	samsung-galaxy-watch8-classic-vs-suunto-9-peak-pro-2660f275e6d1.html
+p_1787255725941|p_new_005	samsung-galaxy-watch8-classic-vs-xiaomi-watch-5-1f7d6d614239.html
 p_1787255725941|p_xiaomi_005	samsung-galaxy-watch8-classic-vs-xiaomi-watch-s1-cdc6004ac81a.html
 p_new_002|p_new_076	samsung-galaxy-watch8-vs-amazfit-active-3-premium-2079cf19f56b.html
+p_new_002|p_new_045	samsung-galaxy-watch8-vs-coros-pace-3-91b07e26bab6.html
 p_new_002|y53	samsung-galaxy-watch8-vs-google-pixel-watch-2-0bb6747d60a4.html
 p_new_002|p_new_053	samsung-galaxy-watch8-vs-honor-watch-4-pro-783b1b992761.html
 p_new_002|p_new_077	samsung-galaxy-watch8-vs-honor-watch-5-ultra-5be51321d95a.html
 p_new_002|p_new_065	samsung-galaxy-watch8-vs-huawei-watch-4-4d290112e4d6.html
 p_new_002|p_new_014	samsung-galaxy-watch8-vs-huawei-watch-fit-5-pro-8f875a006998.html
 p_new_002|p_new_004	samsung-galaxy-watch8-vs-huawei-watch-gt-6-2ecd0f58d4d1.html
+p_new_002|p_new_013	samsung-galaxy-watch8-vs-huawei-watch-gt-6-pro-8acfb56016d7.html
 p_new_002|p_samsung_2024_samsung_galaxy_watch_fe	samsung-galaxy-watch8-vs-samsung-galaxy-watch-fe-9391ccf56bfa.html
 p_new_002|p_samsung_2022_samsung_galaxy_watch5_pro	samsung-galaxy-watch8-vs-samsung-galaxy-watch5-pro-1c54640e55e5.html
 p_new_002|x31	samsung-galaxy-watch8-vs-samsung-galaxy-watch7-613cd09889fd.html
@@ -9534,6 +9771,7 @@ g35|n62	sony-pulse-3d-vs-soundcore-life-q30-e4f9413206fa.html
 g35|x22	sony-pulse-3d-vs-soundcore-r50i-nc-ef1c02d71a09.html
 g35|n60	sony-pulse-3d-vs-soundcore-space-one-6cfb65891ad2.html
 g35|ss03	sony-pulse-3d-vs-steelseries-arctis-nova-pro-3f60c6626465.html
+g35|xiaomi-clip	sony-pulse-3d-vs-xiaomi-clip-170228e68b59.html
 trend06|trend08	sony-rx10-v-vs-sony-a7r-vi-fb71f9af6269.html
 finaladd05|finaladd06	sony-rx100-vii-vs-canon-eos-r5-c-df9991e9f7bd.html
 finaladd05|h31	sony-rx100-vii-vs-canon-eos-r6-mark-ii-c0fce514fc1f.html
@@ -9632,6 +9870,7 @@ n62|rz01	soundcore-life-q30-vs-razer-blackshark-v3-x-hyperspeed-67c1472bcd71.htm
 n62|rz02	soundcore-life-q30-vs-razer-blackshark-v3-x-hyperspeed-f-aa96447aa2cb.html
 n62|x22	soundcore-life-q30-vs-soundcore-r50i-nc-d2321cff1011.html
 n62|p01	soundcore-life-q30-vs-xiaomi-redmi-buds-8-pro-efd6cd6a26d7.html
+x22|xiaomi-clip	soundcore-r50i-nc-vs-xiaomi-clip-5b28165b6ada.html
 n60|p11	soundcore-space-one-vs-jbl-endurance-peak-4-016881ed63ca.html
 n60|n63	soundcore-space-one-vs-marshall-major-v-d4260e145211.html
 n60|rz07	soundcore-space-one-vs-razer-barracuda-91d11d2153ef.html
@@ -9669,6 +9908,7 @@ g28|p25	steelseries-arctis-nova-3p-wireles-vs-jbl-tune-660nc-8c96287cb18c.html
 g28|p09	steelseries-arctis-nova-3p-wireles-vs-jbl-tune-beam-2-4dcaaba168b6.html
 g28|n63	steelseries-arctis-nova-3p-wireles-vs-marshall-major-v-86efe3f8d525.html
 g28|rz05	steelseries-arctis-nova-3p-wireles-vs-razer-barracuda-x-chroma-84145f359518.html
+g28|rz01	steelseries-arctis-nova-3p-wireles-vs-razer-blackshark-v3-x-hyperspeed-abfdb1355988.html
 g28|rz02	steelseries-arctis-nova-3p-wireles-vs-razer-blackshark-v3-x-hyperspeed-f-791bd8201ec9.html
 g28|g42	steelseries-arctis-nova-3p-wireles-vs-razer-hammerhead-hyperspeed-tws-6ab5f35c2a26.html
 g28|rz15	steelseries-arctis-nova-3p-wireles-vs-razer-hammerhead-pro-hyperspeed-ca3642bca796.html
@@ -9679,6 +9919,7 @@ g28|x21	steelseries-arctis-nova-3p-wireles-vs-tune-510bt-203030e33e97.html
 g28|p01	steelseries-arctis-nova-3p-wireles-vs-xiaomi-redmi-buds-8-pro-65c11fde41b3.html
 g29|n44	steelseries-arctis-nova-3x-wireles-vs-buds-pro-2-8473fc36e2d9.html
 g29|n44	steelseries-arctis-nova-3x-wireles-vs-cmf-buds-pro-2-8473fc36e2d9.html
+g29|n04	steelseries-arctis-nova-3x-wireles-vs-galaxy-buds-core-5d796e18f65b.html
 g29|g36	steelseries-arctis-nova-3x-wireles-vs-havit-gamenote-h2015-pro-2a930d77bfec.html
 g29|p18	steelseries-arctis-nova-3x-wireles-vs-honor-choice-earbuds-clip-2-pro-4086d3012101.html
 g29|n58	steelseries-arctis-nova-3x-wireles-vs-jbl-tune-770nc-e0efb87e0927.html
@@ -9695,6 +9936,8 @@ g29|n70	steelseries-arctis-nova-3x-wireles-vs-soundpeats-capsule3-pro-23c5e1e609
 g29|ss04	steelseries-arctis-nova-3x-wireles-vs-steelseries-arctis-nova-3-wireless-9a7edeeca50b.html
 g03|p02	steelseries-arctis-nova-5-wireless-vs-anker-soundcore-p31i-r60i-8edab0268094.html
 g03|p24	steelseries-arctis-nova-5-wireless-vs-anker-soundcore-p40i-daa1ea2a1b98.html
+g03|g12	steelseries-arctis-nova-5-wireless-vs-hyperx-cloud-alpha-2-wireless-2d8a21fafb52.html
+g03|g10	steelseries-arctis-nova-5-wireless-vs-hyperx-cloud-iii-wireless-989ee5729f08.html
 g03|p11	steelseries-arctis-nova-5-wireless-vs-jbl-endurance-peak-4-cf4dd4de650c.html
 g03|n59	steelseries-arctis-nova-5-wireless-vs-jbl-live-770nc-9c31fb035d86.html
 g03|p09	steelseries-arctis-nova-5-wireless-vs-jbl-tune-beam-2-6f7e6e225d1e.html
@@ -9715,6 +9958,7 @@ ss07|ss09	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-7p-wireless-a
 g03|ss09	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-7p-wireless-afcc95b6f081.html
 ss07|ss10	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-7x-wireless-ced13ea87394.html
 g03|ss07	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-nova-5-wireless-6c7c261ffead.html
+g03|g04	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-nova-5x-wireles-b2fab2bb04aa.html
 g03|ss05	steelseries-arctis-nova-5-wireless-vs-steelseries-arctis-nova-7x-wireles-cd2c41e77d10.html
 g03|x21	steelseries-arctis-nova-5-wireless-vs-tune-510bt-0ad176ce4855.html
 g03|p01	steelseries-arctis-nova-5-wireless-vs-xiaomi-redmi-buds-8-pro-c3a7a9ac9d52.html
@@ -9731,6 +9975,7 @@ g04|g09	steelseries-arctis-nova-5x-wireles-vs-logitech-g522-lightspeed-3ca70812b
 g04|p03	steelseries-arctis-nova-5x-wireles-vs-qcy-melobuds-pro-ht08-19469f0e8e62.html
 g04|g27	steelseries-arctis-nova-5x-wireles-vs-razer-barracuda-x-b448808fd722.html
 g04|rz04	steelseries-arctis-nova-5x-wireles-vs-razer-blackshark-v2-hyperspeed-2c41fc5e6d40.html
+g04|rz03	steelseries-arctis-nova-5x-wireles-vs-razer-blackshark-v2-pro-2023-b7cf7d47e18e.html
 g04|p13	steelseries-arctis-nova-5x-wireles-vs-sony-wh-ch520-34cf10f6e105.html
 g04|g21	steelseries-arctis-nova-5x-wireles-vs-turtle-beach-atlas-air-e332e6d3f0e7.html
 g04|g20	steelseries-arctis-nova-5x-wireles-vs-turtle-beach-stealth-700-gen-3-ed06a81e835a.html
@@ -9738,6 +9983,7 @@ g04|p01	steelseries-arctis-nova-5x-wireles-vs-xiaomi-redmi-buds-8-pro-78b6351f43
 g02|n01	steelseries-arctis-nova-7-wireless-vs-galaxy-buds-4-pro-563205f9c79a.html
 g02|g24	steelseries-arctis-nova-7-wireless-vs-jbl-quantum-810-wireless-32818ab4367f.html
 g02|g30	steelseries-arctis-nova-7-wireless-vs-logitech-g733-lightspeed-0e6f6951509e.html
+g02|rz06	steelseries-arctis-nova-7-wireless-vs-razer-barracuda-pro-28eb3b812a46.html
 g02|rz05	steelseries-arctis-nova-7-wireless-vs-razer-barracuda-x-chroma-fca206b8b80b.html
 g02|rz03	steelseries-arctis-nova-7-wireless-vs-razer-blackshark-v2-pro-2023-a7eb8716ad14.html
 g02|g06	steelseries-arctis-nova-7-wireless-vs-razer-blackshark-v3-e110ad75f032.html
@@ -9763,6 +10009,7 @@ g01|g10	steelseries-arctis-nova-pro-wirele-vs-hyperx-cloud-iii-wireless-6e9e13a2
 g01|p11	steelseries-arctis-nova-pro-wirele-vs-jbl-endurance-peak-4-5737f6478df3.html
 g01|g24	steelseries-arctis-nova-pro-wirele-vs-jbl-quantum-810-wireless-8a0aba93c4a4.html
 g01|p09	steelseries-arctis-nova-pro-wirele-vs-jbl-tune-beam-2-49620b190b5a.html
+g01|g09	steelseries-arctis-nova-pro-wirele-vs-logitech-g522-lightspeed-16ac6014cb6f.html
 g01|n54	steelseries-arctis-nova-pro-wirele-vs-nothing-ear-anc-ed27f6e232d1.html
 g01|rz05	steelseries-arctis-nova-pro-wirele-vs-razer-barracuda-x-chroma-0e885619acb0.html
 g01|rz04	steelseries-arctis-nova-pro-wirele-vs-razer-blackshark-v2-hyperspeed-5bf8e14a2158.html
@@ -9780,6 +10027,7 @@ g47|p04	steelseries-tusq-vs-jbl-tune-530bt-fb48a95f1998.html
 g47|p06	steelseries-tusq-vs-jbl-tune-730bt-d15e557b4f52.html
 g47|p08	steelseries-tusq-vs-jbl-wave-buds-2-3ed71a707449.html
 g47|p23	steelseries-tusq-vs-qcy-t20-ailypods-28e9077af02a.html
+g47|n19	steelseries-tusq-vs-t13-anc-f66fcf2a7b05.html
 g47|x21	steelseries-tusq-vs-tune-510bt-b7c9926fe0a0.html
 g47|y36	steelseries-tusq-vs-x3-aeb03ffba0ae.html
 y29|y33	studio-buds-vs-freebuds-pro-3-d7c1c1f97b20.html
@@ -9802,11 +10050,13 @@ tvbrand019|tvsearch044	sunny-sn50qmn252-vs-regal-50rt01900-13a654860736.html
 tvbrand019|tvbrand036	sunny-sn50qmn252-vs-seg-50sbu705-b67b92ff944e.html
 tvbrand019|tvsearch079	sunny-sn50qmn252-vs-sunny-sn65fmn503-88fce289faae.html
 tvbrand019|y62	sunny-sn50qmn252-vs-toshiba-50ua2263dg-cf1114e12e3a.html
+tvbrand019|tvsearch063	sunny-sn50qmn252-vs-xiaomi-tv-a-55-2026-593ae05c1bc6.html
 tvbrand019|tvsearch061	sunny-sn50qmn252-vs-xiaomi-tv-a-pro-55-2026-9060a7e6e4e3.html
 tvsearch076|tvsearch078	sunny-sn55leds-w03m-vs-sunny-sn65fmn252-bf265469ddcd.html
 tvsearch076|y62	sunny-sn55leds-w03m-vs-toshiba-50ua2263dg-6078230e092c.html
 tvsearch080|tvsearch107	sunny-sn55quprl-t08i-vs-axen-ax50quprl-w02m-ca9c2df561b3.html
 tvsearch080|tvsearch084	sunny-sn55quprl-t08i-vs-dijitsu-55dg22000-0e1c27dc4301.html
+tvsearch080|tvsearch082	sunny-sn55quprl-t08i-vs-dijitsu-65dg22000-558e5080ba15.html
 tvsearch080|tvsearch083	sunny-sn55quprl-t08i-vs-dijitsu-65ovf5000-fbad7f95d5be.html
 tvsearch080|tvsearch124	sunny-sn55quprl-t08i-vs-onvo-55ovf9250uq-62152a8ee9e7.html
 tvsearch080|y63	sunny-sn55quprl-t08i-vs-regal-55r8ub-e4a45360387e.html
@@ -9816,6 +10066,7 @@ tvsearch078|y60	sunny-sn65fmn252-vs-hisense-55u7-25b5fd25037d.html
 tvsearch078|y58	sunny-sn65fmn252-vs-lg-43ur78-93bf35c862f9.html
 tvsearch078|tvsearch121	sunny-sn65fmn252-vs-onvo-65ovf5000aq-3e3cf7905ee4.html
 tvsearch078|tvsearch120	sunny-sn65fmn252-vs-onvo-65ovf9001uq-c61a02375db9.html
+tvsearch078|x35	sunny-sn65fmn252-vs-philips-55pus8118-6d9148c0fe96.html
 tvsearch078|tvsearch098	sunny-sn65fmn252-vs-skytech-65st4105-7e517df7fe99.html
 tvsearch079|tvsearch081	sunny-sn65fmn503-vs-dijitsu-75dg22000-54a106961274.html
 tvsearch079|y62	sunny-sn65fmn503-vs-toshiba-50ua2263dg-22abc3a7b936.html
@@ -9845,9 +10096,11 @@ p_suunto_021|p_suunto_028	suunto-7-vs-suunto-race-2-6871ea859e58.html
 p_suunto_021|p_suunto_030	suunto-7-vs-suunto-run-2-b171f63a1ebe.html
 p_suunto_021|p_suunto_029	suunto-7-vs-suunto-vertical-2-b8d3225ea4a6.html
 p_suunto_024|p_suunto_025	suunto-9-peak-pro-vs-suunto-5-peak-3842e0f65926.html
+p_suunto_024|p_suunto_030	suunto-9-peak-pro-vs-suunto-run-2-f6e48cf827ce.html
 p_suunto_023|x7	suunto-9-peak-vs-amazfit-gts-4-f57da41a5c18.html
 p_suunto_023|y50	suunto-9-peak-vs-apple-watch-se-2-nesil-18b7adb7a5b7.html
 p_suunto_023|p_suunto_025	suunto-9-peak-vs-suunto-5-peak-c8141b7a63e4.html
+p_suunto_023|xiaomi-watch-s5-41mm	suunto-9-peak-vs-xiaomi-watch-s5-41mm-5bc9d30df380.html
 p_suunto_022|p_suunto_026	suunto-9-vs-suunto-d5-ba7ab8a025db.html
 p_suunto_004|p_suunto_005	suunto-ambit-vs-suunto-ambit2-d52187b9e492.html
 p_suunto_004|p_suunto_006	suunto-ambit-vs-suunto-ambit3-run-ffee7a0be20f.html
@@ -9858,6 +10111,7 @@ p_suunto_008|p_suunto_010	suunto-ambit3-peak-vs-suunto-traverse-cb3571805220.htm
 p_suunto_006|p_suunto_008	suunto-ambit3-run-vs-suunto-ambit3-peak-9ff545921260.html
 p_suunto_006|p_suunto_009	suunto-ambit3-run-vs-suunto-ambit3-vertical-8df7107ad1ff.html
 p_suunto_007|p_xiaomi_026	suunto-ambit3-sport-vs-redmi-watch-6-active-c718e2b60eac.html
+p_suunto_007|p_xiaomi_016	suunto-ambit3-sport-vs-redmi-watch-fb2c45375d19.html
 p_suunto_007|y51	suunto-ambit3-sport-vs-xiaomi-smart-band-8-ceeb17efa4a9.html
 p_suunto_007|p_zeblaze_036	suunto-ambit3-sport-vs-zeblaze-btalk-2-lite-26bdda0b44ff.html
 p_suunto_007|p_zeblaze_034	suunto-ambit3-sport-vs-zeblaze-btalk-lite-63ab17006c4e.html
@@ -9885,13 +10139,18 @@ p_new_042|p_new_065	suunto-race-s-vs-huawei-watch-4-2af0f4a10064.html
 p_new_042|p_new_066	suunto-race-s-vs-huawei-watch-d2-78c52db8d3be.html
 p_new_042|p_new_054	suunto-race-s-vs-oneplus-watch-2r-79e14d8d705e.html
 p_new_041|p_new_067	suunto-race-vs-amazfit-cheetah-pro-f6c74d19b860.html
+p_new_041|p_new_047	suunto-race-vs-coros-apex-2-pro-2d328bdcb5e9.html
+p_new_041|x33	suunto-race-vs-garmin-forerunner-165-a8cf9927b0ec.html
 p_new_041|p_new_064	suunto-race-vs-huawei-watch-4-pro-64a284bc51c8.html
 p_new_041|y54	suunto-race-vs-oneplus-watch-2-f71789acc384.html
 p_new_041|p_new_055	suunto-race-vs-oppo-watch-x2-9a84816108ff.html
 p_new_041|y56	suunto-race-vs-polar-vantage-v3-4c8efaa7ea3b.html
+p_new_041|p_new_044	suunto-race-vs-suunto-ocean-f6b67f5276e7.html
+p_new_041|p_new_043	suunto-race-vs-suunto-vertical-36301e0e16cc.html
 p_new_041|p_new_072	suunto-race-vs-withings-scanwatch-nova-d2e0f6e9cc98.html
 p_suunto_030|p_xiaomi_005	suunto-run-2-vs-xiaomi-watch-s1-1c7dd904ab73.html
 p_suunto_030|p_zeblaze_010	suunto-run-2-vs-zeblaze-stratos-4-pro-ec202dc0cdb2.html
+p_suunto_027|x7	suunto-run-vs-amazfit-gts-4-7a4f5766fad3.html
 p_suunto_027|x32	suunto-run-vs-huawei-watch-gt-5-90d326a0381e.html
 p_suunto_027|p_suunto_030	suunto-run-vs-suunto-run-2-fd092da0e12c.html
 p_suunto_027|p_xiaomi_009	suunto-run-vs-xiaomi-watch-s3-b935d3332326.html
@@ -9923,10 +10182,12 @@ p_new_043|p_new_067	suunto-vertical-vs-amazfit-cheetah-pro-9db503362a0f.html
 p_new_043|p_new_047	suunto-vertical-vs-coros-apex-2-pro-8f1133489afa.html
 p_new_043|p_new_048	suunto-vertical-vs-coros-vertix-2s-c269b3682ffc.html
 p_new_043|x33	suunto-vertical-vs-garmin-forerunner-165-258a079d74d7.html
+p_new_043|p_new_081	suunto-vertical-vs-garmin-forerunner-55-6faa1163ff38.html
 p_new_043|p_new_064	suunto-vertical-vs-huawei-watch-4-pro-23d83f9643e6.html
 p_new_043|p_new_056	suunto-vertical-vs-ticwatch-pro-5-7c7ed1ba5d69.html
 n19|n75	t13-anc-vs-anker-soundcore-k20i-8664a030d9d5.html
 n19|p20	t13-anc-vs-havit-h652bt-cc51e294f704.html
+n19|n74	t13-anc-vs-huawei-freebuds-se-2-452ff8a34c7a.html
 n19|n71	t13-anc-vs-jbl-tune-520bt-a45f9bd82cea.html
 n19|p04	t13-anc-vs-jbl-tune-530bt-65544fbcbe1c.html
 n19|n73	t13-anc-vs-qcy-buds-anc-ht15-7f5456a95024.html
@@ -10201,6 +10462,7 @@ tv4|x36	tcl-65p8l-vs-vestel-65ua9500-1b2067b4fba3.html
 tv4|tvsearch004	tcl-65p8l-vs-vestel-75ug9750-0888af615e51.html
 tv4|x9	tcl-65p8l-vs-xiaomi-tv-a-pro-55-a8c9eab49d47.html
 tv4|tvbrand016	tcl-65p8l-vs-xiaomi-tv-a-pro-75-2026-37b02a7c3055.html
+tv4|tvsearch060	tcl-65p8l-vs-xiaomi-tv-max-85-2025-9abea645e09d.html
 tv42|tvbrand008	tcl-65q6c-vs-grundig-55-gjq-9100-50e37430c29b.html
 tv42|y61	tcl-65q6c-vs-grundig-55-gua-9200-3fbb4b0f75bc.html
 tv42|tv43	tcl-65q6c-vs-grundig-65-gq-950a-6141aa55a90c.html
@@ -10215,6 +10477,7 @@ tv42|tv47	tcl-65q6c-vs-tcl-65t61c-cc7b17f9d530.html
 tv42|tvsearch004	tcl-65q6c-vs-vestel-75ug9750-10e700a307fc.html
 tv42|x9	tcl-65q6c-vs-xiaomi-tv-a-pro-55-694bb36c0407.html
 tv42|tvbrand016	tcl-65q6c-vs-xiaomi-tv-a-pro-75-2026-0b57795e4882.html
+tv42|tvsearch060	tcl-65q6c-vs-xiaomi-tv-max-85-2025-38340b948036.html
 tvpop015|tvpop033	tcl-65q7c-vs-philips-50pus9000-f3ae786b7f44.html
 tvpop015|tvpop026	tcl-65q7c-vs-philips-65oled760-b5d7794cc556.html
 tvpop015|tvpop027	tcl-65q7c-vs-philips-75mled910-41b59bcf732e.html
@@ -10243,6 +10506,7 @@ tv10|tvpop035	tcl-65t8d-vs-philips-55mled810-d6a42d69ced1.html
 tv10|tvpop029	tcl-65t8d-vs-philips-75mled810-b7437e73b180.html
 tv10|tvbrand005	tcl-65t8d-vs-profilo-55pa545eqg-a3f1ee9a6b09.html
 tv10|tv41	tcl-65t8d-vs-samsung-50u8000f-ac8369cb6114.html
+tv10|tv55r85h	tcl-65t8d-vs-samsung-55r85h-f11bafa3c8cd.html
 tv10|tv65m80h	tcl-65t8d-vs-samsung-65m80h-65f5b88d2a55.html
 tv10|tv48	tcl-65t8d-vs-samsung-65q7fa-97baa75ca9f2.html
 tv10|tv36	tcl-65t8d-vs-tcl-55p8l-c056edee9879.html
@@ -10357,6 +10621,7 @@ p_child_004|p_new_060	tcl-movetime-mt40-vs-cmf-watch-pro-ace1629afb66.html
 p_child_004|p_recent_2026_020	tcl-movetime-mt40-vs-honor-choice-watch-2-pro-c30cf6401ae2.html
 p_child_004|p_new_051	tcl-movetime-mt40-vs-honor-watch-5-ultra-25125e01ba47.html
 p_child_004|p_huawei_2022_huawei_watch_fit_2	tcl-movetime-mt40-vs-huawei-watch-fit-2-35d3cc3fe410.html
+p_child_004|p_xiaomi_019	tcl-movetime-mt40-vs-redmi-watch-3-089a6493a1c3.html
 p_child_004|p_new_061	tcl-movetime-mt40-vs-redmi-watch-4-1f32834fba8d.html
 p_child_004|p_new_079	tcl-movetime-mt40-vs-redmi-watch-5-lite-47db7804b651.html
 p_child_004|p_new_080	tcl-movetime-mt40-vs-samsung-galaxy-fit3-162d1aa1f47b.html
@@ -10370,6 +10635,7 @@ p_child_003|p_honor_014	tcl-movetime-mt42-vs-honor-watch-6-16c343deec26.html
 p_child_003|p_new_015	tcl-movetime-mt42-vs-huawei-watch-fit-5-6c4f98001f30.html
 p_child_003|p_samsung_2023_samsung_galaxy_watch6_classi	tcl-movetime-mt42-vs-samsung-galaxy-watch6-classic-9e8f711a6280.html
 p_child_003|p_suunto_031	tcl-movetime-mt42-vs-suunto-core-2-340a8c892ee5.html
+p_child_003|p_tcl_003	tcl-movetime-mt42-vs-tcl-kids-watch-k5-0f4014300c78.html
 p_child_003|p_zeblaze_040	tcl-movetime-mt42-vs-zeblaze-btalk-3-pro-66d110fdc374.html
 p_tcl_002|p_tcl_003	tcl-movetime-mt43a-vs-tcl-kids-watch-k5-bd2f7c0b9ea8.html
 p_tcl_002|p_zeblaze_018	tcl-movetime-mt43a-vs-zeblaze-beyond-2-80a7fe6386ec.html
@@ -10399,16 +10665,19 @@ p_child_005|p_zeblaze_014	tcl-movetime-mt46x-vs-zeblaze-ares-3-pro-7ead5ae64d38.
 p_child_005|p_zeblaze_058	tcl-movetime-mt46x-vs-zeblaze-vibe-7-pro-48a9e000e998.html
 p_child_005|p_zeblaze_059	tcl-movetime-mt46x-vs-zeblaze-vibe-8-90796f32e057.html
 p_child_001|p_new_023	tcl-movetime-mt48-vs-amazfit-bip-6-b7f1ee01a7a7.html
+p_child_001|p_new_069	tcl-movetime-mt48-vs-amazfit-gtr-mini-60d950108772.html
 p_child_001|p_honor_014	tcl-movetime-mt48-vs-honor-watch-6-34a2be1c4a3c.html
 p_child_001|p_huawei_2024_huawei_watch_fit_3	tcl-movetime-mt48-vs-huawei-watch-fit-3-21bea28204e5.html
 p_child_001|p_samsung_2022_samsung_galaxy_watch5_pro	tcl-movetime-mt48-vs-samsung-galaxy-watch5-pro-6e5982a1ffb5.html
 p_child_001|p_samsung_2023_samsung_galaxy_watch6_classi	tcl-movetime-mt48-vs-samsung-galaxy-watch6-classic-3af644f4473d.html
 p_child_001|p_suunto_031	tcl-movetime-mt48-vs-suunto-core-2-61144911fe7c.html
+p_child_001|p_tcl_003	tcl-movetime-mt48-vs-tcl-kids-watch-k5-ca1b5ab76380.html
 p_child_001|p_child_003	tcl-movetime-mt48-vs-tcl-movetime-mt42-ba9c4a31d37d.html
 p_child_001|p_child_002	tcl-movetime-mt48-vs-tcl-movetime-mt46-f703d89a6904.html
 p_child_001|p_new_008	tcl-movetime-mt48-vs-xiaomi-redmi-watch-5-e6afb58f2f8f.html
 p_child_001|p_zeblaze_040	tcl-movetime-mt48-vs-zeblaze-btalk-3-pro-f36411978502.html
 tcl_10gen2|x29	tcl-tab-10-gen-2-vs-huawei-matepad-11-5-365cdf624439.html
+tcl_10gen2|x30	tcl-tab-10-gen-2-vs-lenovo-tab-m10-plus-83d7b0816f66.html
 tcl_10gen2|tcl_11gen2	tcl-tab-10-gen-2-vs-tcl-tab-11-gen2-2c2b8a264ee2.html
 tcl_10gen2|xia_redmipro	tcl-tab-10-gen-2-vs-xiaomi-redmi-pad-pro-85ccc28ae067.html
 tcl_10l2|tr_samsung_tab_a11_plus	tcl-tab-10l-gen-2-vs-samsung-galaxy-tab-a11-plus-b4ccef847a2c.html
@@ -10569,6 +10838,7 @@ g21|p11	turtle-beach-atlas-air-vs-jbl-endurance-peak-4-adbca6ac5856.html
 g21|g24	turtle-beach-atlas-air-vs-jbl-quantum-810-wireless-1086f76af4e4.html
 g21|g23	turtle-beach-atlas-air-vs-jbl-quantum-910-wireless-c945f7e1023a.html
 g21|p09	turtle-beach-atlas-air-vs-jbl-tune-beam-2-6026c645722f.html
+g21|n54	turtle-beach-atlas-air-vs-nothing-ear-anc-b65c1bbf2336.html
 g21|rz04	turtle-beach-atlas-air-vs-razer-blackshark-v2-hyperspeed-3b53d9397f1b.html
 g21|rz08	turtle-beach-atlas-air-vs-razer-kraken-v4-b988b90502de.html
 g21|n60	turtle-beach-atlas-air-vs-soundcore-space-one-f2c4fbec9495.html
@@ -10580,6 +10850,7 @@ g25|p09	turtle-beach-stealth-600-gen-3-vs-jbl-tune-beam-2-1d6314e01855.html
 g25|n49	turtle-beach-stealth-600-gen-3-vs-jbl-tune-buds-2-123d6efffee8.html
 g25|g31	turtle-beach-stealth-600-gen-3-vs-logitech-g321-lightspeed-dfe1f32734d3.html
 g25|rz02	turtle-beach-stealth-600-gen-3-vs-razer-blackshark-v3-x-hyperspeed-f-0b4f04cf8758.html
+g25|n70	turtle-beach-stealth-600-gen-3-vs-soundpeats-capsule3-pro-aa3d2dddbc81.html
 g25|ss04	turtle-beach-stealth-600-gen-3-vs-steelseries-arctis-nova-3-wireless-09de1a59e6c7.html
 g25|g29	turtle-beach-stealth-600-gen-3-vs-steelseries-arctis-nova-3x-wireles-eb9fe244b814.html
 g25|x21	turtle-beach-stealth-600-gen-3-vs-tune-510bt-b1f6695c1171.html
@@ -10709,6 +10980,7 @@ h19|ss04	wh-1000xm4-vs-steelseries-arctis-nova-3-wireless-c0de91f19b55.html
 h19|ss05	wh-1000xm4-vs-steelseries-arctis-nova-7x-wireles-1960790b34e8.html
 h18|n24	wh-1000xm5-vs-accentum-anc-8b07f9763321.html
 h18|n50	wh-1000xm5-vs-huawei-freeclip-2-c9efb22780a8.html
+h18|huawei-freeclip-2-s	wh-1000xm5-vs-huawei-freeclip-2-s-9e93349a4e9a.html
 h18|y35	wh-1000xm5-vs-indy-047072bd108c.html
 h18|n59	wh-1000xm5-vs-jbl-live-770nc-bead25d8e251.html
 h18|y30	wh-1000xm5-vs-live-pro-2-a5c680ddfb15.html
@@ -10838,12 +11110,16 @@ p_child_023|p_haylou_023	xiaomi-mibro-p5-vs-haylou-watch-4s-0da126a87236.html
 p_child_023|p_huawei_2025_huawei_band_10	xiaomi-mibro-p5-vs-huawei-band-10-c32485c59996.html
 p_child_023|p_huawei_2026_huawei_band_11	xiaomi-mibro-p5-vs-huawei-band-11-27f36856e948.html
 p_child_023|p_mibro_021	xiaomi-mibro-p5-vs-mibro-gs-pro2-151da28461d0.html
+p_child_023|p_xiaomi_018	xiaomi-mibro-p5-vs-redmi-watch-2-lite-5f50cb89f313.html
 p_child_023|p_new_061	xiaomi-mibro-p5-vs-redmi-watch-4-2d8ef3eda853.html
 p_child_023|p_new_079	xiaomi-mibro-p5-vs-redmi-watch-5-lite-688f8ee3a1f0.html
 p_child_023|p_new_080	xiaomi-mibro-p5-vs-samsung-galaxy-fit3-ebbf71c7ed15.html
 p_child_023|p_zeblaze_039	xiaomi-mibro-p5-vs-zeblaze-btalk-3-plus-64901c4c1a64.html
 p_child_021|p_new_052	xiaomi-mibro-p6-vs-honor-watch-5-11289eb6d888.html
+p_child_021|p_huawei_2026_huawei_band_11_pro	xiaomi-mibro-p6-vs-huawei-band-11-pro-e86c74a159a7.html
+p_child_021|p_huawei_2022_huawei_watch_fit_2	xiaomi-mibro-p6-vs-huawei-watch-fit-2-9e2488dbb1c9.html
 p_child_021|p_huawei_2025_huawei_watch_fit_4_pro	xiaomi-mibro-p6-vs-huawei-watch-fit-4-pro-67cd43f10d3e.html
+p_child_021|p_xiaomi_019	xiaomi-mibro-p6-vs-redmi-watch-3-8c1899b39fab.html
 p_child_021|p_samsung_2020_samsung_galaxy_watch3	xiaomi-mibro-p6-vs-samsung-galaxy-watch3-4cb1dd291139.html
 p_child_021|p_suunto_002	xiaomi-mibro-p6-vs-suunto-core-3a5bc855036d.html
 p_child_021|p_child_024	xiaomi-mibro-p6-vs-xiaomi-mibro-watch-phone-s1-ce829159824b.html
@@ -10852,6 +11128,7 @@ p_child_024|p_new_058	xiaomi-mibro-watch-phone-s1-vs-cmf-watch-pro-2-85fbc0f1f21
 p_child_024|p_haylou_027	xiaomi-mibro-watch-phone-s1-vs-haylou-watch-hyper-243df77bc8ef.html
 p_child_024|p_new_052	xiaomi-mibro-watch-phone-s1-vs-honor-watch-5-8d031690c055.html
 p_child_024|p_new_061	xiaomi-mibro-watch-phone-s1-vs-redmi-watch-4-ee270d26e05a.html
+p_child_024|p_xiaomi_027	xiaomi-mibro-watch-phone-s1-vs-redmi-watch-6-lite-e6366fa80591.html
 p_child_024|p_suunto_002	xiaomi-mibro-watch-phone-s1-vs-suunto-core-3b0a6b8d68f8.html
 p_child_024|p_new_027	xiaomi-mibro-watch-phone-s1-vs-xiaomi-redmi-watch-6-518fdff25bbb.html
 p_child_024|p_xiaomi_011	xiaomi-mibro-watch-phone-s1-vs-xiaomi-watch-s4-41mm-c86a19534605.html
@@ -10860,7 +11137,10 @@ p_child_022|p_google_pixel_watch_003	xiaomi-mibro-z5-vs-google-pixel-watch-3-869
 p_child_022|p_google_pixel_watch_005	xiaomi-mibro-z5-vs-google-pixel-watch-5-52049932d3bb.html
 p_child_022|p_new_052	xiaomi-mibro-z5-vs-honor-watch-5-7b2028956dd5.html
 p_child_022|p_new_061	xiaomi-mibro-z5-vs-redmi-watch-4-7e0c895ba1dd.html
+p_child_022|p_new_080	xiaomi-mibro-z5-vs-samsung-galaxy-fit3-46d54d0e77d6.html
 p_child_022|p_samsung_2020_samsung_galaxy_watch3	xiaomi-mibro-z5-vs-samsung-galaxy-watch3-4046fbb0b24c.html
+p_child_022|p_suunto_002	xiaomi-mibro-z5-vs-suunto-core-6e9e972d0076.html
+p_child_022|p_child_024	xiaomi-mibro-z5-vs-xiaomi-mibro-watch-phone-s1-699a03ca8ba2.html
 p_child_022|p_new_008	xiaomi-mibro-z5-vs-xiaomi-redmi-watch-5-6fb73798a047.html
 p_child_022|p_new_027	xiaomi-mibro-z5-vs-xiaomi-redmi-watch-6-88e5a512c961.html
 p_child_022|p_xiaomi_015	xiaomi-mibro-z5-vs-xiaomi-watch-s5-46mm-33da72b1ccf5.html
@@ -10873,6 +11153,7 @@ x6|y47	xiaomi-pad-6-vs-lenovo-yoga-tab-11-93691b8f0c62.html
 x6|xia_6spro	xiaomi-pad-6-vs-xiaomi-pad-6s-pro-12-4-ca8309182d4c.html
 xia_6spro|y47	xiaomi-pad-6s-pro-12-4-vs-lenovo-yoga-tab-11-d4391878b88a.html
 t28|t32	xiaomi-pad-7-pro-vs-honor-pad-10-30f31f2220e9.html
+t28|t49	xiaomi-pad-7-pro-vs-honor-pad-x9a-245455fe45a6.html
 t28|t34	xiaomi-pad-7-pro-vs-huawei-matepad-11-5-s-2026-e5bf8fdcaa92.html
 t28|t52	xiaomi-pad-7-pro-vs-lenovo-idea-tab-pro-a4a534b8a07e.html
 t28|t53	xiaomi-pad-7-pro-vs-lenovo-tab-k11-gen-2-0e3e763649aa.html
@@ -10889,6 +11170,7 @@ t30|t52	xiaomi-pad-8-pro-vs-lenovo-idea-tab-pro-c074488b21f5.html
 t30|x30	xiaomi-pad-8-pro-vs-lenovo-tab-m10-plus-671b5333e813.html
 t30|y46	xiaomi-pad-8-pro-vs-samsung-galaxy-tab-a9-001a4728b239.html
 t30|tcl_10gen2	xiaomi-pad-8-pro-vs-tcl-tab-10-gen-2-0a1c663861c4.html
+t30|xia_redmipro	xiaomi-pad-8-pro-vs-xiaomi-redmi-pad-pro-04013e799a15.html
 t29|t50	xiaomi-pad-8-vs-honor-pad-9-7d4e513db6a6.html
 t29|t54	xiaomi-pad-8-vs-huawei-matepad-11-5-s-papermatte-ae06fe71f2e3.html
 t29|x30	xiaomi-pad-8-vs-lenovo-tab-m10-plus-9e008091da21.html
@@ -10941,6 +11223,7 @@ n48|rz03	xiaomi-redmi-buds-5-pro-vs-razer-blackshark-v2-pro-2023-c2d0ab2c7dce.ht
 n48|rz10	xiaomi-redmi-buds-5-pro-vs-razer-kraken-kitty-v3-pro-0b4a0d9aec4a.html
 n48|n57	xiaomi-redmi-buds-5-pro-vs-sony-wh-ch720n-d6d50f0805b2.html
 n48|ss08	xiaomi-redmi-buds-5-pro-vs-steelseries-arctis-gamebuds-6c3612051db8.html
+n48|ss07	xiaomi-redmi-buds-5-pro-vs-steelseries-arctis-nova-5-wireless-7970c6e0a877.html
 p01|p18	xiaomi-redmi-buds-8-pro-vs-honor-choice-earbuds-clip-2-pro-0b8150115c97.html
 p01|p11	xiaomi-redmi-buds-8-pro-vs-jbl-endurance-peak-4-a8d9b929001f.html
 p01|p09	xiaomi-redmi-buds-8-pro-vs-jbl-tune-beam-2-1bf789b847ed.html
@@ -11029,9 +11312,12 @@ n13|xia_redmise87	xiaomi-redmi-pad-2-pro-vs-xiaomi-redmi-pad-se-8-7-e548afc2c333
 t47|y49	xiaomi-redmi-pad-2-vs-amazon-fire-hd-10-66aa35daf463.html
 t47|t49	xiaomi-redmi-pad-2-vs-honor-pad-x9a-aa411d0af86b.html
 t47|tr_samsung_tab_a11_plus	xiaomi-redmi-pad-2-vs-samsung-galaxy-tab-a11-plus-9b19e3fcddad.html
+t47|tcl_10l2	xiaomi-redmi-pad-2-vs-tcl-tab-10l-gen-2-dfbbe0500f23.html
 t47|x6	xiaomi-redmi-pad-2-vs-xiaomi-pad-6-54deefbe2e59.html
 t47|xia_6spro	xiaomi-redmi-pad-2-vs-xiaomi-pad-6s-pro-12-4-05acb244e0ed.html
 t47|t48	xiaomi-redmi-pad-2-vs-xiaomi-redmi-pad-se-afc41a35c6fe.html
+xia_redmipro|xia_redmise87	xiaomi-redmi-pad-pro-vs-xiaomi-redmi-pad-se-8-7-79888b873bfa.html
+xia_redmise87|y46	xiaomi-redmi-pad-se-8-7-vs-samsung-galaxy-tab-a9-a2f395b56e74.html
 t48|t49	xiaomi-redmi-pad-se-vs-honor-pad-x9a-ea7ce95ac51f.html
 t48|x28	xiaomi-redmi-pad-se-vs-samsung-galaxy-tab-s9-fe-28987fe50a8b.html
 t48|tcl_10gen2	xiaomi-redmi-pad-se-vs-tcl-tab-10-gen-2-443486df31e0.html
@@ -11045,6 +11331,7 @@ p_new_008|p_suunto_031	xiaomi-redmi-watch-5-vs-suunto-core-2-5b5626e1da47.html
 p_new_027|p_new_058	xiaomi-redmi-watch-6-vs-cmf-watch-pro-2-a20133514c97.html
 p_new_027|p_recent_2026_021	xiaomi-redmi-watch-6-vs-honor-choice-kids-watch-plus-fd819026f55f.html
 p_new_027|p_new_052	xiaomi-redmi-watch-6-vs-honor-watch-5-5803033e3a1c.html
+p_new_027|p_xiaomi_027	xiaomi-redmi-watch-6-vs-redmi-watch-6-lite-259c5340c97d.html
 p_new_027|p_samsung_2020_samsung_galaxy_watch3	xiaomi-redmi-watch-6-vs-samsung-galaxy-watch3-251b8c54da7c.html
 p_new_027|p_suunto_002	xiaomi-redmi-watch-6-vs-suunto-core-33eef98e5ab4.html
 p_new_027|p_zeblaze_039	xiaomi-redmi-watch-6-vs-zeblaze-btalk-3-plus-0edd9f2df2f9.html
@@ -11059,6 +11346,7 @@ p_new_026|p_zeblaze_036	xiaomi-smart-band-10-vs-zeblaze-btalk-2-lite-312fb5ab7ae
 tvsearch063|y58	xiaomi-tv-a-55-2026-vs-lg-43ur78-49204dabd5fa.html
 tvsearch063|x35	xiaomi-tv-a-55-2026-vs-philips-55pus8118-89d200878cba.html
 tvsearch063|tvsearch078	xiaomi-tv-a-55-2026-vs-sunny-sn65fmn252-870c3deeb276.html
+tvsearch063|tvsearch079	xiaomi-tv-a-55-2026-vs-sunny-sn65fmn503-a0abd9d4f05a.html
 tvsearch063|tvsearch065	xiaomi-tv-a-55-2026-vs-telefunken-43tu9090-4176c6039ac7.html
 tvbrand015|tvsearch019	xiaomi-tv-a-65-2026-vs-beko-b50-e-895-a-4431409d3ad5.html
 tvbrand015|tvbrand030	xiaomi-tv-a-65-2026-vs-hi-level-hl65qumln-w02s-74f619f53b48.html
@@ -11103,8 +11391,10 @@ tvsearch059|y59	xiaomi-tv-s-pro-mini-led-75-2026-vs-tcl-65c655-6544f393a9d3.html
 tvsearch059|x9	xiaomi-tv-s-pro-mini-led-75-2026-vs-xiaomi-tv-a-pro-55-4896eea9bd49.html
 p_new_062|p_new_070	xiaomi-watch-2-pro-vs-fitbit-versa-4-4ef467d8f705.html
 p_new_062|p_samsung_2023_samsung_galaxy_watch6_classi	xiaomi-watch-2-pro-vs-samsung-galaxy-watch6-classic-ba47e1f5c8a3.html
+p_new_062|x31	xiaomi-watch-2-pro-vs-samsung-galaxy-watch7-6ffcf3b91b8a.html
 p_new_062|p_suunto_025	xiaomi-watch-2-pro-vs-suunto-5-peak-e28a036dc5c7.html
 p_new_062|p_suunto_023	xiaomi-watch-2-pro-vs-suunto-9-peak-c6d26ce4b625.html
+p_new_062|xiaomi-watch-s5-41mm	xiaomi-watch-2-pro-vs-xiaomi-watch-s5-41mm-dc9e7cdd613b.html
 p_new_063|p_new_076	xiaomi-watch-2-vs-amazfit-active-3-premium-b8911d5bc351.html
 p_new_063|x7	xiaomi-watch-2-vs-amazfit-gts-4-b6a697eaa51e.html
 p_new_063|y50	xiaomi-watch-2-vs-apple-watch-se-2-nesil-5bdbab5d6d5f.html
@@ -11116,6 +11406,7 @@ p_new_005|p_new_031	xiaomi-watch-5-vs-apple-watch-se-3-01b9a564b2f4.html
 p_new_005|p_new_015	xiaomi-watch-5-vs-huawei-watch-fit-5-ef47a4a3716c.html
 p_new_005|p_new_013	xiaomi-watch-5-vs-huawei-watch-gt-6-pro-74f7f98ca972.html
 p_new_005|p_samsung_2024_samsung_galaxy_watch_ultra	xiaomi-watch-5-vs-samsung-galaxy-watch-ultra-89acaca0816a.html
+p_new_005|p_samsung_2022_samsung_galaxy_watch5_pro	xiaomi-watch-5-vs-samsung-galaxy-watch5-pro-c9373eaeb53b.html
 p_new_005|p_suunto_028	xiaomi-watch-5-vs-suunto-race-2-74165a9fc858.html
 p_new_005|p_suunto_029	xiaomi-watch-5-vs-suunto-vertical-2-e9e9fadb9a2e.html
 p_xiaomi_004|p_xiaomi_016	xiaomi-watch-color-2-vs-redmi-watch-f78adefc0ebe.html
@@ -11143,8 +11434,10 @@ p_new_025|y55	xiaomi-watch-s4-vs-honor-watch-gs-4-ab0c8ea748c5.html
 p_new_025|x32	xiaomi-watch-s4-vs-huawei-watch-gt-5-a8bf0fe952d4.html
 p_new_025|p_xiaomi_019	xiaomi-watch-s4-vs-redmi-watch-3-02c3ae5cb39c.html
 p_new_025|p_suunto_030	xiaomi-watch-s4-vs-suunto-run-2-df161dacd346.html
+p_new_025|p_tcl_003	xiaomi-watch-s4-vs-tcl-kids-watch-k5-c7b441538c64.html
 p_new_025|p_new_073	xiaomi-watch-s4-vs-withings-scanwatch-light-70648799b965.html
 p_new_025|p_xiaomi_009	xiaomi-watch-s4-vs-xiaomi-watch-s3-7a1becc4ac27.html
+p_xiaomi_015|y55	xiaomi-watch-s5-46mm-vs-honor-watch-gs-4-3b56690b2047.html
 p_xiaomi_015|p_zeblaze_015	xiaomi-watch-s5-46mm-vs-zeblaze-ares-3-plus-05fdabd038e7.html
 p_xiaomi_015|p_zeblaze_009	xiaomi-watch-s5-46mm-vs-zeblaze-stratos-4-ee3e92b33b69.html
 p_recent_2026_008|p_suunto_027	xiaomi-watch-s5-vs-suunto-run-3e6410be1a4e.html

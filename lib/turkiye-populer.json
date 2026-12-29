@@ -1,36 +1,248 @@
 {
-  "_aciklama": "Türkiye'de en çok ilgi gören ürünler. Kaynak: Akakçe kategori sayfalarının varsayılan ürün sıralaması (27 Kasım 2026), renk/hafıza varyantları tek modele indirildi. Aylık elle güncellenir. 'urunler' sırası = popülerlik sırası; adlar katalogdaki ürün adlarıyla birebir aynı olmalı (bulunamayan atlanır). 'ciftler' rakip eşleşmeleri; her biri için karşılaştırma sayfası üretilir.",
-  "tarih": "27 Kasım 2026",
-  "kategoriler": [
-    {
-      "cat": "Telefon",
-      "urunler": ["Apple iPhone 17 Pro Max","iPhone 17","iPhone 17 Pro","iPhone 15","Samsung Galaxy S25 Ultra","Samsung Galaxy S25 FE","iPhone 18 Pro Max","Samsung Galaxy A57 5G","Samsung Galaxy S26 Ultra","Xiaomi 17T Pro"],
-      "ciftler": [["iPhone 17 Pro","Samsung Galaxy S26 Ultra"],["iPhone 17","Samsung Galaxy S25 Ultra"],["iPhone 18 Pro Max","Xiaomi 17T Pro"],["Samsung Galaxy S25 Ultra","Samsung Galaxy S26 Ultra"],["iPhone 15","iPhone 16"],["Samsung Galaxy S25 FE","Samsung Galaxy A57 5G"]]
-    },
-    {
-      "cat": "Televizyon",
-      "urunler": ["iFFALCON 65U95A","LG OLED65C64LA","iFFALCON 75U95A","TCL 75C6K","TCL 65C6K","TCL 50C6K","LG 65QNED87B6A","Samsung 65S90H","TCL 65C7L","TCL 85P8L"],
-      "ciftler": [["iFFALCON 65U95A","TCL 65C6K"],["iFFALCON 65U95A","LG OLED65C64LA"],["iFFALCON 75U95A","TCL 75C6K"],["LG OLED65C64LA","Samsung 65S90H"],["TCL 65C7L","TCL 65C6K"]]
-    },
-    {
-      "cat": "Akıllı Saat",
-      "urunler": ["Huawei Watch GT 7 Pro","Apple Watch Series 12","Huawei Watch Fit 5 Pro","Apple Watch Series 11 (42mm)","Huawei Watch GT 6 Pro","Huawei Watch GT 7","Apple Watch SE 3","Galaxy Watch9","Samsung Galaxy Watch8 Classic","Huawei Watch D2"],
-      "ciftler": [["Apple Watch Series 11 (42mm)","Samsung Galaxy Watch9 44mm"],["Huawei Watch GT 7 Pro","Apple Watch Series 12"],["Huawei Watch GT 6 Pro","Apple Watch SE 3"],["Huawei Watch Fit 5 Pro","Samsung Galaxy Watch8 Classic"]]
-    },
-    {
-      "cat": "Kulaklık",
-      "urunler": ["AirPods Pro 3","AirPods 4","Galaxy Buds 4 Pro","WH-1000XM6","Soundcore Liberty 5","JBL Tune 520BT","Huawei FreeBuds SE 3","AirPods Max 2"],
-      "ciftler": [["AirPods Pro 3","Galaxy Buds 4 Pro"],["WH-1000XM6","AirPods Max 2"],["Soundcore Liberty 5","Huawei FreeBuds SE 3"],["AirPods 4","Galaxy Buds 4 Pro"]]
-    },
-    {
-      "cat": "Tablet",
-      "urunler": ["Apple iPad 11 (A16)","Samsung Galaxy Tab S10 FE","HONOR Pad 10","Samsung Galaxy Tab A11 Plus","Xiaomi Redmi Pad 2","HONOR Pad X9a","Apple iPad Air 11 (M4)"],
-      "ciftler": [["Apple iPad 11 (A16)","Samsung Galaxy Tab S10 FE"],["HONOR Pad 10","Xiaomi Redmi Pad 2"],["Apple iPad Air 11 (M4)","Samsung Galaxy Tab S10 FE+"],["Samsung Galaxy Tab A11 Plus","HONOR Pad X9a"]]
-    },
-    {
-      "cat": "Dizüstü",
-      "urunler": ["Apple MacBook Air M5 15.3","Lenovo Yoga Slim 7 83HM005MTRP302","Lenovo IdeaPad Slim 3","Huawei MateBook D16 (i5-13420H)","Apple MacBook Neo 13\"","Acer Aspire Go AG16-71P-592Y"],
-      "ciftler": [["Apple MacBook Air M5 15.3","Lenovo Yoga Slim 7 83HM005MTRP302"],["Apple MacBook Neo 13\"","Lenovo IdeaPad Slim 3"],["Huawei MateBook D16 (i5-13420H)","Acer Aspire Go AG16-71P-592Y"]]
-    }
-  ]
+ "_aciklama": "Türkiye'de en çok bakılan ürünler. Kaynak: Epey kategori sayfalarının 'Popülerlik' sıralaması (29 Aralık 2026). Renk, hafıza ve kordon seçenekleri tek modele indirildi, katalogda olmayan modeller atlandı. Kamera, Epey'in aksiyon, aynasız ve kompakt listelerinin ilk sıralarından birleştirildi. 'urunler' sırası = popülerlik sırası, 'ciftler' yalnızca elle değerlendirmesi yazılmış karşılaştırmalar. İkisi de ürün kimliğiyle yazılır. Aylık elle güncellenir.",
+ "tarih": "29 Aralık 2026",
+ "kategoriler": [
+  {
+   "cat": "Telefon",
+   "not": "İlk beşin tamamı iPhone. Dikkat çeken iPhone 15: üç yıllık olmasına rağmen en çok bakılan ikinci telefon. Android tarafında ilgi 30-55 bin TL bandında toplanıyor.",
+   "urunler": [
+    "u1",
+    "n4",
+    "n6",
+    "apple-iphone-18-pro-max",
+    "apple-iphone-17-pro",
+    "x_17t_pro",
+    "s4",
+    "redmi-note-17-pro-5g",
+    "samsung-a57-5g-2026",
+    "p_1787255318000"
+   ],
+   "ciftler": [
+    [
+     "apple-iphone-18-pro-max",
+     "s2"
+    ],
+    [
+     "n5",
+     "n6"
+    ],
+    [
+     "x_17t_pro",
+     "p_1787255318000"
+    ],
+    [
+     "redmi-note-17-pro-5g",
+     "samsung-a57-5g-2026"
+    ],
+    [
+     "p_1787255318000",
+     "samsung-galaxy-s25-fe"
+    ]
+   ]
+  },
+  {
+   "cat": "Televizyon",
+   "not": "TCL listede beş modelle duruyor, ilk üç sıra da onun. Hisense'in E8S serisi yeni geldi ve hemen ilk ona girdi. OLED arayanların baktığı seri LG C6.",
+   "urunler": [
+    "tr_tcl_65c7l",
+    "n8",
+    "tv29",
+    "lg-oled77c64la",
+    "hisense-75e8s",
+    "tr_tcl_50c6k",
+    "hisense-65e8s",
+    "tv23",
+    "tr_tcl_75c6k",
+    "tv12"
+   ],
+   "ciftler": [
+    [
+     "n8",
+     "hisense-65e8s"
+    ],
+    [
+     "tv23",
+     "tv29"
+    ],
+    [
+     "hisense-55e8s",
+     "tv50"
+    ],
+    [
+     "hisense-75e8s",
+     "tv13"
+    ]
+   ]
+  },
+  {
+   "cat": "Akıllı Saat",
+   "not": "Listenin yarısı Huawei. Uzun pil süresi isteyenler bu markada toplanıyor. Redmi Watch 6 Active, 2 bin TL'nin altındaki fiyatıyla ilk ona giren en ucuz saat.",
+   "urunler": [
+    "p_huawei_2025_huawei_watch_gt_7_pro",
+    "p_new_011",
+    "p_new_014",
+    "p_huawei_2025_huawei_watch_gt_7",
+    "p_new_027",
+    "p_apple_2026_apple_watch_series_12",
+    "p_xiaomi_026",
+    "s6",
+    "huawei-watch-air",
+    "p_new_013"
+   ],
+   "ciftler": [
+    [
+     "p_new_011",
+     "s6"
+    ],
+    [
+     "p_huawei_2025_huawei_watch_gt_7_pro",
+     "p_new_013"
+    ],
+    [
+     "p_apple_2026_apple_watch_series_12",
+     "s6"
+    ],
+    [
+     "xiaomi-smart-band-11",
+     "xiaomi-smart-band-10-pro"
+    ]
+   ]
+  },
+  {
+   "cat": "Kulaklık",
+   "not": "Birinci sırada 2.300 TL civarındaki Soundcore P31i var, AirPods Pro 3 ikinci. Kulaklıkta ilgi iki uca ayrılmış: 3 bin TL altı modeller ve Apple ile Samsung'un üst serileri.",
+   "urunler": [
+    "p02",
+    "s5",
+    "n01",
+    "p04",
+    "p14",
+    "x22",
+    "n07",
+    "y28",
+    "p01",
+    "n14"
+   ],
+   "ciftler": [
+    [
+     "n01",
+     "s5"
+    ],
+    [
+     "p14",
+     "s5"
+    ],
+    [
+     "xiaomi-redmi-buds-8",
+     "p01"
+    ],
+    [
+     "huawei-freebuds-se-5-max",
+     "n51"
+    ]
+   ]
+  },
+  {
+   "cat": "Tablet",
+   "not": "Zirvede A16 işlemcili iPad 11 duruyor. Sonrası Android ve çoğunlukla 10-25 bin TL arası. Ders ve film için alınan tabletler listede, iPad Pro gibi pahalı modeller ilk ona giremiyor.",
+   "urunler": [
+    "t21",
+    "tr_samsung_tab_a11_plus",
+    "t30",
+    "t32",
+    "n13",
+    "n10",
+    "t49",
+    "t37",
+    "poco_pad_m1",
+    "n9"
+   ],
+   "ciftler": [
+    [
+     "n10",
+     "t21"
+    ],
+    [
+     "n9",
+     "t30"
+    ],
+    [
+     "n13",
+     "poco_pad_m1"
+    ],
+    [
+     "t47",
+     "t49"
+    ]
+   ]
+  },
+  {
+   "cat": "Dizüstü",
+   "not": "En çok bakılan laptop 32 bin TL'lik IdeaPad Slim 3, hemen ardından MacBook Air M5 geliyor. Kalan sıraların çoğu oyun laptoplarının ve ilgi 50-70 bin TL aralığında yoğunlaşıyor.",
+   "urunler": [
+    "amazon_20260924_001",
+    "s1",
+    "lenovo-loq-15ahp9-83dx00fwtr",
+    "trend_2026090532",
+    "apple-macbook-pro-14-m6",
+    "trend_2026090552",
+    "trend_2026090519",
+    "comp_20260924_12",
+    "lenovo-loq-15ahp11-83tn0097tr",
+    "trend_2026090564"
+   ],
+   "ciftler": [
+    [
+     "lenovo-loq-15ahp9-83dx00fwtr",
+     "trend_2026090532"
+    ],
+    [
+     "trend_2026090519",
+     "trend_2026090532"
+    ],
+    [
+     "apple-macbook-pro-14-m6",
+     "p_2026090501"
+    ],
+    [
+     "p_2026090501",
+     "s1"
+    ]
+   ]
+  },
+  {
+   "cat": "Kamera",
+   "not": "İlk sıralar gimballi cep kameralarının. Aynasızda en çok bakılan model 32 bin TL'lik Canon EOS R100. Kodak FZ55 ise ucuz cep makinelerine dönen ilginin işareti.",
+   "urunler": [
+    "trend04",
+    "final02",
+    "final01",
+    "y42",
+    "canon-eos-r100",
+    "trend14",
+    "x8",
+    "h32",
+    "add32",
+    "kodak-pixpro-fz55"
+   ],
+   "ciftler": [
+    [
+     "final01",
+     "final02"
+    ],
+    [
+     "trend04",
+     "y42"
+    ],
+    [
+     "canon-eos-r100",
+     "x8"
+    ],
+    [
+     "kodak-pixpro-fz55",
+     "kodak-pixpro-c1"
+    ]
+   ]
+  }
+ ]
 }

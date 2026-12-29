@@ -2155,5 +2155,365 @@
    }
   ],
   "sonuc": "Fiyat etiketine bakın, küçük olanı alın."
+ },
+ "p_1787255318000|x_17t_pro": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "İki telefon da kendi markasının amiral gemisini ucuzlatan modeli, ama yaklaşımları farklı. Xiaomi 17T Pro 7.000 mAh pil, 12 GB RAM ve 512 GB depolama veriyor. Galaxy S26 FE 4.900 mAh pil, 8 GB RAM ve 256 GB ile geliyor. Kağıt üzerinde Xiaomi her satırda önde.",
+   "Fiyatlar da birbirine uzak sayılmaz: 29 Aralık 2026'da kataloğumuzda 17T Pro 53.499 TL, S26 FE 43.811 TL. Aradaki 9.700 TL iki kat depolama ve belirgin biçimde büyük pil getiriyor. S26 FE'nin savunması boyut. 7,4 mm kalınlık ve 193 gram, 219 gramlık Xiaomi'ye göre elde daha hafif. Samsung'un arayüzüne ve saatine alışkınsanız bu da bir gerekçe."
+  ],
+  "secim": [
+   {
+    "urun": "x_17t_pro",
+    "metin": "Uzun pil, bol depolama ve oyun gücü isteyenler."
+   },
+   {
+    "urun": "p_1787255318000",
+    "metin": "Daha hafif bir telefon ve Samsung ekosistemi arayanlar."
+   }
+  ],
+  "sonuc": "Bütçeniz 53 bin TL'ye çıkıyorsa Xiaomi 17T Pro daha çok donanım veriyor."
+ },
+ "p_1787255318000|samsung-galaxy-s25-fe": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Yeni nesil FE ile eskisi arasında ilk bakışta fark aramak gerekiyor. Ekran 6,7 inç, pil 4.900 mAh, kalınlık 7,4 mm ve ana kamera 50 MP. Bunların hepsi iki telefonda da aynı. Değişen parça işlemci: S26 FE Exynos 2500, S25 FE Exynos 2400 kullanıyor.",
+   "29 Aralık 2026'da kataloğumuzda S26 FE 43.811 TL, S25 FE 39.318 TL. 4.500 TL'lik farkın karşılığı daha yeni işlemci ve bir yıl daha geç başlayan destek süresi. Telefonu üç yıldan kısa kullanacaksanız bu farkı hissetmek zor. Uzun süre tutacaksanız yeni modele vermek daha mantıklı."
+  ],
+  "secim": [
+   {
+    "urun": "p_1787255318000",
+    "metin": "Telefonu dört beş yıl kullanmayı planlayanlar."
+   },
+   {
+    "urun": "samsung-galaxy-s25-fe",
+    "metin": "Aynı ekran ve pili daha az paraya almak isteyenler."
+   }
+  ],
+  "sonuc": "Kısa süreli kullanımda S25 FE yeter, uzun vadede S26 FE'nin farkı kendini öder."
+ },
+ "redmi-note-17-pro-5g|samsung-a57-5g-2026": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "30 bin TL civarında en çok bakılan iki telefon bunlar ve tamamen farklı iki öncelik sunuyorlar. Redmi Note 17 Pro 5G'nin pili 8.340 mAh. Galaxy A57'ninki 5.000 mAh. Redmi 67 W ile şarj oluyor ve IP69K'ya kadar dayanıklılık veriyor.",
+   "Galaxy A57 ise ince ve hafif: 6,9 mm ve 179 gram. Redmi 8,6 mm ve 223 gram, cepte ağırlığı belli oluyor. 29 Aralık 2026'da kataloğumuzda Redmi 29.999 TL, A57 31.187 TL idi. Epey'de Redmi için 22.499 TL'ye kadar inen teklifler de vardı, o fiyattan bulursanız kıyas iyice Redmi'ye kayıyor."
+  ],
+  "secim": [
+   {
+    "urun": "redmi-note-17-pro-5g",
+    "metin": "Şarj aletini iki günde bir görmek isteyenler."
+   },
+   {
+    "urun": "samsung-a57-5g-2026",
+    "metin": "İnce telefon seven ve Samsung arayüzüne alışkın olanlar."
+   }
+  ],
+  "sonuc": "Pil önemliyse Redmi, elde hafiflik önemliyse Galaxy A57."
+ },
+ "hisense-65e8s|n8": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "65 inçte 144 Hz Mini LED arayanların karşısına çıkan iki model. Hisense 65E8S 29 Aralık 2026'da Epey'de 58.499 TL idi, TCL 65C6K kataloğumuzda 65.779 TL. Yenileme hızı ikisinde de 144 Hz, Dolby Vision ve HDR10+ ikisinde de var.",
+   "Ayrıldıkları yer işletim sistemi ve ses. TCL Google TV kullanıyor, uygulama seçeneği geniş. Hisense VIDAA ile geliyor, az bilinen uygulamaları bulamayabilirsiniz. Buna karşılık Hisense 40 W, TCL 30 W ses veriyor. Hisense'in dört HDMI 2.1 girişinden ikisi 144 Hz destekliyor."
+  ],
+  "secim": [
+   {
+    "urun": "n8",
+    "metin": "Google TV isteyen, uygulama konusunda sorun yaşamak istemeyenler."
+   },
+   {
+    "urun": "hisense-65e8s",
+    "metin": "7 bin TL az ödeyip daha güçlü ses almak isteyenler."
+   }
+  ],
+  "sonuc": "Yalnızca Netflix, YouTube ve konsol kullanıyorsanız Hisense iyi bir tasarruf. Uygulama çeşitliliği arıyorsanız TCL."
+ },
+ "hisense-55e8s|tv50": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "55 inçte fark parada ortaya çıkıyor. Hisense 55E8S 29 Aralık 2026'da Epey'de 39.999 TL, TCL 55C6K kataloğumuzda 47.599 TL idi. İki televizyonda da 144 Hz panel, Mini LED aydınlatma, Dolby Vision IQ ve 40 W ses var.",
+   "Donanım bu kadar yakınken kararı yazılım belirliyor. TCL'nin Google TV'si telefondan yansıtma ve uygulama mağazası konusunda daha rahat. Hisense'in VIDAA'sı sade ama uygulama sayısı daha az. Oyun için ikisi de yeterli, Hisense'te AMD FreeSync Premium desteği belirtiliyor."
+  ],
+  "secim": [
+   {
+    "urun": "hisense-55e8s",
+    "metin": "40 bin TL sınırında oyun televizyonu arayanlar."
+   },
+   {
+    "urun": "tv50",
+    "metin": "Google TV ve geniş uygulama desteği isteyenler."
+   }
+  ],
+  "sonuc": "7.600 TL farkı yalnızca işletim sistemi için ödüyorsunuz. Buna değmiyorsa Hisense."
+ },
+ "tv23|tv29": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "OLED ile Mini LED tartışmasının en somut hali. LG OLED65C64LA her pikseli ayrı kapatabildiği için karanlık sahnede siyah gerçekten siyah oluyor. TCL 65C8L ise çok parlak bir Mini LED arka aydınlatma kullanıyor, gündüz perdesi açık salonda daha rahat izleniyor.",
+   "29 Aralık 2026'da kataloğumuzda LG 105.300 TL, TCL 93.600 TL. Ses tarafında arada uçurum var: TCL 200 W, LG 40 W. TCL'yle ses çubuğu almadan yaşanabilir. HDR10+ yalnızca TCL'de, Dolby Vision ikisinde de bulunuyor. Oyuncular için LG'nin 165 Hz'e çıkan paneli bir artı."
+  ],
+  "secim": [
+   {
+    "urun": "tv23",
+    "metin": "Akşam film izleyen, siyah seviyesine önem verenler ve oyuncular."
+   },
+   {
+    "urun": "tv29",
+    "metin": "Aydınlık salonda izleyen, ayrı ses sistemi almak istemeyenler."
+   }
+  ],
+  "sonuc": "Karanlık odada LG, aydınlık odada TCL."
+ },
+ "hisense-75e8s|tv13": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "70 bin TL'nin altında 75 inç arayanlar için iki güçlü aday. Hisense 75E8S 29 Aralık 2026'da Epey'de 63.375 TL, iFFALCON 75U95A kataloğumuzda 69.999 TL idi. İkisi de 144 Hz, ikisi de 40 W sesli ve Dolby Vision ile HDR10+ destekli.",
+   "iFFALCON, TCL'nin alt markası ve Google TV ile geliyor. Hisense tarafında VIDAA var. Bu boyutta taşıma ve montaj da düşünülmeli: Hisense standsız 26 kg. Duvar askısının ve duvarın bu yükü taşıyacağından emin olun. İki model için de kurulum hizmetini fiyata dahil edip karşılaştırın."
+  ],
+  "secim": [
+   {
+    "urun": "hisense-75e8s",
+    "metin": "En düşük fiyata büyük ekran isteyenler."
+   },
+   {
+    "urun": "tv13",
+    "metin": "Google TV'den vazgeçmek istemeyenler."
+   }
+  ],
+  "sonuc": "Uygulama ihtiyacınız basitse Hisense 6.600 TL cebinizde bırakıyor."
+ },
+ "p_huawei_2025_huawei_watch_gt_7_pro|p_new_013": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Yeni model her zaman daha iyi olmuyor, burada pil bunun örneği. Kataloğumuzda Watch GT 7 Pro için 12 gün, GT 6 Pro için 21 gün pil süresi kayıtlı. Ekran ikisinde de 1,47 inç, kasa titanyum, EKG ve çok bantlı GPS iki saatte de var.",
+   "GT 7 Pro ekran parlaklığında 3.000 nite çıkıyor ve dalış desteği veriyor. 29 Aralık 2026'da fiyatlar da yakındı: GT 7 Pro 16.749 TL, GT 6 Pro 15.549 TL. Pil sürelerini karşılaştırırken bir uyarı: markalar bu değeri farklı kullanım koşullarında ölçebiliyor, gerçek fark tablodakinden küçük çıkabilir."
+  ],
+  "secim": [
+   {
+    "urun": "p_huawei_2025_huawei_watch_gt_7_pro",
+    "metin": "Dalan ya da güneş altında parlak ekran isteyenler."
+   },
+   {
+    "urun": "p_new_013",
+    "metin": "Şarjı uzun giden bir saat arayan ve biraz tasarruf etmek isteyenler."
+   }
+  ],
+  "sonuc": "Dalış yapmıyorsanız GT 6 Pro hâlâ daha akıllıca bir seçim."
+ },
+ "p_apple_2026_apple_watch_series_12|s6": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Series 11'den Series 12'ye geçişte büyük bir sıçrama beklemeyin. Kalınlık 9,7 mm, pil süresi yaklaşık bir gün ve EKG, SpO2 ile sıcaklık ölçümü iki modelde de var. Yeni saat 32,2 gram, eskisi 34 gram.",
+   "29 Aralık 2026'da kataloğumuzda Series 12 19.999 TL, 42 mm Series 11 17.900 TL. 2.100 TL fark ödediğinizde bir yıl daha uzun yazılım desteği almış oluyorsunuz. Elinizde Series 10 ya da 11 varsa yenilemek için bir neden görünmüyor. İki saat de yalnızca iPhone ile çalışıyor."
+  ],
+  "secim": [
+   {
+    "urun": "p_apple_2026_apple_watch_series_12",
+    "metin": "İlk Apple Watch'unu alıp uzun yıllar kullanacaklar."
+   },
+   {
+    "urun": "s6",
+    "metin": "İndirimde yakalayan ve aynı sağlık özelliklerini az paraya isteyenler."
+   }
+  ],
+  "sonuc": "Fark 2 bin TL ise Series 12, Series 11'de iyi bir indirim varsa o."
+ },
+ "p14|s5": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "AirPods 5'te de gürültü engelleme var, bu yüzden Pro'ya geçmek için sebep azaldı. İki kulaklık da tek şarjda 6 saat, kutuyla 30 saat olarak kayıtlı. AirPods 5 tanesi 4,3 gram, Pro 3 ise 5,5 gram.",
+   "Asıl fark kulağa oturuşta. Pro 3 silikon uçla kanalı kapatıyor, dış sesi fiziksel olarak da kesiyor. AirPods 5 kanalı kapatmıyor, uzun süre takınca daha rahat ama uçakta aynı sessizliği vermez. 29 Aralık 2026'da kataloğumuzda AirPods 5 8.375 TL, AirPods Pro 3 13.149 TL. Kablosuz şarj isterseniz AirPods 5'in 9.639 TL'lik kutulu sürümüne bakmanız gerekiyor."
+  ],
+  "secim": [
+   {
+    "urun": "p14",
+    "metin": "Silikon uçtan rahatsız olan, günlük kullanımda hafiflik isteyenler."
+   },
+   {
+    "urun": "s5",
+    "metin": "Uçakta, metroda ve ofiste sessizlik arayanlar."
+   }
+  ],
+  "sonuc": "Gürültülü ortamda çok zaman geçiriyorsanız Pro 3, geçirmiyorsanız AirPods 5."
+ },
+ "p01|xiaomi-redmi-buds-8": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Pro adı burada her satırda üstünlük anlamına gelmiyor. Redmi Buds 8 gürültü engelleme kapalıyken 11 saat, kutuyla 44 saat çalıyor. Kataloğumuzdaki Buds 8 Pro değeri 8,5 ve 36 saat. İkisi de IP54 ve Bluetooth 5.4 kullanıyor.",
+   "29 Aralık 2026'da Buds 8 Epey'de 2.099 TL, Buds 8 Pro kataloğumuzda 3.894 TL idi. Neredeyse iki katı. Pro sürücü yapısıyla ses kalitesini öne çıkarıyor. Farkı duymak için LHDC destekleyen bir telefon ve iyi kaliteli müzik kaynağı gerekiyor. YouTube ve podcast için bu parayı vermeyin."
+  ],
+  "secim": [
+   {
+    "urun": "xiaomi-redmi-buds-8",
+    "metin": "Uzun pil ve güçlü gürültü engellemeyi uygun fiyata isteyenler."
+   },
+   {
+    "urun": "p01",
+    "metin": "Yüksek kaliteli müzik dinleyen Xiaomi kullanıcıları."
+   }
+  ],
+  "sonuc": "Çoğu kişi için Redmi Buds 8 yeterli."
+ },
+ "huawei-freebuds-se-5-max|n51": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Huawei'nin ucuz serisinde iki gürültü engellemeli model var ve ikisi de tanesi 4,3 gram. SE 5 Max kutuyla 80 saat, SE 4 ANC 50 saat müzik veriyor. Bu değerler gürültü engelleme kapalıyken. Haftada bir şarj etmekle iki haftada bir etmek arasındaki fark diyebiliriz.",
+   "SE 5 Max'in ikinci artısı LDAC. Destekleyen bir Android telefonda daha yüksek kaliteli ses aktarımı sağlıyor, iPhone'da işe yaramıyor. 29 Aralık 2026'da SE 5 Max Epey'de 3.299 TL, SE 4 ANC kataloğumuzda 2.395 TL idi."
+  ],
+  "secim": [
+   {
+    "urun": "huawei-freebuds-se-5-max",
+    "metin": "LDAC destekli Android telefonu olan ve şarjla uğraşmak istemeyenler."
+   },
+   {
+    "urun": "n51",
+    "metin": "iPhone kullananlar ve 2.500 TL'yi geçmek istemeyenler."
+   }
+  ],
+  "sonuc": "LDAC kullanmayacaksanız SE 4 ANC'de kalın."
+ },
+ "n9|t30": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Biri daha büyük ve OLED, diğeri daha küçük ve ucuz. Honor MagicPad 4'ün 12,3 inç OLED ekranı 165 Hz'e çıkıyor. Xiaomi Pad 8 Pro 11,2 inç IPS LCD ve 144 Hz kullanıyor. Honor daha büyük olmasına rağmen 450 gram ve 4,8 mm, yani 485 gramlık Xiaomi'den hafif.",
+   "29 Aralık 2026'da kataloğumuzda MagicPad 4 44.799 TL, Pad 8 Pro 33.504 TL. Xiaomi'nin bu sürümünde 512 GB depolama var, Honor'da 256 GB. Not almak ve çantada taşımak için 11 inç daha kullanışlı. Film ve iki pencereyle çalışmak için büyük OLED fark ediyor. Kalem iki üründe de ayrı satılıyor."
+  ],
+  "secim": [
+   {
+    "urun": "n9",
+    "metin": "Tableti film ve laptop yerine kullanacaklar."
+   },
+   {
+    "urun": "t30",
+    "metin": "Depolama ve taşınabilirlik isteyen, 35 bin TL'de kalacaklar."
+   }
+  ],
+  "sonuc": "11 bin TL farkı OLED ve büyük ekran için vermeye hazırsanız Honor, değilseniz Xiaomi."
+ },
+ "trend_2026090519|trend_2026090532": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "İki laptopta da RTX 4050 var, ama aynı hızda çalışmıyorlar. ASUS TUF A16'da ekran kartı 140 W'a kadar güç alabiliyor ve 90 Wh pil bulunuyor. HP Victus'un pili 70 Wh. ASUS'un 16 inç ekranı 1920 x 1200 ve 400 nit, HP'ninki 15,6 inç Full HD ve 300 nit.",
+   "29 Aralık 2026'da kataloğumuzda Victus 52.079 TL, TUF A16 59.999 TL. Dikkat edilecek nokta işletim sistemi: Victus Windows 11 ile, TUF FreeDOS ile geliyor. Windows lisansını hesaba katınca fark 8 bin TL'nin üstüne çıkıyor. ASUS'ta MUX anahtarı da var, oyunda kare hızına katkısı oluyor."
+  ],
+  "secim": [
+   {
+    "urun": "trend_2026090519",
+    "metin": "Oyun performansını ve ekran kalitesini öne koyanlar."
+   },
+   {
+    "urun": "trend_2026090532",
+    "metin": "Kutudan çıkınca kullanmaya başlamak ve az ödemek isteyenler."
+   }
+  ],
+  "sonuc": "Kendi Windows lisansınız varsa ASUS, yoksa HP daha rahat bir alışveriş."
+ },
+ "lenovo-loq-15ahp9-83dx00fwtr|trend_2026090532": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "İki laptop aynı Ryzen 7 7445HS işlemciyi, 16 GB belleği ve 144 Hz Full HD ekranı kullanıyor. Windows 11 ikisinde de yüklü. Ayıran parça ekran kartı: Victus'ta RTX 4050, LOQ'ta RTX 3050. Oyunda bir nesil fark demek.",
+   "29 Aralık 2026'da Epey'de LOQ için tek bir satıcı 49.999 TL istiyordu, sonraki teklif 59.853 TL idi. Victus kataloğumuzda 52.079 TL. İkinci fiyattan alındığında LOQ'un hiçbir avantajı kalmıyor. Lenovo'nun kendi listesi de bu modeli üretimden kalkmış gösteriyor."
+  ],
+  "secim": [
+   {
+    "urun": "trend_2026090532",
+    "metin": "Oyun oynayacak herkes için daha doğru seçim."
+   },
+   {
+    "urun": "lenovo-loq-15ahp9-83dx00fwtr",
+    "metin": "50 bin TL'nin altında bulan ve hafif oyunlar oynayanlar."
+   }
+  ],
+  "sonuc": "Fiyatlar yakınsa düşünmeden Victus."
+ },
+ "apple-macbook-pro-14-m6|p_2026090501": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Dışarıdan bakınca ayırt edemezsiniz. Kasa, 14,2 inç Mini LED ekran, 72,4 Wh pil ve 1,55 kg ağırlık iki nesilde aynı. M6 modelinde 12 çekirdekli işlemci ve 12 çekirdekli grafik birimi var, M5'te grafik 10 çekirdekli. Wi-Fi 6E de Wi-Fi 7'ye yükselmiş.",
+   "29 Aralık 2026'da kataloğumuzda M6 113.999 TL, M5 102.999 TL. İkisi de 16 GB bellek ve 1 TB SSD'li. Metin, tarayıcı ve fotoğraf için farkı göremezsiniz. Video dışa aktarma ve kod derleme gibi uzun işlerde M6 zaman kazandırır. M4 ya da M5 kullanıyorsanız geçmeye gerek yok."
+  ],
+  "secim": [
+   {
+    "urun": "apple-macbook-pro-14-m6",
+    "metin": "Her gün ağır iş yapan ve beş yıldan uzun kullanacaklar."
+   },
+   {
+    "urun": "p_2026090501",
+    "metin": "Aynı ekran ve pili 11 bin TL daha ucuza isteyenler."
+   }
+  ],
+  "sonuc": "Çoğu kullanıcıya M5 yeter, farkı daha fazla bellek için kullanmak daha faydalı."
+ },
+ "canon-eos-r100|x8": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Canon'un iki başlangıç makinesi. Sensör boyutu aynı, çözünürlük 24,1 ve 24,2 megapiksel. Fotoğraf kalitesinde büyük bir ayrım beklemeyin. R50'nin farkı kullanımda: ekranı dokunmatik ve her yöne dönüyor. R100'ün ekranı sabit ve dokunmatik değil.",
+   "R50 4K videoyu 30 kareyle çekiyor, R100 25 kareyle. 29 Aralık 2026'da R100 lensli kit Epey'de 31.900 TL, R50 kataloğumuzda 39.390 TL idi. Fiyatları karşılaştırırken kutuda hangi lensin olduğuna bakın. İki makine de RF yuvası kullanıyor, sonradan alacağınız lensler ikisine de uyuyor."
+  ],
+  "secim": [
+   {
+    "urun": "canon-eos-r100",
+    "metin": "Yalnızca fotoğraf çekecek ve bütçesini lense ayıracak olanlar."
+   },
+   {
+    "urun": "x8",
+    "metin": "Video ve selfie çekecek, telefondan alıştığı gibi dokunarak odak yapacaklar."
+   }
+  ],
+  "sonuc": "Video çekecekseniz R50. Yalnızca fotoğraf için R100 iş görür."
+ },
+ "kodak-pixpro-c1|kodak-pixpro-fz55": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Kodak'ın iki cep makinesi de 10 bin TL'nin altında. FZ55'te 5x optik zoom var, konserde ya da gezide uzaktakini yaklaştırabiliyorsunuz. C1'de zoom yok, ama ekranı 180 derece yukarı kalkıyor ve kendinizi görerek çekiyorsunuz.",
+   "29 Aralık 2026'da Epey'de FZ55 9.949 TL, C1 7.760 TL idi. FZ55 16 megapiksel ve 1/2,3 inç sensörle geliyor, C1 13 megapiksel ve daha küçük bir sensör kullanıyor. Şarj konusunda C1 önde: USB Type-C. FZ55 hâlâ Micro USB istiyor."
+  ],
+  "secim": [
+   {
+    "urun": "kodak-pixpro-fz55",
+    "metin": "Gezi ve etkinliklerde zoom kullanacaklar."
+   },
+   {
+    "urun": "kodak-pixpro-c1",
+    "metin": "Selfie ve arkadaş fotoğrafı çekecekler."
+   }
+  ],
+  "sonuc": "Zoom gerekiyorsa FZ55, selfie için C1."
+ },
+ "xiaomi-smart-band-10-pro|xiaomi-smart-band-11": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Rakam küçük olsa da Band 10 Pro üst model. Dahili GNSS'i olduğu için koşu rotasını telefonsuz kaydediyor. Band 11'de bu özellik belirtilmiyor. Pro'nun ekranı 1,74 inç ve daha geniş, Band 11'inki 1,72 inç ama dar ve uzun.",
+   "Band 11'in artısı hafiflik ve pil. 15,6 gram ağırlığında ve 21 güne kadar kullanım veriyor. Pro 21,6 gram, normal kullanımda 15 gün. 29 Aralık 2026'da Band 11 Akakçe'de 2.589 TL, Band 10 Pro Epey'de 3.279 TL idi. Uyurken takacaksanız hafif olan daha az rahatsız ediyor."
+  ],
+  "secim": [
+   {
+    "urun": "xiaomi-smart-band-10-pro",
+    "metin": "Telefonsuz koşan ve bildirimleri geniş ekranda okumak isteyenler."
+   },
+   {
+    "urun": "xiaomi-smart-band-11",
+    "metin": "Uyku ve adım takibi için hafif bileklik arayanlar."
+   }
+  ],
+  "sonuc": "Koşu yapıyorsanız Band 10 Pro, yapmıyorsanız Band 11."
+ },
+ "final01|final02": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "Cebe giren iki gimbal kamera, ikisinde de çift lens ve 1 inç sensör var. Insta360 Luna Ultra 8K 30 kare çekiyor. DJI Osmo Pocket 4P 4K'da 120 kareye çıkıyor. Yani biri ayrıntı, diğeri ağır çekim için avantajlı.",
+   "29 Aralık 2026'da kataloğumuzda Luna Ultra 35.249 TL, Pocket 4P 34.120 TL idi. Fiyat kararı vermiyor. 8K dosyalar bilgisayarda çok yer kaplar ve düzenlemesi güçlü donanım ister. Videolarınızı telefonda düzenleyip Instagram'a yüklüyorsanız 8K'nın size faydası olmaz. İkisi de suya dayanıklı değil."
+  ],
+  "secim": [
+   {
+    "urun": "final01",
+    "metin": "Kareden kırpma yapacak, 8K düzenleyebilecek bilgisayarı olanlar."
+   },
+   {
+    "urun": "final02",
+    "metin": "Ağır çekim yapan ve hızlıca paylaşan vlog çekimcileri."
+   }
+  ],
+  "sonuc": "Çoğu içerik üreticisi için 4K 120 kare daha kullanışlı, yani Pocket 4P."
  }
 }

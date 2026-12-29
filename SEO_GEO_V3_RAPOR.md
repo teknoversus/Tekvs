@@ -75,9 +75,11 @@ Bu sayfalar bilerek kapalı. Toplu açmak AdSense'in "düşük değerli içerik"
 - Fiyat grafiği kütüphanesi yalnızca grafik ekrana yaklaşınca yükleniyor. Kategori sayfasında uzun işlem parçalara bölündü, çerez kutusu ürün listesini beklemiyor.
 - robots.txt, llms.txt ve sitemap canlıda 200 dönüyor. Googlebot, Bingbot, OAI-SearchBot, PerplexityBot ve ClaudeBot kimliğiyle yapılan isteklerin hepsi 200 aldı.
 
-## 4. Lighthouse (canlı site, V3'ten önce)
+## 4. Lighthouse (canlı site)
 
 Performans / erişilebilirlik / en iyi uygulamalar / SEO
+
+V3'ten önce:
 
 | Sayfa | Mobil | Masaüstü |
 |---|---|---|
@@ -87,7 +89,19 @@ Performans / erişilebilirlik / en iyi uygulamalar / SEO
 | Karşılaştırma | 99 / 100 / 96 / 100 | 100 / 100 / 96 / 100 |
 | Araştırma | 100 / 98 / 96 / 100 | 100 / 97 / 96 / 100 |
 
-Reklam sunucusu test ortamından engelli olduğu için gerçek ziyaretçide performans biraz daha düşük olabilir. V3 sonrası ölçüm yayından sonra eklenecek.
+V3'ten sonra (29 Aralık 2026, 21.30):
+
+| Sayfa | Mobil | Masaüstü |
+|---|---|---|
+| Ana sayfa | 98 / 97 / 96 / 100 | 100 / 97 / 96 / 100 |
+| Telefon kategorisi | 67 / 100 / 96 / 100 | 97 / 100 / 96 / 100 |
+| Ürün | 85 / 95 / 96 / 100 | 99 / 95 / 96 / 100 |
+| Karşılaştırma | 100 / 100 / 96 / 100 | 100 / 100 / 96 / 100 |
+| Araştırma | 100 / 100 / 96 / 100 | 100 / 100 / 96 / 100 |
+
+Tek ölçümdür, birkaç puanlık oynama normaldir. En zayıf sayfa hâlâ mobil kategori: en büyük öğe 5,1 saniyede geliyor (LCP).
+
+Reklam sunucusu test ortamından engelli olduğu için gerçek ziyaretçide performans biraz daha düşük olabilir.
 
 ## 5. Açık kalanlar
 

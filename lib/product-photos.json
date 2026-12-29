@@ -3103,5 +3103,65 @@
     "url": "https://next.tsoftstatic.com/ye-85idwp14-85-215-ekran-4k-ultra-hd-144hz-premium-qd-super-miniled-google-tv-miniled-google-tv-nextstar-2787-67-O.jpg",
     "credit": "Next",
     "trim": true
+  },
+  "redmagic-12-pro": {
+    "url": "https://global.redmagic.gg/cdn/shop/files/680_1000_e16ede06-3804-4eb4-8622-efab97163089.png",
+    "credit": "REDMAGIC",
+    "trim": true
+  },
+  "huawei-watch-air": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-air/specs-black.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "xiaomi-smart-band-11": {
+    "url": "https://i02.appmifile.com/764_operatorx_operatorx_xm/27/10/2026/744f13b319408ce4f75729023869b0d0.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-watch-s5-41mm": {
+    "url": "https://i02.appmifile.com/789_operatorx_operatorx_xm/02/11/2026/85130917b38864c6117b67c3ac2a932b.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-clip": {
+    "url": "https://i02.appmifile.com/780_operatorx_operatorx_xm/07/09/2026/3686c5d13adc3a03a37965a5bab08a78.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "huawei-freeclip-2-s": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freeclip2-s/specs-space-silver.jpg",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "apple-macbook-pro-14-m6": {
+    "url": "https://www.apple.com/v/macbook-pro/liquid-retina-xdr-display/az/images/meta/macbook-pro__difvbgz1plsi_og.png",
+    "credit": "Apple",
+    "trim": true
+  },
+  "apple-macbook-pro-14-proled-m5-pro": {
+    "url": "https://www.apple.com/v/macbook-pro/proled-xdr-display/b/images/meta/mbp_proled_xdr__f7755bx607yq_og.png",
+    "credit": "Apple",
+    "trim": true
+  },
+  "apple-ipad-mini-8-oled": {
+    "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-mini-finish-unselect-gallery-1-202610?wid=1200&hei=1200&fmt=jpeg",
+    "credit": "Apple",
+    "trim": true
+  },
+  "lenovo-idea-tab-pro-gen-2": {
+    "url": "https://p3-ofp.static.pub//fes/cms/2026/02/04/17tvev77epbi6odobm7wycu40vsdiu321496.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "tv55r85h": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/mre55r85hauxtk/gallery/tr-microrgb-r85h-mre55r85hauxtk-554828305?$1164_776_PNG$",
+    "credit": "Samsung",
+    "trim": true
+  },
+  "tv65r85h": {
+    "url": "https://images.samsung.com/is/image/samsung/p6pim/tr/mre65r85hauxtk/gallery/tr-microrgb-r85h-mre65r85hauxtk-554829236?$1164_776_PNG$",
+    "credit": "Samsung",
+    "trim": true
   }
 }

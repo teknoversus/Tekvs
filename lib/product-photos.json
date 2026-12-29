@@ -3233,5 +3233,131 @@
   "tv22": {
     "url": "https://cdn.onvo.com.tr/50vq90f3ua-50-127-ekran-4k-ultra-hd-google-smart-qled-tv-1755089595158-1766476482201-televizyon-onvo-50vq90f3ua-2021-10-O.webp",
     "credit": "Onvo"
+  },
+  "redmi-note-15-pro": {
+    "url": "https://i02.appmifile.com/128_item_tr/29/12/2025/bce56acf536004ca25efe27e58f1fce4.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "vivo-x300-pro": {
+    "url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1763472568230/b0cd171a601029f68400dbd55180d436.png",
+    "credit": "vivo",
+    "trim": true
+  },
+  "oppo-reno16-5g": {
+    "url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-reno16-series-en/list-page/reno16/480-600-white.png",
+    "credit": "OPPO"
+  },
+  "oppo-a5-5g": {
+    "url": "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a5-series-en/v3/specs/white-green.png",
+    "credit": "OPPO"
+  },
+  "general-mobile-gm-26-one-5g": {
+    "url": "https://www.generalmobile.com/cdn/gm26one-c4d8f68f/s2-phone-1.webp",
+    "credit": "General Mobile",
+    "trim": true
+  },
+  "apple-iphone-16-pro-max": {
+    "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-deserttitanium?wid=1200&hei=676&fmt=jpeg&qlt=90",
+    "credit": "Apple",
+    "trim": true
+  },
+  "lg-oled77c64la": {
+    "url": "https://www.lg.com/content/dam/channel/wcms/1-channel/tr/ms/lgcom/2026/tv-audio-video/tv/oled-evo/c6/gp1/gallery/newadd/02.jpg",
+    "credit": "LG",
+    "trim": true
+  },
+  "kodak-pixpro-fz55": {
+    "url": "https://kodakpixpro.com/cameras/friendly-zoom/fz55/images/lens-product.png",
+    "credit": "Kodak Pixpro"
+  },
+  "canon-eos-r100": {
+    "url": "https://cdn.media.amplience.net/i/canon/eos-r100-frt_range_82fb27b9ade0445f8d500916679ef0d6",
+    "credit": "Canon",
+    "trim": true
+  },
+  "kodak-pixpro-c1": {
+    "url": "https://kodakpixpro.com/cameras/friendly-zoom/c1/images/prod-photo-01.png",
+    "credit": "Kodak Pixpro"
+  },
+  "huawei-freebuds-se-5-max": {
+    "url": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/headphones/freebuds-se-5-max/specs-black.png",
+    "credit": "Huawei",
+    "trim": true
+  },
+  "xiaomi-redmi-buds-8-lite": {
+    "url": "https://i02.appmifile.com/304_item_tr/29/12/2025/0b21343ccb180e73791ed2e0f71d2079.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "xiaomi-smart-band-11-active": {
+    "url": "https://i02.appmifile.com/851_item_tr/25/08/2026/903b2cfb0f64d0d687f19e7fa5eca89c.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "honor-choice-watch-2i": {
+    "url": "https://www-file.honor.com/content/dam/honor/uk/products/honor-choice/watch-2i/img/sec23/sec-pc_23_2.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "xiaomi-smart-band-10-pro": {
+    "url": "https://i02.appmifile.com/284_item_tr/19/05/2026/40754ab6d512903071e6d8b8e95fb693.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "jbl-tune-flex-2": {
+    "url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw08f49f77/01.JBL_Tune-Flex-2_Product-Image_Hero_Black.png",
+    "credit": "JBL",
+    "trim": true
+  },
+  "xiaomi-redmi-buds-8": {
+    "url": "https://i02.appmifile.com/790_item_tr/18/05/2026/78cf91052f700602ae6501b52b194ddf.png",
+    "credit": "Xiaomi",
+    "trim": true
+  },
+  "lenovo-loq-15ahp9-83dx00fwtr": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/LOQ/LOQ_15AHP9/Compressedimage/LOQ_15AHP9_CT1_03.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "lenovo-loq-15ahp11-83tn0097tr": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/LOQ/LOQ_15AHP11/Compressedimage/LOQ_15AHP11_CT1_09.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "lenovo-ideapad-slim-3-16arp10-83k800dktr": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/IdeaPad/IdeaPad_Slim_3_16ARP10/Compressedimage/IdeaPad_Slim_3_16ARP10_CT2_04.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "lenovo-ideapad-slim-3-14arp10-83k6006jtr": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/IdeaPad/IdeaPad_Slim_3_14ARP10/Compressedimage/IdeaPad_Slim_3_14ARP10_CT2_06.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "hp-victus-gaming-15-fa2701nt-b7tg7ea": {
+    "url": "https://hp.widen.net/content/1hjobnoyal/png/1hjobnoyal.png",
+    "credit": "HP",
+    "trim": true
+  },
+  "lenovo-tab-plus-gen-2": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Tab_Plus_Gen_2/Compressedimage/Tab_Plus_Gen_2_CT1_02.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "lenovo-yoga-tab": {
+    "url": "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Yoga_Tab/Compressedimage/Yoga_Tab_CT2_02.png",
+    "credit": "Lenovo",
+    "trim": true
+  },
+  "honor-pad-x8b": {
+    "url": "https://img.myshopline.com/image/store/1782810385949/e22437fdb4de42a582f5c0f3d37eb4a3.png",
+    "credit": "HONOR",
+    "trim": true
+  },
+  "redmagic-astra-2": {
+    "url": "https://global.redmagic.gg/cdn/shop/files/Black-09.png",
+    "credit": "REDMAGIC",
+    "trim": true
   }
 }

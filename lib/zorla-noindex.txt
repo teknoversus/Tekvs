@@ -17,3 +17,7 @@ karsilastir/samsung-65m80h-vs-tcl-55c655-4440aa3f908d.html
 karsilastir/tcl-50c6k-vs-iffalcon-65u75a-c79d8f767d51.html
 # 23 Aralık 2026: kaynağı olmayan, iddiaları doğrulanamayan haber
 haberler/openai-kurumsal-kullanim-odakli-yeni-yapay-zeka-model-ailesini-duyurdu.html
+# 29 Aralık 2026: 29 yeni ürünle eşiği geçen, elle yazılmış metni olmayan otomatik sayfalar. Metin yazılınca buradan çıkar.
+liste/10000-alti-kamera.html
+marka/general-mobile-telefon.html
+marka/xiaomi-kulaklik.html

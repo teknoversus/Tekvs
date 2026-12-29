@@ -504,6 +504,12 @@ Redirect 301 /urun/reeder-p13-blue-max-l-p_1787681315164_89.html /urun/reeder-p1
 # OLARAK 301 eklenmedi — 404 kalmaları öngörülüyor.
 # ============================================
 Redirect 301 /urun/redmi-13c-p_1787680633621_82.html /urun/xiaomi-redmi-13c-y11.html
+Redirect 301 /urun/buds-pro-2-n44.html /urun/cmf-buds-pro-2-n44.html
+Redirect 301 /inceleme/buds-pro-2-n44-inceleme.html /inceleme/cmf-buds-pro-2-n44-inceleme.html
+Redirect 301 /urun/buds-2-n42.html /urun/cmf-buds-2-n42.html
+Redirect 301 /inceleme/buds-2-n42-inceleme.html /inceleme/cmf-buds-2-n42-inceleme.html
+Redirect 301 /marka/buds-kulaklik.html /marka/cmf-kulaklik.html
+RedirectMatch 301 ^/marka-karsilastir/(?:buds-vs-[a-z0-9-]+|[a-z0-9-]+-vs-buds)-kulaklik\.html$ /marka/cmf-kulaklik.html
 # ============================================
 # END FAZ 10 — REDMI 13C DUPLICATE ÜRÜN 301
 # ============================================

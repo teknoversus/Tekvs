@@ -4685,12 +4685,13 @@
   "kimler": "Samsung ve Apple'ın amiral gemilerine farklı tasarımlı bir alternatif arayanlara, özellikle Nothing telefon kullananlara uygun."
  },
  "n42": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-29",
   "metin": [
-   "Buds 2, kompakt bir TWS gövdesinde aktif gürültü engelleme ve Bluetooth 5.4 getiriyor. IP55 koruması ter ve yağmura karşı yeterli. Orta segmentte konumlanıyor; şehir içi ulaşım, spor salonu ve ofiste dış gürültüyü azaltmak isteyenlere yönelik.",
-   "Bluetooth 5.4 daha kararlı ve verimli bağlantı sağlıyor. Satın almadan önce eşlik eden uygulamanın sunduğu ekolayzır ve ANC ayarlarını kontrol etmek faydalı olur."
+   "CMF Buds 2'nin en güçlü yanı pil. ANC kapalıyken tek şarjla 13,5 saat, kutuyla 55 saat çalıyor. ANC'yi açınca süre 7,5 ve 32 saate iniyor, yani bir iş gününü yine rahat çıkarıyor. Kulaklıklar IP55, kutusu IPX2 korumalı.",
+   "Ses tarafında 11 mm sürücü ve yalnızca AAC ile SBC kodekleri var. Android telefonda yüksek çözünürlüklü ses arıyorsanız LDAC destekli CMF Buds Pro 2 daha doğru model. Aynı anda iki cihaza bağlanabilmesi ise bu sınıfta işe yarayan bir artı.",
+   "29 Aralık 2026'da Akakçe'nin CMF listesinde sıfır ürün göremedik, bu yüzden güncel fiyat yazmıyoruz. Sayfadaki eski fiyatı kaldırdık."
   ],
-  "kimler": "Orta bütçeyle ANC'li, spora da girebilecek bir TWS isteyenlere uygun."
+  "kimler": "Uzun pil süresi isteyen ve AAC ile yetinen kullanıcılar için uygun bir modeldi. Yeni alacaksanız markanın satıştaki modellerine ve benzer fiyatlı JBL ve QCY kulaklıklara bakın."
  },
  "n52": {
   "tarih": "2026-12-13",
@@ -5681,5 +5682,14 @@
    "27 Aralık 2026'da Akakçe'deki en düşük fiyatı 79.989 TL. Fiyatlar mağazadan mağazaya çok değişiyor, aynı model başka satıcıda 130 bin TL'yi geçiyordu; ilk gördüğünüzü almayın. Next RAM ve depolama bilgisini yazmıyor, HDMI girişlerinin 4K 144 Hz destekleyip desteklemediğini de sayfada ayrıca belirtmiyor. Bilgisayar ya da konsol bağlayacaksanız bunu satıcıya sorun."
   ],
   "kimler": "Büyük salonda film ve spor izleyen, ayrı ses sistemi almak istemeyenler için. Marka servis ağı sizin için öncelikse Samsung ve LG'nin 85 inç modellerini de listenize ekleyin."
+ },
+ "n44": {
+  "tarih": "2026-12-29",
+  "metin": [
+   "CMF Buds Pro 2'yi rakiplerinden ayıran iki şey var. İlki çift sürücü: 11 mm'lik bas sürücüsüne 6 mm'lik bir tiz sürücüsü eşlik ediyor ve LDAC desteği bulunuyor. İkincisi kutunun üzerindeki döner tuş. Sesi, parça geçişini ve gürültü engellemeyi telefonu çıkarmadan oradan yönetiyorsunuz.",
+   "Pil süresi ANC'ye göre çok değişiyor. ANC kapalıyken 11 saat, açıkken 6,5 saat. Kutuyla birlikte bu değerler 43 ve 26 saat oluyor. Kulaklıklar IP55 korumalı, ama kutu için bir koruma sınıfı verilmiyor.",
+   "Satın alma tarafı şu an sorunlu. 29 Aralık 2026'da Akakçe'de CMF listesinde görünmüyordu, bulunan birkaç ilan da 15 bin TL'nin üzerindeydi. Bu fiyat ürünün sınıfına göre çok yüksek; o parayı verecekseniz üst sınıf modellere bakın."
+  ],
+  "kimler": "Elinde olup özelliklerini kontrol etmek isteyenler ya da makul fiyatla ikinci el arayanlar için. Sıfır ürün istiyorsanız aynı markanın satıştaki modellerini karşılaştırın."
  }
 }

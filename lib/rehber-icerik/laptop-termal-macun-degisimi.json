@@ -175,11 +175,11 @@
   ],
   "updated": "2026-12-30",
   "video": {
-    "src": "/assets/video/termal-macun-animasyon.mp4",
-    "poster": "/assets/video/termal-macun-animasyon.jpg",
+    "src": "/assets/video/termal-macun-sesli.mp4",
+    "poster": "/assets/video/termal-macun-sesli.jpg",
     "ad": "Laptopta termal macun ne işe yarar, nasıl yenilenir?",
-    "aciklama": "Termal macunun görevini, neden kuruduğunu ve yenileme adımlarını gösteren sessiz çizim animasyonu.",
-    "sure": "PT37S",
+    "aciklama": "Termal macunun görevini, neden kuruduğunu ve yenileme adımlarını gösteren kısa çizim animasyonu. Seslendirme yapay zekâ ile üretildi.",
+    "sure": "PT46S",
     "tarih": "2026-12-31"
   }
 }

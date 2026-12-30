@@ -150,11 +150,11 @@
   ],
   "updated": "2026-12-30",
   "video": {
-    "src": "/assets/video/telefon-suya-dustu-animasyon.mp4",
-    "poster": "/assets/video/telefon-suya-dustu-animasyon.jpg",
+    "src": "/assets/video/telefon-suya-dustu-sesli.mp4",
+    "poster": "/assets/video/telefon-suya-dustu-sesli.jpg",
     "ad": "Telefon suya düştü: ilk 10 dakikada ne yapmalı?",
-    "aciklama": "Suya düşen telefonu kapatma, silme, durulama ve kurutma adımlarını gösteren sessiz çizim animasyonu.",
-    "sure": "PT34S",
+    "aciklama": "Suya düşen telefonu kapatma, silme, durulama ve kurutma adımlarını gösteren kısa çizim animasyonu. Seslendirme yapay zekâ ile üretildi.",
+    "sure": "PT44S",
     "tarih": "2026-12-31"
   }
 }

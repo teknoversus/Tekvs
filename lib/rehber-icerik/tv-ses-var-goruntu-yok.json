@@ -218,11 +218,11 @@
   ],
   "updated": "2026-12-30",
   "video": {
-    "src": "/assets/video/tv-ses-var-goruntu-yok-animasyon.mp4",
-    "poster": "/assets/video/tv-ses-var-goruntu-yok-animasyon.jpg",
+    "src": "/assets/video/tv-ses-var-goruntu-yok-sesli.mp4",
+    "poster": "/assets/video/tv-ses-var-goruntu-yok-sesli.jpg",
     "ad": "TV'de ses var görüntü yok: arıza iki testle nasıl bulunur?",
-    "aciklama": "Ses tuşu ve fener testini, ardından tamir ile yeni TV kararını gösteren sessiz çizim animasyonu.",
-    "sure": "PT33S",
+    "aciklama": "Ses tuşu ve fener testini, ardından tamir ile yeni TV kararını gösteren kısa çizim animasyonu. Seslendirme yapay zekâ ile üretildi.",
+    "sure": "PT42S",
     "tarih": "2026-12-31"
   }
 }

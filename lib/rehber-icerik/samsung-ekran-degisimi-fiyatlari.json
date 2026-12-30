@@ -1,0 +1,613 @@
+{
+  "slug": "samsung-ekran-degisimi-fiyatlari",
+  "title": "Samsung Ekran ve Batarya Değişimi Kaç TL? Yetkili Servis Fiyatları",
+  "description": "Samsung Galaxy S, Z, A ve M serisinde yetkili servis ekran, batarya ve arka kapak değişim ücretleri. Hangi modelde tamir mantıklı, hangisinde değil?",
+  "tldr": "Samsung'un tavsiye ettiği ücretlere göre A serisinde ekran değişimi 3.300 ile 5.500 TL arasında, S serisinde 4.900 ile 15.800 TL arasında. Katlanabilirlerde iç ekran 9.200 TL'den başlayıp 51.400 TL'ye çıkıyor. Batarya A ve M serisinde sabit: 3.100 TL. Liste 27 Kasım 2026 tarihli, KDV ve işçilik dahil.",
+  "intro": [
+    "Ekranı kırılan bir Galaxy için internette onlarca farklı fiyat göreceksiniz. Çoğu bağımsız tamircinin listesi. Biz yalnızca Samsung Türkiye'nin kendi yayımladığı tavsiye ücretleri aldık ve yanına telefonların güncel satış fiyatını koyduk. Böylece tamirin gerçekten değip değmediğini görebilirsiniz.",
+    "Bu rakamlar garanti dışı onarımlar için. Servisler son fiyatı kendileri belirliyor, yani size söylenen tutar biraz farklı çıkabilir. Çok üstünde bir rakam duyarsanız bu listeyi gösterin."
+  ],
+  "sections": [
+    {
+      "h": "Modül onarımı ile eko onarım arasındaki fark",
+      "p": [
+        "Samsung aynı ekran için bazen iki fiyat veriyor. Aradaki farkı bilmeden servise gitmeyin, birkaç bin lira oynuyor."
+      ],
+      "list": [
+        "Eko ekran onarımı: Yalnızca ekran yenilenir, batarya değişmez. Daha ucuzdur.",
+        "Ekran modül onarımı: Ekran daha büyük bir parça olarak değişir. S ve Z serisinde bu fiyata yeni batarya da dahildir."
+      ],
+      "note": "Telefonunuz 2 yılı geçtiyse ve pili de zayıfladıysa modül onarımı daha hesaplı olabilir. Galaxy S22'de eko onarım artı ayrı batarya 11.100 TL tutuyor, modül onarımı ise 10.700 TL."
+    },
+    {
+      "h": "Galaxy S serisi onarım ücretleri",
+      "table": {
+        "head": [
+          "Model",
+          "Ekran (modül)",
+          "Ekran (eko)",
+          "Batarya",
+          "Arka kapak"
+        ],
+        "rows": [
+          [
+            "Galaxy S26 Ultra",
+            "-",
+            "15.800 TL",
+            "4.900 TL",
+            "4.800 TL"
+          ],
+          [
+            "Galaxy S26+",
+            "-",
+            "11.600 TL",
+            "4.500 TL",
+            "4.500 TL"
+          ],
+          [
+            "Galaxy S26",
+            "-",
+            "8.800 TL",
+            "4.200 TL",
+            "4.400 TL"
+          ],
+          [
+            "Galaxy S26 FE",
+            "-",
+            "4.900 TL",
+            "4.000 TL",
+            "3.500 TL"
+          ],
+          [
+            "Galaxy S25 Edge",
+            "14.600 TL",
+            "-",
+            "4.000 TL",
+            "4.100 TL"
+          ],
+          [
+            "Galaxy S25 Ultra",
+            "-",
+            "14.900 TL",
+            "4.500 TL",
+            "4.700 TL"
+          ],
+          [
+            "Galaxy S25+",
+            "-",
+            "10.700 TL",
+            "4.500 TL",
+            "4.400 TL"
+          ],
+          [
+            "Galaxy S25",
+            "-",
+            "8.600 TL",
+            "4.200 TL",
+            "4.400 TL"
+          ],
+          [
+            "Galaxy S25 FE",
+            "-",
+            "5.000 TL",
+            "4.000 TL",
+            "3.600 TL"
+          ],
+          [
+            "Galaxy S24 Ultra",
+            "-",
+            "13.000 TL",
+            "4.300 TL",
+            "4.300 TL"
+          ],
+          [
+            "Galaxy S24+",
+            "-",
+            "10.700 TL",
+            "4.100 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy S24",
+            "-",
+            "8.000 TL",
+            "4.100 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy S24 FE",
+            "-",
+            "5.000 TL",
+            "4.000 TL",
+            "3.300 TL"
+          ],
+          [
+            "Galaxy S23 Ultra",
+            "-",
+            "12.300 TL",
+            "4.900 TL",
+            "4.400 TL"
+          ],
+          [
+            "Galaxy S23+",
+            "11.600 TL",
+            "9.400 TL",
+            "4.500 TL",
+            "3.600 TL"
+          ],
+          [
+            "Galaxy S23",
+            "10.600 TL",
+            "7.500 TL",
+            "4.200 TL",
+            "3.700 TL"
+          ],
+          [
+            "Galaxy S23 FE",
+            "-",
+            "5.000 TL",
+            "4.000 TL",
+            "3.000 TL"
+          ],
+          [
+            "Galaxy S22 Ultra",
+            "15.000 TL",
+            "12.700 TL",
+            "3.400 TL",
+            "4.100 TL"
+          ],
+          [
+            "Galaxy S22+",
+            "11.100 TL",
+            "7.500 TL",
+            "3.400 TL",
+            "3.600 TL"
+          ],
+          [
+            "Galaxy S22",
+            "10.700 TL",
+            "7.700 TL",
+            "3.400 TL",
+            "3.600 TL"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Galaxy Z serisi: iç ekran asıl masraf",
+      "p": [
+        "Katlanabilir telefonda iki ekran var ve fiyatları çok farklı. Dıştaki ekran düz bir telefonunki gibi, içteki ise katlanan pahalı panel. Aşağıdaki batarya ücretleri ekran değişmeden yalnızca pil yenilendiğinde geçerli."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "İç ekran (modül)",
+          "İç ekran (eko)",
+          "Dış ekran",
+          "Batarya"
+        ],
+        "rows": [
+          [
+            "Galaxy Z Fold8 Ultra",
+            "51.300 TL",
+            "33.900 TL",
+            "12.500 TL",
+            "6.200 TL"
+          ],
+          [
+            "Galaxy Z Fold8",
+            "51.400 TL",
+            "32.700 TL",
+            "12.200 TL",
+            "6.200 TL"
+          ],
+          [
+            "Galaxy Z Flip8",
+            "24.700 TL",
+            "12.900 TL",
+            "9.000 TL",
+            "5.100 TL"
+          ],
+          [
+            "Galaxy Z Fold7",
+            "44.000 TL",
+            "29.900 TL",
+            "10.400 TL",
+            "5.400 TL"
+          ],
+          [
+            "Galaxy Z Flip7",
+            "21.500 TL",
+            "13.600 TL",
+            "8.500 TL",
+            "4.800 TL"
+          ],
+          [
+            "Galaxy Z Flip7 FE",
+            "14.900 TL",
+            "9.200 TL",
+            "5.300 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy Z Fold6",
+            "36.300 TL",
+            "26.800 TL",
+            "9.800 TL",
+            "5.100 TL"
+          ],
+          [
+            "Galaxy Z Flip6",
+            "18.800 TL",
+            "11.400 TL",
+            "7.500 TL",
+            "4.300 TL"
+          ],
+          [
+            "Galaxy Z Fold5",
+            "28.600 TL",
+            "23.900 TL",
+            "6.800 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy Z Flip5",
+            "16.600 TL",
+            "12.100 TL",
+            "5.600 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy Z Fold4",
+            "27.500 TL",
+            "26.500 TL",
+            "6.400 TL",
+            "4.000 TL"
+          ],
+          [
+            "Galaxy Z Flip4",
+            "16.600 TL",
+            "15.000 TL",
+            "5.100 TL",
+            "4.000 TL"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Galaxy A ve M serisi onarım ücretleri",
+      "p": [
+        "Bu tabloda her model için listedeki en uygun ekran ücretini yazdık. Batarya bütün modellerde aynı fiyatta."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "Ekran",
+          "Batarya",
+          "Arka kapak"
+        ],
+        "rows": [
+          [
+            "Galaxy A57",
+            "4.800 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A56",
+            "4.600 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A55",
+            "4.400 TL",
+            "3.100 TL",
+            "2.700 TL"
+          ],
+          [
+            "Galaxy A54 5G",
+            "4.200 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A53 5G",
+            "5.500 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A37",
+            "5.200 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A36",
+            "5.200 TL",
+            "3.100 TL",
+            "2.800 TL"
+          ],
+          [
+            "Galaxy A35",
+            "4.400 TL",
+            "3.100 TL",
+            "2.700 TL"
+          ],
+          [
+            "Galaxy A34",
+            "4.500 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A33 5G",
+            "5.000 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A27 5G",
+            "4.600 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A26",
+            "4.400 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A25",
+            "4.100 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A24",
+            "4.100 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A23",
+            "3.600 TL",
+            "3.100 TL",
+            "2.900 TL"
+          ],
+          [
+            "Galaxy A17 5G",
+            "3.900 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy A17",
+            "3.900 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A16 5G",
+            "3.900 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A16",
+            "3.900 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy A15",
+            "3.700 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A14",
+            "3.400 TL",
+            "3.100 TL",
+            "2.300 TL"
+          ],
+          [
+            "Galaxy A13",
+            "3.500 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A07 5G",
+            "3.500 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy A07",
+            "4.100 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy A05",
+            "3.300 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy A04s",
+            "3.300 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy A04",
+            "3.500 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy A03",
+            "3.700 TL",
+            "3.100 TL",
+            "2.400 TL"
+          ],
+          [
+            "Galaxy M54",
+            "5.300 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy M34 5G",
+            "4.300 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy M33 5G",
+            "4.000 TL",
+            "3.100 TL",
+            "2.600 TL"
+          ],
+          [
+            "Galaxy M23 5G",
+            "3.800 TL",
+            "3.100 TL",
+            "2.700 TL"
+          ],
+          [
+            "Galaxy M15 5G",
+            "4.000 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy M14 5G",
+            "3.800 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ],
+          [
+            "Galaxy M13",
+            "4.000 TL",
+            "3.100 TL",
+            "2.500 TL"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Tamir ettirmeye değer mi?",
+      "p": [
+        "Ekran ücretini telefonun bugünkü sıfır fiyatına böldük. Oran düşükse tamir akıllıca, yüzde 50'ye yaklaşıyorsa durup düşünün."
+      ],
+      "table": {
+        "head": [
+          "Model",
+          "Ekran değişimi",
+          "Yeni fiyatı",
+          "Oran"
+        ],
+        "rows": [
+          [
+            "Galaxy A07 5G",
+            "3.500 TL",
+            "12.799 TL",
+            "%27"
+          ],
+          [
+            "Galaxy A17 5G",
+            "3.900 TL",
+            "19.799 TL",
+            "%20"
+          ],
+          [
+            "Galaxy A57",
+            "4.800 TL",
+            "31.187 TL",
+            "%15"
+          ],
+          [
+            "Galaxy S25 FE",
+            "5.000 TL",
+            "39.318 TL",
+            "%13"
+          ],
+          [
+            "Galaxy S23 Ultra",
+            "12.300 TL",
+            "54.999 TL",
+            "%22"
+          ],
+          [
+            "Galaxy S26 Ultra",
+            "15.800 TL",
+            "88.999 TL",
+            "%18"
+          ],
+          [
+            "Galaxy Z Flip7",
+            "13.600 TL",
+            "63.049 TL",
+            "%22"
+          ],
+          [
+            "Galaxy Z Fold7",
+            "29.900 TL",
+            "92.149 TL",
+            "%32"
+          ]
+        ]
+      },
+      "note": "Satış fiyatları 24 ve 25 Aralık 2026 tarihli. Hesabı kendi telefonunuz için yapmak isterseniz tamir mi yeni telefon mu sayfamızdaki aracı kullanın."
+    },
+    {
+      "h": "Servise gitmeden önce",
+      "ol": [
+        "Verilerinizi yedekleyin. Ekran değişiminde silinmesi beklenmez, ama servisler yedek almanızı ister.",
+        "Garantiyi ve satın alırken verilen ekran sigortasını kontrol edin. Bazı kampanyalarda ilk kırılma ücretsizdir.",
+        "Fiyatı yazılı alın ve parçanın orijinal olup olmadığını sorun.",
+        "Teslim alırken dokunmatiği, parmak izini, ön kamerayı ve hoparlörü orada deneyin."
+      ],
+      "linkler": [
+        {
+          "t": "Tamir mi, yeni telefon mu? Hesaplama aracı",
+          "u": "tamir-mi-yeni-telefon-mu.html"
+        },
+        {
+          "t": "Android telefon yedekleme",
+          "u": "android-telefon-yedekleme-nasil-yapilir.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Samsung ekran değişiminde telefon sıfırlanır mı?",
+      "a": "Ekran değişimi hafızaya dokunmaz, bu yüzden veriler normalde durur. Yine de servis işlem sırasında sıfırlama gerekebileceğini söyleyebilir. Yedek almadan teslim etmeyin."
+    },
+    {
+      "q": "Samsung batarya değişimi kaç TL?",
+      "a": "Kasım 2026 listesine göre A ve M serisinde 3.100 TL. S serisinde modele göre 3.400 ile 4.900 TL, katlanabilirlerde 4.000 ile 6.200 TL arasında."
+    },
+    {
+      "q": "Kırık ekran garantiye girer mi?",
+      "a": "Düşme ve darbe garanti dışında kalır. Darbe izi olmadan ortaya çıkan çizgi, leke ya da dokunmatik sorununda ise servise garantiyle başvurun."
+    },
+    {
+      "q": "Yan sanayi ekran taktırsam ne olur?",
+      "a": "Daha ucuza gelir. Karşılığında renkler, parlaklık ve ekran içi parmak izi sensörü sorun çıkarabilir. Telefonun değerini de düşürür. İki yıldan uzun kullanacağınız bir telefonda önermeyiz."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Samsung Türkiye: Galaxy telefonlar için tavsiye edilen onarım ücretleri",
+      "u": "https://www.samsung.com/tr/support/repair-cost/"
+    }
+  ],
+  "updated": "2026-12-30"
+}

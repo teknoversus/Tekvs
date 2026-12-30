@@ -1,0 +1,849 @@
+{
+ "kaynak": "Samsung Türkiye onarım ücretleri (27 Kasım 2026) ve Apple Destek Türkiye (30 Aralık 2026)",
+ "modeller": [
+  {
+   "ad": "iPhone 18 Pro Max",
+   "ekran": 21519,
+   "pil": 7339,
+   "arka": 8979,
+   "id": "apple-iphone-18-pro-max",
+   "grup": "iPhone",
+   "ekranArka": 26139
+  },
+  {
+   "ad": "iPhone 18 Pro",
+   "ekran": 18639,
+   "pil": 7339,
+   "arka": 8979,
+   "id": "u1",
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone Air",
+   "ekran": 18639,
+   "pil": 6769,
+   "arka": 8979,
+   "id": "apple-iphone-air",
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 17 Pro Max",
+   "ekran": 21519,
+   "pil": 6769,
+   "arka": 8979,
+   "id": "s4",
+   "grup": "iPhone",
+   "ekranArka": 26139
+  },
+  {
+   "ad": "iPhone 17 Pro",
+   "ekran": 18639,
+   "pil": 6769,
+   "arka": 8979,
+   "id": "apple-iphone-17-pro",
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 17",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "n6",
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 17e",
+   "ekran": 13599,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "iphone-17e-2026",
+   "grup": "iPhone",
+   "ekranArka": 18109
+  },
+  {
+   "ad": "iPhone 16 Pro Max",
+   "ekran": 21519,
+   "pil": 6769,
+   "arka": 8979,
+   "id": "apple-iphone-16-pro-max",
+   "grup": "iPhone",
+   "ekranArka": 26139
+  },
+  {
+   "ad": "iPhone 16 Pro",
+   "ekran": 18639,
+   "pil": 6769,
+   "arka": 8979,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 16 Plus",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 8979,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 16",
+   "ekran": 15849,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "n5",
+   "grup": "iPhone",
+   "ekranArka": 20419
+  },
+  {
+   "ad": "iPhone 16e",
+   "ekran": 13599,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "apple-iphone-16e",
+   "grup": "iPhone",
+   "ekranArka": 18109
+  },
+  {
+   "ad": "iPhone 15 Pro Max",
+   "ekran": 21519,
+   "pil": 5559,
+   "arka": 8979,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 26139
+  },
+  {
+   "ad": "iPhone 15 Pro",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "p_iphone_15_pro",
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 15 Plus",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 8979,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 15",
+   "ekran": 15849,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "n4",
+   "grup": "iPhone",
+   "ekranArka": 20419
+  },
+  {
+   "ad": "iPhone 14 Pro Max",
+   "ekran": 21519,
+   "pil": 5559,
+   "arka": 55389,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 55229
+  },
+  {
+   "ad": "iPhone 14 Pro",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 50399,
+   "id": "h6",
+   "grup": "iPhone",
+   "ekranArka": 51709
+  },
+  {
+   "ad": "iPhone 14 Plus",
+   "ekran": 18639,
+   "pil": 5559,
+   "arka": 8979,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 23089
+  },
+  {
+   "ad": "iPhone 14",
+   "ekran": 15849,
+   "pil": 5559,
+   "arka": 8979,
+   "id": "n3",
+   "grup": "iPhone",
+   "ekranArka": 20419
+  },
+  {
+   "ad": "iPhone 13 Pro Max",
+   "ekran": 18639,
+   "pil": 4929,
+   "arka": 50399,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 61789
+  },
+  {
+   "ad": "iPhone 13 Pro",
+   "ekran": 15849,
+   "pil": 4929,
+   "arka": 44889,
+   "id": "h8",
+   "grup": "iPhone",
+   "ekranArka": 52339
+  },
+  {
+   "ad": "iPhone 13",
+   "ekran": 15849,
+   "pil": 4929,
+   "arka": 36499,
+   "id": "n2",
+   "grup": "iPhone",
+   "ekranArka": 45889
+  },
+  {
+   "ad": "iPhone 13 mini",
+   "ekran": 13599,
+   "pil": 4929,
+   "arka": 31189,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 38809
+  },
+  {
+   "ad": "iPhone 12 Pro Max",
+   "ekran": 18639,
+   "pil": 4929,
+   "arka": 46989,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 58379
+  },
+  {
+   "ad": "iPhone 12 Pro",
+   "ekran": 15849,
+   "pil": 4929,
+   "arka": 41469,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 48929
+  },
+  {
+   "ad": "iPhone 12",
+   "ekran": 15849,
+   "pil": 4929,
+   "arka": 33649,
+   "id": "h10",
+   "grup": "iPhone",
+   "ekranArka": 43049
+  },
+  {
+   "ad": "iPhone 12 mini",
+   "ekran": 13599,
+   "pil": 4929,
+   "arka": 28349,
+   "id": null,
+   "grup": "iPhone",
+   "ekranArka": 35959
+  },
+  {
+   "ad": "iPhone 11",
+   "ekran": 11229,
+   "pil": 4929,
+   "arka": null,
+   "id": "n1",
+   "grup": "iPhone"
+  },
+  {
+   "ad": "iPhone SE (3. nesil)",
+   "ekran": 8399,
+   "pil": 3879,
+   "arka": null,
+   "id": null,
+   "grup": "iPhone"
+  },
+  {
+   "ad": "iPhone SE (2. nesil)",
+   "ekran": 8399,
+   "pil": 3879,
+   "arka": null,
+   "id": null,
+   "grup": "iPhone"
+  },
+  {
+   "ad": "Galaxy S26 Ultra",
+   "ekran": 15800,
+   "pil": 4900,
+   "arka": 4800,
+   "id": "s2",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S26+",
+   "ekran": 11600,
+   "pil": 4500,
+   "arka": 4500,
+   "id": "samsung-galaxy-s26-plus",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S26",
+   "ekran": 8800,
+   "pil": 4200,
+   "arka": 4400,
+   "id": "samsung-galaxy-s26",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S26 FE",
+   "ekran": 4900,
+   "pil": 4000,
+   "arka": 3500,
+   "id": "p_1787255318000",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S25 Edge",
+   "ekran": 14600,
+   "pil": 4000,
+   "arka": 4100,
+   "id": "samsung-galaxy-s25-edge",
+   "grup": "Galaxy S",
+   "pilDahil": true
+  },
+  {
+   "ad": "Galaxy S25 Ultra",
+   "ekran": 14900,
+   "pil": 4500,
+   "arka": 4700,
+   "id": "h2",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S25+",
+   "ekran": 10700,
+   "pil": 4500,
+   "arka": 4400,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S25",
+   "ekran": 8600,
+   "pil": 4200,
+   "arka": 4400,
+   "id": "samsung-galaxy-s25",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S25 FE",
+   "ekran": 5000,
+   "pil": 4000,
+   "arka": 3600,
+   "id": "samsung-galaxy-s25-fe",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S24 Ultra",
+   "ekran": 13000,
+   "pil": 4300,
+   "arka": 4300,
+   "id": "h3",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S24+",
+   "ekran": 10700,
+   "pil": 4100,
+   "arka": 4000,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S24",
+   "ekran": 8000,
+   "pil": 4100,
+   "arka": 4000,
+   "id": "s7",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S24 FE",
+   "ekran": 5000,
+   "pil": 4000,
+   "arka": 3300,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S23 Ultra",
+   "ekran": 12300,
+   "pil": 4900,
+   "arka": 4400,
+   "id": "h5",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S23+",
+   "ekran": 9400,
+   "pil": 4500,
+   "arka": 3600,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S23",
+   "ekran": 7500,
+   "pil": 4200,
+   "arka": 3700,
+   "id": "samsung-galaxy-s23",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S23 FE",
+   "ekran": 5000,
+   "pil": 4000,
+   "arka": 3000,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S22 Ultra",
+   "ekran": 12700,
+   "pil": 3400,
+   "arka": 4100,
+   "id": "h7",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S22+",
+   "ekran": 7500,
+   "pil": 3400,
+   "arka": 3600,
+   "id": null,
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy S22",
+   "ekran": 7700,
+   "pil": 3400,
+   "arka": 3600,
+   "id": "samsung-galaxy-s22",
+   "grup": "Galaxy S",
+   "pilDahil": false
+  },
+  {
+   "ad": "Galaxy Z Fold8 Ultra",
+   "ekran": 33900,
+   "dis": 12500,
+   "pil": 6200,
+   "arka": 6100,
+   "id": "samsung-galaxy-z-fold8-ultra",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Fold8",
+   "ekran": 32700,
+   "dis": 12200,
+   "pil": 6200,
+   "arka": 5400,
+   "id": "samsung-galaxy-z-fold8",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip8",
+   "ekran": 12900,
+   "dis": 9000,
+   "pil": 5100,
+   "arka": 4300,
+   "id": "samsung-galaxy-z-flip8",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Fold7",
+   "ekran": 29900,
+   "dis": 10400,
+   "pil": 5400,
+   "arka": 5000,
+   "id": "p_zfold7",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip7",
+   "ekran": 13600,
+   "dis": 8500,
+   "pil": 4800,
+   "arka": 4200,
+   "id": "p_zflip7",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip7 FE",
+   "ekran": 9200,
+   "dis": 5300,
+   "pil": 4000,
+   "arka": 3700,
+   "id": null,
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Fold6",
+   "ekran": 26800,
+   "dis": 9800,
+   "pil": 5100,
+   "arka": 5400,
+   "id": "p_samsung_z_fold_6",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip6",
+   "ekran": 11400,
+   "dis": 7500,
+   "pil": 4300,
+   "arka": 3700,
+   "id": "y9",
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Fold5",
+   "ekran": 23900,
+   "dis": 6800,
+   "pil": 4000,
+   "arka": 3800,
+   "id": null,
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip5",
+   "ekran": 12100,
+   "dis": 5600,
+   "pil": 4000,
+   "arka": 3700,
+   "id": null,
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Fold4",
+   "ekran": 26500,
+   "dis": 6400,
+   "pil": 4000,
+   "arka": 3800,
+   "id": null,
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy Z Flip4",
+   "ekran": 15000,
+   "dis": 5100,
+   "pil": 4000,
+   "arka": 3700,
+   "id": null,
+   "grup": "Galaxy Z"
+  },
+  {
+   "ad": "Galaxy A57",
+   "ekran": 4800,
+   "pil": 3100,
+   "arka": 2800,
+   "id": "samsung-a57-5g-2026",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A56",
+   "ekran": 4600,
+   "pil": 3100,
+   "arka": 2800,
+   "id": "p_mid_01",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A55",
+   "ekran": 4400,
+   "pil": 3100,
+   "arka": 2700,
+   "id": "p_samsung_galaxy_a55",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A54 5G",
+   "ekran": 4200,
+   "pil": 3100,
+   "arka": 2800,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A53 5G",
+   "ekran": 5500,
+   "pil": 3100,
+   "arka": 2800,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A37",
+   "ekran": 5200,
+   "pil": 3100,
+   "arka": 2800,
+   "id": "samsung-galaxy-a37-5g",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A36",
+   "ekran": 5200,
+   "pil": 3100,
+   "arka": 2800,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A35",
+   "ekran": 4400,
+   "pil": 3100,
+   "arka": 2700,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A34",
+   "ekran": 4500,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A33 5G",
+   "ekran": 5000,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A27 5G",
+   "ekran": 4600,
+   "pil": 3100,
+   "arka": 2600,
+   "id": "samsung-galaxy-a27-5g",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A26",
+   "ekran": 4400,
+   "pil": 3100,
+   "arka": 2600,
+   "id": "p_a26_5g",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A25",
+   "ekran": 4100,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A24",
+   "ekran": 4100,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A23",
+   "ekran": 3600,
+   "pil": 3100,
+   "arka": 2900,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A17 5G",
+   "ekran": 3900,
+   "pil": 3100,
+   "arka": 2500,
+   "id": "samsung-galaxy-a17-5g",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A17",
+   "ekran": 3900,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A16 5G",
+   "ekran": 3900,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A16",
+   "ekran": 3900,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A15",
+   "ekran": 3700,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A14",
+   "ekran": 3400,
+   "pil": 3100,
+   "arka": 2300,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A13",
+   "ekran": 3500,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A07 5G",
+   "ekran": 3500,
+   "pil": 3100,
+   "arka": 2500,
+   "id": "samsung-galaxy-a07-5g",
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A07",
+   "ekran": 4100,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A05",
+   "ekran": 3300,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A04s",
+   "ekran": 3300,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A04",
+   "ekran": 3500,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy A03",
+   "ekran": 3700,
+   "pil": 3100,
+   "arka": 2400,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M54",
+   "ekran": 5300,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M34 5G",
+   "ekran": 4300,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M33 5G",
+   "ekran": 4000,
+   "pil": 3100,
+   "arka": 2600,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M23 5G",
+   "ekran": 3800,
+   "pil": 3100,
+   "arka": 2700,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M15 5G",
+   "ekran": 4000,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M14 5G",
+   "ekran": 3800,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  },
+  {
+   "ad": "Galaxy M13",
+   "ekran": 4000,
+   "pil": 3100,
+   "arka": 2500,
+   "id": null,
+   "grup": "Galaxy A ve M"
+  }
+ ]
+}

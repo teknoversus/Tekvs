@@ -1,0 +1,120 @@
+{
+  "slug": "tamir-mi-yeni-telefon-mu",
+  "title": "Tamir mi, Yeni Telefon mu? Ekran ve Pil Masrafını Hesaplayın",
+  "description": "Kırık ekran ya da biten pil için tamir mantıklı mı? Resmî servis ücretiyle telefonun güncel fiyatını karşılaştıran hesaplama aracı ve karar rehberi.",
+  "tldr": "Kaba kural: Tamir, aynı telefonun sıfır fiyatının yüzde 30'undan azsa tamir ettirin. Yüzde 50'yi geçiyorsa yenisine bakın. Arada kalıyorsa telefonun yaşı ve güncelleme süresi belirler. Yalnızca pil bittiyse çoğu telefonda değişim, yenisini almaktan çok daha hesaplı.",
+  "intro": [
+    "Telefon yere düştü, ekran çatladı. İlk soru hep aynı: yaptırayım mı, yenisini mi alayım? Servis size yalnızca tamir fiyatını söyler. Oysa o rakam tek başına bir şey anlatmıyor, telefonun bugün kaç lira ettiğiyle birlikte anlam kazanıyor.",
+    "Aşağıdaki araç bu ikisini yan yana koyuyor. Tamir ücretleri Samsung Türkiye ve Apple'ın kendi sayfalarından, satış fiyatları kataloğumuzdan geliyor."
+  ],
+  "sections": [
+    {
+      "h": "Hesaplama aracı",
+      "arac": "tamir-hesap",
+      "p": [
+        "Modelinizi ve hasarı seçin. Satış fiyatı bizde yoksa kutuya kendiniz yazabilirsiniz."
+      ]
+    },
+    {
+      "h": "Oran ne söylüyor?",
+      "table": {
+        "head": [
+          "Tamir / yeni fiyat",
+          "Önerimiz",
+          "Neden"
+        ],
+        "rows": [
+          [
+            "%30'un altı",
+            "Tamir ettirin",
+            "Aynı telefonu çok daha ucuza kullanmaya devam edersiniz"
+          ],
+          [
+            "%30 ile %50 arası",
+            "Yaşına bakın",
+            "3 yıldan yeniyse tamir, daha eskiyse yeni telefon"
+          ],
+          [
+            "%50'nin üstü",
+            "Yenisine bakın",
+            "Aynı paraya garantili bir orta sınıf telefon alınabilir"
+          ]
+        ]
+      },
+      "note": "Bu sınırlar bizim editör ölçümüz, resmî bir kural değil. Telefonun size göre özel bir değeri varsa ya da içindeki veriler yedeksizse karar değişir."
+    },
+    {
+      "h": "Gerçek örnekler",
+      "p": [
+        "Aralık 2026 fiyatlarıyla dört farklı durum:"
+      ],
+      "list": [
+        "Galaxy A17 5G, kırık ekran: Tamir 3.900 TL, yenisi 19.799 TL. Oran yüzde 20, tamir ettirin.",
+        "iPhone 13, biten pil: Değişim 4.929 TL, yenisi 41.977 TL. Oran yüzde 12, düşünmeye gerek yok.",
+        "iPhone 13, kırık arka cam: Apple 36.499 TL istiyor, yenisi 41.977 TL. Oran yüzde 87. Cam yalnızca çatlaksa kılıfla kullanmayı ya da bağımsız bir tamirciyi değerlendirin.",
+        "Galaxy Z Fold7, kırık iç ekran: Eko onarım 29.900 TL, yenisi 92.149 TL. Oran yüzde 32. Telefon iki yaşını doldurmadıysa tamir hâlâ mantıklı."
+      ]
+    },
+    {
+      "h": "Oranın göstermediği üç şey",
+      "list": [
+        "Güncelleme süresi: Bir yıl sonra güvenlik güncellemesi kesilecek telefona büyük masraf yapmayın.",
+        "İkinci sorun: Ekranla birlikte pil de zayıfsa ikisini aynı anda yaptırın. Samsung'un S ve Z serisinde modül onarımı bataryayı da içeriyor.",
+        "Kalan garanti: Yetkisiz bir yerde açılan telefonun garantisi tartışmalı hale gelir. Garanti sürüyorsa yetkili servisten şaşmayın."
+      ]
+    },
+    {
+      "h": "Tamir yerine telefon alacaksanız",
+      "p": [
+        "Eski telefonu hemen atmayın. Kırık ekranla bile parça ya da takas değeri olabilir. Yenisini seçerken aynı masrafı bir daha yaşamamak için ekran koruma kampanyası olan modellere bakın; Xiaomi, bazı modellerinde ilk aylardaki ekran kırılmasını bir kez ücretsiz karşılıyor."
+      ],
+      "linkler": [
+        {
+          "t": "Samsung ekran ve batarya değişim fiyatları",
+          "u": "samsung-ekran-degisimi-fiyatlari.html"
+        },
+        {
+          "t": "iPhone ekran ve batarya değişim fiyatları",
+          "u": "iphone-ekran-batarya-degisimi-fiyatlari.html"
+        },
+        {
+          "t": "Yenilenmiş telefon alınır mı?",
+          "u": "yenilenmis-telefon-alinir-mi.html"
+        },
+        {
+          "t": "Telefon nasıl seçilir?",
+          "u": "telefon-nasil-secilir.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kırık ekranla telefon kullanmak zararlı mı?",
+      "a": "Çatlaktan su ve toz girer, su koruması da ortadan kalkar. Cam kırıntısı parmağı kesebilir. Kısa süre için üzerine ekran koruyucu yapıştırın, sonra karar verin."
+    },
+    {
+      "q": "Eski telefona batarya taktırmaya değer mi?",
+      "a": "Telefon hâlâ güncelleme alıyor ve hızı size yetiyorsa evet. Samsung'un A serisinde 3.100 TL, iPhone 13'te 4.929 TL karşılığında bir iki yıl daha kazanırsınız."
+    },
+    {
+      "q": "Bağımsız tamirci daha ucuz, gitmeli miyim?",
+      "a": "Garantisi bitmiş ve değeri düşmüş bir telefonda olabilir. Parçanın orijinal mi yan sanayi mi olduğunu ve kaç ay garanti verildiğini fişe yazdırın."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Samsung Türkiye: Galaxy telefonlar için tavsiye edilen onarım ücretleri",
+      "u": "https://www.samsung.com/tr/support/repair-cost/"
+    },
+    {
+      "t": "Apple Destek Türkiye: iPhone servisi ve tahmini ücretler",
+      "u": "https://support.apple.com/tr-tr/iphone/repair"
+    },
+    {
+      "t": "Xiaomi Türkiye: Xiaomi 17T serisi ekran değişim hakkı koşulları",
+      "u": "https://www.mi.com/tr/support/policy/xiaomi17tseries-premium-service"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -457,7 +457,7 @@
 
   // shared.js: sayfa yüklendikten sonra fetch ile (hosting WAF'ına karşı, eski tasarımdaki yöntem)
   function inject(src){
-    return fetch(src,{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(code){ var s=document.createElement('script'); s.textContent=code; document.head.appendChild(s); }).catch(function(){ return new Promise(function(res){ var s=document.createElement('script'); s.src=src; s.onload=res; s.onerror=res; document.head.appendChild(s); }); });
+    return fetch(src).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(code){ var s=document.createElement('script'); s.textContent=code; document.head.appendChild(s); }).catch(function(){ return new Promise(function(res){ var s=document.createElement('script'); s.src=src; s.onload=res; s.onerror=res; document.head.appendChild(s); }); });
   }
   var nlpP=null;
   function loadNlp(){ if(!nlpP) nlpP=loadShared().then(function(){ return inject('nlp-parser.js'); }).then(function(){ return inject('performance-data.js'); }).then(function(){ return inject('product-filter.js'); }).catch(function(){}); return nlpP; }

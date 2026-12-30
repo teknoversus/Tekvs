@@ -541,6 +541,18 @@ function toggleFavOnly(){
 // tek bir kart tasarımı kullanılıyor. Bu sayfadaki çağrılar akıllı arama
 // gerekçelerini `{reasons}` opts nesnesiyle iletiyor.
 
+let ilkCizim = true;
+function hazirKartlarAyni(grid, urunler){
+  const d = [...grid.querySelectorAll('.kk > .fav-btn')];
+  return d.length > 0 && d.length === urunler.length && d.every((b, i) => b.getAttribute('onclick') === `toggleFavorite('${urunler[i].id}')`);
+}
+function hazirFavorileriIsle(grid, urunler){
+  grid.querySelectorAll('.kk > .fav-btn').forEach((b, i) => {
+    if(!favorites.includes(urunler[i].id)) return;
+    b.setAttribute('aria-pressed', 'true'); b.innerHTML = heartIcon(true);
+  });
+}
+
 function render(){
   let base = products.filter(p => !p.upcoming && p.cat === CATEGORY_FIXED);
   if(searchIds){
@@ -564,7 +576,12 @@ function render(){
   if(currentPage < 1) currentPage = 1;
   const pageItems = base.slice((currentPage-1)*PAGE_SIZE, currentPage*PAGE_SIZE);
 
-  document.getElementById('mainGrid').innerHTML = pageItems.length
+  // 30 Aralık 2026: ilk çizimde HTML'de hazır gelen kartlar aynı ürün ve aynı sıradaysa yeniden yazma;
+  // yalnızca favori işaretlerini güncelle (telefonda uzun iş ve görsellerin yeniden çözülmesi önlenir).
+  const grid = document.getElementById('mainGrid'), hazir = ilkCizim && KK_VAR && !searchIds && !selected.size;
+  ilkCizim = false;
+  if(hazir && hazirKartlarAyni(grid, pageItems)) hazirFavorileriIsle(grid, pageItems);
+  else grid.innerHTML = pageItems.length
     ? pageItems.map((p, i) => KK_VAR ? kategoriKartHTML(p, { perf: puanDetay(p).perf, fp: scores[p.id], fav: favorites.includes(p.id), secili: selected.has(p.id), onde: i < 3, reasons: searchIds ? generateRecommendationReasons(p, lastSearchCriteria, scores[p.id]) : null }) : cardHTML(
         p,
         // Faz 6B: gerekçeler SADECE akıllı arama sonuçlarında (index.html

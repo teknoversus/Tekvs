@@ -172,9 +172,19 @@
 
   // AB/BK/İsviçre ziyaretçileri için Google'ın sertifikalı mesajı yayında (AdSense > Gizlilik ve mesajlaşma).
   // __tcfapi bu ziyaretçide GDPR uyguluyorsa kendi bildirimimizi göstermeyiz; Google betiği yanıt vermezse gösteririz.
+  function avrupaOlabilir(){
+    var z = '';
+    try{ z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }catch(e){}
+    if(z === 'Europe/Istanbul' || z === 'Asia/Istanbul' || z === 'Turkey') return false;
+    // Bilinmeyen ya da UTC: emin değiliz, eskisi gibi bekle.
+    return !z || !/^(America|Asia|Africa|Australia|Pacific|Indian)\//.test(z) || /Nicosia|Famagusta|Ceuta/.test(z);
+  }
   function googleCmpHandles(cb){
     var done = false, tries = 0;
     function fin(v){ if(done) return; done = true; cb(v); }
+    // 30 Aralık 2026: Avrupa dışındaki saat diliminde (Türkiye dahil) bekletme, bildirim hemen çıksın.
+    // Yine de sorgu sürer: ziyaretçi aslında AB'deyse (Google mesajı devreye girerse) bizimki kapanır.
+    if(!avrupaOlabilir()) cb(false);
     setTimeout(function(){ fin(false); }, 3500);
     (function poll(){
       if(done) return;
@@ -193,7 +203,8 @@
     if(read() !== null) return;
     googleCmpHandles(function(handled){
       if(read() !== null) return;
-      if(!handled) return show();
+      if(!handled){ if(!document.querySelector('.cookie-banner')) show(); return; }
+      removeBanner();
       // Google'ın mesajı yönetiyor: reklam tercihine karışma.
       try{ delete window.adsbygoogle.requestNonPersonalizedAds; }catch(e){}
     });

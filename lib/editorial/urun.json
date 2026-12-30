@@ -6019,5 +6019,21 @@
    "29 Aralık 2026'da Epey'de 12/256 GB sürümü 45.999 TL idi. Bu paraya 44.799 TL'lik Honor MagicPad 4 gibi büyük ekranlı tabletler alınıyor. Şarj cihazı kutuda yok. Türkiye'de satılan ürünün garantisini kimin verdiğini satıcıya sorun."
   ],
   "kimler": "Mobil oyunu ciddiye alan, telefonu küçük büyük tableti ağır bulanlar için. Film ve ders için aynı paraya daha büyük ekran alınır."
+ },
+ "nothing-phone-4a": {
+  "tarih": "2026-12-30",
+  "metin": [
+   "Phone (4a) için en güçlü gerekçe kamera düzeni. Bu fiyat sınıfında 50 MP çözünürlüklü, optik görüntü sabitlemeli ve 3,5x optik yakınlaştırmalı bir periskop lens sık görülmüyor. Yanında yine 50 MP ana kamera ile ultra geniş açılı bir kamera duruyor, ön kamera 32 MP. Ekran 6,78 inç, 1224 x 2720 çözünürlüklü ve Gorilla Glass 7i ile korunuyor.",
+   "30 Aralık 2026'da Epey'de 12 GB RAM ve 256 GB depolamalı sürüm 39.099 TL'den başlıyordu. Fiyat renge ve satıcıya göre değişebiliyor. Koruma IP64 düzeyinde kalıyor, yani sıçramaya dayanıklı ama suya daldırmaya güvenmemek gerekir. Kablosuz şarj bulunmuyor ve Nothing Türkiye sayfasında eSIM desteği olmadığı yazıyor. Video 4K'da saniyede 30 kare ile sınırlı."
+  ],
+  "kimler": "Yakınlaştırmalı kamera ve farklı bir tasarım isteyenler için. Kablosuz şarj, eSIM ya da suya daldırma dayanıklılığı arıyorsanız başka bir modele bakın."
+ },
+ "motorola-edge-70": {
+  "tarih": "2026-12-30",
+  "metin": [
+   "Edge 70'in asıl iddiası incelik. 5,99 mm kalınlık ve 159 gram ağırlık, cepte ve elde hafiflik arayanlar için belirgin bir fark. Buna rağmen pil 4.800 mAh, kablosuz şarj korunmuş ve gövdede IP68 ile IP69 dayanıklılık var. Arkada 50 MP ana kamera ile 50 MP ultra geniş açılı kamera, önde yine 50 MP kamera bulunuyor.",
+   "30 Aralık 2026'da Epey'de 12 GB RAM ve 512 GB depolamalı sürüm 49.999 TL'den başlıyordu. Satıcılar arasında fiyat farkı olabildiği için sipariş vermeden önce satıcıyı kontrol etmekte fayda var. Yakınlaştırma için ayrı bir telefoto lens yok. Snapdragon 7 Gen 4 de üst sınıf bir işlemci değil."
+  ],
+  "kimler": "İnce ve hafif, depolaması geniş bir telefon isteyenler için. Uzaktan çekim ya da en yüksek performans önceliğinizse başka bir modele bakın."
  }
 }

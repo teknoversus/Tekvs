@@ -3359,5 +3359,15 @@
     "url": "https://global.redmagic.gg/cdn/shop/files/Black-09.png",
     "credit": "REDMAGIC",
     "trim": true
+  },
+  "nothing-phone-4a": {
+    "url": "https://cdn.shopify.com/s/files/1/0585/2479/5086/files/Phone-4a-White.png",
+    "credit": "Nothing",
+    "trim": true
+  },
+  "motorola-edge-70": {
+    "url": "https://p1-ofp.static.pub//fes/cms/2025/10/27/9l4e6ynw4wfnpm8ekz5p9lmyg1ez9o720594.png",
+    "credit": "Motorola",
+    "trim": true
   }
 }

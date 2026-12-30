@@ -1,0 +1,177 @@
+{
+  "slug": "windows-11-format-atma",
+  "title": "Windows 11 Format Atma: USB'siz Sıfırlama ve Sonrası",
+  "description": "Laptopa USB bellek olmadan format atma adımları, Dosyalarımı koru ve Her şeyi kaldır farkı, BitLocker anahtarı ve format sonrası yapılacaklar.",
+  "tldr": "Windows 11'de format için USB bellek şart değil: Ayarlar > Sistem > Kurtarma > Bilgisayarı sıfırla yolunu izleyin. Yavaşlık için Dosyalarımı koru, satış için Her şeyi kaldır ve Verileri temizle seçin. Başlamadan önce dosyalarınızı yedekleyin ve BitLocker kurtarma anahtarınızı bir yere yazın.",
+  "intro": [
+    "Eskiden format atmak bir gün, bir DVD ve bilen bir arkadaş isterdi. Windows 11'de aynı iş Ayarlar menüsünden birkaç tıklamayla başlıyor, lisans anahtarı da çoğu laptopta sorulmuyor.",
+    "Zor olan kısım format değil, öncesi ve sonrası. İnsanlar en çok yedeklemeyi unuttuğu masaüstü klasörüne ve bulamadığı BitLocker anahtarına üzülüyor."
+  ],
+  "sections": [
+    {
+      "h": "Gerçekten format gerekiyor mu?",
+      "p": [
+        "Her yavaşlık format istemez. Açılışta çalışan programlar, dolu disk ya da ısınma da aynı belirtiyi verir ve on dakikada düzelir.",
+        "Windows'un kendisi bozulduysa ara bir yol daha var. Windows Update üzerinden mevcut sürümü yeniden yüklemek sistem dosyalarını onarır, uygulamalarınıza ve dosyalarınıza dokunmaz. Önce onu deneyin."
+      ],
+      "linkler": [
+        {
+          "t": "Yavaş laptop nasıl hızlandırılır?",
+          "u": "yavas-laptop-nasil-hizlandirilir.html"
+        },
+        {
+          "t": "Laptop ısınıyorsa: termal macun değişimi",
+          "u": "laptop-termal-macun-degisimi.html"
+        }
+      ]
+    },
+    {
+      "h": "Hangi seçenek kime uygun?",
+      "table": {
+        "head": [
+          "Seçenek",
+          "Ne olur?",
+          "Kime uygun?"
+        ],
+        "rows": [
+          [
+            "Dosyalarımı koru",
+            "Kişisel dosyalar kalır, uygulamalar ve ayarlar silinir",
+            "Yavaşlayan ya da hata veren laptop"
+          ],
+          [
+            "Her şeyi kaldır",
+            "Dosyalar, uygulamalar ve ayarlar silinir",
+            "Temiz başlangıç, aile içinde devir"
+          ],
+          [
+            "Her şeyi kaldır + Verileri temizle",
+            "Disk de temizlenir, geri getirmek zorlaşır, uzun sürer",
+            "Satış ya da hediye"
+          ],
+          [
+            "Bulut indirme",
+            "Windows'un güncel kopyası internetten iner",
+            "Sistem dosyaları bozuksa"
+          ],
+          [
+            "Yerel yeniden yükleme",
+            "Bilgisayardaki dosyalar kullanılır",
+            "İnternet yavaş ya da kotalıysa"
+          ]
+        ]
+      },
+      "note": "Microsoft, Verileri temizle seçeneğinin kurumsal veri silme standartlarını karşılamadığını belirtiyor. Ev kullanıcısı için yeterlidir, hassas iş verisi için değildir."
+    },
+    {
+      "h": "Formattan önce: beş dakikalık kontrol",
+      "ol": [
+        "Masaüstü, Belgeler, Resimler ve İndirilenler klasörlerini harici diske ya da buluta kopyalayın. Dosyalarımı koru seçecek olsanız bile yapın.",
+        "Tarayıcı yer imlerini ve şifrelerini hesabınıza eşitleyin.",
+        "Oyun kayıtlarının bulutta olduğuna bakın. Bazı oyunlar kaydı yalnızca bilgisayarda tutar.",
+        "aka.ms/myrecoverykey adresinden BitLocker kurtarma anahtarınızı görüp telefonunuza ya da kâğıda yazın.",
+        "Kullandığınız programların listesini çıkarın, lisans anahtarı olanları not edin.",
+        "Laptopu şarja takın."
+      ],
+      "note": "BitLocker anahtarını atlamayın. Şifreli bir cihazda sıfırlamayı bitirmek için bu anahtar istenebilir ve Microsoft kaybolan anahtarı geri veremez."
+    },
+    {
+      "h": "USB'siz format atma adımları",
+      "ol": [
+        "Ayarlar > Sistem > Kurtarma bölümünü açın.",
+        "Kurtarma seçenekleri altında Bilgisayarı sıfırla'yı seçin.",
+        "Dosyalarımı koru ya da Her şeyi kaldır arasında karar verin.",
+        "Bulut indirme ya da Yerel yeniden yükleme seçin.",
+        "Laptopu satacaksanız ayarları değiştirip Verileri temizle'yi açın.",
+        "Özet ekranını okuyup Sıfırla'ya basın ve bekleyin."
+      ],
+      "p": [
+        "Laptop açılmıyorsa aynı seçeneğe Windows Kurtarma Ortamı'ndaki Sorun giderme menüsünden ulaşılır. Bilgisayar üst üste birkaç kez açılamayınca bu ekran genellikle kendiliğinden gelir."
+      ],
+      "note": "Ekran 15 dakikadan uzun süre siyah kalabilir. Microsoft bu sırada elle yeniden başlatmamayı söylüyor, işlem yarıda kalabilir."
+    },
+    {
+      "h": "Format sonrası yapılacaklar, sırasıyla",
+      "ol": [
+        "Wi-Fi'a bağlanın ve Windows Update'i \"güncel\" yazana kadar tekrar tekrar çalıştırın. Sürücülerin çoğu buradan gelir.",
+        "Laptop markanızın kendi uygulamasını kurun: Lenovo Vantage, MyASUS, HP Support Assistant, Acer Care Center gibi. Eksik sürücüleri ve BIOS güncellemesini oradan alın.",
+        "Harici ekran kartı varsa NVIDIA ya da AMD'nin sitesinden güncel sürücüyü indirin.",
+        "Aygıt Yöneticisi'ni açın. Sarı ünlem varsa o parçanın sürücüsü eksiktir.",
+        "Ayarlar > Sistem > Etkinleştirme'de Windows'un etkin olduğunu görün.",
+        "Yalnızca kullandığınız programları kurun. Sürücü bulucu ve hızlandırıcı uygulamaları kurmayın.",
+        "Yedeğinizi geri kopyalayın, birkaç gün diskten silmeyin."
+      ],
+      "p": [
+        "Hazır laptoplarda Windows lisansı cihaza bağlıdır. Aynı sürümü (Home ya da Pro) kurduğunuzda internete bağlanınca kendiliğinden etkinleşir."
+      ],
+      "linkler": [
+        {
+          "t": "Laptopta ne kadar RAM yeterli?",
+          "u": "ram-ne-kadar-yeterli.html"
+        },
+        {
+          "t": "Laptop pil sağlığı nasıl kontrol edilir?",
+          "u": "laptop-pil-sagligi-nasil-kontrol-edilir.html"
+        }
+      ]
+    },
+    {
+      "h": "FreeDOS laptopa Windows kurmak",
+      "p": [
+        "Laptopunuz FreeDOS geldiyse sıfırlanacak bir Windows yoktur. Bu durumda başka bir bilgisayarda Microsoft'un Medya Oluşturma Aracı ile USB bellek hazırlayıp temiz kurulum yapmanız gerekir. Bellekteki her şey silinir, önce boşaltın.",
+        "Lisansı da ayrıca almanız gerekir. FreeDOS laptop fiyatlarını Windows'lu modellerle karşılaştırırken bu farkı hesaba katın."
+      ],
+      "linkler": [
+        {
+          "t": "Dizüstü bilgisayar nasıl seçilir?",
+          "u": "dizustu-bilgisayar-nasil-secilir.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Windows 11 format ne kadar sürer?",
+      "a": "Diskin hızına ve seçime göre değişir. SSD'li laptoplarda genellikle bir saat civarında biter, Verileri temizle seçilirse birkaç saat sürebilir."
+    },
+    {
+      "q": "Format atınca D sürücüsü silinir mi?",
+      "a": "Her şeyi kaldır seçildiğinde yalnızca Windows'un yüklü olduğu sürücü mü, tüm sürücüler mi diye sorulur. Yanlış seçime karşı D'dekileri de yedekleyin."
+    },
+    {
+      "q": "Format atmak bilgisayarı hızlandırır mı?",
+      "a": "Yavaşlık programlardan kaynaklanıyorsa evet. Sorun az RAM, sabit disk ya da ısınmaysa birkaç gün sonra aynı yere dönersiniz."
+    },
+    {
+      "q": "Sık format atmak SSD'ye zarar verir mi?",
+      "a": "Yılda bir iki kez yapılan sıfırlamanın yazma miktarı, SSD ömrünün yanında önemsizdir."
+    },
+    {
+      "q": "Format virüsü siler mi?",
+      "a": "Her şeyi kaldır çoğu zararlı yazılımı siler. Yedeklediğiniz dosyaları geri kopyalamadan önce taratın, virüs oradan dönebilir."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Microsoft: Bilgisayarınızı sıfırlama",
+      "u": "https://support.microsoft.com/tr-TR/Windows/experience/backup-recovery/reset-your-pc"
+    },
+    {
+      "t": "Microsoft: Geçerli Windows sürümünü yeniden yükleyerek onarma",
+      "u": "https://support.microsoft.com/tr-TR/Windows/Deployment/Install-Upgrade/fix-issues-by-reinstalling-the-current-version-of-windows"
+    },
+    {
+      "t": "Microsoft: BitLocker kurtarma anahtarını bulma",
+      "u": "https://support.microsoft.com/tr-tr/Windows/Security/encryption/find-your-bitlocker-recovery-key"
+    },
+    {
+      "t": "Microsoft: Yükleme medyasıyla yeniden kurma",
+      "u": "https://support.microsoft.com/tr-TR/Windows/Deployment/Install-Upgrade/reinstall-windows-with-the-installation-media"
+    },
+    {
+      "t": "ASUS Türkiye: İşletim sistemini sıfırlama",
+      "u": "https://www.asus.com/tr/support/faq/1013063/"
+    }
+  ],
+  "updated": "2026-12-30"
+}

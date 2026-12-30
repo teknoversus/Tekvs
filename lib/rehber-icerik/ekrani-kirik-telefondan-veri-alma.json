@@ -1,0 +1,158 @@
+{
+  "slug": "ekrani-kirik-telefondan-veri-alma",
+  "title": "Ekranı Kırık Telefondan Veri Alma: 5 Yol, Sırayla",
+  "description": "Ekranı kırık, dokunmatiği çalışmayan ya da görüntü vermeyen telefondan fotoğraf ve rehber kurtarma. Samsung, diğer Android'ler ve iPhone için.",
+  "tldr": "Önce yedeğe bakın: fotoğraflar Google Fotoğraflar'da ya da iCloud'da olabilir. Görüntü var ama dokunmatik çalışmıyorsa USB fare takın. Görüntü yoksa ekran çıkışı destekleyen Samsung'ları televizyona bağlayın. iPhone'da ve ekran çıkışı olmayan Android'lerde en güvenli yol önce ekranı değiştirmektir.",
+  "intro": [
+    "Ekran kırıldığında telefonun içindeki veriler genellikle sapasağlamdır. Sorun, onlara ulaşmak için ekrana dokunmanız gerekmesi. Yani aranan şey bir kurtarma programı değil, ekranın yerine geçecek bir yol.",
+    "Aşağıdaki yolların hepsinde telefonun PIN'ini bilmeniz gerekir. Kendi telefonunuz olsa bile kilidi atlayan güvenilir bir yöntem yoktur, \"kilitli telefonu açar\" diyen programlara para vermeyin."
+  ],
+  "sections": [
+    {
+      "h": "Durumunuza göre hangi yol?",
+      "table": {
+        "head": [
+          "Telefonun durumu",
+          "Denenecek yol"
+        ],
+        "rows": [
+          [
+            "Ekran çatlak ama dokunmatik çalışıyor",
+            "Hemen yedek alın, başka bir şeye gerek yok"
+          ],
+          [
+            "Görüntü var, dokunmatik yok (Android)",
+            "USB fare"
+          ],
+          [
+            "Görüntü yok, telefon titriyor ya da ses veriyor (Samsung)",
+            "Televizyon ya da monitör ve fare"
+          ],
+          [
+            "Görüntü yok (ekran çıkışı olmayan Android)",
+            "Bulut yedeği, yoksa ekran değişimi"
+          ],
+          [
+            "Dokunmatik çalışmıyor (iPhone)",
+            "iCloud yedeği, yoksa ekran değişimi"
+          ],
+          [
+            "Hiç tepki yok",
+            "Servis, sorun ekran olmayabilir"
+          ]
+        ]
+      },
+      "note": "Çatlak ekrana parmağınızı kesmemek için şeffaf koli bandı yapıştırın. Dokunmatik çoğu zaman bandın üstünden çalışır."
+    },
+    {
+      "h": "1. Belki yedeğiniz zaten var",
+      "p": [
+        "Bir bilgisayardan Google hesabınızla photos.google.com ve contacts.google.com adreslerine girin. iPhone için icloud.com adresine bakın. Rehber ve fotoğraflar çoğu telefonda siz farkında olmadan eşitlenir.",
+        "WhatsApp sohbetleri ayrıdır. Android'de Google hesabına, iPhone'da iCloud'a yedeklenir ve yeni telefonda aynı numarayla kurulum yapınca geri yüklenir."
+      ]
+    },
+    {
+      "h": "2. Görüntü var, dokunmatik yok: USB fare",
+      "p": [
+        "Android telefonların çoğu fareyi ayar yapmadan tanır. Gereken tek şey, telefonun girişine uyan bir OTG adaptörü ve sıradan bir USB fare."
+      ],
+      "ol": [
+        "Adaptörü telefona, fareyi adaptöre takın. Ekranda ok işareti belirir.",
+        "Farenin sol tuşuyla ekranı açıp PIN'inizi girin. Desen kilidi de fareyle çizilir.",
+        "Wi-Fi'a bağlanıp Google yedeğini başlatın ya da Samsung'da Smart Switch'i açın.",
+        "Şarj azsa hem güç hem USB girişi olan bir çoklayıcı kullanın."
+      ]
+    },
+    {
+      "h": "3. Görüntü de yok: Samsung'u televizyona bağlayın",
+      "p": [
+        "Samsung'un resmî yöntemi, Android 12 ve üzeri yüklü ve USB-C'den görüntü verebilen (DisplayPort destekli) modellerde çalışıyor. Galaxy S ve katlanabilir Z serisi buna uyar. Galaxy A modellerinin büyük bölümünde ekran çıkışı yoktur, satın almadan önce modelinizi kontrol edin."
+      ],
+      "ol": [
+        "USB girişli bir USB-C HDMI çoklayıcıya televizyonu, kablolu fareyi ve kablolu klavyeyi takın.",
+        "Telefonda ses açma ve kısma tuşlarını birlikte basılı tutarken çoklayıcıyı bağlayın. Bağlanınca tuşları bırakın.",
+        "Televizyonda telefonun ekranı görünür. PIN'inizi klavyeyle girin.",
+        "DeX masaüstü açılırsa sol alttaki Uygulamalar'a tıklayıp DeX'ten çıkın.",
+        "Smart Switch'i açın. Yeni telefonda veri almayı, ardından kablosuz bağlantıyı seçin. Eski telefonda bağlantıya izin verin."
+      ]
+    },
+    {
+      "h": "4. Bilgisayara bağlamak neden çoğu zaman yetmez?",
+      "p": [
+        "Android telefon kilitliyken bilgisayara takıldığında yalnızca şarj olur. Dosyaları görmek için ekrandan kilidi açıp dosya aktarımını seçmeniz gerekir. Bu adımı fareyle yapabiliyorsanız DCIM klasörünü bilgisayara kopyalamak en hızlı yoldur.",
+        "Hafıza kartı takılı telefonlarda kartı çıkarıp bir okuyucuyla bakın. Kart telefonda şifrelenmediyse ya da dahili depolama olarak ayarlanmadıysa içindekiler doğrudan açılır."
+      ]
+    },
+    {
+      "h": "5. iPhone'da durum farklı",
+      "p": [
+        "iPhone, yeni bir bilgisayara veri vermeden önce ekranda \"Bu bilgisayara güven\" onayı ve parola ister. Dokunmatik çalışmıyorsa bu onayı veremezsiniz. Daha önce güvendiğiniz bir bilgisayarınız varsa kabloyla bağlayıp yedek almayı deneyin, telefon kilidinin açılmasını isteyebilir.",
+        "iCloud yedeği açıksa telefonu şarja takıp bildiği Wi-Fi ağının yanında bir gece bırakın. Yedekleme kilitliyken kendiliğinden yapılır. İkisi de yoksa önce ekranı değiştirtin, sonra yedek alın. Ekran değişimi verileri silmez, yine de servise \"sıfırlama yapmayın\" notunu yazdırın."
+      ],
+      "linkler": [
+        {
+          "t": "iPhone ekran değişimi kaç TL?",
+          "u": "iphone-ekran-batarya-degisimi-fiyatlari.html"
+        },
+        {
+          "t": "Samsung ekran değişimi kaç TL?",
+          "u": "samsung-ekran-degisimi-fiyatlari.html"
+        }
+      ]
+    },
+    {
+      "h": "Veri kurtarma firmasına ne zaman gidilir?",
+      "p": [
+        "Telefon hiç açılmıyorsa sorun ekranda değil anakartta olabilir. Yeni telefonlarda depolama şifrelidir ve anahtarı işlemcidedir, bu yüzden hafıza çipini söküp okumak işe yaramaz. Firmanın anakartı çalışır hale getirmesi gerekir.",
+        "İşi vermeden önce yazılı olarak üç şeyi isteyin: veri çıkmazsa ücret alınıp alınmayacağı, telefonun size geri verileceği ve verilerin kopyalarının silineceği."
+      ],
+      "linkler": [
+        {
+          "t": "Tamir mi, yeni telefon mu?",
+          "u": "tamir-mi-yeni-telefon-mu.html"
+        },
+        {
+          "t": "Yeni telefona veri aktarma",
+          "u": "yeni-telefona-veri-nasil-aktarilir.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "PIN'i hatırlamıyorum, verileri yine de alabilir miyim?",
+      "a": "Telefonun içinden alamazsınız, yalnızca bulut yedeğinize ulaşabilirsiniz. Şifreleme bunun için var."
+    },
+    {
+      "q": "Ekran değişince verilerim silinir mi?",
+      "a": "Hayır, ekran ile depolama ayrı parçalardır. Yine de serviste işlem öncesi sıfırlama istenebilir, teslim ederken verilerin silinmesine onay vermediğinizi yazdırın."
+    },
+    {
+      "q": "USB fare iPhone'da çalışır mı?",
+      "a": "Fare için önce Erişilebilirlik menüsünden AssistiveTouch'ı açmak gerekir. Dokunmatik bozulmadan önce açılmadıysa çoğu durumda işe yaramaz."
+    },
+    {
+      "q": "Kırık telefonu satmadan ya da çöpe atmadan önce ne yapmalı?",
+      "a": "Veriyi aldıktan sonra Google'ın Cihazımı Bul ya da Apple'ın Bul hizmetinden uzaktan silin ve hesabınızdan kaldırın. Pilli cihazları çöpe değil, elektronik atık noktasına bırakın."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Samsung: Ekranı kırık Galaxy'den veri aktarma",
+      "u": "https://www.samsung.com/ca/support/apps-services/how-to-transfer-data-from-a-galaxy-phone-with-a-broken-screen/"
+    },
+    {
+      "t": "Samsung: Ekran tepki vermiyorsa verilere ulaşma",
+      "u": "https://www.samsung.com/us/support/answer/ANS00079132/"
+    },
+    {
+      "t": "Samsung: Dokunmatik çalışmıyorsa fare bağlama",
+      "u": "https://www.samsung.com/latin_en/support/mobile-devices/how-to-access-data-even-if-your-galaxy-phones-touch-screen-is-not-available/"
+    },
+    {
+      "t": "Apple Topluluğu: Kırık ekranlı iPhone'u yedekleme",
+      "u": "https://discussions.apple.com/thread/254297938"
+    }
+  ],
+  "updated": "2026-12-30"
+}

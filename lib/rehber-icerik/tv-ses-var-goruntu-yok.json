@@ -1,0 +1,220 @@
+{
+  "slug": "tv-ses-var-goruntu-yok",
+  "title": "TV'de Ses Var Görüntü Yok: Panel Değişir mi, Yeni TV mi?",
+  "description": "Televizyonda ses var görüntü yoksa ses tuşu ve fener testiyle arızayı bulun. LED bar ve panel değişimi fiyatları ile yeni TV karşılaştırması.",
+  "tldr": "Kumandada ses tuşuna basın. Ses çubuğu ekranda görünüyorsa televizyon sağlamdır, sorun kutuda ya da HDMI kablosundadır. Hiçbir şey görünmüyorsa karanlık odada ekrana fener tutun: silik görüntü seçiliyorsa arka ışık arızalıdır ve tamiri genellikle mantıklıdır. Panel değişimi ise çoğu zaman giriş seviyesi yeni bir TV kadar tutar.",
+  "intro": [
+    "Haber spikerini duyuyorsunuz ama ekran simsiyah. İlk akla gelen \"panel gitti\" olur, ama her zaman öyle değildir. Üç farklı arıza aynı belirtiyi verir ve tamir bedelleri arasında kat kat fark vardır.",
+    "Servis çağırmadan önce evde yapabileceğiniz iki basit test, hangi arızayla karşı karşıya olduğunuzu büyük ölçüde gösterir."
+  ],
+  "sections": [
+    {
+      "h": "1. test: ses tuşuna basın",
+      "p": [
+        "LG'nin destek sayfasındaki ilk adım budur, her markada işe yarar. Televizyon açıkken kumandadan sesi artırın ya da menü tuşuna basın."
+      ],
+      "list": [
+        "Ses çubuğu ya da menü görünüyorsa ekran çalışıyor. Kutunun fişini 10 saniye çekip takın, HDMI kablosunu iki uçtan söküp yeniden takın, mümkünse başka kabloyla deneyin.",
+        "Hiçbir şey görünmüyorsa ya da marka logosu bir an belirip kayboluyorsa sorun televizyonun içindedir. Fişi bir dakika çekin, tekrar deneyin, sonra ikinci teste geçin.",
+        "Yalnızca Netflix ya da YouTube'da görüntü yoksa televizyonu fişten çekip yeniden başlatın ve internet bağlantısına bakın."
+      ],
+      "linkler": [
+        {
+          "t": "Ekranda \"Sinyal yok\" yazıyorsa",
+          "u": "tv-sinyal-yok-hatasi.html"
+        }
+      ]
+    },
+    {
+      "h": "2. test: karanlıkta fener tutun",
+      "p": [
+        "Odayı karartın, televizyonu açın ve telefonunuzun fenerini ekrana yakından, hafif eğik tutun. Bu test LED, QLED ve Mini LED televizyonlar içindir. OLED'de arka ışık olmadığı için sonuç vermez."
+      ],
+      "table": {
+        "head": [
+          "Gördüğünüz",
+          "Olası arıza",
+          "Tamir mantıklı mı?"
+        ],
+        "rows": [
+          [
+            "Fenerin altında silik, hareketli görüntü var",
+            "Arka ışık (LED bar) ya da onu besleyen kart",
+            "Genellikle evet"
+          ],
+          [
+            "Görüntü yok, ekranda çizgi ya da leke de yok",
+            "Güç kartı, anakart ya da panel bağlantısı",
+            "Teklife göre"
+          ],
+          [
+            "Çatlak, yayılan siyah leke, renkli çizgiler",
+            "Panel",
+            "Çoğunlukla hayır"
+          ],
+          [
+            "Ekranın yarısı karanlık",
+            "Arka ışığın bir bölümü ya da panel",
+            "Teklife göre"
+          ]
+        ]
+      },
+      "note": "Arka kapağı kendiniz açmayın. Televizyonun güç kartındaki kondansatörler fiş çekildikten sonra da tehlikeli gerilim tutabilir."
+    },
+    {
+      "h": "Tamir fiyatları ne kadar?",
+      "p": [
+        "Aşağıdaki rakamlar Kasım ve Aralık 2026'da servislerin ve hizmet sitelerinin yayımladığı listelerden. Marka ve modele göre değişir, kesin fiyatı yalnızca model numaranızla alırsınız."
+      ],
+      "table": {
+        "head": [
+          "İşlem",
+          "Yayımlanan fiyat",
+          "Kaynak"
+        ],
+        "rows": [
+          [
+            "LED bar değişimi, 32-55 inç",
+            "2.250-7.250 TL (parça ve işçilik)",
+            "HizmetGo, İstanbul"
+          ],
+          [
+            "32 inç panel değişimi",
+            "5.800 TL + KDV",
+            "TV Onarım"
+          ],
+          [
+            "43 inç panel değişimi",
+            "9.800 TL + KDV",
+            "TV Onarım"
+          ],
+          [
+            "55 inç panel değişimi",
+            "15.500 TL + KDV",
+            "TV Onarım"
+          ],
+          [
+            "65 inç panel değişimi",
+            "22.000 TL + KDV",
+            "TV Onarım"
+          ],
+          [
+            "55 inç panel değişimi",
+            "15.000-20.000 TL",
+            "HizmetGo, İstanbul"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Panel mi değişsin, yeni TV mi alınsın?",
+      "p": [
+        "Panel fiyatlarına yüzde 20 KDV ekleyip sitemizdeki en ucuz yeni televizyonlarla yan yana koyduk. Sonuç, büyük ekranlarda panel değişiminin neden nadiren mantıklı olduğunu gösteriyor."
+      ],
+      "table": {
+        "head": [
+          "Boyut",
+          "Panel değişimi (KDV dahil)",
+          "En ucuz yeni TV (Aralık 2026)"
+        ],
+        "rows": [
+          [
+            "32 inç",
+            "6.960 TL",
+            "8.900 TL (Hi-Level 32HRT900)"
+          ],
+          [
+            "43 inç",
+            "11.760 TL",
+            "13.859 TL (Skytech 43ST3203)"
+          ],
+          [
+            "55 inç",
+            "18.600 TL",
+            "19.798 TL (Skytech 55ST4105)"
+          ],
+          [
+            "65 inç",
+            "26.400 TL",
+            "23.854 TL (Skytech Q65ST3405)"
+          ]
+        ]
+      },
+      "note": "Tablo en ucuz yeni modelle kıyaslıyor. Kırılan televizyonunuz 60-70 bin TL'lik bir OLED ya da Mini LED ise hesap değişir: panel teklifi, aynı kalitede yeni bir televizyonun yarısını geçmiyorsa tamir düşünülebilir.",
+      "linkler": [
+        {
+          "t": "Koltuk mesafesine göre kaç inç TV?",
+          "u": "tv-ekran-boyutu-nasil-secilir.html"
+        },
+        {
+          "t": "OLED, QLED ve Mini LED farkı",
+          "u": "oled-qled-mini-led-tv-farki.html"
+        }
+      ]
+    },
+    {
+      "h": "Garanti panel arızasını karşılar mı?",
+      "p": [
+        "Televizyon kendi kendine karardıysa ve garanti süresi dolmadıysa önce yetkili servise gidin. Türkiye'de tüketici ürünlerinde yasal garanti süresi en az iki yıldır. Darbe, düşme ya da sıvı nedeniyle kırılan ekran ise garantiye girmez.",
+        "Yetkili servise gitmeden özel serviste açtırılan televizyonda garanti tartışmalı hale gelir. Süre dolmadıysa sırayı bozmayın."
+      ],
+      "linkler": [
+        {
+          "t": "Distribütör garantisi ile ithalatçı garantisi farkı",
+          "u": "distributor-garantisi-ithalatci-garantisi-farki.html"
+        }
+      ]
+    },
+    {
+      "h": "Servise ne sormalı?",
+      "list": [
+        "Arıza panelde mi, arka ışıkta mı? Hangi testle anladınız?",
+        "Takılacak panel sıfır mı, sökme mi?",
+        "Fiyata KDV, nakliye ve montaj dahil mi?",
+        "Kaç ay garanti veriyorsunuz, yazılı mı?",
+        "Tamir ettirmezsem arıza tespit ücreti ne kadar?"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "TV'nin görüntüsü gitti ama sesi geliyor, kendiliğinden düzelir mi?",
+      "a": "Yazılım takılmasıysa fişi bir dakika çekmek yetebilir. Arka ışık ya da kart arızası kendiliğinden düzelmez, giderek sıklaşır."
+    },
+    {
+      "q": "LED bar değişince yine bozulur mu?",
+      "a": "Yalnızca yanan LED'i değil, bütün barları yenileyen servisi seçin. Tek LED değiştirildiğinde aynı yaştaki diğerleri kısa sürede arızalanabilir. Parlaklığı en yüksekte kullanmamak da ömrü uzatır."
+    },
+    {
+      "q": "Kırık TV ekranının yalnızca camı değişir mi?",
+      "a": "Çoğu televizyonda ayrı bir cam yoktur, gördüğünüz yüzey panelin kendisidir. Bu yüzden kırıkta panel komple değişir."
+    },
+    {
+      "q": "Bozuk televizyonu ne yapmalı?",
+      "a": "Bazı mağazalar yeni televizyon alırken eskisini alır, sormadan atmayın. Almazlarsa belediyenin elektronik atık noktasına verin."
+    }
+  ],
+  "sources": [
+    {
+      "t": "LG: TV'de ses var görüntü yok",
+      "u": "https://www.lg.com/us/support/help-library/if-your-lg-tv-has-sound-but-no-picture-CT10000030-20155577414507"
+    },
+    {
+      "t": "Samsung: TV'de görüntü yok ya da ekran siyah",
+      "u": "https://www.samsung.com/us/support/troubleshoot/TSG10002233/"
+    },
+    {
+      "t": "iFixit: Samsung TV'de ses var görüntü yok, fener testi",
+      "u": "https://www.ifixit.com/Wiki/Samsung_TV_Has_Sound_But_No_Picture"
+    },
+    {
+      "t": "TV Onarım: Panel değişimi fiyat listesi",
+      "u": "https://www.tvonarim.com.tr/tv-panel-ekran-degisimi-fiyatlari"
+    },
+    {
+      "t": "HizmetGo: İstanbul TV tamiri fiyatları",
+      "u": "https://www.hizmetgo.app/fiyatlari/televizyon-tamiri/istanbul"
+    }
+  ],
+  "updated": "2026-12-30"
+}

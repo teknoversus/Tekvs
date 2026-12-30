@@ -1,0 +1,177 @@
+{
+  "slug": "laptop-termal-macun-degisimi",
+  "title": "Laptop Termal Macun Değişimi: Ne Zaman, Nasıl ve Kaç TL?",
+  "description": "Laptopta termal macun ne zaman değişmeli, nasıl sürülür, serviste ne kadar tutar? Animasyonlu anlatım, belirtiler ve sıvı metal uyarısı.",
+  "tldr": "Termal macunu takvime göre değil, belirtiye göre değiştirin: temizlikten sonra bile fan bağırıyor ve laptop yük altında yavaşlıyorsa sıra macundadır. Noctua kendi macunu için 5 yıla kadar ömür veriyor. Sürerken ince bir tabaka yeter. Garantiniz sürüyorsa ya da laptopunuz sıvı metal kullanıyorsa işi servise bırakın.",
+  "intro": [
+    "Oyunu açınca fan uçak gibi bağırıyor, on dakika sonra da kareler düşüyor. İnternette herkesin ilk önerisi aynı: macunu değiştir. Doğru olabilir. Ama çoğu zaman sorun, soğutucunun ağzına dolmuş bir parmak toz.",
+    "Bu yüzden önce macunun gerçekten suçlu olup olmadığını ayırt etmeyi, sonra nasıl yenilendiğini anlattık."
+  ],
+  "sections": [
+    {
+      "h": "Macun mu, toz mu? Önce bunu ayırın",
+      "p": [
+        "Macun değiştirmek laptopun içini açmayı gerektiriyor, toz temizliği ise çoğu zaman beş dakika sürüyor. Aşağıdaki tabloyla başlayın."
+      ],
+      "table": {
+        "head": [
+          "Belirti",
+          "Büyük ihtimalle",
+          "İlk yapılacak"
+        ],
+        "rows": [
+          [
+            "Yalnızca yatakta ya da kucakta ısınıyor",
+            "Alttaki hava girişi kapanıyor",
+            "Sert bir masaya alın"
+          ],
+          [
+            "Izgaradan zayıf hava geliyor",
+            "Toz tıkanıklığı",
+            "Izgaraları ve fanı temizletin"
+          ],
+          [
+            "Boştayken bile fan yüksek devirde",
+            "Arka planda çalışan bir program",
+            "Görev Yöneticisi'nde CPU sütununa bakın"
+          ],
+          [
+            "Hava güçlü çıkıyor ama soğuk, işlemci yine çok sıcak",
+            "Isı soğutucuya geçmiyor",
+            "Macun yenileme zamanı"
+          ],
+          [
+            "Soğutucu söküldü ya da fan değişti",
+            "Eski macun bozuldu",
+            "Macun her durumda yenilenir"
+          ]
+        ]
+      },
+      "note": "Dördüncü satır en güvenilir ipucudur. Fan çok hava üflüyor ama hava ılık bile değilse, ısı işlemciden soğutucuya ulaşmıyor demektir."
+    },
+    {
+      "h": "Ne sıklıkla değiştirmeli?",
+      "p": [
+        "\"Her yıl değiştir\" önerisini çok duyarsınız, üreticiler ise bu kadar aceleci değil. Noctua, NT-H1 ve NT-H2 için işlemci üzerinde 5 yıla kadar kullanım süresi veriyor ve sıcaklık belirgin şekilde artmadıkça değiştirmeye gerek olmadığını söylüyor.",
+        "Arctic'te iki farklı ifade var. Destek sayfası sıcaklık, ses ya da performansta değişim görünce yenilemeyi öneriyor, ürün sayfasında ise genel aralık olarak 1 ile 3 yıl yazıyor. Oyun laptopları masaüstünden daha sıcak çalıştığı için bu aralığın ortasını, yani 2 ya da 3 yılda bir kontrolü makul buluyoruz."
+      ]
+    },
+    {
+      "h": "Ne kadar macun sürülmeli?",
+      "p": [
+        "Fazla macun daha iyi soğutmaz. Macunun işi iki metal arasındaki gözle görülmeyen boşlukları doldurmak, kalın bir yastık olmak değil. Metal ısıyı macundan çok daha iyi ilettiği için tabaka kalınlaştıkça soğutma kötüleşir.",
+        "Lenovo'nun LOQ 15AHP10 ve 15IRX10 servis kılavuzunda tam ölçü yazıyor: tabaka kalınlığı 0,25 milimetre. İşlemci ve ekran kartı için toplam macun da modele göre 0,39 ya da 0,45 gram. Yani 4 gramlık küçük bir tüp, böyle bir laptopa yaklaşık on kez yeter.",
+        "Laptoplarda çipin üzerinde metal kapak bulunmaz, yüzey küçük ve açıktadır. Bu yüzden köşeleri boş kalmasın. Arctic'in kuralı da basit: nasıl sürerseniz sürün, bütün yüzey ince bir filmle kaplanmış olmalı."
+      ]
+    },
+    {
+      "h": "Termal macun nasıl yenilenir?",
+      "p": [
+        "Genel sıra bütün laptoplarda benzer, ama kapağın açılışı ve vida yerleri modele göre değişir. Markanızın servis kılavuzunu bulmadan başlamayın."
+      ],
+      "ol": [
+        "Laptopu kapatın, şarj aletini çekin ve soğuması için yaklaşık on dakika bekleyin.",
+        "Alt kapağı açın ve ilk iş olarak batarya kablosunu anakarttan ayırın. Kablodan değil, konektörden tutun.",
+        "Fan kablolarını çıkarın. Soğutucunun vidalarını üzerindeki numara ya da harf sırasıyla, azar azar gevşetin.",
+        "Eski macunu hem çipten hem soğutucudan izopropil alkol ve tüy bırakmayan bir bezle tamamen silin. Eskisinin üstüne yenisini sürmeyin.",
+        "Yeni macunu ince ve eşit bir tabaka halinde sürün. Kenardaki küçük parçalara taşırmayın.",
+        "Bellek çiplerinin üstündeki yumuşak termal pedler yırtılmadıysa yerinde bırakın. Yırtıldıysa aynı kalınlıkta pedle değiştirin.",
+        "Soğutucuyu kaydırmadan oturtun, vidaları sırayla ve azar azar sıkın. Fanı, sonra bataryayı bağlayın."
+      ],
+      "note": "Bataryaya sivri bir şey batırmayın ve bükmeyin. Şişmiş bir batarya görürseniz işi bırakıp laptopu servise götürün."
+    },
+    {
+      "h": "Bu durumlarda kendiniz yapmayın",
+      "list": [
+        "Sıvı metal kullanan laptoplar: Legion Pro 7 gibi bazı üst sınıf oyun modellerinde macun yerine sıvı metal var. Elektrik ilettiği için anakarta damlaması cihazı bozar. Lenovo bunun için ayrı bir servis talimatı yayımlıyor.",
+        "Garantisi süren laptoplar: Önce yetkili servise sorun. Kapağı açarken verdiğiniz hasar garanti dışında kalır.",
+        "İçini ilk kez açacaklar: İnce laptoplarda klavye ve kapak tırnakları kolay kırılır. Tamir masrafı, macun değişiminin birkaç katını bulabilir."
+      ]
+    },
+    {
+      "h": "Serviste macun değişimi ne kadar?",
+      "p": [
+        "Sabit bir fiyat yok, çünkü çoğu yerde fan temizliğiyle birlikte yapılıyor. Hizmet sitesi Armut'ta fan temizliği ve macun değişimi için verilen teklifler Aralık 2026'da 500 ile 2.500 TL arasında görünüyor. Oyun laptopları iki çipli olduğu için bu aralığın üst tarafına yakın çıkar.",
+        "Teklif alırken üç şey sorun: hangi marka macun kullanılacak, ekran kartının macunu da yenilenecek mi, termal pedler yırtılırsa ek ücret alınacak mı."
+      ]
+    },
+    {
+      "h": "İşe yarayıp yaramadığını nasıl anlarsınız?",
+      "p": [
+        "Bakımdan önce aynı oyunu 15 dakika oynayıp işlemci ve ekran kartı sıcaklığını not edin. Bakımdan sonra aynı odada, aynı oyunla tekrarlayın. Karşılaştırma ancak böyle anlamlı olur.",
+        "Sıcaklık düşmediyse ya da iki ölçüm arasında artış varsa soğutucu düzgün oturmamış olabilir. Servise yaptırdıysanız ölçümleri gösterip yeniden bakmalarını isteyin."
+      ],
+      "linkler": [
+        {
+          "t": "Laptop fan sesi nasıl azaltılır?",
+          "u": "laptop-fan-sesi-nasil-azaltilir.html"
+        },
+        {
+          "t": "Yavaş laptop nasıl hızlandırılır?",
+          "u": "yavas-laptop-nasil-hizlandirilir.html"
+        },
+        {
+          "t": "Laptopa RAM nasıl takılır?",
+          "u": "laptop-ram-nasil-takilir.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Termal macun yerine diş macunu ya da krem kullanılır mı?",
+      "a": "Hayır. Kısa sürede kurur, içindeki su ve tuzlar metali aşındırabilir ya da kısa devre yapabilir. Küçük bir tüp gerçek macun, bozulan anakartın yanında çok ucuz kalır."
+    },
+    {
+      "q": "Eski macunun üstüne yenisi sürülür mü?",
+      "a": "Sürülmez. Eski macun iki yüzeyden de tamamen silinmeli. Kalan parçalar tabakayı kalınlaştırır ve arada hava bırakır."
+    },
+    {
+      "q": "Termal macun elektrik iletir mi?",
+      "a": "Arctic MX-6 ve Noctua NT-H2 gibi yaygın macunlar iletmez. Sıvı metal ise iletir, bu yüzden ayrı bir ustalık ister."
+    },
+    {
+      "q": "Açılmış tüp ne kadar dayanır?",
+      "a": "Noctua, kapağı açılmış NT-H1 ve NT-H2 için 2 yıla kadar kullanım öneriyor. Kapağı sıkı kapatın ve oda sıcaklığında, güneş görmeyen yerde tutun."
+    },
+    {
+      "q": "Termal macun değişince oyunlarda FPS artar mı?",
+      "a": "Laptop daha önce aşırı ısındığı için yavaşlıyorsa artabilir. Zaten serin çalışan bir laptopta fark görmezsiniz."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Noctua: Termal macun ne zaman yenilenmeli?",
+      "u": "https://www.noctua.at/en/support/faqs/when-is-it-necessary-to-reapply-noctua-thermal-pastes"
+    },
+    {
+      "t": "Noctua: Açılmış macunun kullanım süresi",
+      "u": "https://www.noctua.at/en/support/faqs/how-long-can-i-use-the-thermal-paste-once-opened"
+    },
+    {
+      "t": "Arctic: Termal macun ne kadar dayanır?",
+      "u": "https://www.arctic.de/us/faq/detail/how-long-does-our-thermal-paste-last"
+    },
+    {
+      "t": "Arctic: Termal macun nasıl sürülür?",
+      "u": "https://www.arctic.de/us/faq/detail/how-do-i-apply-thermal-paste"
+    },
+    {
+      "t": "Arctic: Termal arayüz ürünleri ve değişim aralığı",
+      "u": "https://www.arctic.de/us/products/thermal-interface/"
+    },
+    {
+      "t": "Lenovo LOQ 15AHP10 ve 15IRX10 servis kılavuzu (PDF)",
+      "u": "https://www.campuspoint.de/media/custom/upload/File-1749740855.pdf"
+    },
+    {
+      "t": "Lenovo: Legion Pro 7 sıvı metal servis talimatı (PDF)",
+      "u": "https://download.lenovo.com/km/media/attachment/Legion%20Pro%207%20Intel%20Liquid%20Metal%20Removal%20Application%20SOP%2020230222.pdf"
+    },
+    {
+      "t": "Armut: Fan temizliği ve termal macun değişimi teklifleri",
+      "u": "https://armut.com/fiyatlari/fan-temizligi-ve-termal-macun-degisimi_188"
+    }
+  ],
+  "updated": "2026-12-30"
+}

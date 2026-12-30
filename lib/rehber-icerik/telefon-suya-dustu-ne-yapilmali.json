@@ -1,0 +1,152 @@
+{
+  "slug": "telefon-suya-dustu-ne-yapilmali",
+  "title": "Telefon Suya Düştü: İlk 10 Dakikada Ne Yapmalı?",
+  "description": "Suya düşen telefonu kapatma, durulama, kurutma ve şarj etme kuralları. Pirinç işe yarar mı, ne kadar beklenir, garanti karşılar mı?",
+  "tldr": "Telefonu hemen çıkarıp kapatın, kılıfını ve SIM kartını sökün, kuru bezle silin ve şarja takmayın. Pirince koymayın, saç kurutma makinesi tutmayın. Tuzlu ya da şekerli sıvıya düştüyse ve telefon suya dayanıklıysa 1 ila 3 dakika temiz suyla durulayın. Çalışıyor görünse bile servise kontrol ettirin.",
+  "intro": [
+    "Suya düşen telefona asıl zararı çoğu zaman su değil, suyun içindeyken verilen elektrik yapar. Bu yüzden telefonu çıkarınca ilk refleks olan \"açılıyor mu diye bak, şarja tak\" en kötü seçenektir.",
+    "Aşağıdaki adımları Samsung ve Apple'ın kendi destek sayfalarından derledik. İki marka bazı noktalarda farklı şey söylüyor, onları da ayrıca belirttik."
+  ],
+  "sections": [
+    {
+      "h": "İlk 10 dakika: sırayla yapılacaklar",
+      "ol": [
+        "Telefonu sudan çıkarın. Şarjdaysa önce adaptörü prizden çekin, ıslak elle kabloya dokunmayın.",
+        "Hemen kapatın. Pili çıkmayan Samsung modellerinde ses kısma ve yan tuşu birlikte 3-4 saniye basılı tutun.",
+        "Kılıfı, SIM kartı ve varsa hafıza kartını çıkarın.",
+        "Yumuşak, kuru ve tüy bırakmayan bir bezle dışını silin. Bağlantı girişini aşağı tutup avucunuza hafifçe vurarak suyu akıtın.",
+        "Serin ve hava akımı olan bir yere bırakın. Doğrudan güneşe koymayın, soğuk hava üfleyen bir vantilatör kullanabilirsiniz.",
+        "Kurumadan açmayın, kablo takmayın."
+      ],
+      "note": "Telefon ısınıyor, şişiyor ya da koku yayıyorsa yanından uzaklaşın, şarja takmayın ve doğrudan servise danışın. Bataryaya su girmiş olabilir."
+    },
+    {
+      "h": "Hangi sıvıya düştü? Durulama buna bağlı",
+      "p": [
+        "Deniz suyu ve meyve suyu, çeşme suyundan çok daha tehlikelidir. Kuruyunca geriye tuz ve şeker bırakır, bunlar da içerideki metali yemeye devam eder."
+      ],
+      "table": {
+        "head": [
+          "Sıvı",
+          "Suya dayanıklı telefon (IP67, IP68)",
+          "Dayanıklılığı olmayan telefon"
+        ],
+        "rows": [
+          [
+            "Temiz su",
+            "Silip kurutun",
+            "Kapatın, silin, servise götürün"
+          ],
+          [
+            "Deniz ya da havuz suyu",
+            "1-3 dakika temiz suda durulayın, sonra kurutun",
+            "Durulamayın, kapatıp servise götürün"
+          ],
+          [
+            "Çay, kahve, kola, meyve suyu",
+            "1-3 dakika temiz suda durulayın, sonra kurutun",
+            "Durulamayın, kapatıp servise götürün"
+          ],
+          [
+            "Sabunlu su, parfüm, güneş kremi",
+            "1-3 dakika temiz suda durulayın, sonra kurutun",
+            "Kapatın, silin, servise götürün"
+          ]
+        ]
+      },
+      "note": "Samsung'un güncel destek sayfası durulama adımını yalnızca suya dayanıklı modeller için veriyor. Ekranı çatlamış ya da daha önce açılmış bir telefon artık suya dayanıklı sayılmaz, onu durulamayın."
+    },
+    {
+      "h": "Pirinç neden işe yaramıyor?",
+      "p": [
+        "Apple destek sayfasında açıkça \"iPhone'u pirinç torbasına koymayın\" diyor. Gerekçesi, küçük pirinç parçalarının telefona zarar verebilmesi. Toz ve nişasta şarj girişine dolar, içerideki su ise yerinde kalır.",
+        "Aynı listede iki uyarı daha var: dışarıdan ısı kaynağı ve basınçlı hava kullanmayın. Saç kurutma makinesi contaları gevşetir, basınçlı hava suyu daha içeri iter."
+      ],
+      "list": [
+        "Samsung bazı destek sayfalarında şarj girişini kulak çubuğuyla kurulamayı öneriyor.",
+        "Apple ise iPhone'un girişine kulak çubuğu ya da peçete sokmayın diyor.",
+        "Emin değilseniz girişe hiçbir şey sokmayın, kendi haline bırakın."
+      ]
+    },
+    {
+      "h": "Ne kadar beklemeli, ne zaman şarj etmeli?",
+      "p": [
+        "Apple, sıvı uyarısı çıkan iPhone'larda en az 30 dakika beklemeyi, uyarı sürerse kurumanın 24 saati bulabileceğini söylüyor. Bu süre yalnızca şarj girişinin ıslandığı durumlar içindir.",
+        "Telefon suyun içinde kaldıysa bir gün beklemek daha güvenli. Uyarı ekrandayken şarjı zorlamayın: Apple, ıslak girişten şarjın pimleri aşındırıp kalıcı hasar verebileceğini belirtiyor."
+      ],
+      "linkler": [
+        {
+          "t": "IP68 ne anlama geliyor, neye karşı korumuyor?",
+          "u": "ip-koruma-sinifi-nedir.html"
+        }
+      ]
+    },
+    {
+      "h": "Telefon çalışıyor, yine de servise gitmeli mi?",
+      "p": [
+        "Evet. Samsung, normal çalışıyor görünse bile suya temas eden telefonun servis merkezinde incelenmesini öneriyor. Paslanma günler, bazen haftalar sonra belirti verir: önce hoparlör boğuklaşır, sonra şarj kesilir.",
+        "Telefon açılıyorsa beklemeden yedek alın. İki hafta sonra açılmayabilir."
+      ],
+      "linkler": [
+        {
+          "t": "Android telefon nasıl yedeklenir?",
+          "u": "android-telefon-yedekleme-nasil-yapilir.html"
+        },
+        {
+          "t": "Ekranı kırık ya da açılmayan telefondan veri alma",
+          "u": "ekrani-kirik-telefondan-veri-alma.html"
+        }
+      ]
+    },
+    {
+      "h": "Garanti sıvı hasarını karşılar mı?",
+      "p": [
+        "Çoğunlukla hayır. Apple'ın Türkçe destek sayfası, sıvı hasarı için yapılacak servisin bir yıllık sınırlı garantiye girmediğini yazıyor. iPhone'larda SIM yuvasının ya da şarj girişinin içinde, suya değince renk değiştiren bir gösterge bulunur, servis buna bakar.",
+        "Telefon IP68 olsa bile durum aynıdır. IP sınıfı laboratuvar testidir, garanti sözü değildir. Telefonunuz için ek koruma paketi ya da sigorta aldıysanız sıvı hasarını kapsayıp kapsamadığına poliçeden bakın."
+      ],
+      "linkler": [
+        {
+          "t": "Tamir mi, yeni telefon mu? Hesaplama aracı",
+          "u": "tamir-mi-yeni-telefon-mu.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Suya düşen telefon kaç saat sonra açılır?",
+      "a": "Şarj girişi ıslandıysa en az 30 dakika, telefon suyun içinde kaldıysa bir gün bekleyin. Suya dayanıklı olmayan modellerde Samsung, kurusa bile servise göstermeden açmamayı öneriyor."
+    },
+    {
+      "q": "Telefonu tuvalete düşürdüm, nasıl temizlerim?",
+      "a": "Suya dayanıklı bir modelse 1-3 dakika temiz suyla durulayıp kurulayın. Kuruduktan sonra dışını üreticinin izin verdiği yüzde 70'lik izopropil alkollü mendille silebilirsiniz. Eldiven takın ve girişlere sıvı kaçırmayın."
+    },
+    {
+      "q": "Hoparlörden boğuk ses geliyor, düzelir mi?",
+      "a": "Hoparlör ızgarasında su kalmıştır, kuruyunca çoğu zaman düzelir. Bir iki gün sonra hâlâ boğuksa servise gösterin."
+    },
+    {
+      "q": "Kablosuz şarj kullanabilir miyim?",
+      "a": "Yalnızca şarj girişi nemliyse ve telefonun arkası tamamen kuruysa kullanılabilir. Telefon suya batmışsa hiçbir şekilde şarj etmeyin."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Samsung: Suya temas eden Galaxy cihazı koruma",
+      "u": "https://www.samsung.com/pk/support/mobile-devices/protect-galaxy-device-after-water-exposure/"
+    },
+    {
+      "t": "Samsung: Telefonum suya düştü",
+      "u": "https://www.samsung.com/sa_en/support/mobile-devices/i-dropped-my-device-in-water/"
+    },
+    {
+      "t": "Apple: iPhone'da sıvı algılama uyarısı",
+      "u": "https://support.apple.com/en-me/102643"
+    },
+    {
+      "t": "Apple: Sıvı hasarı garanti kapsamında değildir",
+      "u": "https://support.apple.com/tr-tr/HT3302"
+    }
+  ],
+  "updated": "2026-12-30"
+}

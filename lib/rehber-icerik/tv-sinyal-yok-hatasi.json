@@ -1,0 +1,185 @@
+{
+  "slug": "tv-sinyal-yok-hatasi",
+  "title": "TV'de \"Sinyal Yok\" Yazıyor: Nedeni ve Çözümü",
+  "description": "Televizyonda sinyal yok hatası neden çıkar? Kaynak, HDMI, uydu alıcısı ve çanak için kontrol sırası, HDMI kablo testi ve Türksat frekansları.",
+  "tldr": "\"Sinyal yok\" yazısı televizyonun çalıştığını, ama seçili girişten yayın gelmediğini söyler. Önce kumandadaki Kaynak tuşundan doğru girişi seçin. Sonra bağlı cihazın açık olduğuna bakın, HDMI kablosunu iki uçtan çıkarıp 10 saniye sonra takın. Yalnızca uydu kanalları yoksa sorun kanal listesinde ya da çanaktadır.",
+  "intro": [
+    "Bu uyarıyı gören çoğu kişi televizyonun bozulduğunu düşünür. Aslında tam tersi: ekran yazıyı gösterebiliyorsa panel ve anakart ayakta demektir. Eksik olan, televizyona gelen görüntü.",
+    "En sık neden de şaşırtıcı derecede basit. Biri kumandada yanlış tuşa basmış ve televizyon boş bir girişe geçmiştir."
+  ],
+  "sections": [
+    {
+      "h": "Ekrandaki yazı hangi girişi söylüyor?",
+      "p": [
+        "Uyarının yanında genellikle girişin adı da yazar. Oradan başlamak zaman kazandırır."
+      ],
+      "table": {
+        "head": [
+          "Ekranda görünen",
+          "Anlamı",
+          "İlk yapılacak"
+        ],
+        "rows": [
+          [
+            "HDMI 1 / HDMI 2: Sinyal yok",
+            "Kutu, konsol ya da bilgisayardan görüntü gelmiyor",
+            "Cihaz açık mı, doğru HDMI seçili mi?"
+          ],
+          [
+            "Uydu: Sinyal yok (tüm kanallar)",
+            "Çanak, kablo ya da LNB",
+            "Televizyonun arkasındaki uydu kablosunu sıkın"
+          ],
+          [
+            "Uydu: Sinyal yok (bazı kanallar)",
+            "Kanalın frekansı değişmiş",
+            "Kanal listesini güncelleyin"
+          ],
+          [
+            "AV ya da Bileşen: Sinyal yok",
+            "Televizyon kullanılmayan eski girişte",
+            "Kaynak tuşuyla girişi değiştirin"
+          ],
+          [
+            "Netflix açılıyor, kanallar yok",
+            "Televizyon sağlam, yayın hattında sorun var",
+            "Uydu ya da kutu bağlantısına bakın"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "HDMI'da sinyal yoksa: yedi adım",
+      "p": [
+        "Samsung'un destek sayfasındaki sıra her markada işe yarar. Her adımdan sonra görüntüye bakın, geldiyse durun."
+      ],
+      "ol": [
+        "Kutunun, konsolun ya da bilgisayarın açık olduğundan emin olun. Uyku modundaki cihaz görüntü göndermez.",
+        "Kaynak menüsünden kablonun takılı olduğu HDMI girişini seçin. Numara, girişin yanında yazar.",
+        "HDMI kablosunu iki uçtan da çıkarın, 10 saniye bekleyip sıkıca takın.",
+        "Televizyonun ve cihazın fişini en az 10 saniye çekin, sonra önce televizyonu açın.",
+        "Kabloyu başka bir HDMI girişine takıp kaynağı da ona göre değiştirin.",
+        "Başka bir HDMI kablosu deneyin.",
+        "Cihazı ve kabloyu başka bir televizyonda deneyin. Orada da çalışmıyorsa sorun televizyonda değildir."
+      ],
+      "note": "Yeni Samsung televizyonlarda hazır bir test var: Ayarlar > Destek > Cihaz Bakımı > Kendi Kendine Tanılama altındaki HDMI sorun giderme. Menü adları modele göre değişebilir."
+    },
+    {
+      "h": "Uydu kanallarında sinyal yoksa",
+      "p": [
+        "Yalnızca bazı kanallar gittiyse çanağa dokunmayın. Türksat 3A'daki yayınlar 16 Ağustos 2026'da diğer uydulara taşındı ve yüzlerce kanalın frekansı değişti. Listesi o tarihten beri yenilenmeyen televizyonlarda bu uyarı hâlâ çıkıyor.",
+        "TKGS destekli televizyonlar listeyi kendisi günceller. Desteklemeyenlerde aşağıdaki değerlerden birini girip Şebeke Taraması'nı açık seçerek arama başlatın."
+      ],
+      "table": {
+        "head": [
+          "Ayar",
+          "1. seçenek",
+          "2. seçenek"
+        ],
+        "rows": [
+          [
+            "Frekans",
+            "12380 MHz",
+            "12423 MHz"
+          ],
+          [
+            "Polarizasyon",
+            "Dikey (V)",
+            "Yatay (H)"
+          ],
+          [
+            "Sembol oranı",
+            "27500",
+            "30000"
+          ],
+          [
+            "FEC",
+            "3/4",
+            "3/4"
+          ]
+        ]
+      },
+      "linkler": [
+        {
+          "t": "Kayıp kanalları adım adım geri getirme",
+          "u": "tv-kanal-frekans-arama-neden-onemli.html"
+        }
+      ]
+    },
+    {
+      "h": "Bütün kanallar gittiyse",
+      "list": [
+        "Yağmur ya da kar yağıyorsa bekleyin. Hava açılınca yayın kendiliğinden döner.",
+        "Televizyonun arkasındaki vidalı uydu kablosunu elle sıkın. Ortadaki ince bakır tel eğilmiş ya da kırılmış olmasın.",
+        "Apartmanda merkezi sistem varsa komşuya sorun. Onda da yoksa sorun binadadır, yöneticiye haber verin.",
+        "Kendi çanağınız varsa ve rüzgârdan sonra gittiyse çanak kaymış olabilir. Çatıya kendiniz çıkmayın, uyducu çağırın."
+      ]
+    },
+    {
+      "h": "Görüntü gidip geliyorsa",
+      "p": [
+        "Sinyal birkaç dakikada bir kesiliyorsa önce kabloyu düşünün. 4K ve 120 Hz görüntü, eski HDMI kablolarının taşıyabileceğinden fazla veri ister. Cihazın çıkışını geçici olarak 1080p'ye düşürün, kesilme bitiyorsa kabloyu yenileyin.",
+        "Bilgisayardan bağlanıyorsanız televizyonun desteklemediği bir çözünürlük ya da tazeleme hızı da aynı uyarıyı verir. Windows'ta Ayarlar > Sistem > Ekran bölümünden 60 Hz seçin."
+      ],
+      "linkler": [
+        {
+          "t": "HDMI 2.1 ve 120 Hz kime gerekli?",
+          "u": "tv-120-hz-hdmi-2-1-oyun-konsolu.html"
+        },
+        {
+          "t": "Laptop harici ekrana nasıl bağlanır?",
+          "u": "laptop-harici-ekrana-nasil-baglanir.html"
+        }
+      ]
+    },
+    {
+      "h": "Ne zaman servis çağırmalı?",
+      "p": [
+        "Hiçbir HDMI girişi, çalıştığından emin olduğunuz bir cihaz ve kabloyla görüntü vermiyorsa giriş kartı arızalı olabilir. Televizyonda ses var ama ekran tamamen karanlıksa bu ayrı bir sorundur, aşağıdaki rehbere geçin."
+      ],
+      "linkler": [
+        {
+          "t": "TV'de ses var görüntü yok: ne yapmalı?",
+          "u": "tv-ses-var-goruntu-yok.html"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "TV'de sinyal yok ama kablo takılı, neden?",
+      "a": "Kablo takılı olsa da televizyon başka bir girişe bakıyor olabilir. Kaynak menüsünden kablonun takılı olduğu girişi seçin. Doğruysa bağlı cihaz kapalı ya da uyku modundadır."
+    },
+    {
+      "q": "Uydu alıcısı açık, televizyon yine sinyal yok diyor.",
+      "a": "Alıcı televizyona HDMI ile bağlıysa kaynak Uydu değil HDMI olmalı. Uydu kaynağı yalnızca çanak kablosu doğrudan televizyona girdiğinde kullanılır."
+    },
+    {
+      "q": "Fabrika ayarlarına dönmek çözer mi?",
+      "a": "Son çare olarak denenebilir, ama kanal listenizi ve uygulama girişlerinizi siler. Önce kablo ve kaynak adımlarını bitirin."
+    },
+    {
+      "q": "Yağmurda sinyal gitmesi normal mi?",
+      "a": "Şiddetli yağışta kısa kesintiler olabilir. Her hafif yağmurda gidiyorsa çanak ayarı sınırdadır, bir uyducuya baktırın."
+    }
+  ],
+  "sources": [
+    {
+      "t": "Samsung: TV HDMI cihazını neden algılamıyor?",
+      "u": "https://www.samsung.com/ae/support/tv-audio-video/why-my-samsung-tv-doesnt-detect-a-device-connected-via-hdmi/"
+    },
+    {
+      "t": "Samsung Türkiye: Televizyonda kanal ayarları",
+      "u": "https://www.samsung.com/tr/support/tv-audio-video/how-can-i-adjust-channel-settings-on-samsung-tv/"
+    },
+    {
+      "t": "Arçelik: Türksat frekans değişikliği ve kanal güncelleme",
+      "u": "https://www.arcelik.com.tr/blog/turksat-frekans-degisikligi-kanal-guncelleme"
+    },
+    {
+      "t": "Dünya: Türksat 3A'dan sonra yeni frekanslar",
+      "u": "https://www.dunya.com/gundem/turksat-3a-devri-kapandi-kanallar-degisti-iste-yeni-frekanslar-haberi-836392"
+    }
+  ],
+  "updated": "2026-12-30"
+}

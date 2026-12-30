@@ -1582,6 +1582,7 @@ n64|p15	beats-studio-pro-vs-apple-airpods-5-ve-kablosuz-sarj-k-73a7e20c22d4.html
 n64|n65	beats-studio-pro-vs-bose-quietcomfort-headphones-9074a09d6d07.html
 n64|n67	beats-studio-pro-vs-philips-fidelio-l4-3ecc78c023fd.html
 n64|rz06	beats-studio-pro-vs-razer-barracuda-pro-264baa30d59e.html
+n64|rz10	beats-studio-pro-vs-razer-kraken-kitty-v3-pro-7d8aa0920cf7.html
 n64|ss08	beats-studio-pro-vs-steelseries-arctis-gamebuds-324bd9e91fb8.html
 n64|ss01	beats-studio-pro-vs-steelseries-arctis-nova-elite-2c156bcfe7af.html
 tvsearch020|tvsearch021	beko-b43-e-895-a-vs-beko-b50k-790g-50e4c82f842b.html
@@ -4719,6 +4720,7 @@ g32|g42	hyperx-cloud-jet-vs-razer-hammerhead-hyperspeed-tws-e1753b455e5a.html
 g32|rz13	hyperx-cloud-jet-vs-razer-kaira-hyperspeed-aa337a036e35.html
 g32|n47	hyperx-cloud-jet-vs-samsung-galaxy-buds-fe-028eb0fa0291.html
 g32|n68	hyperx-cloud-jet-vs-shokz-openfit-air-833c6a423a4e.html
+g32|p13	hyperx-cloud-jet-vs-sony-wh-ch520-0835ad3bc698.html
 g32|ss10	hyperx-cloud-jet-vs-steelseries-arctis-7x-wireless-68639da397ab.html
 g32|ss07	hyperx-cloud-jet-vs-steelseries-arctis-nova-5-wireless-dabe6694d173.html
 g32|h19	hyperx-cloud-jet-vs-wh-1000xm4-fb8bcee94092.html
@@ -5284,6 +5286,7 @@ p06|p08	jbl-tune-730bt-vs-jbl-wave-buds-2-1be86d389790.html
 p06|y36	jbl-tune-730bt-vs-x3-8814d23c2256.html
 n58|p15	jbl-tune-770nc-vs-apple-airpods-5-ve-kablosuz-sarj-k-8d613125013d.html
 n58|n64	jbl-tune-770nc-vs-beats-studio-pro-cd13fbd77c8b.html
+n58|p12	jbl-tune-770nc-vs-jbl-soundgear-clips-ea61022addf6.html
 n58|p09	jbl-tune-770nc-vs-jbl-tune-beam-2-0af277749d9a.html
 n58|n67	jbl-tune-770nc-vs-philips-fidelio-l4-120b64377ac1.html
 n58|rz05	jbl-tune-770nc-vs-razer-barracuda-x-chroma-8c12b4b588b0.html
@@ -5291,6 +5294,7 @@ n58|rz04	jbl-tune-770nc-vs-razer-blackshark-v2-hyperspeed-2513c36ae4af.html
 n58|rz10	jbl-tune-770nc-vs-razer-kraken-kitty-v3-pro-b52745650066.html
 n58|x5	jbl-tune-770nc-vs-redmi-buds-5-4fcc11711ae2.html
 n58|ss10	jbl-tune-770nc-vs-steelseries-arctis-7x-wireless-c10e5ff1c778.html
+n58|ss08	jbl-tune-770nc-vs-steelseries-arctis-gamebuds-9f3fb7c2e28b.html
 n58|ss07	jbl-tune-770nc-vs-steelseries-arctis-nova-5-wireless-be3225957e00.html
 p09|p24	jbl-tune-beam-2-vs-anker-soundcore-p40i-cc5fc2d3b773.html
 p09|p18	jbl-tune-beam-2-vs-honor-choice-earbuds-clip-2-pro-9e572147a772.html
@@ -5307,10 +5311,12 @@ n49|p21	jbl-tune-buds-2-vs-baseus-bowie-ma10-5163e7f77d00.html
 n49|p16	jbl-tune-buds-2-vs-earfun-air-pro-4i-fc5f9326a7f8.html
 n49|n52	jbl-tune-buds-2-vs-huawei-freebuds-se-3-d285c5da48eb.html
 n49|n51	jbl-tune-buds-2-vs-huawei-freebuds-se-4-anc-47802643436e.html
+n49|p25	jbl-tune-buds-2-vs-jbl-tune-660nc-7c5fda0f51eb.html
 n49|p07	jbl-tune-buds-2-vs-jbl-tune-680bt-nc-7517a32babf2.html
 n49|p10	jbl-tune-buds-2-vs-jbl-wave-beam-2-12691c649a24.html
 n49|n72	jbl-tune-buds-2-vs-jbl-wave-flex-9511d5a90474.html
 n49|p03	jbl-tune-buds-2-vs-qcy-melobuds-pro-ht08-742f08a88dcf.html
+n49|rz04	jbl-tune-buds-2-vs-razer-blackshark-v2-hyperspeed-d7a03f8d0400.html
 n49|p13	jbl-tune-buds-2-vs-sony-wh-ch520-3ad052850cc0.html
 n49|ss06	jbl-tune-buds-2-vs-steelseries-arctis-nova-1-01830db441ee.html
 p10|p21	jbl-wave-beam-2-vs-baseus-bowie-ma10-878e6516c94b.html
@@ -5859,6 +5865,7 @@ lenovo-yoga-smart-tab|t24	lenovo-yoga-smart-tab-vs-apple-ipad-pro-13-m5-a9c91c6f
 len_yoga_tab_plus_g2|samsung-galaxy-tab-s6	lenovo-yoga-tab-plus-gen-2-vs-samsung-galaxy-tab-s6-062caac3e83f.html
 len_yoga_tab_plus_g2|samsung-galaxy-tab-s6-lite-2020	lenovo-yoga-tab-plus-gen-2-vs-samsung-galaxy-tab-s6-lite-2020-0c44c406a2f5.html
 len_yoga_tab_plus_g2|tcl_tab_a1_plus_nxtpaper	lenovo-yoga-tab-plus-gen-2-vs-tcl-tab-a1-plus-nxtpaper-6fc2b255db03.html
+lenovo-yoga-tab|ree_a11s	lenovo-yoga-tab-vs-reeder-a11s-997791d2da2d.html
 lenovo-yoga-tab|sam_a9plus	lenovo-yoga-tab-vs-samsung-galaxy-tab-a9-67c33add17f1.html
 lenovo-yoga-tab|x28	lenovo-yoga-tab-vs-samsung-galaxy-tab-s9-fe-f9f169b303a4.html
 lenovo-yoga-tab|t48	lenovo-yoga-tab-vs-xiaomi-redmi-pad-se-2146553b1080.html
@@ -6160,6 +6167,7 @@ g31|g43	logitech-g321-lightspeed-vs-havit-gamenote-fuxi-h7-6350334fe09b.html
 g31|g36	logitech-g321-lightspeed-vs-havit-gamenote-h2015-pro-f60bb81ecac4.html
 g31|p18	logitech-g321-lightspeed-vs-honor-choice-earbuds-clip-2-pro-41e7c0b62a68.html
 g31|g48	logitech-g321-lightspeed-vs-hyperx-cloud-earbuds-iii-s-e80b796a5c11.html
+g31|p07	logitech-g321-lightspeed-vs-jbl-tune-680bt-nc-c55c1e3c5f6d.html
 g31|n58	logitech-g321-lightspeed-vs-jbl-tune-770nc-3965a3a85231.html
 g31|p09	logitech-g321-lightspeed-vs-jbl-tune-beam-2-32ecb17bb6a5.html
 g31|n49	logitech-g321-lightspeed-vs-jbl-tune-buds-2-bbd25e6907e1.html
@@ -9481,6 +9489,8 @@ sam_a8|sam_s6lite24	samsung-galaxy-tab-a8-vs-samsung-galaxy-tab-s6-lite-2024-863
 sam_a8|t27	samsung-galaxy-tab-a8-vs-xiaomi-pad-7-297e4722e9e6.html
 sam_a8|xia_redmise87	samsung-galaxy-tab-a8-vs-xiaomi-redmi-pad-se-8-7-a373cfcb63a7.html
 y46|y49	samsung-galaxy-tab-a9-vs-amazon-fire-hd-10-6f2493fb24fb.html
+sam_a9plus|t50	samsung-galaxy-tab-a9-vs-honor-pad-9-d3ae1f53bb2b.html
+sam_a9plus|t54	samsung-galaxy-tab-a9-vs-huawei-matepad-11-5-s-papermatte-111fcbabb6c3.html
 sam_a9plus|t37	samsung-galaxy-tab-a9-vs-samsung-galaxy-tab-s10-lite-a120e5dbf438.html
 sam_a9plus|t27	samsung-galaxy-tab-a9-vs-xiaomi-pad-7-a1c1d2324ed9.html
 sam_a9plus|t29	samsung-galaxy-tab-a9-vs-xiaomi-pad-8-03695aeec511.html
@@ -10149,6 +10159,7 @@ g29|n70	steelseries-arctis-nova-3x-wireles-vs-soundpeats-capsule3-pro-23c5e1e609
 g29|ss04	steelseries-arctis-nova-3x-wireles-vs-steelseries-arctis-nova-3-wireless-9a7edeeca50b.html
 g03|p02	steelseries-arctis-nova-5-wireless-vs-anker-soundcore-p31i-r60i-8edab0268094.html
 g03|p24	steelseries-arctis-nova-5-wireless-vs-anker-soundcore-p40i-daa1ea2a1b98.html
+g03|n04	steelseries-arctis-nova-5-wireless-vs-galaxy-buds-core-5ebabd8d58d5.html
 g03|g12	steelseries-arctis-nova-5-wireless-vs-hyperx-cloud-alpha-2-wireless-2d8a21fafb52.html
 g03|g10	steelseries-arctis-nova-5-wireless-vs-hyperx-cloud-iii-wireless-989ee5729f08.html
 g03|p11	steelseries-arctis-nova-5-wireless-vs-jbl-endurance-peak-4-cf4dd4de650c.html
@@ -10529,6 +10540,7 @@ tv36|y59	tcl-55p8l-vs-tcl-65c655-9459cb14ad69.html
 tv36|tv4	tcl-55p8l-vs-tcl-65p8l-d9786b451358.html
 tv36|tv42	tcl-55p8l-vs-tcl-65q6c-5b5af93e2754.html
 tv36|tv47	tcl-55p8l-vs-tcl-65t61c-5afbefed288c.html
+tv36|tv7	tcl-55p8l-vs-tcl-75p8l-787802be072a.html
 tv36|tvbrand013	tcl-55p8l-vs-toshiba-55ql5d63dt-11db5a39f2b5.html
 tv36|x9	tcl-55p8l-vs-xiaomi-tv-a-pro-55-3f19341dac44.html
 tv36|tvbrand016	tcl-55p8l-vs-xiaomi-tv-a-pro-75-2026-455113297d25.html
@@ -10643,6 +10655,7 @@ tr_tcl_65c7l|tvsearch025	tcl-65c7l-vs-toshiba-70qa5d63dt-92c8736adc91.html
 tr_tcl_65c7l|tvbrand016	tcl-65c7l-vs-xiaomi-tv-a-pro-75-2026-77ae0f432fcf.html
 tr_tcl_65c7l|tvsearch060	tcl-65c7l-vs-xiaomi-tv-max-85-2025-f7d4a18c28b0.html
 tr_tcl_65c7l|tvsearch059	tcl-65c7l-vs-xiaomi-tv-s-pro-mini-led-75-2026-af98976fa573.html
+tv29|tv5	tcl-65c8l-vs-iffalcon-55u95a-3913cc8ba447.html
 tv29|tvpop021	tcl-65c8l-vs-iffalcon-85u95a-c53aa4482cf3.html
 tv29|tv33	tcl-65c8l-vs-lg-oled65b65la-5147a6961981.html
 tv29|tv38	tcl-65c8l-vs-philips-55oled760-daad394c3051.html
@@ -10730,15 +10743,18 @@ tv10|tvpop035	tcl-65t8d-vs-philips-55mled810-d6a42d69ced1.html
 tv10|tvpop029	tcl-65t8d-vs-philips-75mled810-b7437e73b180.html
 tv10|tvbrand005	tcl-65t8d-vs-profilo-55pa545eqg-a3f1ee9a6b09.html
 tv10|tv41	tcl-65t8d-vs-samsung-50u8000f-ac8369cb6114.html
+tv10|tv2	tcl-65t8d-vs-samsung-55qn80f-a68fd04ae965.html
 tv10|tv55r85h	tcl-65t8d-vs-samsung-55r85h-f11bafa3c8cd.html
 tv10|tv65m80h	tcl-65t8d-vs-samsung-65m80h-65f5b88d2a55.html
 tv10|tv48	tcl-65t8d-vs-samsung-65q7fa-97baa75ca9f2.html
 tv10|tv36	tcl-65t8d-vs-tcl-55p8l-c056edee9879.html
+tv10|tv55t6d	tcl-65t8d-vs-tcl-55t6d-def5692b54d5.html
 tv10|y59	tcl-65t8d-vs-tcl-65c655-b96b141d4ba7.html
 tv10|tv29	tcl-65t8d-vs-tcl-65c8l-a478a05e1772.html
 tv10|tv42	tcl-65t8d-vs-tcl-65q6c-32c60d776e6b.html
 tv10|tv47	tcl-65t8d-vs-tcl-65t61c-b9d0c2d52282.html
 tv10|tv7	tcl-65t8d-vs-tcl-75p8l-2fc70f2be897.html
+tv10|tvsearch025	tcl-65t8d-vs-toshiba-70qa5d63dt-30152056e47c.html
 tv10|x9	tcl-65t8d-vs-xiaomi-tv-a-pro-55-45a4dfecb7f9.html
 tv10|tvsearch059	tcl-65t8d-vs-xiaomi-tv-s-pro-mini-led-75-2026-bcce80d3ac51.html
 tr_tcl_75c6k|tvbrand002	tcl-75c6k-vs-arcelik-a-1065-c-ai-9fc1b147364b.html
@@ -11460,6 +11476,7 @@ p01|p18	xiaomi-redmi-buds-8-pro-vs-honor-choice-earbuds-clip-2-pro-0b8150115c97.
 p01|p11	xiaomi-redmi-buds-8-pro-vs-jbl-endurance-peak-4-a8d9b929001f.html
 p01|p09	xiaomi-redmi-buds-8-pro-vs-jbl-tune-beam-2-1bf789b847ed.html
 p01|rz07	xiaomi-redmi-buds-8-pro-vs-razer-barracuda-351032f2622a.html
+p01|rz03	xiaomi-redmi-buds-8-pro-vs-razer-blackshark-v2-pro-2023-72a871cedb13.html
 p01|rz02	xiaomi-redmi-buds-8-pro-vs-razer-blackshark-v3-x-hyperspeed-f-0e3412a0420d.html
 p01|x22	xiaomi-redmi-buds-8-pro-vs-soundcore-r50i-nc-105fbbf6ada9.html
 p01|xiaomi-redmi-buds-8	xiaomi-redmi-buds-8-pro-vs-xiaomi-redmi-buds-8-25dcd4e13acf.html

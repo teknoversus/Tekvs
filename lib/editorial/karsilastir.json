@@ -1,13 +1,13 @@
 {
  "_aciklama": "Elle yazılmış karşılaştırma değerlendirmeleri. Anahtar: iki ürün id'si, alfabetik sıralı, '|' ile. 'secim' içindeki 'urun' alanı ürün id'sidir. Fiyat yazmıyoruz; güncel fiyat sayfanın üstünde zaten gösteriliyor.",
  "n7|n8": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: iFFALCON 65U95A mı, TCL 65C6K mı?",
   "metin": [
    "Önce sık sorulan soruyu cevaplayalım: iFFALCON, TCL'nin kendi markası. Bu yüzden iki televizyon aynı aileden geliyor ve kâğıt üzerinde birbirine çok benziyor. İkisinde de 65 inç 4K QD-Mini LED panel, 144 Hz yenileme hızı, Dolby Vision ve HDR10+ desteği, HDMI 2.1 girişleri ve Google TV var. Ses tarafında da iki model 30 W çıkış gücünde.",
    "Asıl fark yaşta ve fiyatta. TCL 65C6K, TCL'nin 2025 C6K serisinden; piyasada daha uzun süredir var, kullanıcı yorumu ve yazılım güncellemesi geçmişi daha fazla. iFFALCON 65U95A ise 2026 modeli olarak satılıyor ve genelde benzer donanımı daha uygun fiyata sunmayı hedefliyor. Panel teknolojisi aynı sınıfta olduğu için resim kalitesinde gözle görülür bir fark beklemeyin; iki modelde de yerel karartma sayesinde kontrast iyi, ama OLED seviyesinde siyah yok.",
    "İkisi de VA tipi panel kullanıyor. Bu, karşıdan bakınca güçlü kontrast demek; ama televizyonu yan açılardan izleyecek geniş bir oturma düzeniniz varsa renkler soluklaşabilir. U95A serisi kullanıcıları karanlık sahnelerde zaman zaman iz kalması (ghosting) bildirdi; sonraki yazılım güncellemeleriyle bunun azaldığı belirtiliyor. Kurulumdan sonra güncellemeleri yapmanızı öneririz.",
-   "Stok durumunu da hesaba katın: 24 Aralık 2026'da 65U95A'yı Akakçe ve Cimri'de satan mağaza yoktu, C6K 64.566 TL'den satıştaydı. iFFALCON'un son görülen fiyatı 59.999 TL idi."
+   "Stok durumunu da hesaba katın: 24 Aralık 2026'da 65U95A'yı Akakçe ve Cimri'de satan mağaza yoktu, C6K 64.566 TL'den satıştaydı. 30 Aralık'ta Epey'de de 65U95A için satıcı görünmüyordu, C6K 67.890 TL'ye çıkmıştı. iFFALCON'un son görülen fiyatı 59.999 TL idi."
   ],
   "secim": [
    {
@@ -24,7 +24,9 @@
    "ad": "TCL 65C6K, 65P8L ve iFFALCON 65U95A: 65 inçte hangisi alınır?",
    "url": "../rehber/tcl-65c6k-65p8l-iffalcon-65u95a-hangisi.html"
   },
-  "kisa": "İki televizyonun özellikleri neredeyse aynı, kararı fiyat ve stok verir. 24 Aralık 2026'da iFFALCON 65U95A'yı satan mağaza bulamadık, TCL 65C6K ise kolay bulunuyordu."
+  "kisa": "İki televizyonun özellikleri neredeyse aynı, kararı stok verir. 30 Aralık 2026'da Epey'de iFFALCON 65U95A'yı satan mağaza yoktu, TCL 65C6K 67.890 TL'den satıştaydı.",
+  "seoTitle": "iFFALCON 65U95A mı TCL 65C6K mı? Aynı Televizyon mu",
+  "seoDescription": "iFFALCON, TCL'nin markası. 65U95A ile 65C6K'nın paneli, Hz değeri ve sesi aynı sınıfta. Kalan farklar, stok durumu ve 30 Aralık 2026 fiyatı."
  },
  "h3|s2": {
   "tarih": "2026-12-26",
@@ -342,12 +344,13 @@
   "sonuc": "Saf performans ve pil için POCO F9 Ultra, eksiksiz bir amiral gemisi deneyimi ve uzun güncelleme desteği için Galaxy S25 Ultra."
  },
  "tv35|tv5": {
-  "tarih": "2026-10-18",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: iFFALCON 55U95A mı, TCL 55Q6C mi?",
   "metin": [
    "Önce bilinmesi gereken: iFFALCON, TCL'nin kendi markası. Bu yüzden iki televizyon benzer teknolojiyi kullanıyor. İkisinde de 55 inç 4K QD-Mini LED panel, 144 Hz yenileme hızı, Dolby Vision ve HDR10+ desteği ve 40 W ses çıkışı var.",
    "Bu benzerlik nedeniyle resim kalitesinde gözle görülür bir fark beklemeyin. Mini LED arka aydınlatma sayesinde ikisi de parlak sahnelerde güçlü HDR görüntü veriyor ve standart LED televizyonlardan daha iyi kontrast sunuyor. 144 Hz panel, PS5 ve Xbox ile akıcı oyun için ideal.",
-   "Paneller VA tipinde: karşıdan bakınca kontrast güçlü, yan açılarda renkler biraz soluklaşıyor. U95A serisi kullanıcıları karanlık sahnelerde zaman zaman iz kalması bildirdi; yazılım güncellemeleriyle azaldığı belirtiliyor. Kurulumdan sonra güncellemeleri yapmanızı öneririz."
+   "Paneller VA tipinde: karşıdan bakınca kontrast güçlü, yan açılarda renkler biraz soluklaşıyor. U95A serisi kullanıcıları karanlık sahnelerde zaman zaman iz kalması bildirdi; yazılım güncellemeleriyle azaldığı belirtiliyor. Kurulumdan sonra güncellemeleri yapmanızı öneririz.",
+   "30 Aralık 2026'da Epey'de iFFALCON 55U95A 47.999 TL, TCL 55Q6C 52.999 TL idi. iFFALCON'u tek satıcı listelerken Q6C'yi birkaç mağaza satıyordu. Stok azaldığında iFFALCON'un fiyatı hızla değişebilir."
   ],
   "secim": [
    {
@@ -359,7 +362,10 @@
     "metin": "Aynı özellikleri daha düşük fiyata istiyorsanız. Fiyat farkı belirginse mantıklı seçim bu."
    }
   ],
-  "sonuc": "Bu ikili arasında kararı fiyat verir. Sayfanın üstündeki güncel fiyatlara bakın, hangisi daha ucuzsa onu alın."
+  "sonuc": "Kararı fiyat verir. 30 Aralık'taki 5.000 TL'lik farkla iFFALCON 55U95A, mağaza bolluğu ve kolay iade önemliyse TCL 55Q6C.",
+  "seoTitle": "iFFALCON 55U95A mı TCL 55Q6C mi? Aynı Aile, Farklı Fiyat",
+  "seoDescription": "iFFALCON, TCL'nin kendi markası ve iki televizyonun özellikleri neredeyse aynı. 30 Aralık 2026 fiyatlarıyla hangisi mantıklı, neye dikkat etmeli?",
+  "kisa": "Özellikler neredeyse aynı olduğu için ucuz olanı alın. 30 Aralık 2026'da bu iFFALCON 55U95A idi: 47.999 TL'ye karşı TCL 55Q6C 52.999 TL."
  },
  "tv10|tv42": {
   "tarih": "2026-10-18",
@@ -402,12 +408,27 @@
   "sonuc": "Kâğıt üzerinde Mate X7 daha çok şey sunuyor, ama çoğu kullanıcı için Galaxy Z Fold7 daha az sürprizli bir seçim. Google uygulamalarına bağımlıysanız Fold7, değilseniz ve batarya sizin için önemliyse Mate X7 daha mantıklı."
  },
  "p_huawei_2025_huawei_watch_gt_7|p_huawei_2026_huawei_watch_gt_runner_2": {
-  "tarih": "2026-12-25",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: Huawei Watch GT 7 mi, GT Runner 2 mi?",
   "metin": [
    "İki saat de Huawei'nin HarmonyOS tabanlı GT ailesinden, ikisi de GPS'li ve hem iPhone hem Android telefonlarla çalışıyor. Kataloğumuzdaki fiyatları da neredeyse aynı: GT 7 10.795 TL, GT Runner 2 11.499 TL. Yani bu karşılaştırmada fiyat belirleyici değil; asıl soru saati ne için kullanacağınız.",
-   "GT 7 günlük kullanım odaklı bir akıllı saat: bildirimler, uyku ve sağlık takibi, uzun pil ömrü ve farklı kasa seçenekleri öne çıkıyor. Runner serisi ise adından da anlaşılacağı gibi koşuculara yönelik; daha hafif bir gövde, koşu antrenman planları ve konum doğruluğuna verilen önem bu serinin temel farkı. Haftada birkaç kez düzenli koşuyorsanız ve yarışlara hazırlanıyorsanız GT Runner 2, saati daha çok gündelik hayatta ve iş yerinde takacaksanız GT 7 daha mantıklı. İki modelde de eSIM yok; telefon olmadan arama yapmak istiyorsanız bu ikili size uygun değil."
-  ]
+   "GT 7 günlük kullanım odaklı bir akıllı saat: bildirimler, uyku ve sağlık takibi, uzun pil ömrü ve farklı kasa seçenekleri öne çıkıyor. Runner serisi ise adından da anlaşılacağı gibi koşuculara yönelik; daha hafif bir gövde, koşu antrenman planları ve konum doğruluğuna verilen önem bu serinin temel farkı. Haftada birkaç kez düzenli koşuyorsanız ve yarışlara hazırlanıyorsanız GT Runner 2, saati daha çok gündelik hayatta ve iş yerinde takacaksanız GT 7 daha mantıklı. İki modelde de eSIM yok; telefon olmadan arama yapmak istiyorsanız bu ikili size uygun değil.",
+   "Rakamlar da bu ayrımı destekliyor. GT Runner 2 34,5 gram, GT 7 51,3 gram. Uzun koşuda bilekte bu fark hissedilir. Buna karşılık Huawei verilerine göre GT 7 12 güne, GT Runner 2 7 güne kadar gidiyor. Ekran GT 7'de 1,47 inç, Runner 2'de 1,32 inç. Runner 2'de ayrıca EKG ve derinlik sensörü var. 30 Aralık 2026'da Epey'de GT 7 10.809 TL, GT Runner 2 11.499 TL idi."
+  ],
+  "seoTitle": "Huawei Watch GT 7 mi GT Runner 2 mi? Pil mi, Hafiflik mi",
+  "seoDescription": "GT Runner 2 34,5 gram ve EKG'li, GT 7 ise 12 güne varan pil süresi veriyor. 700 TL fark varken koşan ve koşmayan için hangisi doğru?",
+  "kisa": "Düzenli koşuyorsanız GT Runner 2: 34,5 gramlık gövdesi GT 7'den 17 gram hafif. Koşmuyorsanız GT 7: pili 7 yerine 12 güne kadar dayanıyor ve ekranı daha büyük.",
+  "secim": [
+   {
+    "urun": "p_huawei_2025_huawei_watch_gt_7",
+    "metin": "Saati her gün takıp seyrek şarj etmek ve daha büyük ekran isteyenler."
+   },
+   {
+    "urun": "p_huawei_2026_huawei_watch_gt_runner_2",
+    "metin": "Haftada birkaç gün koşanlar, hafif saat ve EKG ölçümü arayanlar."
+   }
+  ],
+  "sonuc": "Fiyatlar neredeyse aynı olduğu için kullanım amacı karar verir: koşu için GT Runner 2, günlük hayat için GT 7."
  },
  "p_child_010|p_child_012": {
   "tarih": "2026-11-25",
@@ -470,12 +491,13 @@
   "sonuc": "Fiyat farkını kaldırabiliyorsanız POCO X8 her açıdan daha iyi bir telefon. Redmi 17 ise yalnızca bütçe birinci öncelik olduğunda mantıklı."
  },
  "redmi-17|samsung-galaxy-a37-5g": {
-  "tarih": "2026-11-30",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: Redmi 17 mi, Galaxy A37 5G mi?",
   "metin": [
    "Bu ikiliyi karşılaştıranlar genellikle aynı soruyu soruyor: büyük pil mi, daha kaliteli bir telefon mu? Redmi 17, 7.500 mAh pil ve 6,9 inç ekranla pil süresinde rahat önde. Galaxy A37 5G ise 5.000 mAh pille daha sıradan görünse de ekranda, işlemcide ve dayanıklılıkta üst sınıfta.",
    "A37'nin Super AMOLED ekranı 1080p çözünürlükte. Redmi 17'nin 720p LCD paneline göre hem daha net hem de güneş altında daha okunaklı. Exynos 1480 işlemci ve 8 GB RAM, Redmi 17'nin Helio G91-Ultra ve 4 GB RAM'ine kıyasla uygulama açılışlarında ve oyunlarda gözle görülür derecede hızlı. A37 ayrıca 5G, IP68 sertifikası ve 7,4 mm'lik ince kasaya sahip. Redmi 17 4G ile sınırlı ve IP64 seviyesinde, yani yağmur ve sıçramaya dayanıklı ama suya batırılmaya karşı garantisi yok.",
-   "Bir de yazılım desteği var. Samsung, A serisinin yeni modellerine uzun süreli Android ve güvenlik güncellemesi veriyor. Telefonu dört beş yıl kullanmayı düşünüyorsanız bu, satın alma fiyatından daha önemli bir kriter olabilir."
+   "Bir de yazılım desteği var. Samsung, A serisinin yeni modellerine uzun süreli Android ve güvenlik güncellemesi veriyor. Telefonu dört beş yıl kullanmayı düşünüyorsanız bu, satın alma fiyatından daha önemli bir kriter olabilir.",
+   "Fiyata bakarsak Redmi 17 25 Aralık 2026'da Akakçe'de 15.499 TL'den, Galaxy A37 5G 30 Aralık'ta Epey'de 25.549 TL'den başlıyordu. Redmi 17'nin bu fiyattaki sürümü 4 GB RAM ve 128 GB depolamalı. Hafıza kartı takılabiliyor, ama RAM sonradan artmaz ve birkaç uygulama arasında geçiş yaparken sınırını ilk o gösterir."
   ],
   "secim": [
    {
@@ -487,7 +509,10 @@
     "metin": "Daha net bir ekran, daha akıcı bir deneyim ve uzun güncelleme desteği istiyorsanız. Telefonu uzun yıllar kullanacaksanız."
    }
   ],
-  "sonuc": "Günlük kullanım kalitesinde Galaxy A37 5G açık ara önde. Redmi 17 ancak bütçe ya da pil süresi tek kriterse öne geçiyor."
+  "sonuc": "Günlük kullanım kalitesinde Galaxy A37 5G açık ara önde. Redmi 17 ancak bütçe ya da pil süresi tek kriterse öne geçiyor.",
+  "seoTitle": "Redmi 17 mi Galaxy A37 mi? 10 Bin TL Fazlasına Değer mi",
+  "seoDescription": "Redmi 17'de 7.500 mAh pil, A37'de AMOLED ekran, 5G ve IP68 var. Aradaki 10.000 TL kime mantıklı, kim ucuz olanla yetinebilir?",
+  "kisa": "Telefonu üç yıldan uzun kullanacaksanız Galaxy A37 5G: ekranı, işlemcisi ve su dayanıklılığı bir sınıf yukarıda. Bütçe 16.000 TL civarındaysa ve pil öncelikse Redmi 17 işinizi görür."
  },
  "tr_tcl_50c6k|tv22": {
   "tarih": "2026-11-30",
@@ -737,13 +762,13 @@
   "kisa": "Fiyatları yakınsa JBL Tune 530BT alın: 57 yerine 76 saat pil, daha hızlı şarj ve görüşmede daha iyi mikrofon sunuyor. Ses karakteri aynı olduğu için Tune 520BT yalnızca belirgin şekilde ucuzsa mantıklı."
  },
  "n8|tv4": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: TCL 65C6K mı, TCL 65P8L mi?",
   "metin": [
    "Kâğıt üzerinde birbirinin aynı gibi duruyorlar: 65 inç, 4K, QD-Mini LED, 144 Hz, Dolby Vision, HDR10+, Google TV ve dahili uydu alıcısı ikisinde de var. Asıl fark ekranın arkasında.",
    "Mini LED'de görüntüyü belirleyen, ışığın kaç ayrı bölgede kısılabildiği. Stuff'ın incelediği 65 inç C6K'da yaklaşık 242, What Hi-Fi?'ın incelediği 65 inç P8L'de 72 bölge var. Karanlık filmde altyazı ya da ay gibi parlak nesnelerin çevresi P8L'de daha geniş aydınlanıyor. Gündüz izlenen haber ve dizide bu fark küçülüyor.",
    "P8L daha yeni ve ses çıkışı 35 W ile 30 W'lık C6K'nın biraz üstünde. Oyun tarafında ikisi de 4K 120 Hz'lik konsolları karşılıyor.",
-   "Fiyat günden güne değişiyor. P8L 1 Aralık'ta 51.772 TL iken 24 Aralık'ta 64.598 TL'ye çıktı, C6K aynı gün 64.566 TL idi."
+   "Fiyat günden güne değişiyor. P8L 1 Aralık'ta 51.772 TL iken 24 Aralık'ta 64.598 TL'ye çıktı, C6K aynı gün 64.566 TL idi. 30 Aralık'ta Epey'de C6K 67.890 TL, P8L 70.380 TL görünüyordu."
   ],
   "secim": [
    {
@@ -755,20 +780,22 @@
     "metin": "C6K'dan en az 7.000 TL ucuzsa ve televizyonu çoğunlukla gündüz izliyorsanız."
    }
   ],
-  "sonuc": "Fiyatlar eşitken C6K. P8L, eski indirimli fiyatlarına dönerse yeniden düşünülür.",
+  "sonuc": "C6K hem karanlık sahnede önde hem de şu an daha ucuz. P8L, eski indirimli fiyatlarına dönerse yeniden düşünülür.",
   "rehber": {
    "ad": "TCL 65C6K, 65P8L ve iFFALCON 65U95A: 65 inçte hangisi alınır?",
    "url": "../rehber/tcl-65c6k-65p8l-iffalcon-65u95a-hangisi.html"
   },
-  "kisa": "Fiyatlar aynıyken TCL 65C6K alın. Bağımsız testlerde 65 inçte C6K'da yaklaşık 242, P8L'de 72 karartma bölgesi sayıldı, bu da karanlık sahnelerde C6K'yı öne geçiriyor."
+  "kisa": "TCL 65C6K alın. Bağımsız testlerde 65 inçte C6K'da yaklaşık 242, P8L'de 72 karartma bölgesi sayıldı ve 30 Aralık 2026'da C6K 2.500 TL kadar daha ucuzdu.",
+  "seoTitle": "TCL 65C6K mı 65P8L mi? Yeni Olan Neden Daha İyi Değil",
+  "seoDescription": "P8L daha yeni ama 65 inçte C6K'da yaklaşık 242, P8L'de 72 karartma bölgesi sayıldı. Karanlık sahne, ses ve 30 Aralık 2026 fiyatıyla karar."
  },
  "tv5|tv50": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: iFFALCON 55U95A mı, TCL 55C6K mı?",
   "metin": [
    "Başlamadan önce bilinmesi gereken: iFFALCON, TCL'nin kendi markası. Bu yüzden 55U95A ile 55C6K aynı teknoloji ailesinden geliyor. İkisinde de 55 inç 4K QD-Mini LED panel, 144 Hz yenileme hızı, Dolby Vision, HDR10+, Google TV, dahili uydu alıcısı ve 40 W ses var.",
    "TCL 55C6K'nın öne çıktığı yer bağlantı ve HDR ayrıntıları. Katalog verilerinde 4 HDMI girişi, eARC, Ethernet ve Dolby Vision IQ desteği belirtiliyor. Dolby Vision IQ, odanın ışığına göre görüntüyü otomatik ayarlıyor; gündüz aydınlık salonda izleyenler için faydalı. Soundbar ve oyun konsolu gibi birden fazla cihaz bağlayacaksanız C6K'nın bağlantı listesi daha net.",
-   "iFFALCON 55U95A ise aynı panel sınıfını genellikle daha düşük fiyata sunuyor. Paneller VA tipinde: karşıdan izlerken kontrast güçlü, yan açılardan bakınca renkler biraz soluklaşıyor. Bu durum iki model için de geçerli."
+   "iFFALCON 55U95A aynı panel sınıfını daha düşük fiyata sunuyor. 30 Aralık 2026'da Epey'de iFFALCON 47.999 TL, TCL 59.956 TL idi. Bir uyarı: iFFALCON'u o gün tek satıcı listeliyordu, TCL ise birçok mağazada vardı. Sipariş vermeden satıcıyı ve garantiyi kontrol edin. Paneller VA tipinde: karşıdan izlerken kontrast güçlü, yan açılardan bakınca renkler biraz soluklaşıyor. Bu durum iki model için de geçerli."
   ],
   "secim": [
    {
@@ -780,7 +807,10 @@
     "metin": "Aynı Mini LED ve 144 Hz deneyimini daha uygun fiyata almak isteyenler için."
    }
   ],
-  "sonuc": "Görüntü kalitesinde büyük fark yok. Bağlantı ve otomatik ışık ayarı önemliyse TCL 55C6K, bütçe öncelikliyse iFFALCON 55U95A."
+  "sonuc": "Görüntü kalitesinde büyük fark yok. Fiyat farkı böyle kaldıkça iFFALCON 55U95A, fark 3.000 TL'nin altına inerse TCL 55C6K.",
+  "seoTitle": "iFFALCON 55U95A mı TCL 55C6K mı? 12 Bin TL Farkın Sebebi",
+  "seoDescription": "İkisi de TCL yapımı, 144 Hz Mini LED. 30 Aralık 2026'da iFFALCON 47.999, TCL 59.956 TL idi. TCL'ye fazladan ödenen para neyin karşılığı?",
+  "kisa": "30 Aralık 2026 fiyatlarıyla iFFALCON 55U95A alın: aynı sınıf paneli yaklaşık 12 bin TL ucuza veriyor. Gündüz çok aydınlık bir salonunuz varsa TCL 55C6K'nın odanın ışığına göre ayar yapan Dolby Vision IQ desteği işe yarar."
  },
  "n7|tv31": {
   "tarih": "2026-12-24",
@@ -807,7 +837,7 @@
   "kisa": "Film ve konsol için iFFALCON 65U95A bir sınıf önde, ama yaklaşık iki kat pahalı ve 24 Aralık 2026'da mağazalarda bulunmuyordu. Uydu yayını, dizi ve YouTube izliyorsanız 28.000 TL'lik Onvo 65VQ90F3UA yeterli."
  },
  "t47|t49": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: Redmi Pad 2 mi, HONOR Pad X9a mı?",
   "metin": [
    "İki tablet de uygun fiyatlı, 8 GB RAM ve 256 GB depolama sunan, Wi-Fi'lı modeller. Kullanım amacı da aynı: video, okuma, ders ve günlük internet. Aradaki farklar ekran, kalem ve pil tarafında.",
@@ -824,7 +854,10 @@
     "metin": "Biraz daha büyük ve daha akıcı (120 Hz) bir ekranla video izlemeyi öne koyanlar için."
    }
   ],
-  "sonuc": "Çoğu kullanıcı için Redmi Pad 2 daha dengeli paket: daha keskin ekran, daha büyük pil ve kalem desteği. Akıcı kaydırma ve geniş ekran daha önemliyse HONOR Pad X9a."
+  "sonuc": "Çoğu kullanıcı için Redmi Pad 2 daha dengeli paket: daha keskin ekran, daha büyük pil ve kalem desteği. Akıcı kaydırma ve geniş ekran daha önemliyse HONOR Pad X9a.",
+  "seoTitle": "Redmi Pad 2 mi HONOR Pad X9a mı? Kalem ve Ekran Farkı",
+  "seoDescription": "Redmi Pad 2 daha keskin ekran, daha büyük pil ve kalem desteği sunuyor, üstelik 2.150 TL ucuz. HONOR Pad X9a kime daha uygun?",
+  "kisa": "Çoğu kişiye Redmi Pad 2: 2560 x 1600 ekran, 9.000 mAh pil ve kalem desteğiyle hem daha donanımlı hem 29 Aralık 2026'da yaklaşık 2.150 TL daha ucuzdu. HONOR Pad X9a'nın artısı 120 Hz ekran ve 44 gram daha hafif gövde."
  },
  "n13|poco_pad_x1": {
   "tarih": "2026-12-24",
@@ -852,7 +885,7 @@
   "kisa": "Oyun ve hız için POCO Pad X1, video, ders ve uzun pil için Redmi Pad 2 Pro alın. Fiyat farkı büyüyünce Redmi öne geçiyor: 25 Aralık 2026'da Redmi 18.143 TL, Pad X1 26.630 TL'den listeleniyordu."
  },
  "t26|x29": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: Galaxy Tab A11+ mı, Huawei MatePad 11.5 mi?",
   "metin": [
    "Bu karşılaştırmada teknik özelliklerden önce bilinmesi gereken bir fark var: Huawei MatePad 11.5 HarmonyOS ile geliyor ve Google uygulamalarını (Play Store, YouTube uygulaması, Gmail) içermiyor. Samsung Galaxy Tab A11+ ise Android 15 ile Google ekosisteminin tamamını kutudan çıkar çıkmaz sunuyor. Çocuklar ve teknolojiyle arası iyi olmayan kullanıcılar için bu fark belirleyici olabilir.",
@@ -869,7 +902,10 @@
     "metin": "Daha iyi ekran, daha güçlü işlemci ve kalem desteği isteyen; Google uygulamaları olmadan idare edebilen kullanıcılar için."
    }
   ],
-  "sonuc": "Donanım olarak MatePad 11.5 daha güçlü, ama Google uygulamaları yok. Çoğu kullanıcı için kolaylık ve uygulama desteği nedeniyle Galaxy Tab A11+ daha güvenli seçim."
+  "sonuc": "Donanım olarak MatePad 11.5 daha güçlü, ama Google uygulamaları yok. Çoğu kullanıcı için kolaylık ve uygulama desteği nedeniyle Galaxy Tab A11+ daha güvenli seçim.",
+  "seoTitle": "Galaxy Tab A11+ mı MatePad 11.5 mi? Asıl Fark Google",
+  "seoDescription": "MatePad 11.5'in ekranı ve işlemcisi daha iyi, ama Play Store ve YouTube uygulaması yok. Galaxy Tab A11+ ile hangisi size uygun?",
+  "kisa": "Play Store, YouTube ya da Gmail uygulaması şartsa Samsung Galaxy Tab A11+ alın. Bunlarsız idare edebiliyorsanız Huawei MatePad 11.5 daha keskin, 120 Hz ekran ve kalem desteği veriyor."
  },
  "t27|t32": {
   "tarih": "2026-12-07",
@@ -1008,12 +1044,13 @@
   "sonuc": "2.000 TL farkla POCO Pad M1. Fark 500 TL'nin altına inerse IP54 için Redmi Pad 2 Pro."
  },
  "tv5|y60": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: iFFALCON 55U95A mı, Hisense 55U7 mi?",
   "metin": [
    "İki televizyon da 55 inç Mini LED, Dolby Vision ve HDR10+ desteğine sahip ve dahili uydu alıcısı içeriyor. Fark yenileme hızı, arayüz ve bağlantıda.",
    "iFFALCON 55U95A, 144 Hz paneliyle oyunda daha yüksek kare hızına izin veriyor ve Google TV kullanıyor; uygulama desteği çok geniş. 40 W ses çıkışı da güçlü. Hisense 55U7 ise 120 Hz panel ve Hisense'in kendi arayüzü VIDAA ile geliyor; 4 HDMI 2.1 girişi birden fazla konsol ve cihaz bağlayacaklar için önemli bir artı.",
-   "VIDAA arayüzü hızlı ve sade, ancak Google TV'ye göre uygulama seçenekleri daha sınırlı olabiliyor. Kullandığınız yerel yayın platformlarının uygulamasının VIDAA'da olduğundan emin olun."
+   "VIDAA arayüzü hızlı ve sade, ancak Google TV'ye göre uygulama seçenekleri daha sınırlı olabiliyor. Kullandığınız yerel yayın platformlarının uygulamasının VIDAA'da olduğundan emin olun.",
+   "Fiyat farkı küçük değil. Hisense 55U7 25 Aralık 2026'da Akakçe'de 33.999 TL'den, iFFALCON 55U95A 30 Aralık'ta Epey'de 47.999 TL'den satıştaydı. PS5 ve Xbox en fazla 120 Hz çıkış verdiği için konsolda iFFALCON'un 144 Hz'i avantaj sağlamaz, bu özellik bilgisayar bağlayanlara yarar."
   ],
   "secim": [
    {
@@ -1025,7 +1062,10 @@
     "metin": "Çok sayıda HDMI 2.1 cihazı bağlayacak ve Hisense'in görüntü işlemesini tercih edenler için."
    }
   ],
-  "sonuc": "Uygulama çeşitliliği ve fiyat/performans için iFFALCON 55U95A, bağlantı zenginliği için Hisense 55U7."
+  "sonuc": "Fiyat ve bağlantı için Hisense 55U7. Uygulama çeşitliliği ve 144 Hz için iFFALCON 55U95A.",
+  "seoTitle": "Hisense 55U7 mi iFFALCON 55U95A mı? 14 Bin TL'ye Değer mi",
+  "seoDescription": "Hisense 55U7 yaklaşık 14.000 TL ucuz ve dört HDMI 2.1 girişi var. iFFALCON 55U95A 144 Hz ve Google TV ile geliyor. Kime hangisi uygun?",
+  "kisa": "Çoğu kişiye Hisense 55U7: Mini LED ve Dolby Vision'ı yaklaşık 14.000 TL ucuza veriyor. Google TV uygulamaları ya da 144 Hz oyun sizin için şartsa iFFALCON 55U95A."
  },
  "hon_pad20|hon_pad20_pro_paper": {
   "tarih": "2026-12-26",

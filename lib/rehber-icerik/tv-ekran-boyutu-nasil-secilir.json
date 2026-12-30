@@ -69,6 +69,100 @@
    }
   },
   {
+   "h": "Koltuğunuz kaç metrede? Doğrudan cevap",
+   "p": [
+    "Yukarıdaki tabloyu tersine çevirdik. Mesafenizi bulun, karşısındaki boyu alın. İki seçenek varsa film ve oyun için büyüğü, haber ve kanal için küçüğü tercih edin."
+   ],
+   "table": {
+    "head": [
+     "Koltuk ile TV arası",
+     "Uygun boy",
+     "Kararsız kalırsanız"
+    ],
+    "rows": [
+     [
+      "1,5 metre",
+      "43 ya da 50 inç",
+      "50 inç"
+     ],
+     [
+      "2 metre",
+      "55 ya da 65 inç",
+      "55 inç"
+     ],
+     [
+      "2,5 metre",
+      "65 ya da 75 inç",
+      "65 inç"
+     ],
+     [
+      "3 metre",
+      "75 ya da 85 inç",
+      "75 inç"
+     ],
+     [
+      "3,5 metre",
+      "85 inç",
+      "85 inç, bütçe yetmezse 75"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Bir boy büyüğün bedeli ne kadar?",
+   "p": [
+    "Mesafe iki boya da izin veriyorsa kararı fiyat veriyor. Kataloğumuzda Kasım ve Aralık 2026 tarihli fiyatı olan televizyonları boylarına göre ayırdık.",
+    "55'ten 65 inçe geçince orta fiyat yaklaşık 24.000 TL artıyor. 65'ten 75'e geçmek ise yalnızca 9.000 TL kadar. Salonunuz kaldırıyorsa ve zaten 65 inçe bütçe ayırdıysanız 75 inçlik modellere de bakın. 85 inçte fiyat yeniden iki katına çıkıyor."
+   ],
+   "table": {
+    "head": [
+     "Boy",
+     "Fiyatı bilinen model",
+     "En ucuz model",
+     "Orta fiyat"
+    ],
+    "rows": [
+     [
+      "43 inç",
+      "5",
+      "13.859 TL",
+      "17.999 TL"
+     ],
+     [
+      "50 inç",
+      "15",
+      "16.228 TL",
+      "25.680 TL"
+     ],
+     [
+      "55 inç",
+      "37",
+      "21.399 TL",
+      "38.560 TL"
+     ],
+     [
+      "65 inç",
+      "46",
+      "23.854 TL",
+      "62.499 TL"
+     ],
+     [
+      "75 inç",
+      "17",
+      "42.478 TL",
+      "71.540 TL"
+     ],
+     [
+      "85 inç",
+      "10",
+      "73.125 TL",
+      "154.846 TL"
+     ]
+    ]
+   },
+   "note": "Orta fiyat, o boydaki modelleri fiyata göre sıraladığınızda ortada kalan değerdir. Panel türü modelden modele değiştiği için iki boyu kıyaslarken aynı serinin fiyatlarına bakın."
+  },
+  {
    "h": "Formülü kendiniz uygulayın",
    "p": [
     "Tabloda yer almayan bir boyut için hesabı elle yapabilirsiniz. Önce ekranın yatay genişliğini bulun: 16:9 bir ekranda genişlik, inç cinsinden köşegen uzunluğunun yaklaşık 0,87 katıdır; bunu 2,54 ile çarparak santimetreye çevirirsiniz. Ardından bu genişliği 1,4 ile çarparsanız yaklaşık 40 derecelik, 1,9 ile çarparsanız yaklaşık 30 derecelik mesafeyi bulursunuz.",
@@ -220,5 +314,5 @@
    "u": "https://energy-efficient-products.ec.europa.eu/product-list/electronic-displays_es"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-30"
 }

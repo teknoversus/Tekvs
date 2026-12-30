@@ -2,7 +2,7 @@
  "slug": "esim-nedir-turkiyede-nasil-kullanilir",
  "title": "eSIM Nedir, Türkiye'de Nasıl Kullanılır? Avantajları, Dezavantajları ve Kurulum",
  "description": "eSIM nedir, fiziksel SIM karttan farkı ne? Türkiye'de Turkcell, Vodafone ve Türk Telekom'da eSIM nasıl alınır, hangi telefonlar destekler, telefon değiştirirken ne olur?",
- "tldr": "eSIM, telefonun içine gömülü dijital bir SIM karttır; fiziksel kart takmadan hattınızı QR kodla telefona yüklersiniz. Türkiye'de üç operatör de eSIM sunuyor. Avantajı, telefon kaybolsa bile kartın çıkarılamaması ve yurt dışında ek hat eklemenin kolaylığı. Dezavantajı, telefon değiştirirken hattı yeni cihaza taşımak için operatör işlemi gerekebilmesi.",
+ "tldr": "eSIM, telefonun içine gömülü dijital SIM karttır; hattınızı kart takmadan, QR kodla ya da uygulamadan yüklersiniz. Üç operatörde de mağazaya gitmeden geçiş yapılabiliyor. Vodafone mevcut hattı çevirirken SIM değiştirme ücreti alıyor, Türk Telekom ücreti kimlik doğrulamasından sonra gösteriyor. En önemli eksisi: telefonunuz bozulursa kartı çıkarıp başka cihaza takamazsınız.",
  "intro": [
   "Yeni telefonların çoğu artık eSIM destekliyor, bazı modeller ise yalnızca eSIM ile satılıyor. 'Hattımı eSIM'e geçirsem ne olur?' sorusu bu yüzden her geçen gün daha sık soruluyor.",
   "Bu rehberde eSIM'in ne olduğunu, Türkiye'de nasıl alındığını ve kimler için mantıklı olduğunu anlattık."
@@ -11,7 +11,7 @@
   {
    "h": "eSIM tam olarak nedir?",
    "p": [
-    "Klasik SIM kart, hattınızın kimlik bilgilerini taşıyan küçük bir çiptir. eSIM'de bu çip telefonun anakartına gömülüdür ve hattınızın bilgileri internet üzerinden profile olarak yüklenir. Sonuç aynı: telefonunuz şebekeye bağlanır, numaranız değişmez.",
+    "Klasik SIM kart, hattınızın kimlik bilgilerini taşıyan küçük bir çiptir. eSIM'de bu çip telefonun anakartına gömülüdür ve hattınızın bilgileri internet üzerinden profil olarak yüklenir. Sonuç aynı: telefonunuz şebekeye bağlanır, numaranız değişmez.",
     "Bir eSIM çipine birden fazla hat profili yüklenebilir. Çoğu telefon aynı anda bir fiziksel SIM ve bir eSIM ya da iki eSIM'i aktif olarak kullanabiliyor."
    ]
   },
@@ -23,7 +23,38 @@
     "Telefon internete bağlıyken Ayarlar > Hücresel (veya Bağlantılar > SIM yöneticisi) menüsünden 'eSIM ekle'yi seçip QR kodu okutun.",
     "Profil birkaç dakika içinde yüklenir. Fiziksel SIM'den geçiyorsanız eski kart devre dışı kalır."
    ],
-   "note": "QR kodu tek kullanımlıktır ve belirli bir süre geçerlidir. Profili silerseniz yeni bir QR kod almanız gerekir; kodu başkasıyla paylaşmayın."
+   "note": "QR kodunu kimseyle paylaşmayın. Telefondaki profili silmeden önce operatörünüzün uygulamasında kodu yeniden görebildiğinizi kontrol edin."
+  },
+  {
+   "h": "Turkcell, Vodafone ve Türk Telekom'da farklar",
+   "p": [
+    "Üç operatörün kendi sayfalarını 30 Aralık 2026'da okuduk. Yol benzer, ama ücret ve kodu geri alma konusunda ayrılıyorlar."
+   ],
+   "table": {
+    "head": [
+     "Operatör",
+     "Mağazaya gitmeden nasıl geçilir?",
+     "Bilmeniz gereken"
+    ],
+    "rows": [
+     [
+      "Turkcell",
+      "Dijital kanallardan QR kod istenir, SIM yöneticisinden okutulur",
+      "Kodu kaybederseniz sitede Ayarlarım > Hat Ayarlarım > eSIM Profil Bilgileri bölümünde tekrar görünür"
+     ],
+     [
+      "Vodafone",
+      "Vodafone Yanımda uygulamasından ya da bayiden",
+      "Mevcut kartı eSIM'e çevirirken standart SIM değiştirme ücreti alınır, ayrı bir abonelik ücreti yoktur"
+     ],
+     [
+      "Türk Telekom",
+      "Uygulamada İşlemler > Hat Ayarları > eSIM'e Geçiş",
+      "QR yerine uygulamadaki etkinleştirme kodu telefona elle girilebilir, bu sırada uygulamayı kapatmayın"
+     ]
+    ]
+   },
+   "note": "Ücretler değiştiği için tabloya rakam yazmadık. Onaylamadan önce ekranda çıkan tutarı okuyun."
   },
   {
    "h": "Yurt dışından alınan iPhone'da eSIM ve IMEI kaydı",
@@ -67,11 +98,12 @@
    ]
   },
   {
-   "h": "Kimler eSIM'e geçmeli?",
+   "h": "Kimler geçmeli, kimler beklemeli?",
    "list": [
-    "Sık yurt dışına çıkanlar: Yerel hattı eSIM olarak ekleyip Türk hattınızı da açık tutabilirsiniz.",
-    "İki numara kullananlar: İş ve kişisel hattı tek telefonda taşımak kolaylaşır.",
-    "Telefonu sık değiştirenler: Her seferinde QR kod almak can sıkabilir; fiziksel SIM daha pratik olabilir."
+    "Geçin: Sık yurt dışına çıkıyorsanız. Yerel hattı eSIM olarak ekleyip Türk hattınızı açık tutarsınız.",
+    "Geçin: İş ve kişisel numarayı tek telefonda taşımak istiyorsanız.",
+    "Bekleyin: Telefonunuz eskiyse ve bozulma ihtimali yüksekse. Fiziksel kartı çıkarıp yedek telefona takmak hâlâ en hızlı çözüm.",
+    "Bekleyin: Telefonu sık değiştiriyorsanız ya da kartı iki cihaz arasında gezdiriyorsanız."
    ]
   },
   {
@@ -99,7 +131,7 @@
  "faq": [
   {
    "q": "eSIM ücretli mi?",
-   "a": "Operatörün eSIM'e geçiş için ücret alıp almadığı tarifeye ve kampanyaya göre değişebilir. Başvurmadan önce operatörünüze sorun."
+   "a": "Vodafone, fiziksel kartı eSIM'e çevirirken standart SIM kart değiştirme ücreti aldığını yazıyor. Türk Telekom ücreti kimlik doğrulamasından sonra ekranda gösteriyor. Turkcell'in eSIM sayfasında tutar bulamadık, başvuru sırasında sorun. eSIM için ayrıca aylık bir ücret alındığına rastlamadık."
   },
   {
    "q": "eSIM ve fiziksel SIM aynı anda kullanılabilir mi?",
@@ -107,7 +139,7 @@
   },
   {
    "q": "eSIM'i yanlışlıkla silersem ne olur?",
-   "a": "Hat kapanmaz ama telefonda çalışmaz. Operatörden yeni bir QR kod alarak profili yeniden yüklemeniz gerekir."
+   "a": "Hattınız kapanmaz ama telefon şebekeye bağlanmaz. Turkcell'de kodu sitedeki eSIM Profil Bilgileri bölümünden, Türk Telekom'da Online İşlemler'deki eSIM ekranından yeniden alabilirsiniz. Bunu yaparken Wi-Fi gerekir, çünkü mobil internetiniz de gitmiş olur."
   },
   {
    "q": "Yurt dışından alınan telefonda eSIM kullanılır mı?",
@@ -120,8 +152,8 @@
  ],
  "sources": [
   {
-   "t": "Turkcell eSIM resmî sayfası",
-   "u": "https://www.turkcell.com.tr/servisler/bilgi/turkcell-e-sim"
+   "t": "Turkcell: eSIM",
+   "u": "https://www.turkcell.com.tr/esim"
   },
   {
    "t": "Apple Destek: Türkiye'de iPhone veya iPad'de eSIM'i etkinleştirme",
@@ -130,7 +162,19 @@
   {
    "t": "Samsung Türkiye: Galaxy eSIM ve desteklenen operatörler",
    "u": "https://www.samsung.com/tr/support/mobile-devices/galaxy-esim-and-supported-network-carriers"
+  },
+  {
+   "t": "Vodafone: eSIM",
+   "u": "https://www.vodafone.com.tr/servisler/e-sim"
+  },
+  {
+   "t": "Türk Telekom: eSIM",
+   "u": "https://www.turktelekom.com.tr/esim"
+  },
+  {
+   "t": "Türk Telekom Online İşlemler: eSIM profilini yeniden yükleme",
+   "u": "https://onlineislemler.turktelekom.com.tr/mps/portal?cmd=eSim"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-30"
 }

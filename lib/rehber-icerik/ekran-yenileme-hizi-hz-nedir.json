@@ -2,7 +2,7 @@
  "slug": "ekran-yenileme-hizi-hz-nedir",
  "title": "Ekran Yenileme Hızı (Hz) Nedir? 60Hz, 90Hz, 120Hz Farkı",
  "description": "Ekran yenileme hızı nedir, 60Hz ile 120Hz arasındaki fark nerede hissedilir, pil ömrünü nasıl etkiler? LTPO, dokunma örnekleme hızı ve ayarlar.",
- "tldr": "Yenileme hızı, ekranın görüntüyü saniyede kaç kez tazelediğini gösterir. 120Hz ekran, 60Hz'e göre kaydırmada, menü geçişlerinde ve desteklenen oyunlarda gözle görülür biçimde daha akıcıdır; ama daha fazla enerji harcar. Uyarlanabilir yenileme hızına sahip ekranlar, bu farkı içeriğe göre hızı düşürerek dengeler.",
+ "tldr": "Yenileme hızı, ekranın görüntüyü saniyede kaç kez tazelediğini gösterir. Telefonda 120Hz hedefleyin; Aralık 2026'da 9.000 TL civarındaki modellerde bile var, bunun için bütçe zorlamanıza gerek yok. Televizyonda ise 120Hz ve üstü ancak konsol, bilgisayar ya da spor yayını için fark yaratıyor.",
  "intro": [
   "Yeni bir telefona geçtiğinizde Instagram akışını kaydırırken ekranın sanki parmağınıza yapışmış gibi aktığını hissettiyseniz, büyük olasılıkla daha yüksek bir yenileme hızına geçmişsinizdir. Eski telefona geri döndüğünüzde ise aynı hareket takılıyormuş gibi gelir. Bu farkın kaynağı ekranın saniyede kaç kez yeni bir görüntü çizdiğidir.",
   "Telefon, tablet, dizüstü ve monitör özelliklerinde Hz olarak yazılan bu değerin ne anlama geldiğini, nerede işe yarayıp nerede yaramadığını ve pil ömrüyle ilişkisini aşağıda bulacaksınız."
@@ -48,6 +48,42 @@
      ]
     ]
    }
+  },
+  {
+   "h": "Kaç Hz için kaç lira ödemek gerekiyor?",
+   "p": [
+    "Aşağıdaki tabloyu kataloğumuzda Kasım ve Aralık 2026 tarihli fiyatı olan telefonlardan çıkardık. Şaşırtıcı olan şu: 120Hz artık pahalı telefonların özelliği değil. En ucuz 120Hz'li model, en ucuz 90Hz'li modelden daha ucuz.",
+    "60Hz'i tabloya koymadık, çünkü bu grup tek bir fiyat bandına oturmuyor. Aynı grupta 7.680 TL'lik Reeder S19 Max Pro S de var, 63.888 TL'lik iPhone 17e de. Yani düşük Hz her zaman ucuz telefon anlamına gelmiyor."
+   ],
+   "table": {
+    "head": [
+     "Telefonda Hz",
+     "Fiyatı bilinen model",
+     "Orta fiyat",
+     "En ucuz örnek"
+    ],
+    "rows": [
+     [
+      "90Hz",
+      "8",
+      "14.862 TL",
+      "Casper VIA M40, 11.114 TL"
+     ],
+     [
+      "120Hz",
+      "105",
+      "40.999 TL",
+      "POCO C81 Pro, 9.033 TL"
+     ],
+     [
+      "144Hz",
+      "7",
+      "61.999 TL",
+      "Redmi 15 5G, 20.805 TL"
+     ]
+    ]
+   },
+   "note": "Orta fiyat, grubu fiyata göre sıraladığınızda tam ortada kalan modelin fiyatıdır. Fiyatlar her gün değişir, tabloyu genel bir fikir için kullanın."
   },
   {
    "h": "Yenileme hızı ile kare hızı (FPS) aynı şey mi?",
@@ -98,6 +134,14 @@
    ]
   },
   {
+   "h": "Tablet, dizüstü ve televizyonda durum farklı",
+   "p": [
+    "Tablette 60Hz hâlâ yaygın: kataloğumuzdaki 139 tabletin 48'i 60Hz. 120Hz'e geçmek için fiyatlar Huawei MatePad 11.5 (2025) ile 14.199 TL'den başlıyor. Kalemle yazı yazacaksanız bu fark, ekranda video izlemeye göre çok daha görünür.",
+    "Dizüstünde Hz çoğunlukla ekran kartıyla birlikte artıyor. 144Hz'li modellerin orta fiyatı yaklaşık 71.000 TL, 165Hz'lilerin 125.000 TL. Yalnızca ofis işi yapıyorsanız bu parayı Hz için değil RAM ve disk için ayırın.",
+    "Televizyonda yayınlar saniyede 50, filmler 24 kareyle geliyor. Bu yüzden dizi ve haber izleyen biri 120Hz panelin karşılığını pek göremez. PS5 ya da Xbox Series X bağlayacaksanız durum değişir; 144Hz'li 50 inçlik iFFALCON 50U95A, 25 Aralık 2026'da Akakçe'de 30.999 TL idi."
+   ]
+  },
+  {
    "h": "Yaygın yanlış bilinenler",
    "p": [
     "Yenileme hızı reklamlarda öne çıkarıldığı için bazı yanlış beklentiler oluşur."
@@ -141,5 +185,6 @@
    "t": "Samsung Türkiye Destek: Galaxy telefonda ekran yenileme hızı ayarı",
    "u": "https://www.samsung.com/tr/support/mobile-devices/how-do-i-set-the-screen-refresh-rate-on-a-galaxy-phone"
   }
- ]
+ ],
+ "updated": "2026-12-30"
 }

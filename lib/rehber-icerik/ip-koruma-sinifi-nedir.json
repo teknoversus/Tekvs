@@ -55,6 +55,46 @@
    }
   },
   {
+   "h": "Hangi durumda hangi IP sınıfı yeter?",
+   "p": [
+    "Tablodaki rakamları ezberlemek yerine telefonun başına ne gelebileceğini düşünün. Çoğu kişi için belirleyici olan ikinci rakamdır."
+   ],
+   "table": {
+    "head": [
+     "Durum",
+     "Aranacak en düşük sınıf",
+     "Neden"
+    ],
+    "rows": [
+     [
+      "Yağmurda konuşmak, ıslak masa",
+      "IP54",
+      "Her yönden sıçrayan suya karşı test edilir"
+     ],
+     [
+      "Musluk altında silmek, şantiye tozu",
+      "IP65",
+      "Toz girişi tamamen engellenir, su püskürtmesine dayanır"
+     ],
+     [
+      "Lavaboya ya da tuvalete düşürmek",
+      "IP67",
+      "1 metre suda 30 dakika batırma testi vardır"
+     ],
+     [
+      "Tekne, dere kenarı, daha derin su riski",
+      "IP68",
+      "Derinliği üretici belirler, ürün sayfasında metreyi arayın"
+     ],
+     [
+      "Deniz ve havuzda bilerek kullanmak",
+      "Hiçbiri",
+      "Tuz ve klor testlerde yok, hasar garanti dışında kalabilir"
+     ]
+    ]
+   }
+  },
+  {
    "h": "Telefon ve aksesuarlarda sık görülen sınıflar",
    "p": [
     "IP54 ve IP55 genellikle giriş ve orta segment telefonlarda, bazı tabletlerde görülür. Toz girişini sınırlar, yağmur damlasına ve su sıçramasına dayanır; ama suya daldırılmak için test edilmemiştir. Yağmurda telefonla konuşmak sorun olmaz, lavaboya düşmesi ise risklidir.",
@@ -155,9 +195,16 @@
    ]
   },
   {
+   "h": "Katlanabilir telefonlarda IP48 neden tuzak?",
+   "p": [
+    "IP48 yazısı IP68'e çok benziyor, ama toz tarafında arada büyük fark var. İlk rakam 4 olduğunda telefon yalnızca 1 milimetreden büyük cisimlere karşı test edilmiş demektir. Plaj kumu ve ince toz bunun altında kalır, menteşeye girebilir. Su tarafında ise IP68 ile aynı basamaktadır.",
+    "Kataloğumuzda IP48 yazan 7 telefonun hepsi Samsung'un katlanabilir Galaxy Z serisinden. Hareketli menteşeyi toza karşı kapatmak zor olduğu için bu sınıf burada karşınıza çıkıyor. Böyle bir telefon alacaksanız suya düşmesinden çok kumlu cep ve çantadan korkun."
+   ]
+  },
+  {
    "h": "Kataloğumuzdaki telefonlarda IP sınıfları",
    "p": [
-    "Sitemizdeki telefonlardan IP sınıfı açıklanan modellerin yarısından fazlası IP68 sertifikalı. Ama giriş ve orta segmentte IP54, IP64 ya da IP65 gibi daha düşük sınıflar hâlâ yaygın. Aynı fiyat bandındaki iki telefon arasında bu fark, yağmurda kullanmakla suya düşürmek arasındaki farkı belirliyor.",
+    "Sitemizde IP sınıfı yazan 179 telefon var. Bunların 97'si IP68 ya da IP69 sertifikası taşıyor. IP53'te 24, IP54'te 16, IP65'te 12, IP67'de 10 model bulunuyor. Aynı fiyat bandındaki iki telefon arasında bu fark, yağmurda kullanmakla suya düşürmek arasındaki farkı belirliyor.",
     "IP69 ise yüksek basınçlı ve sıcak su püskürtmesine karşı test edildiğini gösteriyor; günlük kullanımda IP68'e ek bir güvence. Suya batırma testi ayrıca IP68 ile kanıtlanır, bu yüzden bazı telefonlarda iki sınıf birlikte yazılır."
    ],
    "urunler": {
@@ -261,5 +308,5 @@
    "u": "https://www.samsung.com/uk/support/mobile-devices/ip-ratings-guide-for-samsung/"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-30"
 }

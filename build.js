@@ -262,6 +262,9 @@ async function main(){
     const yol = path.join(rootDir, 'assets', 'urunler.json');
     fs.writeFileSync(yol, JSON.stringify(JSON.parse(fs.readFileSync(yol, 'utf8')).map(p => kg[p.id] ? { ...p, gorsel: kg[p.id] } : p)));
   }catch(e){ console.warn('Kategori kartı görselleri hazırlanamadı:', e.message); }
+  // 30 Aralık 2026: kategori sayfası yalnızca kendi ürünlerini indirir (önceden 2 MB'lık tüm katalog).
+  try{ require('./lib/kategori-katalog').kategoriKatalogYaz(rootDir); }
+  catch(e){ console.warn('Kategori katalogları yazılamadı:', e.message); }
   // Haberler, Yakında Çıkacak sayfasındaki "ilgili haberler" bağlantıları için
   // ürün sayfalarından ÖNCE çekilir (sayfaların kendisi yine aşağıda üretilir).
   console.log('→ Supabase\'den haber verisi çekiliyor...');

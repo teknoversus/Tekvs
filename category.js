@@ -45,6 +45,33 @@ let butunMarkalar = false;
 const KK_VAR = typeof kategoriKartHTML === 'function';
 function puanDetay(p){ return (SCORE_DETAILS_CACHE && SCORE_DETAILS_CACHE.out[p.id]) || {}; }
 
+// 30 Aralık 2026: yalnızca bu kategorinin kataloğu indirilir. Paylaşılan karşılaştırma bağlantısında
+// başka kategoriden ürün varsa ya da dosya yoksa tüm katalog kullanılır.
+async function kategoriUrunleri(){
+  try{
+    const r = await fetch(`/assets/urunler-${SLUG_MAP[CATEGORY_FIXED]}.json`);
+    const l = r.ok ? await r.json() : null;
+    if(Array.isArray(l) && l.length){
+      const istenen = (new URLSearchParams(location.search).get('compare') || '').split(',').filter(Boolean);
+      const var_ = new Set(l.map(p => p.id));
+      if(istenen.every(id => var_.has(id))) return prepareProducts(l);
+    }
+  }catch(e){ /* tüm kataloğa düş */ }
+  return loadSharedProducts();
+}
+// "Son gezdiklerin" başka kategorilerden ürün de gösterir; yalnızca gerekince ad listesi indirilir.
+async function sonGezilenler(){
+  let liste = products;
+  const var_ = new Set(products.map(p => p.id));
+  if((await getRecentlyViewed()).some(id => !var_.has(id))){
+    try{
+      const r = await fetch('/assets/urunler-ad.json');
+      if(r.ok) liste = products.concat((await r.json()).filter(x => !var_.has(x[0])).map(x => ({ id: x[0], name: x[1], cat: x[2] })));
+    }catch(e){}
+  }
+  return renderRecentlyViewedInto('recentlyViewedStrip', liste, null);
+}
+
 async function init(){
   // 2 Ekim 2026: HER adım kendi try/catch'inde, veri yükleme adımları da
   // dahil. Hosting WAF'ı bu sayfanın bağımlı scriptlerinden birini (shared.js,
@@ -53,7 +80,7 @@ async function init(){
   // tanımsız kalırsa), o fonksiyonu çağıran adım artık SADECE kendini
   // durduruyor, diğer BAĞIMSIZ adımlar yine de çalışıyor. Önceden TEK bir
   // yakalanmamış hata init()'in TAMAMINI durduruyordu.
-  try{ products = await loadSharedProducts(); }catch(e){ console.error('loadSharedProducts() başarısız:', e); products = products || []; }
+  try{ products = await kategoriUrunleri(); }catch(e){ console.error('kategoriUrunleri() başarısız:', e); products = products || []; }
   // Uzun işi parçalara böl: tarayıcı aralarda dokunuşa ve çizime yanıt verebilsin (29 Aralık 2026).
   const nefes = () => new Promise(r => setTimeout(r));
   await nefes();
@@ -73,7 +100,7 @@ async function init(){
   try{ if(new URLSearchParams(location.search).get('finder') === '1'){ openFinder(); try{ history.replaceState(null, '', location.pathname + location.hash); }catch(e){} } }catch(e){ console.error('finder=1 otomatik açılış başarısız:', e); }
   await nefes();
   try{ render(); }catch(e){ console.error('render() başarısız:', e); }
-  try{ renderRecentlyViewedInto('recentlyViewedStrip', products, null); }catch(e){ console.error('renderRecentlyViewedInto() başarısız:', e); }
+  sonGezilenler().catch(e => console.error('sonGezilenler() başarısız:', e));
 }
 
 // ============================================================

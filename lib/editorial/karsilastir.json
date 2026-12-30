@@ -368,24 +368,24 @@
   "kisa": "Özellikler neredeyse aynı olduğu için ucuz olanı alın. 30 Aralık 2026'da bu iFFALCON 55U95A idi: 47.999 TL'ye karşı TCL 55Q6C 52.999 TL."
  },
  "tv10|tv42": {
-  "tarih": "2026-10-18",
+  "tarih": "2026-12-30",
   "baslik": "Editör Değerlendirmesi: TCL 65Q6C mi, TCL 65T8D mi?",
   "metin": [
    "İkisi de TCL'nin 65 inç QD-Mini LED televizyonları ama farklı yıllardan. 65Q6C 2025 serisinden, 65T8D ise 2026 serisinden. İkisinde de Dolby Vision, HDR10+, Google TV ve Mini LED arka aydınlatma var.",
-   "Oyun oynayanlar için asıl fark yenileme hızında: Q6C 144 Hz panel kullanıyor, T8D ise 120 Hz. PS5 ve Xbox Series X en fazla 120 Hz verdiği için konsol oyuncuları bu farkı hissetmez; 144 Hz yalnızca güçlü bir bilgisayar bağlayanlar için anlam taşıyor. Ses tarafında Q6C 40 W, T8D 35 W çıkış gücüne sahip.",
+   "TCL iki model için de 144 Hz yazıyor. T8D'de ufak bir soru işareti var: Hollandalı satıcı Coolblue Avrupa sürümünün panelini 100 Hz, oyun modunu 144 Hz olarak listeliyor. PS5 ve Xbox Series X en fazla 120 Hz verdiği için konsol oyuncuları açısından bu ayrıntı seçim sebebi değil.",
    "T8D daha yeni olduğu için daha güncel yazılımla ve daha uzun güncelleme desteğiyle geliyor. Q6C ise piyasada daha uzun süredir olduğu için fiyatı genelde daha cazip ve hakkında daha fazla kullanıcı yorumu var."
   ],
   "secim": [
    {
     "urun": "tv42",
-    "metin": "Bilgisayardan 144 Hz oyun oynayacaksanız ya da Q6C belirgin şekilde daha ucuzsa."
+    "metin": "Q6C belirgin şekilde daha ucuzsa."
    },
    {
     "urun": "tv10",
     "metin": "Daha yeni bir model ve daha uzun yazılım desteği istiyorsanız; fiyat farkı küçükse."
    }
   ],
-  "sonuc": "Konsol oyuncusu ve film izleyici için iki model de yeterli; fiyatı uygun olanı seçin. Bilgisayar oyuncusuysanız 144 Hz'lik 65Q6C bir adım önde."
+  "sonuc": "Konsol oyuncusu ve film izleyici için iki model de yeterli; fiyatı uygun olanı seçin. Bilgisayar bağlayacaksanız almadan önce satıcıya T8D'nin panel yenileme hızını sorun."
  },
  "huawei-mate-x7|p_zfold7": {
   "tarih": "2026-11-24",
@@ -890,12 +890,12 @@
   "metin": [
    "Bu karşılaştırmada teknik özelliklerden önce bilinmesi gereken bir fark var: Huawei MatePad 11.5 HarmonyOS ile geliyor ve Google uygulamalarını (Play Store, YouTube uygulaması, Gmail) içermiyor. Samsung Galaxy Tab A11+ ise Android 15 ile Google ekosisteminin tamamını kutudan çıkar çıkmaz sunuyor. Çocuklar ve teknolojiyle arası iyi olmayan kullanıcılar için bu fark belirleyici olabilir.",
    "Donanımda MatePad 11.5 önde: Snapdragon 7 Gen 1 işlemci, 11,5 inç 2200x1440 ekran ve 120 Hz yenileme hızı, Tab A11+'nın 1920x1200 ve 90 Hz'lik ekranından daha keskin ve akıcı. Pil de 7700 mAh ile Samsung'un 7040 mAh'inin önünde. M-Pencil ve klavye desteği de var; Tab A11+'da kalem desteği yok.",
-   "Samsung'un artıları ise 256 GB depolama (MatePad'de 128 GB), uzun yazılım güncelleme desteği, isteğe bağlı 5G'li model ve Türkiye'deki yaygın servis ağı. Ağırlıkları neredeyse aynı (477 g ve 499 g)."
+   "Samsung'un artıları ise uzun yazılım güncelleme desteği, 256 GB'lık ikinci bir sürüm seçeneği, isteğe bağlı 5G'li model ve Türkiye'deki yaygın servis ağı. Ağırlıkları neredeyse aynı (477 g ve 499 g)."
   ],
   "secim": [
    {
     "urun": "t26",
-    "metin": "Google uygulamalarına sorunsuz erişim, bol depolama ve aile kullanımı için."
+    "metin": "Google uygulamalarını kullananlar ve aile tableti arayanlar için."
    },
    {
     "urun": "x29",
@@ -2377,10 +2377,10 @@
   "sonuc": "Gürültülü ortamda çok zaman geçiriyorsanız Pro 3, geçirmiyorsanız AirPods 5."
  },
  "p01|xiaomi-redmi-buds-8": {
-  "tarih": "2026-12-29",
+  "tarih": "2026-12-30",
   "metin": [
-   "Pro adı burada her satırda üstünlük anlamına gelmiyor. Redmi Buds 8 gürültü engelleme kapalıyken 11 saat, kutuyla 44 saat çalıyor. Kataloğumuzdaki Buds 8 Pro değeri 8,5 ve 36 saat. İkisi de IP54 ve Bluetooth 5.4 kullanıyor.",
-   "29 Aralık 2026'da Buds 8 Epey'de 2.099 TL, Buds 8 Pro kataloğumuzda 3.894 TL idi. Neredeyse iki katı. Pro sürücü yapısıyla ses kalitesini öne çıkarıyor. Farkı duymak için LHDC destekleyen bir telefon ve iyi kaliteli müzik kaynağı gerekiyor. YouTube ve podcast için bu parayı vermeyin."
+   "Pro adı burada her satırda üstünlük anlamına gelmiyor. Redmi Buds 8 gürültü engelleme kapalıyken 11 saat, kutuyla 44 saat çalıyor. Buds 8 Pro'da Xiaomi'nin verdiği süreler 8 ve 33 saat. İkisi de IP54 ve Bluetooth 5.4 kullanıyor.",
+   "29 Aralık 2026'da Buds 8 Epey'de 2.099 TL, Buds 8 Pro kataloğumuzda 3.894 TL idi. Neredeyse iki katı. Pro sürücü yapısıyla ses kalitesini öne çıkarıyor. Farkı duymak için LDAC destekleyen bir telefon ve iyi kaliteli müzik kaynağı gerekiyor. YouTube ve podcast için bu parayı vermeyin."
   ],
   "secim": [
    {

@@ -1,10 +1,10 @@
 {
  "_aciklama": "Ürün sayfası (urun/*.html) editör notları. Anahtar: ürün id'si. İnceleme sayfasındaki metinden ayrı yazılır; katalog verisine dayanır.",
  "p_new_045": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Pace 3'ün en büyük kozu ağırlığı: kayış dahil yaklaşık 30 gram. Koşarken bilekte neredeyse hissedilmiyor. Çift frekanslı GPS, bu fiyat bandında genelde daha pahalı saatlerde görülen bir özellik. Bina arası ve ağaçlık parkurlarda tempo ve mesafe ölçümünü belirgin şekilde daha tutarlı hale getiriyor.",
-   "Ekran MIP teknolojisinde, yani AMOLED kadar canlı değil ama güneş altında rahat okunuyor ve pili korumaya yardımcı oluyor. Günlük kullanımda iki haftaya yakın dayanıyor. Akıllı saat tarafı ise sade: bildirimleri gösteriyor ama yanıt veremiyor, temassız ödeme ve uygulama mağazası da yok. COROS uygulaması antrenman planı ve analiz tarafında oldukça başarılı."
+   "Pace 3'ün en büyük kozu ağırlığı: kayış dahil yaklaşık 30 gram. Kasası metal değil, fiber takviyeli polimer; düşük ağırlığın nedeni de bu. Çift frekanslı GPS, bu fiyat bandında genelde daha pahalı saatlerde görülen bir özellik. İkinci frekans, uydu sinyalinin binalardan ve ağaçlardan yansıdığı parkurlarda konum hatasını azaltmak için kullanılıyor.",
+   "Ekran MIP teknolojisinde, yani AMOLED kadar canlı değil ama ortam ışığını yansıttığı için güneş altında okunacak şekilde tasarlanmış ve az enerji harcıyor. Katalogdaki pil süresi 15 gün. Akıllı saat tarafı ise sade: bildirimleri gösteriyor ama yanıt veremiyor, temassız ödeme ve uygulama mağazası da yok. Harita görüntüsü de yok, navigasyon rota çizgisi ve dönüş uyarısıyla sınırlı."
   ],
   "kimler": "Bütçesi sınırlı ama ciddi koşu ve bisiklet antrenmanı yapanlar için. Şık bir günlük saat ya da ödeme özelliği arıyorsanız başka modellere bakın."
  },
@@ -33,10 +33,10 @@
   "kimler": "65 inçte konsol ya da bilgisayar bağlayacaklar, spor izleyenler için. Karanlık odada film izliyorsanız U95A serisine bakın."
  },
  "p03": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "MeloBuds Pro, 2 bin TL'nin altında aktif gürültü engelleme sunan nadir kulaklıklardan. Uçak ve otobüs uğultusu gibi düşük frekanslı sesleri azaltmada fiyatına göre iyi iş çıkarıyor. İnsan sesi ve ani gürültüler ise pahalı modellerdeki kadar bastırılamıyor. 4,9 gramlık hafif yapısı uzun kullanımda kulağı yormuyor.",
-   "Kulaklık başına 8 saat, kutuyla 34 saate kadar kullanım günlük işe gidiş-gelişler için yeterli. IPX4 ter ve sıçrama direnci sporda iş görür ama suya dayanıklı değil. Kablosuz şarj yok. Uygulama üzerinden ekolayzer ayarlanabiliyor; varsayılan ses biraz bas ağırlıklı."
+   "MeloBuds Pro, 2 bin TL'nin altında aktif gürültü engelleme sunan nadir kulaklıklardan. ANC doğası gereği uçak ve otobüs uğultusu gibi düşük frekanslı seslerde daha etkilidir; insan sesi ve ani gürültülerde bu fiyattan büyük bir beklentiye girmeyin. Kulaklığın teki 4,9 gram, AirPods Pro 3'ün 5,5 gramından biraz hafif.",
+   "Kulaklık başına 8 saat, kutuyla 34 saate kadar kullanım günlük işe gidiş-gelişi birkaç gün karşılayacak bir süre. IPX4 ter ve sıçramaya karşı koruma demek, kulaklığı suya sokmayın. Kablosuz şarj yok. Uygulama üzerinden ekolayzer ayarlanabiliyor, yani ses dengesini kendi zevkinize göre değiştirebilirsiniz."
   ],
   "kimler": "İlk ANC'li kulaklığını uygun fiyata almak isteyenler için. Çağrı kalitesi ve güçlü gürültü engelleme önceliğinizse bütçeyi biraz yükseltin."
  },
@@ -65,50 +65,50 @@
   "kimler": "İlk OLED'ini almak isteyen, ağırlıkla akşamları film ve oyun oynayanlar için. Çok aydınlık bir salon için Mini LED alternatifleri de değerlendirin."
  },
  "t21": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "A16 çipli iPad 11, Apple'ın en uygun fiyatlı tableti ve çoğu kişi için yeterli bir paket. 11 inç Liquid Retina ekran, A16 çip ve USB-C ile önceki standart iPad'lere göre belirgin şekilde daha hızlı. iPadOS'in geniş uygulama desteği ve uzun güncelleme süresi, bu tableti yıllarca kullanılabilir kılıyor.",
+   "A16 çipli iPad 11, Apple'ın en uygun fiyatlı tableti ve çoğu kişi için yeterli bir paket. 11 inç Liquid Retina ekran, A16 çip ve USB-C ile standart iPad'in güncel donanımını sunuyor; RAM 6 GB, başlangıç depolaması 128 GB. iPadOS'in geniş uygulama desteği ve uzun güncelleme süresi, bu tableti yıllarca kullanılabilir kılıyor.",
    "Bilmeniz gereken kısıtlar: ekran laminasyonlu değil ve 60 Hz. Apple Pencil Pro ve 2. nesil kalem desteklenmiyor, yalnızca USB-C ve 1. nesil kalemle çalışıyor. A16, Apple Intelligence özelliklerini de desteklemiyor. Not alma ve çizim ağırlıklı kullanım için iPad Air daha doğru bir seçim."
   ],
   "kimler": "Öğrenciler, aileler ve tableti çoğunlukla video, internet ve hafif işler için kullanacaklar için. Kalemle yoğun çalışacaksanız iPad Air'e bakın."
  },
  "n8": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "65C6K, QD-Mini LED teknolojisini orta segment fiyatına indiren modellerden. Bölgesel karartma sayesinde siyahlar sıradan LED televizyonlara göre çok daha derin, HDR'de parlak alanlar da daha etkileyici. Dolby Vision ve HDR10+ ile 144 Hz oyun desteği, fiyatına göre zengin bir özellik listesi oluşturuyor.",
-   "Google TV arayüzü uygulama desteğinde sorunsuz. Ancak yazılım zaman zaman yavaş tepki verebiliyor; harici bir yayın cihazına ihtiyaç duymayacak kadar iyi olsa da üst segment kadar akıcı değil. Geniş açılardan izlerken renk ve kontrast biraz düşüyor. Oturma düzeniniz ekranın karşısındaysa sorun değil."
+   "65C6K, QD-Mini LED teknolojisini orta segment fiyatına indiren modellerden. Bölgesel karartma sayesinde koyu alanların ışığı ayrı kısılabiliyor; sıradan LED televizyonlarda arka aydınlatma bu kadar ayrıntılı kontrol edilemiyor. Dolby Vision ve HDR10+ ile 144 Hz oyun desteği, fiyatına göre zengin bir özellik listesi oluşturuyor.",
+   "Arayüz Google TV, yani Netflix, YouTube ve Disney+ için ayrı bir yayın cihazı almanız gerekmiyor. Uydu alıcısı dahili, ses çıkışı 30 W. Standıyla 19,2 kg geldiği için duvara asacaksanız askıyı bu ağırlığa göre seçin. Panel VA tipinde, bu yapıda yan açılardan bakınca renk ve kontrast düşer. Oturma düzeniniz ekranın karşısındaysa sorun değil."
   ],
   "kimler": "Fiyat-performans odaklı, büyük ekranda hem film hem oyun deneyimi isteyenler için güçlü bir orta segment tercih."
  },
  "p16": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "EarFun Air Pro 4i, 1.500 TL civarında ANC, Bluetooth 5.4 ve kulaklık başına 10 saatlik pil sunuyor. Bu fiyat aralığında özellik listesi oldukça kalabalık. Gürültü engelleme, toplu taşıma ve ofis uğultusunda belirgin fark yaratıyor ama premium modellerin seviyesine ulaşmıyor.",
-   "IPX5 koruma, terli antrenmanlar için güven veriyor. Kutuyla toplam 35 saatlik kullanım, haftalık şarj rutinine uygun. Kablosuz şarj yok. Ses dengesi genel olarak hoş; uygulamadaki ekolayzerle basları ayarlamak mümkün."
+   "EarFun Air Pro 4i, 1.500 TL civarında ANC, Bluetooth 5.4 ve gürültü engelleme kapalıyken 9,5 saatlik pil sunuyor. Bu fiyat aralığında özellik listesi oldukça kalabalık. ANC açıldığında süre 6,5 saate iniyor.",
+   "EarFun kutuyla toplam 40 saat, ANC açıkken 27 saat veriyor. Kutu kablosuz şarj pedinde de doluyor, bu fiyatta sık görülmüyor. IP55 koruma ter ve toza karşı yeterli, suya sokmak için değil. Basları uygulamadaki ekolayzerden ayarlayabilirsiniz."
   ],
   "kimler": "Bütçe kulaklık arayan ama ANC ve uzun pilden vazgeçmek istemeyenler için iyi bir seçim."
  },
  "tv5": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "55U95A, Mini LED arka aydınlatmayı 55 inçte ulaşılabilir bir fiyata indiriyor. Karanlık sahnelerde ışık sızmasını azaltan bölgesel karartma ve yüksek HDR parlaklığı, aynı fiyattaki standart QLED'lere göre görünür bir kalite farkı yaratıyor. 144 Hz desteği oyunda akıcılık sağlıyor.",
-   "Bu modelin 55 inç olması küçük salonlar ve yatak odaları için ideal. 40 W ses de bu boyuta göre güçlü. Yine de TCL'nin C serisine göre görüntü işleme ve yazılım tarafında bir tık geride. Hareketli sahnelerde ve düşük kaliteli kaynaklarda bu fark hissedilebiliyor."
+   "55U95A, Mini LED arka aydınlatmayı 55 inçte ulaşılabilir bir fiyata indiriyor. Bölgesel karartma karanlık sahnelerde ışık sızmasını azaltmak için var ve aynı fiyattaki standart QLED'lerde çoğunlukla bulunmuyor. Dolby Vision ile HDR10+ birlikte destekleniyor, yenileme hızı 144 Hz'e çıkıyor.",
+   "Bu modelin 55 inç olması küçük salonlar ve yatak odaları için ideal. 40 W ses çıkışı bu boyuta göre yüksek; kataloğumuzdaki TCL 65C6K 30 W'ta kalıyor. TCL'nin C serisiyle arasında seçim yapacaksanız görüntü işleme farkını özellik tablosundan göremezsiniz, mağazada aynı yayını iki ekranda yan yana izleyin."
   ],
   "kimler": "55 inçte Mini LED kalitesini en uygun fiyata isteyenler için."
  },
  "p02": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Soundcore P31i, Anker'in uygun fiyatlı ANC'li kulaklığı. Kutuyla toplam 50 saat kullanım, sınıfının en iyilerinden. Haftada bir şarjla rahatça idare edebilirsiniz. 4,5 gramlık kulaklıklar hafif ve uzun süre takılınca rahatsız etmiyor.",
-   "Soundcore uygulaması, ekolayzer ve gürültü engelleme ayarlarında geniş seçenek sunuyor. Bu, bütçe kulaklıklarda her zaman bulunmayan bir artı. IPX5 sertifikası spor için yeterli. Çağrı kalitesi sessiz ortamlarda iyi, rüzgârlı ve kalabalık yerlerde ise ortalama."
+   "Soundcore P31i, Anker'in uygun fiyatlı ANC'li kulaklığı. Kutuyla toplam 50 saat kullanım, sınıfının en iyilerinden. Günde altı yedi saat dinleyen biri için bu, kabaca haftada bir kutu şarjı demek. Kulaklıkların teki 4,5 gram.",
+   "Soundcore uygulaması, ekolayzer ve gürültü engelleme ayarlarında geniş seçenek sunuyor. Bu, bütçe kulaklıklarda her zaman bulunmayan bir artı. IPX5 sertifikası tere ve su püskürmesine karşı koruma sağlıyor. Bluetooth 5.4 ve hızlı şarj var, kablosuz şarj yok. Çok telefon görüşmesi yapıyorsanız mikrofon için bağımsız ses kayıtlarını dinleyin."
   ],
   "kimler": "Uzun pil ömrü ve güvenilir bir marka isteyen, 2-2.500 TL bütçeli kullanıcılar için."
  },
  "tv2": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "QN80F, Samsung'un Neo QLED (Mini LED) serisinin orta basamağı. Parlak salonlarda bile canlı kalan görüntüsü ve 144 Hz desteğiyle hem spor hem oyun için güçlü. Samsung'un görüntü işlemcisi düşük çözünürlüklü yayınları 4K'ya yükseltmede başarılı.",
-   "Samsung televizyonlarda Dolby Vision desteği yok; HDR10+ ve HLG kullanılıyor. Netflix ve Disney+ gibi platformlarda Dolby Vision içerik HDR10 olarak oynatılıyor. Tizen arayüzü hızlı ama yerel uygulama seçenekleri Google TV kadar geniş değil. Mini LED olduğu için karanlık odada OLED kadar mükemmel siyah beklemeyin."
+   "QN80F, Samsung'un Neo QLED (Mini LED) serisinin orta basamağı. Mini LED arka aydınlatma aydınlık salonları, 144 Hz desteği ise sporu ve oyunu hedefliyor. Dört HDMI girişi var ve biri eARC; konsol, uydu kutusu ve soundbar'ı aynı anda bağlı tutabilirsiniz. Ses çıkışı 20 W.",
+   "Samsung televizyonlarda Dolby Vision desteği yok; HDR10+ ve HLG kullanılıyor. Netflix ve Disney+ gibi platformlarda Dolby Vision içerik HDR10 olarak oynatılıyor. Arayüz Tizen, uygulama seçenekleri Google TV kadar geniş değil. Mini LED olduğu için karanlık odada OLED'deki tam siyahı beklemeyin."
   ],
   "kimler": "Aydınlık salonda TV izleyen, spor yayınlarını ve oyunu önemseyen, Samsung ekosistemini kullananlar için."
  },
@@ -121,12 +121,12 @@
   "kimler": "Film tutkunları ve konsol/PC oyuncuları için. Karanlık ya da loş bir izleme ortamınız varsa bu fiyat aralığının en iyi tercihlerinden."
  },
  "tv4": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "65P8L, TCL'nin Mini LED teknolojisini daha geniş kitleye sunan modellerinden. 65 inç ekran, Dolby Vision ve HDR10+ desteği, 144 Hz oyun modu ve Google TV ile fiyatına göre dolu bir paket. Bölgesel karartma sayesinde standart LED televizyonlara göre çok daha iyi kontrast sunuyor.",
-   "C serisine göre karartma bölgesi sayısı ve tepe parlaklığı daha düşük. HDR'de etkileyici ama üst modeller kadar çarpıcı değil. Ses tarafında 35 W yeterli; geniş salonlar için soundbar iyi olur. Fiyatı sık değişiyor, C6K ile aynı seviyeye çıktığında C6K daha doğru seçim."
+   "65P8L, TCL'nin Mini LED teknolojisini daha geniş kitleye sunan modellerinden. 65 inç ekran, Dolby Vision ve HDR10+ desteği, 144 Hz oyun modu ve Google TV ile fiyatına göre dolu bir paket. Bölgesel karartma sayesinde karanlık sahnelerde standart LED televizyonlara göre avantajlı.",
+   "C serisine göre karartma bölgesi sayısı ve tepe parlaklığı daha düşük. HDR filmde fark arayanlar bunu hesaba katsın. Ses çıkışı 35 W, 65C6K'nın 30 W'ından yüksek; geniş salonda yine de soundbar düşünebilirsiniz. Fiyatı sık değişiyor, C6K ile aynı seviyeye çıktığında C6K daha doğru seçim."
   ],
-  "kimler": "Büyük ekranda Mini LED deneyimini makul bütçeyle isteyenler için. Daha iyi HDR ve ses için C6K'ya bakmaya değer."
+  "kimler": "Büyük ekranda Mini LED deneyimini makul bütçeyle isteyenler için. HDR önceliğinizse C6K'ya bakmaya değer."
  },
  "p_new_076": {
   "tarih": "2026-11-24",
@@ -137,17 +137,17 @@
   "kimler": "Uzun pil ömrü, şık tasarım ve kapsamlı sağlık takibi isteyen, iPhone veya Android kullanıcıları için."
  },
  "p_new_023": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Bip 6, Amazfit'in uygun fiyatlı serisinin son halkası ve fiyatına göre oldukça iddialı. 1,97 inçlik büyük AMOLED ekran, dahili GPS ve iki haftayı aşan pil ömrü, bu bütçede kolay bulunmayan bir kombinasyon. 27 gramlık hafif gövde uyurken bile rahatsız etmiyor.",
-   "Kalp atışı ve SpO2 ölçümü günlük takip için yeterli ama profesyonel antrenman analizinde üst modellerin gerisinde. Saatten Bluetooth ile arama yanıtlanabiliyor. Kasa plastik; premium bir his beklemeyin. Zepp uygulaması uyku ve aktivite verilerini anlaşılır şekilde sunuyor."
+   "Bip 6, Amazfit'in uygun fiyatlı serisinin son halkası; ağırlığı düşük tutup ekranı büyütmüş. 1,97 inçlik büyük AMOLED ekran, dahili GPS ve 14 güne varan pil ömrü, bu bütçede kolay bulunmayan bir kombinasyon. Gövde 27 gram; uyku takibi için geceleri de takılacak bir saatte düşük ağırlık önemli.",
+   "Kalp atışı ve SpO2 ölçümü günlük takip için yeterli ama profesyonel antrenman analizinde üst modellerin gerisinde. Saatten Bluetooth ile arama yanıtlanabiliyor. Kasa plastik; buna karşılık 5 ATM su direnci var. Uyku ve aktivite verileri Zepp uygulamasında toplanıyor, hem iPhone hem Android ile eşleşiyor."
   ],
   "kimler": "İlk akıllı saatini alanlar, uzun pil ve GPS'i düşük bütçeyle isteyenler için."
  },
  "y59": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "65C655, TCL'nin QLED serisinden, Mini LED olmayan ama renk doygunluğu standart LED'lere göre yüksek bir model. Google TV arayüzü uygulama seçeneklerinde sorunsuz. 120 Hz panel, günlük kullanım ve konsol oyunları için yeterli akıcılık sağlıyor.",
+   "65C655, TCL'nin QLED serisinden, Mini LED olmayan ama renk doygunluğu standart LED'lere göre yüksek bir model. Arayüz Google TV, uygulama seçeneği geniş. Panel 120 Hz; konsolda bu hızdan yararlanmak istiyorsanız üç HDMI girişinden hangisinin 4K 120 Hz kabul ettiğini satıcıya sorun.",
    "Dolby Vision desteği kataloğumuzda belirtilmiyor; HDR10 ve HLG ile geliyor. Bölgesel karartma olmadığı için karanlık sahnelerde kontrast sınırlı. Bu fiyat bandında aynı markanın Mini LED'li C6K modeline bakmak çoğu zaman daha mantıklı."
   ],
   "kimler": "Ağırlıklı olarak aydınlık ortamda TV, spor ve dizi izleyenler için. Film keyfi önemliyse fiyat farkını ödeyip Mini LED modele geçmeyi düşünün."
@@ -169,18 +169,18 @@
   "kimler": "65 inçte Mini LED kalitesini en uygun fiyata isteyenler için güçlü bir alternatif."
  },
  "y4": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Edge 50 Pro, Motorola'nın orta segmentte tasarıma ve ekrana öncelik veren modeli. 6,7 inçlik kavisli pOLED ekran 144 Hz yenileme hızıyla akıcı. IP68 su direnci bu fiyatta değerli bir artı. Snapdragon 7 Gen 3 günlük kullanım ve orta düzey oyunlarda rahat bir performans sunuyor.",
-   "4.500 mAh pil rakiplerinin 5.000-5.500 mAh pillerinin gerisinde; yoğun kullanımda akşamı zor görebilirsiniz. Hızlı şarj bunu kısmen telafi ediyor. Motorola'nın sade Android arayüzü temiz ve reklamsız ama güncelleme desteği Samsung ve Google'a göre daha kısa. 50 MP ön kamera selfie ve görüntülü görüşmelerde başarılı."
+   "Edge 50 Pro, Motorola'nın orta segmentte tasarıma ve ekrana öncelik veren modeli. 6,7 inçlik kavisli pOLED ekran 144 Hz'e çıkıyor. IP68 su direnci bu fiyatta değerli bir artı. Snapdragon 7 Gen 3 orta-üst sınıf bir işlemci, yanında 12 GB RAM var; günlük kullanım ve orta düzey oyunlar için uygun.",
+   "4.500 mAh pil rakiplerinin 5.000-5.500 mAh pillerinin gerisinde; yoğun kullanımda akşamı zor görebilirsiniz. Hızlı şarj bunu kısmen telafi ediyor. Motorola'nın sade Android arayüzü temiz ve reklamsız ama güncelleme desteği Samsung ve Google'a göre daha kısa. Ön kamera 50 MP; çözünürlüğü çoğu rakipten yüksek, sonucu görmek için örnek özçekimlere bakın."
   ],
   "kimler": "Şık tasarım, iyi ekran ve sade Android isteyenler için. Pil ömrü önceliğinizse daha büyük bataryalı modellere bakın."
  },
  "tv13": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "75U95A, 75 inçlik dev ekranda Mini LED teknolojisini sunan, fiyat-performans açısından dikkat çekici bir model. Bu boyutta görüntünün iyi olması daha önemli hale geliyor; bölgesel karartma ve yüksek HDR parlaklığı büyük ekranda sinema hissini güçlendiriyor.",
-   "Kataloğumuzda işletim sistemi Android TV olarak görünüyor. Uygulama desteği sorunsuz ama arayüz Google TV kadar modern değil. 75 inç ekran için izleme mesafesinin en az 2,5-3 metre olması önerilir. 40 W ses bu boyutta yeterli ama sinema deneyimi için soundbar katkı sağlar."
+   "75U95A, 75 inçlik dev ekranda Mini LED teknolojisini sunan, fiyat-performans açısından dikkat çekici bir model. Bu boyutta görüntünün iyi olması daha önemli hale geliyor; bölgesel karartma ve Dolby Vision ile HDR10+ desteği bu yüzden 75 inçte 55 inçtekinden daha çok işe yarar.",
+   "İşletim sistemi Google TV; yaygın yayın uygulamaları için ayrı bir kutu almanız gerekmiyor. Yenileme hızı 144 Hz'e kadar çıkıyor. 75 inç ekran için izleme mesafesinin en az 2,5-3 metre olması önerilir. 40 W ses bu boyutta yeterli ama sinema deneyimi için soundbar katkı sağlar."
   ],
   "kimler": "Geniş salonlarda büyük ekran ve iyi HDR'yi makul fiyata isteyenler için."
  },
@@ -241,10 +241,10 @@
   "kimler": "Taşınabilir, iyi ekranlı bir bilgisayar arayan öğrenciler ve ofis çalışanları için."
  },
  "y47": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Lenovo Yoga Tab 11'in en ayırt edici özelliği arkasındaki entegre stant. Tableti masaya koymak, duvara asmak ya da bir yere yaslamak için ayrı bir kılıfa ihtiyacınız yok. Dört hoparlör ve Dolby Atmos desteği, video izlemeyi bu fiyat bandının üzerinde bir deneyime dönüştürüyor.",
-   "MediaTek Helio G90T işlemci günlük kullanımda yeterli ama yeni tabletlere göre belirgin şekilde yavaş. Android 12 ile geldiği için güncel yazılım desteği sınırlı. Kalem desteği yok ve 655 gramla sınıfına göre ağır."
+   "Lenovo Yoga Tab 11'in en ayırt edici özelliği arkasındaki entegre stant. Tableti masaya koymak, duvara asmak ya da bir yere yaslamak için ayrı bir kılıfa ihtiyacınız yok. Dört hoparlör ve Dolby Atmos desteği, bu tabletin video izlemek için tasarlandığını gösteriyor.",
+   "MediaTek Helio G90T işlemci eski nesil bir çip; video ve internet için düşünülebilir, ağır oyun ve çoklu görev için değil. Android 12 ile geldiği için güncel yazılım desteği sınırlı. Kalem desteği yok ve 655 gramla sınıfına göre ağır."
   ],
   "kimler": "Mutfakta tarif izlemek, yatakta dizi açmak gibi ağırlıkla medya kullanımı için uygun fiyatlı tablet arayanlar için."
  },
@@ -265,10 +265,10 @@
   "kimler": "Yatak odası, çalışma odası gibi küçük alanlar için kaliteli renk ve bilinen bir marka isteyenler için."
  },
  "y55": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Honor Watch GS 4, Honor'un spor odaklı akıllı saati. 1,43 inçlik AMOLED ekran, dahili GPS ve iki haftaya yakın pil ömrü bu fiyat bandında güçlü bir kombinasyon. Alüminyum kasa ve 44 gramlık ağırlık günlük kullanımda rahat.",
-   "Kalp atışı ve SpO2 takibi temel düzeyde yeterli. Ancak üçüncü taraf uygulama desteği, sesli asistan ve temassız ödeme gibi özellikler beklemeyin. Honor Health uygulaması Android'de sorunsuz çalışıyor; iPhone ile kullanımda bazı özellikler sınırlı kalabiliyor."
+   "Honor Watch GS 4, Honor'un spor odaklı akıllı saati. 1,43 inçlik AMOLED ekran, dahili GPS ve iki haftaya yakın pil ömrü bu fiyat bandında güçlü bir kombinasyon. Alüminyum kasa ve 44 gramlık ağırlıkla geliyor, suya karşı 5 ATM dayanıklılığı var.",
+   "Kalp atışı ve SpO2 takibi temel düzeyde yeterli. Ancak üçüncü taraf uygulama desteği, sesli asistan ve temassız ödeme gibi özellikler beklemeyin. Veriler Honor Health uygulamasında toplanıyor; iPhone ile kullanımda bazı özellikler sınırlı kalabiliyor."
   ],
   "kimler": "Uygun fiyatlı, uzun pil ömürlü ve GPS'li bir spor saati isteyen Android kullanıcıları için."
  },
@@ -313,42 +313,42 @@
   "kimler": "Aydınlık salonda uzun saatler TV izleyen, haber ve spor kanallarını sık açan LG kullanıcıları için."
  },
  "t33": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Honor Pad V9, orta segment fiyatına güçlü bir donanım sunuyor. MediaTek Dimensity 8350 Elite işlemci, 144 Hz ekran ve 10.100 mAh pil, oyun ve video için rahat bir deneyim sağlıyor. 475 gram ağırlık ve 6,1 mm kalınlık uzun süreli kullanımda yormuyor.",
-   "11,5 inç IPS LCD ekran canlı ve parlak ama OLED kadar kontrastlı değil. Magic Pencil ve klavye ayrı satılıyor. Android 15 ve MagicOS 9 ile güncel yazılım geliyor. Çoklu pencere desteği verimli çalışmak isteyenler için kullanışlı."
+   "Honor Pad V9, orta segment fiyatına güçlü bir donanım sunuyor. MediaTek Dimensity 8350 Elite işlemci, 144 Hz ekran ve 10.100 mAh pil, oyun ve video odaklı bir donanım listesi oluşturuyor. Ağırlığı 475 gram, kalınlığı 6,1 mm; 11 inçlik iPad Air 464 gram, yani ekranı biraz daha büyük olan Pad V9 ona çok yakın.",
+   "11,5 inç IPS LCD ekran 2800x1840 çözünürlükte, ama LCD olduğu için OLED kadar kontrast vermez. Magic Pencil ve klavye ayrı satılıyor. Android 15 ve MagicOS 9 ile güncel yazılım geliyor. Çoklu pencere desteği verimli çalışmak isteyenler için kullanışlı."
   ],
   "kimler": "iPad Air fiyatı vermeden güçlü bir Android tablet isteyenler, öğrenciler ve oyuncular için."
  },
  "poco_pad_x1": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "POCO Pad X1, Snapdragon 7+ Gen 3 işlemci, 512 GB depolama ve 144 Hz ekranla fiyatına göre en dolu tabletlerden biri. 3200x2136 çözünürlüklü 11,2 inç ekran keskin bir görüntü sunuyor. Wi-Fi 6E desteği hızlı ağlarda avantaj sağlıyor.",
-   "LCD panel OLED kadar kontrastlı değil, ancak bu fiyatta ekran kalitesi tatmin edici. HyperOS 2 arayüzü Xiaomi ekosistemine alışkın olanlar için tanıdık. Bazı önceden yüklenmiş uygulamaları temizlemeniz gerekebilir. 8.850 mAh pil günlük kullanım için yeterli."
+   "POCO Pad X1, Snapdragon 7+ Gen 3 işlemci, 512 GB depolama ve 144 Hz ekranla fiyatına göre en dolu tabletlerden biri. 3200x2136 çözünürlüklü 11,2 inç ekranın piksel yoğunluğu 345 PPI, 264 PPI'lık iPad Air'den yüksek. Wi-Fi 6E desteği hızlı ağlarda avantaj sağlıyor.",
+   "LCD panel OLED kadar kontrastlı değil, ancak bu fiyatta OLED tablet bulmak da kolay değil. HyperOS 2 arayüzü Xiaomi ekosistemine alışkın olanlar için tanıdık. Bazı önceden yüklenmiş uygulamaları temizlemeniz gerekebilir. Pil 8.850 mAh, ağırlık 500 gram."
   ],
-  "kimler": "Bütçesi 20 bin TL civarında olan, yüksek depolama ve iyi performans isteyen öğrenciler ve oyuncular için."
+  "kimler": "Orta segment bütçeyle 512 GB depolama ve güçlü bir işlemci isteyen öğrenciler ve oyuncular için."
  },
  "trend_2026090519": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "ASUS TUF Gaming A16, 140 W TGP'ye kadar çalışan RTX 4050 ekran kartıyla bu fiyat bandında yüksek grafik performansı sunuyor. Aynı kartın düşük güçteki sürümlerine göre oyunlarda belirgin şekilde daha yüksek kare hızı elde ediliyor. 16 inçlik 16:10 ekran oyun ve çalışma için geniş bir alan sağlıyor.",
-   "TUF serisinin askeri standart dayanıklılık testleri bu modeli öğrenciler için mantıklı kılıyor. Ancak 26,7 mm kalınlık ve ağırlık taşınabilirliği sınırlıyor. Ekranın renk gamı tasarım işleri için yetersiz kalabilir. İki M.2 yuvası depolama genişletmeyi kolaylaştırıyor."
+   "ASUS TUF Gaming A16, 140 W TGP'ye kadar çalışan RTX 4050 ekran kartıyla bu fiyat bandında yüksek grafik performansı sunuyor. Aynı kart bazı ince modellerde 65 W gibi değerlerle sınırlandığı için bu rakam önemli: güç sınırı yükseldikçe kartın çalışabileceği hız da artıyor. 16 inçlik 16:10 ekran oyun ve çalışma için geniş bir alan sağlıyor.",
+   "TUF serisinin askeri standart dayanıklılık testleri bu modeli öğrenciler için mantıklı kılıyor. Ancak 26,7 mm kalınlık ve 2,2 kg ağırlık taşınabilirliği sınırlıyor. Ekranın renk gamı tasarım işleri için yetersiz kalabilir. İki M.2 yuvası depolama genişletmeyi kolaylaştırıyor."
   ],
-  "kimler": "Bütçe sınırlı ama yeni oyunları 1080p'de akıcı oynamak isteyen oyuncular için."
+  "kimler": "Bütçe sınırlı ama yeni oyunları 1080p'de ayarları dengeleyerek oynamaya razı olan oyuncular için."
  },
  "ss02": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Arctis Nova Pro Omni, SteelSeries'in üst seviye oyuncu kulaklığı. Asıl farkı, aynı anda birden fazla kaynağa bağlanabilmesi: PC, konsol ve telefon sesini birlikte dinleyebiliyorsunuz. Örneğin oyun oynarken telefondan gelen Discord sesini de duyabiliyorsunuz. Aktif gürültü engelleme ve değiştirilebilir iki pil sistemi, pil bitti derdini ortadan kaldırıyor; biri şarj olurken diğeriyle devam ediyorsunuz.",
-   "390 gram ağırlık uzun oturumlarda başı hafifçe yorabiliyor, ama ayarlanabilir kafa bandı ağırlığı iyi dağıtıyor. Fiyatı sıradan oyuncu kulaklıklarının birkaç katı. Bu yüzden tek bir platformda oynuyorsanız daha ucuz modeller de aynı işi görür. Müzik dinlerken ses dengesi oyuncu kulaklıklarına göre başarılı."
+   "Ağırlığı 390 gram, kablosuz oyuncu kulaklıkları içinde ağır tarafta; Razer BlackShark V3 270 gram. Uzun oturumlar oynuyorsanız satın almadan önce başınızda denemeye çalışın. Fiyatı sıradan oyuncu kulaklıklarının birkaç katı. Bu yüzden tek bir platformda oynuyorsanız daha ucuz modeller de aynı işi görür. Toplam pil süresi katalogda 60 saat."
   ],
   "kimler": "PC ve konsol arasında sürekli geçiş yapan, uzun saatler oynayan ve en iyi kablosuz oyun kulaklığını isteyenler için."
  },
  "hon_pad20_paper": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Pad 20 Paperlike Edition, kâğıt hissi veren mat ekran kaplamasını Pro modele göre daha uygun fiyata sunuyor. 12,1 inç ekran yansımayı büyük ölçüde azaltıyor. Uzun okuma oturumlarında ve kalemle not alırken göz yorgunluğu daha az hissediliyor. 525 gram ağırlık bu boyuttaki bir tablet için makul.",
-   "Pro sürümle arasındaki fark işlemci ve ekran hızında: bu modelde Snapdragon 7 Gen 3 ve 120 Hz var. Not alma, PDF okuma ve video için fazlasıyla yeterli ama ağır oyunlarda Pro modelin gerisinde kalıyor. Mat kaplama renkleri parlak ekranlara göre biraz soluk gösteriyor."
+   "Pad 20 Paperlike Edition, kâğıt hissi veren mat ekran kaplamasını Pro modele göre daha uygun fiyata sunuyor. 12,1 inç ekranın mat yüzeyi yansımayı azaltmak için tasarlanmış. Pencere kenarında ya da lamba altında uzun süre okuyan ve kalemle not alanlar bu kaplamanın asıl hedefi. 525 gram ağırlık bu boyuttaki bir tablet için makul.",
+   "Pro sürümle arasındaki fark işlemci ve ekran hızında: bu modelde Snapdragon 7 Gen 3 ve 120 Hz var. Not alma, PDF okuma ve video bu işlemciyi zorlamaz, ağır oyun oynayacaksanız Pro modele bakın. Mat kaplamaların genel bedeli, renklerin parlak ekranlara göre biraz daha soluk görünmesi."
   ],
   "kimler": "Ders çalışan öğrenciler, çok okuyan ve kalemle not alanlar için, Pro modele göre daha uygun fiyatlı bir seçenek."
  },
@@ -361,10 +361,10 @@
   "kimler": "Öğrenciler, yazılı işler yapanlar ve sessiz, hafif, uzun pilli bir bilgisayar arayanlar için. Mümkünse 16 GB RAM'li sürümü tercih edin."
  },
  "h3": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy S24 Ultra, iki nesil sonra bile güçlü bir amiral gemisi. 200 MP ana kamera ve 5x optik telefoto uzak çekimlerde hâlâ çok başarılı. Yansıma önleyici kaplamalı 6,8 inç ekran güneş altında sınıfının en okunaklılarından. Kutudan çıkan S Pen, not alma ve hızlı çizimler için benzersiz bir kolaylık.",
-   "Samsung bu model için 7 yıl yazılım güncellemesi sözü verdi. Bu, ikinci elde ya da indirimli alımda telefonu uzun süre kullanabileceğiniz anlamına geliyor. Dezavantajları: 232 gramla ağır ve 45 W şarj, Çinli rakiplere göre yavaş kalıyor. Yeni Ultra modellerle fark çok büyük değil; fiyatı düştüğünde mantıklı bir alım."
+   "Galaxy S24 Ultra, iki nesil sonra bile güçlü bir amiral gemisi. Arkada dört kamera var; 200 MP ana sensöre 5x optik telefoto eşlik ediyor. 6,8 inç ekranın yansıma önleyici kaplaması güneş altında okumayı kolaylaştırmak için eklenmiş. Kutudan çıkan S Pen, not alma ve hızlı çizim yapanlar için Ultra'yı S serisinin diğer modellerinden ayırıyor.",
+   "Samsung bu model için 7 yıl yazılım güncellemesi sözü verdi. Bu, ikinci elde ya da indirimli alımda telefonu uzun süre kullanabileceğiniz anlamına geliyor. Dezavantajları: 232 gramla ağır ve 45 W şarj, Çinli rakiplere göre yavaş kalıyor. Yeni Ultra modellerle fiyat farkı açıldığında mantıklı bir alım."
   ],
   "kimler": "S Pen kullanan, telefoto kameraya önem veren ve en yeni modelin fiyatını ödemek istemeyenler için."
  },
@@ -385,10 +385,10 @@
   "kimler": "iPhone kullanan, dayanıklı ve büyük ekranlı bir Apple Watch isteyen dış mekân ve su sporcuları için."
  },
  "p_mid_01": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy A56, Samsung'un orta segmentteki en dengeli modeli. 6,6 inç Super AMOLED ekran, IP67 su direnci ve metal çerçeve fiyatına göre kaliteli bir his veriyor. Samsung'un 6 yıllık yazılım güncelleme sözü bu segmentte nadir görülen bir avantaj.",
-   "Exynos 1580 günlük kullanımda akıcı ama ağır oyunlarda aynı fiyattaki Snapdragon'lu rakiplerin gerisinde kalabiliyor. 5.000 mAh pil rahat bir gün çıkarıyor, şarj hızı 45 W ile ortalama. Kamera gün ışığında başarılı, gece çekimlerinde amiral gemilerinin gerisinde."
+   "Galaxy A56, Samsung'un orta segmentteki en dengeli modeli. 6,7 inç Super AMOLED ekranı 120 Hz, su direnci IP67; çerçevesi de metal. Samsung'un 6 yıllık yazılım güncelleme sözü bu segmentte nadir görülen bir avantaj.",
+   "Exynos 1580 günlük işler için yeterli bir orta sınıf işlemci, ama ağır oyunlarda aynı fiyattaki Snapdragon'lu rakiplerin gerisinde kalabiliyor. Pil 5.000 mAh, şarj hızı 45 W ile ortalama. Arkada 50 MP ana, 12 MP ve 5 MP olmak üzere üç kamera var; optik zoom için telefoto lens bulunmuyor."
   ],
   "kimler": "Uzun güncelleme desteği ve güvenilir bir marka isteyen, oyundan çok günlük kullanıma odaklanan kullanıcılar için."
  },
@@ -409,18 +409,18 @@
   "kimler": "Çantada az yer kaplayan güçlü bir tablet isteyenler, çok okuyanlar ve sık seyahat edenler için."
  },
  "p14": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "AirPods 5, Apple'ın kulak içine girmeyen açık tasarımlı kulaklığı. Silikon uç kullanmadığı için uzun süre takıldığında kulağı tıkamıyor ve rahatsız etmiyor. iPhone ile otomatik eşleşme, cihazlar arası geçiş ve Bul ağı Apple kullanıcıları için en büyük artı.",
-   "Bu kayıttaki sürümde aktif gürültü engelleme yok. Açık tasarım nedeniyle dış sesler zaten içeri giriyor. Bas performansı kulak içi modellerin gerisinde. IP54 sertifikası ter ve yağmura karşı yeterli. Android ile de çalışıyor ama özelliklerin çoğu kayboluyor."
+   "AirPods 5, Apple'ın kulak içine girmeyen açık tasarımlı kulaklığı. Silikon uç kullanmadığı için kulak kanalını kapatmıyor; kulaklığın teki 4,3 gram. iPhone ile otomatik eşleşme, cihazlar arası geçiş ve Bul ağı Apple kullanıcıları için en büyük artı.",
+   "Aktif gürültü engelleme var. Yine de kulak kanalı kapanmadığı için silikon uçlu bir modeldeki yalıtımı beklemeyin, dış sesin bir bölümü içeri girer. Aynı nedenle bas da kulak içi modellere göre zayıf kalmaya yatkındır. Ter ve yağmura karşı IP57 koruması var. Android ile de çalışıyor ama özelliklerin çoğu kayboluyor."
   ],
-  "kimler": "iPhone kullanan, kulak içi kulaklıkları rahatsız edici bulan ve gürültü engellemeye ihtiyaç duymayanlar için."
+  "kimler": "iPhone kullanan, kulak içi kulaklıkları rahatsız edici bulan ve tam yalıtım beklemeyenler için."
  },
  "y3": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "OnePlus 12, amiral gemisi donanımını rakiplerinden daha uygun fiyata sunan bir model. Snapdragon 8 Gen 3, 16 GB RAM ve 2K çözünürlüklü 6,82 inç LTPO AMOLED ekran hâlâ üst segment performansı veriyor. 5.400 mAh pil ve çok hızlı kablolu şarj, günlük kullanımda pil derdini büyük ölçüde ortadan kaldırıyor.",
-   "Hasselblad imzalı kamera sistemi gün ışığında ve portrelerde başarılı, telefoto da 3x optik yakınlaştırma sunuyor. Su direnci IP65 ile sınırlı; tam suya batırma koruması yok. OxygenOS arayüzü temiz ve hızlı. Yeni modeller çıktıkça indirimli fiyatlarda çok cazip hale geliyor."
+   "OnePlus 12, amiral gemisi donanımını rakiplerinden daha uygun fiyata sunan bir model. Snapdragon 8 Gen 3, 16 GB RAM ve 2K çözünürlüklü 6,82 inç LTPO AMOLED ekran kâğıt üzerinde hâlâ üst segmentte. Pil 5.400 mAh, S24 Ultra'nın 5.000 mAh'lik pilinden büyük; kablolu şarjı da hızlı.",
+   "Hasselblad imzalı kamera sistemi üç arka kameradan oluşuyor, telefoto 3x optik yakınlaştırma sunuyor. Su direnci IP65 ile sınırlı; tam suya batırma koruması yok. Telefon Android 14 tabanlı OxygenOS ile çıktı. Yeni modeller çıktığı için ancak belirgin bir indirimle alın."
   ],
   "kimler": "Amiral gemisi performansı ve hızlı şarjı daha uygun fiyata isteyenler için."
  },
@@ -445,10 +445,10 @@
   "kimler": "iPhone kullanan ve bu modeli Pro 3'ten en az birkaç bin TL ucuza bulanlar için. Fiyatlar yakınsa doğrudan Pro 3."
  },
  "y60": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Hisense 55U7, Mini LED arka aydınlatmayı 55 inçte sunan, oyun odaklı bir televizyon. Dört HDMI 2.1 girişi ve 120 Hz desteği PS5, Xbox ve PC'yi aynı anda bağlamaya imkân veriyor. Dolby Vision ve HDR10+ desteği yayın platformlarında en iyi HDR formatlarını oynatabiliyor.",
-   "VIDAA işletim sistemi hızlı ve sade, ancak uygulama seçenekleri Google TV ve webOS kadar geniş değil. Türkiye'de kullanılan bazı yerel uygulamaların desteğini satın almadan önce kontrol edin. Mini LED parlaklığı aydınlık odalarda başarılı. Fiyatı TCL'nin benzer Mini LED modelleriyle karşılaştırılmalı."
+   "İşletim sistemi VIDAA; uygulama seçenekleri Google TV ve webOS kadar geniş değil. Türkiye'de kullanılan bazı yerel uygulamaların desteğini satın almadan önce kontrol edin. Ses çıkışı 30 W, uydu alıcısı dahili. Fiyatı TCL'nin benzer Mini LED modelleriyle karşılaştırılmalı."
   ],
   "kimler": "Oyun konsolu kullanan ve Mini LED görüntü kalitesini 55 inçte isteyenler için."
  },
@@ -469,10 +469,10 @@
   "kimler": "Büyük ekranda oyun oynamak isteyen, bilgisayarını çoğunlukla masada kullanan oyuncular için."
  },
  "tv47": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 65T61C, 65 inçlik QLED ekranı uygun bir fiyata sunuyor. Google TV arayüzü sayesinde tüm popüler yayın uygulamalarına erişim sorunsuz. Quantum Dot katmanı standart LED'lere göre daha canlı renkler veriyor.",
-   "Panel 50/60 Hz, oyun konsollarında 120 Hz modu yok. Dolby Vision ve bölgesel karartma da bulunmuyor; HDR içerikte kontrast sınırlı. 20 W ses 65 inç için zayıf kalabilir. Benzer fiyatta Mini LED sunan iFFALCON U95A ya da TCL P8L modellerine bakmak görüntü kalitesinde fark yaratır."
+   "TCL 65T61C, 65 inçlik QLED ekranı uygun bir fiyata sunuyor. Google TV arayüzü sayesinde Netflix ve YouTube gibi uygulamalar için ek cihaz gerekmiyor. Quantum Dot katmanı standart LED'lere göre daha geniş bir renk aralığı hedefliyor.",
+   "Panel 50/60 Hz, oyun konsollarında 120 Hz modu yok. Dolby Vision ve bölgesel karartma da bulunmuyor; HDR içerikte kontrast sınırlı. 20 W ses 65 inç için zayıf kalabilir. Bütçeyi artırabiliyorsanız Mini LED'li iFFALCON U95A ve 65 inç TCL P8L modellerine de bakın; 55 inç U95A bu televizyona fiyatça daha yakın."
   ],
   "kimler": "Büyük ekranı düşük bütçeyle almak isteyen, ağırlıkla TV ve yayın platformu izleyenler için."
  },
@@ -493,26 +493,26 @@
   "kimler": "Yüksek çözünürlükte oyun oynayan, yayın yapan ve uzun süre üst segmentte kalacak bir bilgisayar isteyenler için."
  },
  "tv36": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 55P8L, 55 inçlik QLED panelini Dolby Vision, HDR10+ ve 144 Hz desteğiyle birleştiriyor. Bu fiyata oyun konsolları için yüksek yenileme hızı sunması önemli bir artı. Renkler canlı ve görüntü işleme başarılı.",
-   "Kataloğumuzda işletim sistemi Android TV görünüyor; uygulama desteği tam ama arayüz Google TV kadar modern değil. 20 W ses bu boyut için yeterli, ancak film keyfi için soundbar fark yaratır. Mini LED olmadığından karanlık sahnelerde kontrast C serisinin gerisinde."
+   "TCL 55P8L, 55 inçlik QLED panelini Dolby Vision, HDR10+ ve 144 Hz desteğiyle birleştiriyor. Bu fiyata oyun konsolları için yüksek yenileme hızı sunması önemli bir artı. HDR10 ve HLG de listede, yani yaygın HDR biçimlerinin hepsi destekleniyor.",
+   "İşletim sistemi Google TV, uydu alıcısı dahili. Ses çıkışı 20 W; 65 ve 75 inç P8L'de bu değer 35 W, film ağırlıklı kullanımda soundbar düşünün. Mini LED olmadığından karanlık sahnelerde kontrast C serisinin gerisinde."
   ],
   "kimler": "55 inçte oyun özellikleri ve HDR desteği isteyen, orta bütçeli kullanıcılar için."
  },
  "poco-f9-ultra-2026": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "POCO F9 Ultra, Snapdragon 8 Elite Gen 5 işlemci ve 8.050 mAh pille performans ile pil ömrünü bir arada sunuyor. 185 Hz yenileme hızına sahip 6,9 inç AMOLED ekran, oyunlarda son derece akıcı bir deneyim sağlıyor. 16 GB RAM ve 512 GB depolama kutudan çıktığı gibi yeterli.",
-   "POCO markası Xiaomi'nin performans odaklı serisi. Kamera, yazılım ve tasarım detaylarında Xiaomi'nin ana modellerine göre bazı tasarruflar yapılabiliyor. 200 MP ana kamera gün ışığında başarılı. Fiyatı, POCO'nun alışılmış uygun fiyat çizgisinin üzerine çıkmış durumda."
+   "POCO F9 Ultra, Snapdragon 8 Elite Gen 5 işlemci ve 8.050 mAh pille performans ile pil ömrünü bir arada sunuyor. 185 Hz yenileme hızına sahip 6,9 inç AMOLED ekran, bu hızı destekleyen oyunlarda anlam kazanıyor. 16 GB RAM ve 512 GB depolama uzun süre yükseltme düşündürmeyecek değerler.",
+   "POCO markası Xiaomi'nin performans odaklı serisi. Kamera, yazılım ve tasarım detaylarında Xiaomi'nin ana modellerine göre bazı tasarruflar yapılabiliyor. Arkada 200 MP ana sensörle birlikte üç kamera, önde 32 MP kamera var. Fiyatı, POCO'nun alışılmış uygun fiyat çizgisinin üzerine çıkmış durumda."
   ],
   "kimler": "En güçlü işlemciyi ve büyük pili isteyen, mobil oyuncular ve yoğun kullanıcılar için."
  },
  "p22": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "QCY T13 ANC 2, bin TL civarındaki fiyatıyla aktif gürültü engelleme sunan en ucuz kulaklıklardan. Toplu taşımadaki uğultuyu azaltmada fiyatından beklenenden iyi iş çıkarıyor. 4,6 gram ağırlık ve IPX5 koruması günlük kullanım ve spor için uygun.",
-   "Ses kalitesi bu fiyat için tatmin edici ama detay ve netlik açısından üst modellerin gerisinde. Mikrofon kalitesi sessiz ortamlarda iyi, kalabalıkta zayıf kalıyor. Kutuyla toplam 30 saatlik pil ömrü haftalık kullanıma yetiyor."
+   "QCY T13 ANC 2, bin TL civarındaki fiyatıyla aktif gürültü engelleme sunan en ucuz kulaklıklardan. Bu fiyatta ANC'den beklenecek şey uğultuyu bir miktar hafifletmesi, sessizlik değil. Tanesi 4,6 gram ve IPX5 korumalı, yani spor sırasında terlemek sorun olmaz.",
+   "Tek şarjla 7 saat, kutuyla toplam 30 saat pil ömrü veriliyor; günde dört saat dinleyen biri kutuyu kabaca haftada bir doldurur. Hızlı şarj var, kablosuz şarj yok. Ses ve mikrofon için bin TL'lik bir üründen üst sınıf sonuç beklemeyin."
   ],
   "kimler": "En düşük bütçeyle ANC'li kulaklık deneyimi isteyenler ve yedek kulaklık arayanlar için."
  },
@@ -549,9 +549,9 @@
   "kimler": "Android kullanan, Wear OS'in uygulama desteğini uzun pil ömrüyle birlikte isteyenler için."
  },
  "tv7": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 75P8L, 75 inçlik dev ekranda Mini LED teknolojisini sunuyor. Bu boyutta bölgesel karartmanın kontrasta katkısı daha belirgin hissediliyor. Dolby Vision, HDR10+ ve 144 Hz desteğiyle film ve oyun için eksiksiz bir paket.",
+   "TCL 75P8L, 75 inçlik dev ekranda Mini LED teknolojisini sunuyor. Ekran büyüdükçe karanlık sahnedeki ışık sızması da göze daha çok çarpar, bölgesel karartma bu yüzden 75 inçte önemli. Dolby Vision, HDR10+ ve 144 Hz desteğiyle film ve oyun için eksiksiz bir paket.",
    "75 inç için ideal izleme mesafesi 2,5-3 metre. Ses 35 W ile bu boyutta sınırlı kalabilir; sinema deneyimi için soundbar önerilir. C serisine göre karartma bölgesi sayısı ve tepe parlaklık daha düşük, ama fiyat farkı da belirgin."
   ],
   "kimler": "Geniş salonlarda dev ekran ve Mini LED kalitesini makul fiyata isteyenler için."
@@ -573,26 +573,26 @@
   "kimler": "Yerli servis güvencesini önemseyen, oyun özellikleri olan büyük ekranlı bir QLED arayanlar için."
  },
  "p_1787255318000": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy S26 FE, Samsung'un amiral gemisi deneyimini daha uygun fiyata sunan Fan Edition serisinin son modeli. 6,7 inç Dynamic AMOLED 2X ekran, IP68 su direnci ve Galaxy AI özellikleri FE serisinin öne çıkan yanları. Uzun yazılım güncelleme desteği telefonu yıllarca güncel tutuyor.",
-   "Exynos 2500 işlemci günlük kullanımda hızlı. Ancak ağır oyunlarda ısınma ve performans düşüşü Snapdragon'lu S26'ya göre daha belirgin olabilir. 4.900 mAh pil ortalama bir gün çıkarıyor. Kamera sistemi gün ışığında başarılı, telefoto ise S26 Ultra kadar güçlü değil."
+   "İşlemci Exynos 2500, yanında 8 GB RAM var. Uzun süre ağır oyun oynuyorsanız almadan önce bu işlemcinin sürekli yük altındaki test sonuçlarına bakın. Pil 4.900 mAh, ağırlık 193 gram. Ana kamera 50 MP; telefotosu S26 Ultra'nınki kadar uzağa erişmiyor."
   ],
   "kimler": "Samsung ekosistemini ve uzun güncelleme desteğini isteyen, amiral gemisi fiyatını ödemek istemeyenler için."
  },
  "n51": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Huawei FreeBuds SE 4 ANC, aktif gürültü engellemeyi 2 bin TL bandına getiren bir kulaklık. Kulaklık başına 10 saat, kutuyla 50 saate kadar kullanım sınıfının en iyilerinden. Bluetooth 5.4 bağlantı kararlılığı ve düşük gecikme sunuyor.",
-   "Huawei AI Life uygulaması Android'de sorunsuz çalışıyor; bazı özellikler iPhone'da sınırlı kalabiliyor. ANC seviyesi temel düzeyde ama toplu taşımada fark yaratıyor. IP54 koruma ter ve yağmura karşı yeterli."
+   "Huawei FreeBuds SE 4 ANC, aktif gürültü engellemeyi 2 bin TL bandına getiren bir kulaklık. Kulaklık başına 10 saat, kutuyla 50 saate kadar kullanım sınıfının en iyilerinden. Bağlantı Bluetooth 5.4, hızlı şarj da destekleniyor.",
+   "Ayarlar Huawei AI Life uygulamasından yapılıyor; bazı özellikler iPhone'da sınırlı kalabiliyor. ANC'yi bu fiyatta uğultuyu hafifleten bir ek olarak görün. IP54 ter ve yağmura karşı koruyor, kulaklığın teki 4,3 gram."
   ],
   "kimler": "Uzun pil ömrünü ve ANC'yi düşük bütçeyle isteyenler için."
  },
  "t44": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "M4 çipli iPad Air 11, Apple'ın orta segment tabletini Pro seviyesine yaklaştıran bir güncelleme. 12 GB RAM, Apple Intelligence özelliklerinin rahat çalışmasını sağlıyor. Wi-Fi 7 desteği hızlı ağlarda avantaj. Apple Pencil Pro ve Magic Keyboard ile tam bir çalışma aracına dönüşüyor.",
-   "Ekran hâlâ 60 Hz IPS. Pro modelin 120 Hz OLED ekranına göre en belirgin fark burada. 11 inç boyut taşınabilir ama uzun belge çalışmalarında 13 inç sürüm daha rahat. M3'lü önceki modele göre performans artışı günlük kullanımda çok hissedilmiyor; fiyatı düşen M3 modeli de değerlendirilmeli."
+   "M4 çipli iPad Air 11, Apple'ın orta segment tabletini Pro seviyesine yaklaştıran bir güncelleme. 12 GB RAM, standart iPad 11'deki 6 GB'ın iki katı ve Apple Intelligence için yer bırakıyor. Wi-Fi 7 desteği hızlı ağlarda avantaj. Apple Pencil Pro ve Magic Keyboard ile tam bir çalışma aracına dönüşüyor.",
+   "Ekran hâlâ 60 Hz IPS. Pro modelin 120 Hz OLED ekranına göre en belirgin fark burada. 11 inç boyut taşınabilir ama uzun belge çalışmalarında 13 inç sürüm daha rahat. Ekran yenileme hızı 60 Hz'de kaldığı için, M3'lü önceki modelin fiyatı düştüyse onu da listeye alın."
   ],
   "kimler": "Güçlü ve taşınabilir bir iPad isteyen, Pro'nun ekranına ihtiyaç duymayan öğrenciler ve profesyoneller için."
  },
@@ -645,10 +645,10 @@
   "kimler": "İlk telefonunu alanlar, yaşlı aile üyeleri ve geniş depolamayı düşük bütçeyle isteyenler için."
  },
  "tv34": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 50P7L, 50 inç QLED paneli Dolby Vision ve HDR10+ desteğiyle uygun fiyata sunuyor. Google TV arayüzü sayesinde tüm yayın uygulamalarına erişim sorunsuz. 50 inç, yatak odaları ve küçük salonlar için ideal boyut.",
-   "Panel 50/60 Hz olduğundan oyun konsollarında yüksek yenileme hızı modları desteklenmiyor. Bölgesel karartma yok, HDR etkisi sınırlı. 20 W ses bu boyut için yeterli."
+   "TCL 50P7L, 50 inç QLED paneli Dolby Vision ve HDR10+ desteğiyle uygun fiyata sunuyor. Google TV arayüzü sayesinde yaygın yayın uygulamaları için ek cihaz gerekmiyor. 50 inç, yatak odaları ve küçük salonlar için ideal boyut.",
+   "Panel 50/60 Hz olduğundan oyun konsollarında yüksek yenileme hızı modları desteklenmiyor. Bölgesel karartma yok, HDR etkisi sınırlı. Ses çıkışı 20 W, uydu alıcısı dahili."
   ],
   "kimler": "Yatak odası ya da küçük salon için uygun fiyatlı, Google TV'li bir televizyon arayanlar için."
  },
@@ -661,10 +661,10 @@
   "kimler": "Aydınlık bir odada LG'nin webOS deneyimini Mini LED kalitesiyle isteyenler için."
  },
  "tv30": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 75C7L, 75 inçlik dev ekranda TCL'nin üst seviye QD-Mini LED teknolojisini sunuyor. Yüksek karartma bölgesi sayısı ve parlaklık, büyük ekranda HDR içeriği çok etkileyici kılıyor. 60 W ses sistemi bu boyut için güçlü; çoğu kullanıcının soundbar'a ihtiyacı olmayabilir.",
-   "144 Hz yenileme hızı ve Dolby Vision desteğiyle oyun ve film için eksiksiz. Fiyatı premium segmentte. 75 inç için en az 2,5-3 metre izleme mesafesi önerilir. Aynı bütçede 65 inç OLED modeller de alternatif olarak değerlendirilebilir."
+   "TCL 75C7L, 75 inçlik dev ekranda TCL'nin üst seviye QD-Mini LED teknolojisini sunuyor. Bölgesel karartma, büyük ekranda HDR içeriğin parlak ve koyu alanlarını ayrı ayrı aydınlatabilmek için var. Ses çıkışı 60 W, 75P8L'nin 35 W'ına göre epey yüksek; soundbar almadan önce bir süre dahili hoparlörü deneyebilirsiniz.",
+   "144 Hz yenileme hızı ve Dolby Vision desteği var; HDR10+ de listede, yani hem Dolby Vision hem HDR10+ yayınlar kendi biçiminde oynuyor. Fiyatı premium segmentte. 75 inç için en az 2,5-3 metre izleme mesafesi önerilir. Aynı bütçede 65 inç OLED modeller de alternatif olarak değerlendirilebilir."
   ],
   "kimler": "Geniş salonda dev ekran, güçlü ses ve üst düzey HDR isteyenler için."
  },
@@ -701,10 +701,10 @@
   "kimler": "Bas ağırlıklı ses seven, bilinen bir markadan uygun fiyatlı ANC'li kulaklık isteyenler için."
  },
  "p_new_024": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "T-Rex Ultra 2, Amazfit'in dayanıklılık odaklı saati. 10 ATM su direnci, askeri standart dayanıklılık ve paslanmaz çelik/titanyum kasa zorlu koşullar için tasarlandığını gösteriyor. Çift bantlı GPS ve 30 güne varan pil ömrü, uzun yürüyüş ve kamp gibi çok günlük etkinliklerde şarj derdini ortadan kaldırıyor.",
-   "89 gram ağırlık ve 13,5 mm kalınlık günlük kullanımda ve uyurken hissediliyor. 1,5 inç AMOLED ekran parlak ve okunaklı. NFC ödeme destekleniyor ama Türkiye'deki banka uyumluluğunu kontrol edin. Garmin Fenix ve COROS Vertix'e göre daha uygun fiyatlı bir alternatif."
+   "T-Rex Ultra 2, Amazfit'in dayanıklılık odaklı saati. 10 ATM su direnci, askeri standart dayanıklılık ve paslanmaz çelik/titanyum kasa zorlu koşullar için tasarlandığını gösteriyor. Çift bantlı GPS ve 30 güne varan pil ömrü, uzun yürüyüş ve kamp gibi çok günlük etkinlikler düşünülerek konmuş.",
+   "89 gram ağırlık ve 13,5 mm kalınlık bir şehir saati için fazla; Amazfit'in Bip 6 modeli 27 gram. Ekran 1,5 inç AMOLED, dahili hafıza 64 GB. NFC ödeme destekleniyor ama Türkiye'deki banka uyumluluğunu kontrol edin. Garmin Fenix ve COROS Vertix'e göre daha uygun fiyatlı bir alternatif."
   ],
   "kimler": "Doğa sporları yapan, uzun pil ve sağlam kasa isteyen ama Garmin fiyatı ödemek istemeyenler için."
  },
@@ -733,10 +733,10 @@
   "kimler": "Retro tasarımı seven, uzun pil ömrü isteyen ve gürültü engellemeye ihtiyaç duymayanlar için."
  },
  "hon_x8c": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "HONOR Pad X8c, 11 inç ekran ve 8.300 mAh pille çok uygun fiyatlı bir tablet. Snapdragon 685 işlemci video izleme, internette gezinme ve eğitim uygulamaları için yeterli. 90 Hz ekran bu fiyat aralığında akıcılık sağlıyor.",
-   "1920x1200 çözünürlük 11 inç için ortalama. Kalem ve klavye desteği yok. 6 GB RAM temel kullanım için yeterli ama ağır oyunlarda zorlanıyor. Google servisleri sorunsuz çalışıyor."
+   "HONOR Pad X8c, 11 inç ekran ve 8.300 mAh pille çok uygun fiyatlı bir tablet. Snapdragon 685 işlemci video izleme, internette gezinme ve eğitim uygulamaları için yeterli. Ekran 90 Hz; bu fiyat aralığında 60 Hz hâlâ yaygın.",
+   "1920x1200 çözünürlük 11 inç için ortalama. Kalem ve klavye desteği yok. 6 GB RAM temel kullanıma göre, ağır oyun için düşünmeyin. Android 14 ile geliyor, Google servisleri var."
   ],
   "kimler": "Çocuklar, öğrenciler ve yalnızca video izleme ile temel işler için uygun fiyatlı tablet arayanlar için."
  },
@@ -773,10 +773,10 @@
   "kimler": "55 inçte oyun özellikleri ve iyi sesi orta bütçeyle isteyenler için."
  },
  "g36": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Havit Gamenote H2015 Pro, hem 2,4 GHz kablosuz alıcı hem Bluetooth bağlantısı sunan uygun fiyatlı bir oyuncu kulaklığı. 2,4 GHz bağlantı PC ve konsolda düşük gecikme sağlıyor. Bluetooth ile telefona da bağlanabiliyor. 26 saatlik pil ömrü uzun oyun oturumlarına yetiyor.",
-   "Aktif gürültü engelleme yok. Mikrofon kalitesi Discord ve oyun içi sohbet için yeterli ama yayın için zayıf. Ses kalitesi fiyatına göre tatmin edici, bas ağırlıklı."
+   "Havit Gamenote H2015 Pro, hem 2,4 GHz kablosuz alıcı hem Bluetooth bağlantısı sunan uygun fiyatlı bir oyuncu kulaklığı. 2,4 GHz bağlantı, PC ve konsolda gecikmeyi Bluetooth'a göre düşük tutmak için kullanılıyor. Bluetooth ile telefona da bağlanabiliyor. 26 saatlik pil ömrü uzun oyun oturumlarına yetiyor.",
+   "Aktif gürültü engelleme yok. Hızlı şarj destekleniyor. Ağırlığı katalogda belirtilmemiş, uzun oturumlar için alıyorsanız satıcıya sorun. Yayın yapacaksanız ayrı bir mikrofon planlayın."
   ],
   "kimler": "Düşük bütçeyle kablosuz bir oyuncu kulaklığı isteyen PC ve konsol oyuncuları için."
  },
@@ -789,20 +789,20 @@
   "kimler": "PlayStation ve PC'de kablosuz, hafif ve güvenilir bir oyuncu kulaklığı isteyenler için."
  },
  "tv8": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Samsung 65QN70F, Neo QLED (Mini LED) teknolojisini 65 inçte Samsung'un daha uygun fiyatlı serisinde sunuyor. Mini LED arka aydınlatma aydınlık salonlarda parlak ve canlı bir görüntü veriyor. Samsung'un görüntü işlemcisi düşük çözünürlüklü yayınları 4K'ya yükseltmede başarılı.",
-   "Yenileme hızı 100 Hz. Oyun konsollarında 120 Hz modları için üst model QN80F veya QN90F'e bakmak gerekiyor. Samsung televizyonlarda Dolby Vision desteği yok. Tizen arayüzü hızlı ve kullanımı kolay."
+   "Samsung 65QN70F, Neo QLED (Mini LED) teknolojisini 65 inçte Samsung'un daha uygun fiyatlı serisinde sunuyor. Mini LED arka aydınlatma aydınlık salonlar için OLED'e göre mantıklı bir tercih. HDR10+ ve HLG destekleniyor, uydu alıcısı dahili, ses çıkışı ise 65 inç için mütevazı: 20 W.",
+   "Yenileme hızı 100 Hz. Oyun konsollarında 120 Hz modları için üst model QN80F veya QN90F'e bakmak gerekiyor. Samsung televizyonlarda Dolby Vision desteği yok. Arayüz Samsung'un kendi sistemi Tizen."
   ],
   "kimler": "Samsung ekosistemini kullanan, aydınlık salonda büyük ve parlak bir ekran isteyenler için."
  },
  "tv44": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Samsung 75QN70F, Neo QLED teknolojisini 75 inçlik dev ekranda sunuyor. Bu boyutta Mini LED'in parlaklık avantajı aydınlık ve geniş salonlarda belirgin şekilde hissediliyor. Samsung'un yükseltme teknolojisi büyük ekranda düşük kaliteli kaynakları daha iyi gösteriyor.",
+   "Samsung 75QN70F, Neo QLED teknolojisini 75 inçlik dev ekranda sunuyor. Bu boyutta Mini LED'in parlaklık avantajı aydınlık ve geniş salonlarda işe yarıyor. Düşük çözünürlüklü yayınlar 4K'ya yükseltiliyor, ama 75 inçte zayıf kaynağın kusurları da büyür.",
    "100 Hz panel oyunda yeterli ama 120/144 Hz'lik rakiplerin gerisinde. Dolby Vision yok, HDR10+ kullanılıyor. 20 W ses 75 inç için zayıf; soundbar neredeyse zorunlu. 75 inç için en az 2,5-3 metre izleme mesafesi önerilir."
   ],
-  "kimler": "Geniş salonda dev ekran isteyen, Samsung'un güvenilirliğini ve arayüzünü tercih edenler için."
+  "kimler": "Geniş salonda dev ekran isteyen, Samsung markasını ve Tizen arayüzünü tercih edenler için."
  },
  "p_suunto_030": {
   "tarih": "2026-11-24",
@@ -813,18 +813,18 @@
   "kimler": "Navigasyon özellikli, hafif bir koşu saati arayan ve Suunto'nun antrenman ekosistemini tercih edenler için."
  },
  "g43": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Havit Gamenote Fuxi-H7, 2.000 TL altında hem 2,4 GHz hem Bluetooth bağlantı sunan bir oyuncu kulaklığı. Kablosuz bağlantı PC ve konsolda kablo karmaşasından kurtarıyor. 26 saatlik pil ömrü uzun oyun oturumlarına yetiyor.",
-   "Ses kalitesi bu fiyat için tatmin edici, mikrofon oyun içi iletişim için yeterli. ANC ve hızlı şarj yok. Plastik yapı hafif ama premium modellere göre daha az dayanıklı hissettiriyor."
+   "ANC ve hızlı şarj yok, yani pil bittiğinde kısa bir molada toparlamasını beklemeyin. Aynı markanın H2015 Pro modeli de 26 saat pil veriyor ve hızlı şarjı var. Ağırlık bilgisi katalogda belirtilmemiş."
   ],
   "kimler": "En düşük bütçeyle kablosuz oyuncu kulaklığı arayanlar için."
  },
  "p_new_022": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Amazfit Active 2, 7 bin TL bandında EKG, temassız ödeme ve dahili GPS sunan bir akıllı saat. 29 gramlık hafif gövde ve 9,9 mm kalınlık günlük kullanımda ve uyurken neredeyse hissedilmiyor. 14 güne varan pil ömrü Apple Watch ve Galaxy Watch'ın çok üzerinde.",
-   "Zepp OS'in uygulama mağazası sınırlı; üçüncü taraf uygulama beklentiniz yüksekse Wear OS daha uygun. Paslanmaz çelik kasa fiyatına göre kaliteli bir his veriyor. NFC ödeme destekleniyor; Türkiye'deki banka uyumluluğunu kontrol edin."
+   "Amazfit Active 2, 7 bin TL bandında EKG, temassız ödeme ve dahili GPS sunan bir akıllı saat. 29 gramlık hafif gövde ve 9,9 mm kalınlık, metal kasalı bir saat için düşük değerler. 10 güne varan pil ömrü Apple Watch ve Galaxy Watch'ın çok üzerinde.",
+   "Zepp OS'in uygulama mağazası sınırlı; üçüncü taraf uygulama beklentiniz yüksekse Wear OS daha uygun. Kasa paslanmaz çelik; bu fiyatta plastik kasa daha yaygın. NFC ödeme destekleniyor; Türkiye'deki banka uyumluluğunu kontrol edin."
   ],
   "kimler": "Uzun pil, hafiflik ve kapsamlı sağlık takibini uygun fiyata isteyenler için."
  },
@@ -853,9 +853,9 @@
   "kimler": "Xbox ve PC'de oynayan, telefonu da aynı kulaklıkla kullanmak isteyen oyuncular için."
  },
  "tv1": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Vestel 55UA9540, Android TV'li 55 inçlik 4K bir televizyon. Türkiye'de üretilmesi ve Vestel'in yaygın servis ağı, satın alma sonrası destekte önemli bir avantaj. Android TV sayesinde tüm popüler yayın uygulamalarına erişim sorunsuz.",
+   "Vestel 55UA9540, Android TV'li 55 inçlik 4K bir televizyon. Türkiye'de üretilmesi ve Vestel'in yaygın servis ağı, satın alma sonrası destekte önemli bir avantaj. Android TV sayesinde yayın uygulamaları doğrudan televizyona kuruluyor.",
    "Panel 60 Hz ve standart LED. QLED veya Mini LED rakiplere göre renk ve kontrast daha sınırlı. HDR10 ve HLG desteği var ama Dolby Vision yok. 16 W ses temel düzeyde."
   ],
   "kimler": "Yerli üretim ve kolay servis isteyen, ağırlıkla TV ve yayın platformu izleyenler için."
@@ -877,26 +877,26 @@
   "kimler": "Android kullanan, Wear OS'in uygulama desteğini uzun pil ömrüyle isteyenler için."
  },
  "n67": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Philips Fidelio L4, Philips'in üst seviye kulak üstü ANC'li kulaklığı. Uyarlanabilir gürültü engelleme ortama göre kendini ayarlıyor. 50 saatlik pil ömrü sınıfının en iyilerinden. Deri ve alüminyum malzemeler premium bir his veriyor.",
-   "Ses karakteri dengeli ve detaylı; audiophile kullanıcılara hitap ediyor. 330 gram ağırlık uzun kullanımda hissedilebiliyor. Fiyatı Sony WH-1000XM ve Bose QC serisiyle aynı segmentte. Bu modellerle karşılaştırmak faydalı."
+   "Philips Fidelio L4, Philips'in üst seviye kulak üstü ANC'li kulaklığı. Uyarlanabilir gürültü engelleme ortama göre kendini ayarlıyor. 50 saatlik pil ömrü sınıfının en iyilerinden. Gövdede deri ve alüminyum kullanılmış.",
+   "Fidelio, Philips'in ses kalitesini öne koyduğu serisi; sesin size uyup uymadığını anlamak için bağımsız ölçümlere bakın ya da mağazada dinleyin. Ağırlığı 330 gram, kulak üstü bir model için hafif değil. Fiyatı Sony WH-1000XM ve Bose QC serisiyle aynı segmentte. Bu modellerle karşılaştırmak faydalı."
   ],
   "kimler": "Ses kalitesine önem veren, uzun pilli ve premium malzemeli bir ANC kulaklık arayanlar için."
  },
  "h4": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "iPhone 15 Pro, titanyum kasaya geçen ve Lightning yerine USB-C kullanan ilk iPhone Pro. A17 Pro çip hâlâ çok güçlü ve Apple Intelligence özelliklerini destekliyor. 48 MP ana kamera ve 3x telefoto fotoğraf ve videoda başarılı. Eylem düğmesi kısayollar için pratik.",
-   "3.274 mAh pil yoğun kullanımda akşamı zor görebiliyor. Yeni Pro modellere göre telefoto yakınlaştırma (3x vs 5x) ve pil ömrü geride. Fiyatı düştüğünde veya ikinci elde mantıklı bir alım. Satın alırken pil sağlığını kontrol edin."
+   "iPhone 15 Pro, titanyum kasaya geçen ve Lightning yerine USB-C kullanan ilk iPhone Pro. A17 Pro çip ve 8 GB RAM, Apple Intelligence özelliklerini çalıştırmaya yetiyor. 48 MP ana kameraya 3x telefoto eşlik ediyor; standart iPhone 17'de telefoto lens yok. Eylem düğmesine kısayol atanabiliyor.",
+   "Pil 3.274 mAh, iPhone 17'nin 3.692 mAh'lik pilinden küçük. Yeni Pro modellere göre telefoto yakınlaştırma (3x vs 5x) ve pil ömrü geride. Fiyatı düştüğünde veya ikinci elde mantıklı bir alım. Satın alırken pil sağlığını kontrol edin."
   ],
   "kimler": "Kompakt bir Pro iPhone isteyen ve en yeni modelin fiyatını ödemek istemeyenler için."
  },
  "p_new_042": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Suunto Race S, Suunto'nun amiral gemisi Race'in daha kompakt ve hafif sürümü. Çift bantlı GPS, AMOLED ekran ve çevrimdışı haritalar ciddi sporcular için güçlü bir paket. 50 metre su direnci yüzme ve su sporları için uygun.",
-   "Pil ömrü normal kullanımda 10 gün civarı. Suunto uygulaması antrenman analizi ve rota planlamasında başarılı. Garmin'e göre fiyatı daha erişilebilir, ama üçüncü taraf uygulama desteği sınırlı."
+   "Pil ömrü normal kullanımda 10 gün civarı. Antrenman analizi ve rota planlaması Suunto uygulamasından yapılıyor, haritalar için saatte 32 GB hafıza var. Garmin'e göre fiyatı daha erişilebilir, ama üçüncü taraf uygulama desteği sınırlı."
   ],
   "kimler": "Koşu, bisiklet ve doğa sporları için haritalı, AMOLED ekranlı bir saati uygun fiyata isteyenler için."
  },
@@ -925,9 +925,9 @@
   "kimler": "Linux kullanan ya da kendi işletim sistemini kuracak, temel ofis işleri için uygun fiyatlı bilgisayar arayanlar için."
  },
  "y44": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "iPad 10. nesil, Apple'ın tam ekran tasarıma ve USB-C'ye geçen ilk standart iPad'i. 10,9 inç Liquid Retina ekran ve A14 Bionic çip internet, video ve eğitim uygulamaları için yeterli. Yatay konumdaki ön kamera görüntülü görüşmelerde pratik.",
+   "iPad 10. nesil, Apple'ın tam ekran tasarıma ve USB-C'ye geçen ilk standart iPad'i. 10,9 inç Liquid Retina ekran ve A14 Bionic çip internet, video ve eğitim uygulamaları için yeterli. Ön kamera uzun kenarda, yani tablet yatay dururken görüntülü görüşmede yüzünüz ortada kalıyor.",
    "A16 çipli yeni iPad 11 piyasaya çıktığı için bu model artık önerilmiyor. 64 GB depolama ve 4 GB RAM sınırlı. Yalnızca 1. nesil Apple Pencil'ı adaptörle destekliyor. Yeni modelle fiyat farkı azsa iPad 11'i tercih edin."
   ],
   "kimler": "Ancak belirgin şekilde indirimli bulunursa temel kullanım için. Diğer durumlarda iPad 11'e bakın."
@@ -973,25 +973,25 @@
   "kimler": "Samsung telefon kullanan ve uygun fiyatlı ANC'li bir kulaklık isteyenler için."
  },
  "h9": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy S21 Ultra, 2021'in amiral gemisi ve hâlâ etkileyici bir ekran ile kamera sistemine sahip. 6,8 inç 2K Dynamic AMOLED ekran ve 10x periskop telefoto kamera bugün bile güçlü. S Pen desteği var ama kalem kutudan çıkmıyor ve telefonda yuvası yok.",
+   "Galaxy S21 Ultra, 2021'in amiral gemisi ve ekran ile kamera listesi hâlâ kalabalık. 6,8 inç 2K Dynamic AMOLED ekran 120 Hz, arkada 108 MP ana sensör ve 10x periskop telefoto var. S Pen desteği var ama kalem kutudan çıkmıyor ve telefonda yuvası yok.",
    "Yazılım güncelleme desteği sona erdi; güvenlik güncellemeleri artık gelmiyor. Bu, bankacılık uygulamaları ve uzun vadeli kullanım için önemli bir risk. İkinci elde alırken pil sağlığına ve ekran yanığına dikkat edin."
   ],
   "kimler": "Ancak çok uygun fiyata ikinci elde bulunursa, güncellemenin önemli olmadığı yedek telefon olarak. Ana telefon için daha yeni modellere bakın."
  },
  "x25": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Sony Alpha a6400, APS-C sensörlü aynasız fotoğraf makineleri arasında hızlı otomatik odaklamasıyla öne çıkan bir model. Gerçek zamanlı göz takibi insan ve hayvan portrelerinde son derece başarılı. 180 derece dönebilen ekran vlog ve selfie için pratik.",
+   "Sony Alpha a6400, APS-C sensörlü aynasız fotoğraf makineleri arasında hızlı otomatik odaklamasıyla öne çıkan bir model. Gerçek zamanlı göz takibi insan ve hayvan portreleri için geliştirilmiş; odağı kare boyunca gözde tutmayı amaçlıyor. 180 derece dönebilen ekran vlog ve selfie için pratik.",
    "Gövde içi görüntü sabitleme yok; video için sabitlemeli lens veya gimbal önerilir. Pil ömrü sınıfına göre kısa; yedek pil gerekli. Mikrofon girişi var ama kulaklık girişi yok. Sony E-mount lens seçenekleri çok geniş."
   ],
   "kimler": "Vlog, portre ve hızlı hareket eden konular çeken, aynasız sisteme geçmek isteyen yeni başlayanlar ve hobi fotoğrafçıları için."
  },
  "h25": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Apple Watch Series 9, S9 çip ile daha hızlı ve daha parlak ekranlı bir Apple Watch. Çift dokunma hareketi saatle elinizi kullanmadan etkileşim kurmanızı sağlıyor. Cihaz üzerinde çalışan Siri daha hızlı yanıt veriyor. EKG, kan oksijeni ve sıcaklık sensörleri kapsamlı sağlık takibi sunuyor.",
+   "Apple Watch Series 9, S9 çip ile daha hızlı ve daha parlak ekranlı bir Apple Watch. Çift dokunma hareketi, ekrana dokunmadan tek elle komut vermeyi sağlıyor. Siri isteklerinin bir bölümü internete gitmeden saatin üzerinde işleniyor. EKG, kan oksijeni ve sıcaklık sensörleri kapsamlı sağlık takibi sunuyor.",
    "Pil ömrü yaklaşık 18 saat; her gece şarj gerekiyor. Yeni Series modelleriyle fark çok büyük değil; indirimli bulunursa mantıklı bir alım. Yalnızca iPhone ile çalışıyor."
   ],
   "kimler": "iPhone kullanan ve güncel bir Apple Watch'ı daha uygun fiyata isteyenler için."
@@ -1005,10 +1005,10 @@
   "kimler": "Kompakt bir kamerayla vlog çeken ve telefon kamerasından daha iyi görüntü kalitesi isteyenler için."
  },
  "t41": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy Tab S9+, 12,4 inç Dynamic AMOLED 2X ekranı, IP68 su direnci ve kutudan çıkan S Pen ile çok yönlü bir tablet. 5,7 mm incelik ve 581 gram ağırlık bu ekran boyutu için hafif. Snapdragon 8 Gen 2 hâlâ çoğu işte hızlı.",
-   "Samsung DeX modu klavyeyle birlikte masaüstüne yakın bir deneyim sunuyor. 10.090 mAh pil uzun video oturumlarına yetiyor. Yeni S10 ve S11 serileri çıktığı için bu model indirimli bulunabilir. Performans farkı günlük kullanımda küçük."
+   "Samsung DeX modu klavyeyle birlikte masaüstüne yakın bir deneyim sunuyor. 10.090 mAh pil uzun video oturumlarına yetiyor. Yeni S10 ve S11 serileri çıktı, ama kalan S9+ stokları her zaman ucuz değil. Sipariş vermeden önce S10+ fiyatına bakın, yenisi daha ucuza gelebiliyor."
   ],
   "kimler": "Büyük AMOLED ekranlı, kalemli ve dayanıklı bir Android tablet isteyenler için. İndirimli fiyatta çok mantıklı."
  },
@@ -1029,34 +1029,34 @@
   "kimler": "Google'sız kullanıma razı olan, mat ekranda not alan ve çok okuyan öğrenciler için."
  },
  "y42": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "DJI Osmo Pocket 3, 1 inç sensörü ve üç eksenli mekanik gimbalı avuç içine sığan bir gövdede birleştiriyor. 4K 120 fps video ve dönebilen 2 inç ekran vlog çekimini çok kolaylaştırıyor. Gimbal sayesinde yürürken bile çok stabil görüntüler elde ediliyor.",
-   "Su geçirmez değil; aksiyon sporları için GoPro daha uygun. Fotoğraf çözünürlüğü düşük, bu bir video kamerası. Dahili mikrofon iyi ama DJI Mic ile ses kalitesi belirgin şekilde artıyor. Creator Combo paketi aksesuarlarıyla daha avantajlı."
+   "DJI Osmo Pocket 3, 1 inç sensörü ve üç eksenli mekanik gimbalı avuç içine sığan bir gövdede birleştiriyor. 4K 120 fps video ve dönebilen 2 inç ekran vlog çekimi için düşünülmüş. Gimbal, yürürken oluşan sarsıntıyı kamerayı fiziksel olarak dengeleyerek azaltıyor.",
+   "Su geçirmez değil; aksiyon sporları için GoPro daha uygun. Fotoğraf çözünürlüğü düşük, bu bir video kamerası. Dahili mikrofonu var; konuşmacı kameradan uzaktaysa yakaya takılan DJI Mic daha doğru çözüm. Creator Combo paketi aksesuarlarıyla daha avantajlı."
   ],
   "kimler": "Vlog çeken, seyahat videoları kaydeden ve cepte taşınabilir sabit bir kamera isteyenler için."
  },
  "y13": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Tecno Camon 30, 11 bin TL civarındaki fiyatına AMOLED ekran, 256 GB depolama ve 32 MP ön kamera sığdırıyor. 120 Hz ekran günlük kullanımda akıcı. Dimensity 7050 işlemci sosyal medya, video ve orta düzey oyunlar için yeterli bir performans sunuyor.",
-   "Tecno'nun HiOS arayüzü önceden yüklü uygulamalar ve reklamlar içerebiliyor; ilk kurulumda bunları temizlemek gerekebilir. Yazılım güncelleme desteği Samsung ve Xiaomi'ye göre daha kısa. Kamera gün ışığında başarılı, düşük ışıkta orta seviyede."
+   "Tecno Camon 30, 24 Aralık 2026'da Akakçe'de 21.099 TL olan, AMOLED ekranlı, 256 GB depolamalı ve 32 MP ön kameralı bir telefon. Ekranı 120 Hz. Dimensity 7050 işlemci sosyal medya, video ve orta düzey oyunlar için yeterli bir performans sunuyor.",
+   "Tecno'nun HiOS arayüzü önceden yüklü uygulamalar ve reklamlar içerebiliyor; ilk kurulumda bunları temizlemek gerekebilir. Yazılım güncelleme desteği Samsung ve Xiaomi'ye göre daha kısa. Arkada 50 MP ana kamerayla birlikte iki kamera var. 3,5 mm kulaklık girişi ve hafıza kartı desteği ise birçok rakipte artık yok."
   ],
   "kimler": "Bütçesi sınırlı, AMOLED ekran ve yüksek depolama isteyen, selfie çeken kullanıcılar için."
  },
  "sam_a8": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy Tab A8, Samsung'un uzun süre en çok satan bütçe tabletlerinden. 10,5 inç ekran video izleme için yeterli. Dört hoparlör ve Dolby Atmos desteği ses tarafında fiyatının üzerinde bir deneyim sunuyor. Samsung'un Çocuk Modu ebeveynler için pratik.",
-   "Unisoc T618 işlemci ve 4 GB RAM yalnızca temel işler için yeterli. Uygulamalar arası geçişte yavaşlık hissedilebiliyor. Yeni Tab A9+ ve A11 modelleri daha güncel donanım sunuyor; fiyat farkı küçükse onları tercih edin."
+   "Galaxy Tab A8, Samsung'un uzun süre en çok satan bütçe tabletlerinden. 10,5 inç ekran 1920x1200 çözünürlükte, video izleme için yeterli. Dört hoparlörü ve Dolby Atmos desteği var. Samsung'un Çocuk Modu ebeveynler için pratik.",
+   "Unisoc T618 işlemci ve kataloğumuzdaki sürümün 3 GB RAM'i yalnızca temel işler için yeterli. 32 GB depolama da çabuk dolar. Yeni Tab A9+ ve A11 modelleri daha güncel donanım sunuyor; fiyat farkı küçükse onları tercih edin."
   ],
   "kimler": "Çocuklar ve video izleme için uygun fiyatlı, bilinen bir marka tablet isteyenler için."
  },
  "s4": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "iPhone 17 Pro Max, Apple'ın 2025 amiral gemisi. A19 Pro çip, buhar odalı soğutma sistemi ve alüminyum gövdeyle uzun süreli ağır yüklerde performansını koruyor. 6,9 inç ekran ve iPhone'ların en büyük pillerinden biri, gün boyu yoğun kullanımı rahatça kaldırıyor. 48 MP telefoto kamera uzak çekimlerde çok başarılı.",
-   "231 gram ağırlık elde hissediliyor. Fiyatı premium segmentin zirvesinde. iPhone 18 Pro Max çıktığı için bu model indirimli bulunabilir; kamera ve pil farkı günlük kullanımda küçük."
+   "iPhone 17 Pro Max, Apple'ın 2025 amiral gemisi. A19 Pro çip, buhar odalı soğutma sistemi ve alüminyum gövde birlikte çalışıyor; amaç, uzun süreli ağır yükte ısıyı yayıp yavaşlamayı geciktirmek. Ekran 6,9 inç, pil 4.823 mAh. Üç arka kameranın üçü de 48 MP, telefoto lens de bunlardan biri.",
+   "Ağırlığı 231 gram, iPhone 17'den 54 gram fazla. Fiyatı premium segmentin zirvesinde. iPhone 18 Pro Max çıktığı için bu model indirimli bulunabilir; fark açıldığında eski modeli almak mantıklı."
   ],
   "kimler": "En büyük ekranlı ve en uzun pilli iPhone'u isteyen, video ve fotoğrafa önem verenler için."
  },
@@ -1069,9 +1069,9 @@
   "kimler": "Öğrenciler ve hafif, sessiz, uzun pilli bir bilgisayar arayanlar için. İndirimli fiyatta değerlendirin."
  },
  "p_new_032": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Apple Watch Series 10, Apple'ın en ince ve en büyük ekranlı Series modeli. Geniş açılı OLED ekran yandan bakıldığında bile parlak kalıyor. Derinlik ve su sıcaklığı sensörleri yüzme ve şnorkelle dalış için faydalı. Uyku apnesi bildirimleri gibi sağlık özellikleri kapsamlı.",
+   "Apple Watch Series 10, Apple'ın en ince ve en büyük ekranlı Series modeli. Geniş açılı OLED ekran, bileğinizi tam çevirmeden yandan bakarken de okunabilmesi için geliştirilmiş; parlaklığı 2.000 nit. Derinlik ve su sıcaklığı sensörleri yüzme ve şnorkelle dalış için eklenmiş. Uyku apnesi bildirimleri gibi sağlık özellikleri kapsamlı.",
    "Pil ömrü yaklaşık 18 saat; her gece şarj gerekiyor ama hızlı şarj 30 dakikada %80'e çıkarıyor. Yalnızca iPhone ile çalışıyor. Series 11 çıktığı için bu model indirimli bulunabilir."
   ],
   "kimler": "iPhone kullanan, ince ve büyük ekranlı bir Apple Watch isteyenler için."
@@ -1109,9 +1109,9 @@
   "kimler": "Aydınlık ortamda TV ve dizi izleyen, Google TV arayüzünü tercih edenler için."
  },
  "t46": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "13 inç iPad Pro (M4), Apple'ın en ince ürünü ve tablet dünyasının zirvesi. Tandem OLED (Ultra Retina XDR) ekran mükemmel siyahlar ve çok yüksek HDR parlaklığı sunuyor. M4 çip video düzenleme ve 3D işlerde dizüstü bilgisayarları geride bırakıyor. 5,1 mm incelik etkileyici.",
+   "13 inç iPad Pro (M4), Apple'ın en ince ürünü ve tablet dünyasının zirvesi. Tandem OLED (Ultra Retina XDR) ekran iki OLED katmanını üst üste kullanıyor; siyah alanda pikseller kapanıyor, iki katman ise parlaklığı artırmak için var. M4 çip video düzenleme ve 3D işler hedeflenerek konmuş. Kalınlık 5,1 mm, ağırlık 579 gram.",
    "Fiyatı, kalem ve klavyeyle birlikte bir MacBook Pro'ya yaklaşıyor. iPadOS profesyonel iş akışlarında macOS kadar esnek değil. Bu yüzden satın almadan önce kullanacağınız uygulamaların iPad sürümlerini kontrol edin. 256 GB taban depolama makul."
   ],
   "kimler": "Profesyonel çizim, video düzenleme yapan ve en iyi tablet ekranını isteyenler için."
@@ -1125,10 +1125,10 @@
   "kimler": "Sahada çalışan ekipler, lojistik ve inşaat sektörü gibi kurumsal kullanıcılar için."
  },
  "g26": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Razer BlackShark V2 X, kablolu ve uygun fiyatlı bir oyuncu kulaklığı. 240 gramlık hafif yapı ve hafızalı köpük kulak yastıkları uzun oyun oturumlarında rahat. 3,5 mm jak sayesinde PC, PlayStation, Xbox, Switch ve telefonla çalışıyor.",
-   "Kablolu olduğu için pil derdi ve gecikme yok. Mikrofon kalitesi sınıfına göre başarılı. Aktif gürültü engelleme yok ama kulak yastıkları pasif yalıtım sağlıyor. 7.1 sanal surround yalnızca PC yazılımıyla çalışıyor."
+   "Razer BlackShark V2 X, kablolu ve uygun fiyatlı bir oyuncu kulaklığı. 240 gramlık hafif yapı ve hafızalı köpük kulak yastıkları uzun oyun oturumları düşünülerek seçilmiş; kablosuz BlackShark V3 270 gram. 3,5 mm jak sayesinde PC, PlayStation, Xbox, Switch ve telefonla çalışıyor.",
+   "Kablolu olduğu için pil derdi ve gecikme yok. Sohbet için mikrofonu üzerinde. Aktif gürültü engelleme yok ama kulak yastıkları pasif yalıtım sağlıyor. 7.1 sanal surround yalnızca PC yazılımıyla çalışıyor."
   ],
   "kimler": "Uygun fiyatlı, hafif ve her platformda çalışan bir oyuncu kulaklığı isteyenler için."
  },
@@ -1165,10 +1165,10 @@
   "kimler": "Küçük ve güçlü bir Android telefon isteyen, uzun güncelleme desteğini önemseyenler için."
  },
  "p_mid_02": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy A36 5G, Samsung'un orta segmentinde Snapdragon 6 Gen 3 işlemciyle gelen dengeli bir model. 6,6 inç Super AMOLED ekran ve IP67 su direnci fiyatına göre güçlü. 7,4 mm incelik elde şık bir his veriyor.",
-   "Samsung'un 6 yıllık güncelleme desteği bu segmentte nadir. Kamera gün ışığında başarılı, düşük ışıkta orta seviyede. 45 W şarj desteği A serisi için iyi bir gelişme. Oyun performansı orta düzey."
+   "Galaxy A36 5G, Samsung'un orta segmentinde Snapdragon 6 Gen 3 işlemciyle gelen dengeli bir model. 6,7 inç Super AMOLED ekran ve IP67 su direnci bu fiyatta aranan iki özellik. Kalınlığı 7,4 mm, ağırlığı 195 gram.",
+   "Samsung'un 6 yıllık güncelleme desteği bu segmentte nadir. Arkada 50, 8 ve 5 MP olmak üzere üç kamera var, telefoto yok. 45 W şarj desteği A serisi için iyi bir gelişme. Snapdragon 6 sınıfı bir işlemciden ağır oyunda yüksek ayar beklemeyin."
   ],
   "kimler": "Uzun güncelleme desteği ve dayanıklılık isteyen, uygun fiyatlı bir Samsung arayanlar için."
  },
@@ -1277,9 +1277,9 @@
   "kimler": "Kamera ve ekrana önem veren, sınırlı bütçeli kullanıcılar için."
  },
  "hua_m11": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Huawei MatePad 11, Snapdragon 865 işlemci ve 120 Hz 2.5K ekranla piyasaya çıktığında güçlü bir tablet. Hâlâ video izleme ve not alma için hızlı. Harman Kardon hoparlörler ses tarafında başarılı.",
+   "Huawei MatePad 11, Snapdragon 865 işlemci ve 120 Hz 2.5K ekranla piyasaya çıktığında güçlü bir tablet. Bu donanım video izleme ve not alma için bugün de yeterli. Hoparlörleri Harman Kardon imzalı, M-Pencil 2 kalem ayrı satılıyor.",
    "Google servisleri yok; YouTube, Gmail gibi uygulamalar AppGallery ya da tarayıcı üzerinden kullanılmalı. Bu, eğitim ve iş uygulamalarında kısıt yaratabilir. Yeni MatePad modelleri çıktığı için önceki nesil."
   ],
   "kimler": "Google'sız kullanıma razı olan, indirimli bir Huawei tablet arayanlar için."
@@ -1301,10 +1301,10 @@
   "kimler": "İlk akıllı saatini alanlar, bildirim ve adım takibi için ucuz ve uzun pilli bir saat isteyenler için."
  },
  "final06": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "GoPro HERO9 Black, ön ekran ekleyen ilk GoPro. 5K video ve HyperSmooth 3.0 sabitleme hâlâ iyi sonuçlar veriyor. 10 metre su geçirmezlik ve dayanıklı gövde aksiyon sporları için uygun.",
-   "Yeni GoPro modelleri ve DJI Osmo Action serisi düşük ışıkta, pil ömründe ve sabitlemede belirgin şekilde daha iyi. İndirimli bulunursa başlangıç seviyesi aksiyon kamerası olarak değerlendirilebilir. Yedek pil önerilir."
+   "GoPro HERO9 Black, ön ekran ekleyen ilk GoPro. 5K video ve HyperSmooth 3.0 yazılım sabitlemesi var; 4K'da saniyede 60 kareye çıkıyor. 10 metre su geçirmezlik ve dayanıklı gövde aksiyon sporları için uygun.",
+   "Sensörü 1/2,3 inç, yani küçük; düşük ışıkta çekim yapacaksanız yeni GoPro modellerine ve DJI Osmo Action serisine de bakın. İndirimli bulunursa başlangıç seviyesi aksiyon kamerası olarak değerlendirilebilir. Yedek pil önerilir."
   ],
   "kimler": "Uygun fiyatlı ikinci el ya da indirimli bir aksiyon kamerası arayanlar için."
  },
@@ -1325,9 +1325,9 @@
   "kimler": "Kompakt, güçlü ve kamerası iyi bir Android telefon isteyenler için."
  },
  "x23": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy Buds3, Samsung'un açık tasarımlı (kulak içine tam oturmayan) ANC'li kulaklığı. Uzun süre takıldığında kulağı tıkamıyor ve rahatsız etmiyor. Samsung telefonlarla gerçek zamanlı çeviri ve otomatik geçiş gibi ekosistem özellikleri çalışıyor. IP57 koruma suya karşı güven veriyor.",
+   "Galaxy Buds3, Samsung'un açık tasarımlı (kulak içine tam oturmayan) ANC'li kulaklığı. Silikon ucu olmadığı için kulak kanalını kapatmıyor, tanesi 4,7 gram. Samsung telefonlarla gerçek zamanlı çeviri ve otomatik geçiş gibi ekosistem özellikleri çalışıyor. Suya ve toza karşı IP57 koruması var.",
    "Açık tasarım nedeniyle ANC, kulak içi modeller kadar etkili değil. Kulaklık başına 6 saat pil ortalama. Kablosuz şarj destekleniyor."
   ],
   "kimler": "Samsung telefon kullanan ve kulak içi kulaklıkları rahatsız edici bulanlar için."
@@ -1357,12 +1357,12 @@
   "kimler": "Uzun pil ömrü ve büyük ekranı uygun fiyata isteyen, film ve dizi izleyenler için."
  },
  "n61": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Soundcore Space Q45, Anker'in üst seviye kulak üstü ANC'li kulaklığı. Uyarlanabilir gürültü engelleme ve 50 saate varan pil ömrü fiyatına göre çok güçlü. LDAC kodek desteği Android telefonlarda yüksek çözünürlüklü ses sağlıyor.",
-   "295 gram ağırlık uzun kullanımda hissedilebiliyor. Bose ve Sony'nin üst modellerine yakın ANC performansını yarı fiyatına sunuyor. Katlanabilir tasarım ve taşıma çantası seyahat için pratik."
+   "Soundcore Space Q45, Anker'in üst seviye kulak üstü ANC'li kulaklığı. Uyarlanabilir gürültü engelleme ve ANC açıkken 50, kapalıyken 65 saate varan pil ömrü en somut artısı. LDAC kodek desteği Android telefonlarda yüksek çözünürlüklü ses sağlıyor.",
+   "Ağırlığı 295 gram, Philips Fidelio L4'ün 330 gramından hafif. ANC seviyesini Bose ve Sony'nin üst modelleriyle kıyaslamak istiyorsanız aynı düzenekte yapılmış ölçümlere bakın, teknik tablo bunu göstermiyor. Katlanabilir tasarım ve taşıma çantası seyahat için pratik."
   ],
-  "kimler": "Uzun pil, güçlü ANC ve yüksek çözünürlüklü sesi uygun fiyata isteyenler için."
+  "kimler": "Uzun pil, ANC ve LDAC desteğini uygun fiyata isteyenler için."
  },
  "p_new_034": {
   "tarih": "2026-11-24",
@@ -1413,18 +1413,18 @@
   "kimler": "İnce ve hafif bir telefonu her şeyden çok önemseyen, pil ömründen taviz verebilecekler için."
  },
  "x35": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Philips 55PUS8118, 55 inç 4K ekranı uygun fiyata sunan bir televizyon. Dolby Vision ve HDR10 desteği bu fiyatta güzel bir artı. Android TV sayesinde popüler yayın uygulamalarına erişim sorunsuz.",
+   "Philips 55PUS8118, 55 inç 4K ekranı uygun fiyata sunan bir televizyon. Dolby Vision ve HDR10 desteği bu fiyatta güzel bir artı. Android TV sayesinde popüler yayın uygulamalarını televizyonun mağazasından kurabiliyorsunuz.",
    "Kataloğumuzdaki sürümde Philips'in imza özelliği Ambilight bulunup bulunmadığını satın almadan önce kontrol edin. 60 Hz panel ve standart LED teknolojisi, QLED ve Mini LED rakiplere göre renk ve kontrastta geride kalıyor. 20 W ses temel seviyede."
   ],
   "kimler": "Bütçesi sınırlı, ağırlıkla TV ve yayın platformu izleyenler için."
  },
  "x_17t": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Xiaomi 17T, 6.500 mAh pil ve Dimensity 8500 Ultra işlemciyle güçlü bir orta-üst segment telefon. Leica imzalı kamera sistemi gün ışığında ve portrelerde başarılı. IP68 su direnci ve 6,59 inçlik kompakt ekran tek elle kullanımı kolaylaştırıyor.",
-   "17T Pro'ya göre işlemci ve telefoto kamera daha zayıf, ama pil ömrü benzer. HyperOS arayüzünde önceden yüklü uygulamalar olabiliyor. Fiyatı amiral gemisi bölgesine yaklaşıyor; Galaxy S25 FE ve OnePlus 13 ile karşılaştırmak faydalı."
+   "Xiaomi 17T, 6.500 mAh pil ve Dimensity 8500 Ultra işlemciyle güçlü bir orta-üst segment telefon. Leica imzalı kamera sistemi üç arka kameradan oluşuyor. Su direnci IP68. 6,59 inç ekran ve 75,2 mm genişlik, 6,83 inçlik 17T Pro'ya göre tek elle kullanıma daha uygun.",
+   "17T Pro'ya göre işlemci ve telefoto kamera daha zayıf, pili de 7.000 mAh yerine 6.500 mAh. HyperOS arayüzünde önceden yüklü uygulamalar olabiliyor. Fiyatı amiral gemisi bölgesine yaklaşıyor; Galaxy S25 FE ve OnePlus 13 ile karşılaştırmak faydalı."
   ],
   "kimler": "Uzun pil ömrü ve Leica kamerayı kompakt bir gövdede isteyenler için."
  },
@@ -1469,9 +1469,9 @@
   "kimler": "Mobil oyunu ciddiye alan ve en iyi oyun performansını isteyenler için."
  },
  "h32": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Sony A7 IV, full frame aynasız kameraların en çok yönlülerinden. 33 MP sensör fotoğraf ve 4K 60p video için dengeli bir çözünürlük sunuyor. Gerçek zamanlı göz takibi insan, hayvan ve kuşlarda başarılı. Döner ekran vlog ve zor açılar için pratik.",
+   "Sony A7 IV, full frame aynasız kameraların en çok yönlülerinden. 33 MP sensör fotoğraf ve 4K 60p video için dengeli bir çözünürlük sunuyor. Gerçek zamanlı göz takibi insan, hayvan ve kuşları tanıyor. Döner ekran vlog ve zor açılar için pratik.",
    "4K 60p'de kırpma var. Sony E-mount lens ekosistemi en geniş seçeneklerden. 658 gram ağırlık ve dayanıklı gövde profesyonel kullanıma uygun. A7 V'in çıkışıyla fiyatı düşmüş olabilir."
   ],
   "kimler": "Fotoğraf ve videoyu birlikte yapan, full frame'e geçmek isteyen hobi ve yarı profesyonel kullanıcılar için."
@@ -1501,18 +1501,18 @@
   "kimler": "Aksiyon sporları, seyahat ve vlog için en çok yönlü aksiyon kamerasını isteyenler için."
  },
  "poco-x7": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "POCO X7, 1.5K AMOLED ekran, IP68 su direnci ve Dimensity 7300-Ultra işlemciyle orta segmentte dengeli bir model. 5.110 mAh pil ve 45 W şarj günlük kullanım için yeterli. 256 GB depolama cömert.",
-   "X7 Pro'ya göre işlemci ve şarj hızı daha düşük, ama ekran ve su direnci benzer. Kamera gün ışığında başarılı, gece orta seviyede. HyperOS arayüzünde önceden yüklü uygulamalar olabiliyor."
+   "X7 Pro'ya göre işlemci ve şarj hızı daha düşük, ama ekran ve su direnci benzer. Arkada 50 MP ana sensörle birlikte üç kamera, önde 20 MP kamera var. HyperOS arayüzünde önceden yüklü uygulamalar olabiliyor."
   ],
   "kimler": "İyi ekran, su direnci ve yüksek depolamayı uygun fiyata isteyenler için."
  },
  "t36": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy Tab A11, Samsung'un en uygun fiyatlı tableti. 8,7 inç kompakt ekran ve 335 gram ağırlık tek elle tutmayı kolaylaştırıyor. 90 Hz ekran bu fiyat için akıcı. Samsung'un Çocuk Modu ebeveyn kontrolü için pratik.",
-   "4 GB RAM ve 64 GB depolama temel kullanım için sınırlı, ama microSD kartla genişletilebiliyor. 1340x800 çözünürlük düşük. Kalem desteği yok."
+   "Türkiye'de 8 GB RAM ve 128 GB depolamalı sürümü de var, bu sayfadaki fiyat ona ait. 4 GB'lık sürüm daha ucuza çıkarsa aradaki farkı RAM için vermeye değer, çünkü yalnızca depolama microSD kartla genişliyor. 1340x800 çözünürlük düşük. Kalem desteği yok."
   ],
   "kimler": "Çocuklar ve yalnızca video, okuma için küçük ve ucuz bir tablet arayanlar için."
  },
@@ -1525,9 +1525,9 @@
   "kimler": "Büyük ekranda belge okuyan ve video izleyenler için. Fiyat farkına göre Idea Tab Pro'yu da değerlendirin."
  },
  "h31": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Canon EOS R6 Mark II, full frame aynasız kameralar arasında hız ve düşük ışık performansıyla öne çıkıyor. 24 MP sensör gürültü açısından çok başarılı; düğün ve etkinlik fotoğrafçılığı için ideal. 40 kare/saniye seri çekim ve gelişmiş takip odaklaması spor ve vahşi yaşam için güçlü.",
+   "Canon EOS R6 Mark II, full frame aynasız kameralar arasında seri çekim hızı ve ISO 102400'e uzanan aralığıyla ayrılıyor. 24 MP çözünürlük dosyaları küçük tutuyor; düğün ve etkinlikte binlerce kare çeken biri için bu önemli. 40 kare/saniye seri çekim ve gelişmiş takip odaklaması spor ve vahşi yaşam için güçlü.",
    "Gövde içi sabitleme 8 stop'a kadar telafi sağlıyor. 4K 60p video kırpmasız. 24 MP çözünürlük büyük kırpmalar için sınırlı. Canon RF lens sistemi güçlü ama lensler pahalı."
   ],
   "kimler": "Düğün, etkinlik ve spor fotoğrafçıları ile düşük ışıkta çalışan hobi ve profesyonel kullanıcılar için."
@@ -1573,10 +1573,10 @@
   "kimler": "Sık seyahat eden, en iyi gürültü engelleme ve konforu isteyenler için."
  },
  "sam_s8ultra": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy Tab S8 Ultra, 14,6 inçlik dev AMOLED ekranıyla tabletten çok taşınabilir bir çalışma alanı. Kutudan çıkan S Pen ve Samsung DeX modu, dizüstü yerine kullanılabilecek bir deneyim sunuyor. 5,5 mm incelik bu boyut için etkileyici.",
-   "Snapdragon 8 Gen 1 ısınmaya yatkın bir işlemci. Ekrandaki kamera çentiği bazı kullanıcıları rahatsız edebilir. 726 gram ağırlık uzun süre elde tutmayı zorlaştırıyor. Yeni Ultra modeller çıktığı için önceki nesil; indirimli bulunursa değerlendirilebilir."
+   "Galaxy Tab S8 Ultra, 14,6 inçlik dev AMOLED ekranıyla tabletten çok taşınabilir bir çalışma alanı. Kutudan çıkan S Pen ve Samsung DeX modu, onu dizüstü yerine kullanmayı düşünenler için eklenmiş. Kalınlık 5,5 mm, 13,2 inçlik Huawei MatePad Pro ile aynı.",
+   "İşlemci Snapdragon 8 Gen 1; uzun oyun ya da video işleme planlıyorsanız sürekli yük testlerine bakın. Ekrandaki kamera çentiği bazı kullanıcıları rahatsız edebilir. 726 gram ağırlık uzun süre elde tutmayı zorlaştırıyor. Yeni Ultra modeller çıktığı için önceki nesil; indirimli bulunursa değerlendirilebilir."
   ],
   "kimler": "Çok büyük ekranda çizim ve çalışma yapan, indirimli bir Ultra tablet arayanlar için."
  },
@@ -1597,10 +1597,10 @@
   "kimler": "Samsung telefon kullanan ve uygun fiyatlı, uzun pilli bir fitness takipçisi isteyenler için."
  },
  "z2": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "HONOR 600 Pro, Snapdragon 8 Elite işlemci ve 512 GB depolamayla amiral gemisi performansını daha uygun fiyata sunuyor. 50 MP periskop telefoto kamera portre ve uzak çekimlerde başarılı. 185 gram ağırlık bu sınıf için hafif.",
-   "5.200 mAh pil ve hızlı şarj günlük kullanım için yeterli. MagicOS arayüzü özelleştirilebilir ama önceden yüklü uygulamalar olabiliyor. HONOR'un yazılım güncelleme süresi Samsung ve Google'a göre daha kısa."
+   "HONOR 600 Pro, Snapdragon 8 Elite işlemci ve 512 GB depolamayla amiral gemisi performansını daha uygun fiyata sunuyor. 200 MP ana kameranın yanında, portre ve uzak çekim için 50 MP periskop telefoto var. Ağırlığı 200 gram.",
+   "Pil 6.400 mAh, şarj kabloyla 80 W, kablosuz 50 W. MagicOS arayüzü özelleştirilebilir ama önceden yüklü uygulamalar olabiliyor. HONOR'un yazılım güncelleme süresi Samsung ve Google'a göre daha kısa."
   ],
   "kimler": "Amiral gemisi performansı ve telefoto kamerayı rakiplerine göre daha uygun fiyata isteyenler için."
  },
@@ -1629,10 +1629,10 @@
   "kimler": "Yüksek çözünürlükte oyun oynayan ve yerli servis desteği isteyen oyuncular için."
  },
  "x_17t_pro": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Xiaomi 17T Pro, Dimensity 9500 işlemci, 7.000 mAh pil ve Leica imzalı üçlü kamera sistemiyle amiral gemisi seviyesinde bir model. 144 Hz ekran oyunlarda akıcı. IP68 su direnci ve hızlı şarj günlük kullanım için pratik.",
-   "Telefoto kamera portre ve uzak çekimlerde başarılı. 219 gram ağırlık büyük pil için makul. Fiyatı Galaxy S25 ve OnePlus 13 ile aynı bölgede; pil ömrü açısından rakiplerinin önünde."
+   "Xiaomi 17T Pro, Dimensity 9500 işlemci, 7.000 mAh pil ve Leica imzalı üçlü kamera sistemiyle amiral gemisi seviyesinde bir model. Ekranı 144 Hz, standart 17T'de bu değer 120 Hz. IP68 su direnci ve hızlı şarj da listede.",
+   "Portre ve uzak çekim için telefoto kamerası var. 219 gram ağırlık büyük pil için makul. Fiyatı Galaxy S25 ve OnePlus 13 ile aynı bölgede; 7.000 mAh kapasite, OnePlus 13'ün 6.000 mAh'lik pilinden de büyük."
   ],
   "kimler": "Uzun pil, güçlü performans ve Leica kamerayı birlikte isteyenler için."
  },
@@ -1653,10 +1653,10 @@
   "kimler": "Hem iPhone hem Android kullanan, şık tasarım ve güçlü bas isteyenler için."
  },
  "p_a26_5g": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy A26 5G, Samsung'un uygun fiyatlı 5G telefonları arasında IP67 su direnci ve Super AMOLED ekranla öne çıkıyor. Samsung'un 6 yıllık güncelleme desteği bu fiyat aralığında nadir. 5.000 mAh pil rahat bir gün çıkarıyor.",
-   "Exynos 1380 günlük kullanımda yeterli ama oyunlarda orta seviyede. 6 GB RAM çoklu görevde sınırlı kalabiliyor. Kamera gün ışığında başarılı."
+   "Galaxy A26 5G, Samsung'un uygun fiyatlı 5G telefonları arasında IP67 su direnci ve Super AMOLED ekranla öne çıkıyor. Samsung'un 6 yıllık güncelleme desteği bu fiyat aralığında nadir. Pil 5.000 mAh, bu sınıfta yaygın bir kapasite.",
+   "Exynos 1380 günlük kullanımda yeterli ama oyunlarda orta seviyede. 6 GB RAM çoklu görevde sınırlı kalabiliyor. Arkada 50 MP ana kamerayla üç kamera var, telefoto yok."
   ],
   "kimler": "Uzun güncelleme desteği ve su direnci isteyen, bütçesi sınırlı Samsung kullanıcıları için."
  },
@@ -1685,26 +1685,26 @@
   "kimler": "Google'sız kullanıma razı olan, uygun fiyatlı ve akıcı bir tablet isteyenler için."
  },
  "p_new_015": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Huawei Watch Fit 5, 1,82 inç AMOLED ekranı ve 27 gramlık hafif gövdesiyle günlük kullanıma uygun şık bir akıllı saat. Dahili GPS ve NFC ödeme bu fiyat aralığında güçlü. 9,5 mm incelik bileği yormuyor.",
+   "Huawei Watch Fit 5, 1,82 inç AMOLED ekranı ve 27 gramlık hafif gövdesiyle günlük kullanıma uygun şık bir akıllı saat. Dahili GPS ve NFC ödeme bu fiyat aralığında güçlü. Kalınlığı 9,5 mm, su direnci 5 ATM.",
    "Pil ömrü yaklaşık 10 gün. iPhone ile kullanımda bazı özellikler kısıtlı. Fit 5 Pro'ya göre ekran biraz daha küçük ve malzemeler daha sade."
   ],
   "kimler": "Hafif, ince ve GPS'li bir fitness saatini uygun fiyata isteyenler için."
  },
  "x26": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Nikon Z50, APS-C sensörlü kompakt bir aynasız fotoğraf makinesi. Derin kavrama yeri elde rahat bir tutuş sağlıyor. 20,9 MP sensör ve Nikon'un renk işleme kalitesi başlangıç seviyesinde başarılı fotoğraflar sunuyor.",
+   "Nikon Z50, APS-C sensörlü kompakt bir aynasız fotoğraf makinesi. Gövde 397 gram ve derin bir kavrama yeri var; toz ile damlaya karşı da korumalı. 20,9 MP çözünürlük, sosyal medya ve orta boy baskı için fazlasıyla yeterli.",
    "Gövde içi sabitleme yok. 4K video kırpmasız ama 30 fps ile sınırlı. Z50 II çıktığı için önceki nesil; indirimli bulunursa aynasız sisteme geçiş için uygun fiyatlı bir yol."
   ],
   "kimler": "Aynasız sisteme geçmek isteyen, uygun fiyatlı ve kompakt bir kamera arayan yeni başlayanlar için."
  },
  "p_1787680633621_67": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "OnePlus 13, Snapdragon 8 Elite işlemci, 6.000 mAh pil ve 2K ekranla amiral gemisi segmentinin en dengeli telefonlarından. IP68 ve IP69 koruma sıcak suya karşı bile dayanıklılık sunuyor. Hasselblad imzalı üçlü kamera her koşulda başarılı.",
-   "100 W kablolu ve 50 W kablosuz şarj çok hızlı. OxygenOS arayüzü temiz ve akıcı. Fiyatı Galaxy S25 ve iPhone'un altında; pil ömrü açısından rakiplerinin önünde."
+   "OnePlus 13, Snapdragon 8 Elite işlemci, 6.000 mAh pil ve 2K ekranla amiral gemisi segmentinin en dengeli telefonlarından. IP68 ve IP69 sertifikaları suya batmanın yanında basınçlı sıcak su jetini de kapsıyor. Arkada Hasselblad imzalı üç kamera, önde 32 MP kamera var.",
+   "Şarj kabloyla 100 W, kablosuz 50 W; ikisi de iPhone 17'nin 40 W ve 25 W değerlerinin üzerinde. Android 15 tabanlı OxygenOS ile geliyor. Ağırlığı 213 gram. Kataloğumuzda güncel fiyatı yok, satıcı fiyatını karşılaştırarak alın."
   ],
   "kimler": "Amiral gemisi performansı ve uzun pili, rakiplerinden daha uygun fiyata isteyenler için."
  },
@@ -1717,10 +1717,10 @@
   "kimler": "Öğrenciler ve not alma, video izleme için uygun fiyatlı tablet arayanlar için."
  },
  "t50": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "HONOR Pad 9, 12,1 inçlik büyük ekranı ve sekiz hoparlörüyle film ve dizi izlemek için tasarlanmış. 2.5K çözünürlük ve 120 Hz ekran keskin ve akıcı. 256 GB depolama bu fiyat için cömert.",
-   "Snapdragon 6 Gen 1 günlük kullanım ve orta düzey oyunlar için yeterli. 555 gram ağırlık büyük ekran için makul. Magic Pencil ve klavye ayrı satılıyor. Google servisleri sorunsuz çalışıyor."
+   "HONOR Pad 9, 12,1 inçlik büyük ekranı ve sekiz hoparlörüyle film ve dizi izlemek için tasarlanmış. 2.5K çözünürlük ve 120 Hz yenileme hızı var, piksel yoğunluğu 249 PPI. 256 GB depolama bu fiyat için cömert.",
+   "Snapdragon 6 Gen 1 günlük kullanım ve orta düzey oyunlar için yeterli. 555 gram ağırlık büyük ekran için makul. Magic Pencil ve klavye ayrı satılıyor. Google servisleri var, Huawei tabletlerdeki kısıt burada söz konusu değil."
   ],
   "kimler": "Büyük ekranda film izlemek ve not almak isteyen, uygun fiyatlı tablet arayanlar için."
  },
@@ -1757,34 +1757,34 @@
   "kimler": "120 Hz ekran ve Pro özelliklerini indirimli fiyata isteyenler için."
  },
  "x22": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Soundcore R50i NC, Anker'in 2 bin TL altındaki ANC'li kulaklığı. Gürültü engelleme toplu taşımadaki uğultuyu azaltmada fiyatına göre başarılı. Bluetooth 5.4 ve IP54 koruma günlük kullanım için yeterli. Soundcore uygulaması geniş ekolayzer seçenekleri sunuyor.",
-   "Kulaklık başına 7 saat, kutuyla 28 saat pil ömrü ortalama. Kablosuz şarj yok. Ses karakteri bas ağırlıklı; uygulama ile dengelenebiliyor. P31i ile fiyat farkı küçükse daha uzun pil için onu tercih edin."
+   "Soundcore R50i NC, Anker'in 2 bin TL civarındaki ANC'li kulaklığı. Gürültü engellemeden toplu taşımadaki uğultuyu hafifletmesini bekleyin, sessizlik değil. Bluetooth 5.4 ve ter ile yağmura karşı IP54 koruma var. Soundcore uygulaması geniş ekolayzer seçenekleri sunuyor.",
+   "Kulaklık başına 7 saat, kutuyla 28 saat pil ömrü ortalama. Kablosuz şarj yok. Ses dengesini beğenmezseniz uygulamadaki ekolayzerle değiştirebilirsiniz. P31i ile fiyat farkı küçükse daha uzun pil için onu tercih edin."
   ],
   "kimler": "İlk ANC'li kulaklığını düşük bütçeyle almak isteyenler için."
  },
  "y11": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Redmi 13C, 8 bin TL civarındaki fiyatıyla en uygun akıllı telefonlardan. 5.000 mAh pil iki güne yakın dayanıyor. 6,74 inç büyük ekran video izlemek için yeterli. 50 MP ana kamera gün ışığında iyi sonuçlar veriyor.",
-   "Helio G85 işlemci ve 4 GB RAM yalnızca temel işler için yeterli; uygulamalar arası geçişte yavaşlık hissediliyor. HD+ ekran çözünürlüğü düşük. 5G desteği yok. Redmi 14C ve 15C gibi yeni modeller çıktığı için önceki nesil."
+   "Redmi 13C, 25 Aralık 2026'da Akakçe'de 13.800 TL'den başlayan giriş seviyesi bir telefon. Pili 5.000 mAh, ekranı 6,74 inç ve 90 Hz. Arkada 50 MP ana kamera var. Kulaklık girişi ve 1 TB'a kadar hafıza kartı desteği de duruyor.",
+   "Helio G85 işlemci ve 4 GB RAM yalnızca temel işler için yeterli; aynı anda çok uygulama açacaksanız uygun değil. HD+ ekran çözünürlüğü düşük. 5G ve NFC desteği yok. Redmi 14C ve 15C gibi yeni modeller çıktığı için önceki nesil."
   ],
   "kimler": "Yaşlı aile üyeleri, çocuklar ve yalnızca arama, mesaj, sosyal medya için ucuz telefon arayanlar için."
  },
  "s5": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "AirPods Pro 3, Apple'ın en gelişmiş kulaklığı. Gürültü engelleme önceki nesle göre belirgin şekilde güçlendi. Dahili kalp atışı sensörü antrenman takibini telefona bağımlı olmaktan çıkarıyor. Canlı Çeviri özelliği yüz yüze konuşmalarda iPhone ile gerçek zamanlı çeviri sağlıyor.",
-   "IP57 koruma ter ve suya karşı güven veriyor. Yeni köpük katmanlı kulak uçları daha iyi oturma ve yalıtım sağlıyor. Android ile kullanılabilse de özelliklerin çoğu kayboluyor. AirPods Pro 2'ye göre fiyat farkı ANC ve sağlık özellikleri için ödeniyor."
+   "AirPods Pro 3, Apple'ın gürültü engellemeli kulak içi modeli. Tanesi 5,5 gram, kutusu MagSafe, Qi ve Apple Watch şarj aletiyle doluyor. Dahili kalp atışı sensörü antrenman takibini telefona bağımlı olmaktan çıkarıyor. Canlı Çeviri özelliği yüz yüze konuşmalarda iPhone ile gerçek zamanlı çeviri sağlıyor.",
+   "Ter, toz ve suya karşı IP57 koruması var. Köpük katmanlı kulak uçları yalıtımı artırmak için tasarlanmış; gürültü engellemenin işe yaraması da ucun kulağı iyi kapatmasına bağlı. Android ile kullanılabilse de özelliklerin çoğu kayboluyor. AirPods Pro 2'ye göre fiyat farkı ANC ve sağlık özellikleri için ödeniyor."
   ],
-  "kimler": "iPhone kullanan, en iyi ANC'yi ve sporda kalp atışı takibini isteyenler için."
+  "kimler": "iPhone kullanan, ANC'yi ve sporda kalp atışı takibini tek kulaklıkta isteyenler için."
  },
  "t24": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "M5 çipli 13 inç iPad Pro, Apple'ın en güçlü tableti. Tandem OLED ekran mükemmel siyahlar ve çok yüksek HDR parlaklığı sunuyor. M5 çip yapay zekâ işlemlerinde ve grafik performansında M4'e göre belirgin bir sıçrama yapıyor. 5,1 mm incelik etkileyici.",
-   "Fiyatı, kalem ve klavyeyle birlikte üst seviye bir dizüstüye yaklaşıyor. M4'lü modele göre fark günlük kullanımda küçük; M4 indirimli bulunursa daha mantıklı olabilir. iPadOS profesyonel iş akışlarında macOS kadar esnek değil."
+   "M5 çipli 13 inç iPad Pro, Apple'ın en güçlü tableti. Tandem OLED ekranda siyah alanın pikselleri kapanıyor, üst üste iki OLED katmanı da parlaklığı artırmaya yarıyor. M5 çipin yanında 12 GB RAM var; M4'lü sürümün 256 GB modelinde bu 8 GB. Bağlantı da Wi-Fi 6E'den Wi-Fi 7'ye geçmiş. Kalınlık yine 5,1 mm.",
+   "Fiyatı, kalem ve klavyeyle birlikte üst seviye bir dizüstüye yaklaşıyor. Ekran, ağırlık ve pil kapasitesi M4'lü modelle aynı; M4 indirimli bulunursa daha mantıklı olabilir. iPadOS profesyonel iş akışlarında macOS kadar esnek değil."
   ],
   "kimler": "Profesyonel çizim, video düzenleme yapan ve en güncel, en güçlü iPad'i isteyenler için."
  },
@@ -1813,18 +1813,18 @@
   "kimler": "Film, reklam ve belgesel çeken profesyonel video üreticileri için."
  },
  "hon_x8a": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "HONOR Pad X8a, 11 inç ekranı ve 8.300 mAh pili 5 bin TL bandına getiren bütçe dostu bir tablet. 90 Hz ekran bu fiyat için akıcı. Video izleme, e-kitap okuma ve çocukların eğitim uygulamaları için uygun.",
-   "4 GB RAM ve Snapdragon 680 yalnızca temel işler için yeterli. Kalem ve klavye desteği yok. Google servisleri sorunsuz çalışıyor."
+   "HONOR Pad X8a, 11 inç ekranı ve 8.300 mAh piliyle temel işlere yönelik bir tablet. 25 Aralık 2026'da Akakçe'de 10.999 TL idi. Ekranı 90 Hz. Video izleme, e-kitap okuma ve çocukların eğitim uygulamaları için uygun.",
+   "4 GB RAM ve Snapdragon 680 yalnızca temel işler için yeterli. Kalem ve klavye desteği yok. Google servisleri var."
   ],
   "kimler": "Çocuklar ve yalnızca video izlemek için en ucuz büyük ekranlı tableti arayanlar için."
  },
  "samsung-galaxy-a17-5g": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy A17 5G, Super AMOLED ekran, 256 GB depolama ve 5G desteğini 16 bin TL bandına getiren bir Samsung. 7,5 mm incelik elde şık duruyor. Samsung'un 6 yıllık güncelleme desteği giriş segmentinde önemli bir avantaj.",
-   "Exynos 1330 temel kullanım için yeterli ama oyunlarda zorlanıyor. 90 Hz ekran A36 ve A56'nın 120 Hz ekranının gerisinde. Kamera gün ışığında başarılı."
+   "Galaxy A17 5G, Super AMOLED ekran, 256 GB depolama ve 5G desteğini 20 bin TL bandına getiren bir Samsung. Kalınlığı 7,5 mm, ağırlığı 192 gram. Samsung'un 6 yıllık güncelleme desteği giriş segmentinde önemli bir avantaj.",
+   "Exynos 1330 temel kullanım için yeterli, ağır oyunlar için seçilecek bir işlemci değil. 90 Hz ekran A36 ve A56'nın 120 Hz ekranının gerisinde. Arkada 50 MP ana kamerayla üç kamera, önde 13 MP kamera var."
   ],
   "kimler": "Uzun güncelleme desteği ve AMOLED ekranı uygun fiyata isteyen Samsung kullanıcıları için."
  },
@@ -1837,10 +1837,10 @@
   "kimler": "Klasik görünümlü, uzun pilli ve GPS'i güçlü bir saati uygun fiyata isteyenler için."
  },
  "y48": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Huawei MatePad Pro 13.2, 13,2 inçlik esnek OLED ekranı ve 5,5 mm inceliğiyle Huawei'nin amiral gemisi tableti. Kutudan çıkan M-Pencil 3 not alma ve çizim için güçlü. 144 Hz ekran ve 10.100 mAh pil premium bir deneyim sunuyor.",
-   "Google servisleri yok; YouTube, Gmail ve birçok iş uygulaması AppGallery ya da tarayıcı üzerinden kullanılmak zorunda. Bu, fiyatına göre ciddi bir kısıt. Huawei'nin GoPaint ve not uygulamaları çizim için başarılı."
+   "Huawei MatePad Pro 13.2, 13,2 inçlik esnek OLED ekranı ve 5,5 mm inceliğiyle Huawei'nin amiral gemisi tableti. Kutudan çıkan M-Pencil 3 not alma ve çizim için ek masrafı ortadan kaldırıyor. Ekran 144 Hz, pil 10.100 mAh, RAM 12 GB.",
+   "Google servisleri yok; YouTube, Gmail ve birçok iş uygulaması AppGallery ya da tarayıcı üzerinden kullanılmak zorunda. Bu, fiyatına göre ciddi bir kısıt. Çizim ve not tarafında Huawei'nin kendi uygulamaları, örneğin GoPaint, kullanılabiliyor."
   ],
   "kimler": "Huawei ekosisteminde olan ve kalemle yoğun çalışan, Google'sız kullanıma razı olanlar için."
  },
@@ -1869,9 +1869,9 @@
   "kimler": "Saat yerine ince bir bileklik isteyen ve detaylı sağlık takibi arayanlar için."
  },
  "tv35": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "TCL 55Q6C, QD-Mini LED panel ve 40 W ses sistemiyle 55 inçte güçlü bir paket. Dolby Vision, HDR10+ ve 144 Hz desteği film ve oyun için eksiksiz. Google TV arayüzü uygulama desteğinde sorunsuz.",
+   "TCL 55Q6C, QD-Mini LED panel ve 40 W ses sistemiyle 55 inçte güçlü bir paket. Dolby Vision, HDR10+ ve 144 Hz desteği hem film hem oyun tarafını karşılıyor. Arayüz Google TV, uydu alıcısı dahili.",
    "Mini LED'in doğası gereği çok karanlık sahnelerde parlak nesnelerin etrafında hafif hale görülebiliyor. Fiyatı C6K ile aynı bölgede; kampanya dönemlerinde ikisini karşılaştırmak faydalı."
   ],
   "kimler": "55 inçte Mini LED, iyi ses ve oyun özelliklerini birlikte isteyenler için."
@@ -1893,10 +1893,10 @@
   "kimler": "Uzun pil, hafiflik ve güvenilir bir markayı düşük bütçeyle isteyenler için."
  },
  "tv10": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
    "TCL 65T8D, QD-Mini LED teknolojisini 65 inçte orta segment fiyatına sunuyor. Dolby Vision ve HDR10+ desteği yayın platformlarında en iyi HDR formatlarını oynatıyor. Google TV arayüzü güncel.",
-   "Yenileme hızı 120 Hz; C6K ve Q6C gibi 144 Hz modellerin hafif gerisinde ama konsol oyunları için yeterli. 35 W ses bu boyut için orta seviyede."
+   "TCL yenileme hızını 144 Hz olarak veriyor, bazı Avrupa mağazaları ise paneli 100 Hz, oyun modunu 144 Hz diye listeliyor. Konsollar en fazla 120 Hz gönderdiği için PS5 ve Xbox tarafında bu ayrım önemli değil. Bilgisayar bağlayacaksanız HDMI 1 ya da 2'yi kullanın."
   ],
   "kimler": "65 inçte Mini LED kalitesini makul bütçeyle isteyenler için."
  },
@@ -1909,18 +1909,18 @@
   "kimler": "Küçük alanda Mini LED kalitesi isteyen ve oyun oynayanlar için."
  },
  "x8": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Canon EOS R50, aynasız sisteme yeni başlayanlar için tasarlanmış kompakt bir kamera. Canon'un Dual Pixel otomatik odaklaması insan ve hayvan takibinde başarılı. Yana açılan ekran ve 4K video vlog için pratik. 375 gram civarındaki ağırlık her yere taşınabilir.",
+   "Canon EOS R50, aynasız sisteme yeni başlayanlar için tasarlanmış kompakt bir kamera. Canon'un Dual Pixel otomatik odaklaması insan ve hayvanları tanıyıp takip edebiliyor. Yana açılan ekran ve 4K video vlog için pratik. Gövde 375 gram, 397 gramlık Nikon Z50'den biraz hafif.",
    "Gövde içi sabitleme yok. RF-S lens seçenekleri sınırlı ama tam kare RF lensler de kullanılabiliyor. Tek kart yuvası ve küçük pil profesyonel kullanım için yetersiz."
   ],
   "kimler": "Telefondan sonra ilk ciddi kamerasını alan, vlog ve aile fotoğrafları çekenler için."
  },
  "y6": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Vivo V29, ince tasarımı ve halka flaşlı (Aura Light) portre kamerasıyla öne çıkan bir model. 6,78 inç kavisli AMOLED ekran şık bir görünüm veriyor. 50 MP ön kamera selfie ve görüntülü görüşmelerde başarılı.",
-   "Snapdragon 778G günlük kullanımda yeterli ama yeni nesil işlemcilerin gerisinde. V40, V50 ve V80 gibi yeni modeller çıktığı için önceki nesil. Funtouch OS arayüzünde önceden yüklü uygulamalar olabiliyor."
+   "Vivo V29, ince tasarımı ve halka flaşlı (Aura Light) portre kamerasıyla öne çıkan bir model. 6,78 inç kavisli AMOLED ekran şık bir görünüm veriyor. Ön kamera da 50 MP; özçekim odaklı alıyorsanız satın almadan önce örnek karelere bakın.",
+   "Snapdragon 778G 12 GB RAM ile günlük işlere yeter ama yeni nesil işlemcilerin gerisinde. V40, V50 ve V80 gibi yeni modeller çıktığı için önceki nesil. Funtouch OS arayüzünde önceden yüklü uygulamalar olabiliyor."
   ],
   "kimler": "Şık tasarım ve iyi selfie kamerasını indirimli fiyata isteyenler için."
  },
@@ -1981,18 +1981,18 @@
   "kimler": "Aileler, öğrenciler ve video izleme için bilinen bir marka tablet arayanlar için."
  },
  "n74": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Huawei FreeBuds SE 2, 1.400 TL civarındaki fiyatıyla günlük kullanım için hafif bir kulaklık. Kulaklık başına 9 saat, kutuyla 40 saate kadar pil ömrü fiyatına göre çok iyi. 3,8 gramlık kulaklıklar kulakta neredeyse hissedilmiyor.",
+   "Huawei FreeBuds SE 2, 1.400 TL civarındaki fiyatıyla günlük kullanım için hafif bir kulaklık. Kulaklık başına 9 saat, kutuyla 40 saate kadar pil ömrü veriliyor. Tanesi 3,8 gram; aynı markanın FreeBuds SE 4 ANC modelinde bu 4,3 gram.",
    "Aktif gürültü engelleme yok. Yarı açık tasarım dış seslerin içeri girmesine izin veriyor. IP54 koruma ter ve yağmura karşı yeterli. ANC isteyenler FreeBuds SE 4 ANC'ye bakabilir."
   ],
   "kimler": "Uzun pil ve hafifliği en düşük bütçeyle isteyenler için."
  },
  "h7": {
-  "tarih": "2026-11-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "Galaxy S22 Ultra, Note serisinin mirasını taşıyan ilk Ultra model: dahili S Pen yuvası ve köşeli tasarım. 108 MP ana kamera ve 10x periskop telefoto hâlâ etkileyici. 6,8 inç 2K ekran canlı ve parlak.",
-   "Exynos 2200 sürümü ısınma ve pil performansı açısından eleştiri aldı. Yazılım güncelleme desteği sonuna yaklaşıyor. İkinci elde alırken pil sağlığını ve ekran yanığını kontrol edin. Aynı bütçeyle daha yeni bir orta segment telefon daha uzun süre güncel kalır."
+   "Galaxy S22 Ultra, Note serisinin mirasını taşıyan ilk Ultra model: dahili S Pen yuvası ve köşeli tasarım. 108 MP ana kamera ve 10x periskop telefoto bugün de az telefonda bulunuyor. Ekran 6,8 inç, 2K ve 120 Hz.",
+   "Türkiye'de satılan sürümde Exynos 2200 var; test okurken Snapdragon'lu sürümle karıştırmayın. Yazılım güncelleme desteği sonuna yaklaşıyor. İkinci elde alırken pil sağlığını ve ekran yanığını kontrol edin. Aynı bütçeyle daha yeni bir orta segment telefon daha uzun süre güncel kalır."
   ],
   "kimler": "İkinci elde S Pen'li Ultra deneyimini uygun fiyata isteyenler için."
  },
@@ -2077,13 +2077,13 @@
   "kimler": "Oyun konsolu ya da PC bağlayıp 144 Hz'den faydalanacak, parlak odada izleyen ve Dolby Vision'a ihtiyaç duymayan kullanıcılar için. Dolby Vision veya güçlü dahili ses önceliğinizse LG ya da Sony modellerine de bakın."
  },
  "oppo-find-x10-pro-max": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "metin": [
-   "Find X10 Pro Max'i diğer amiral gemilerinden ayıran şey arka kameradaki eşitlik. Ultra geniş açı, ana kamera ve telefoto üçü de 200 MP. Çoğu rakipte ultra geniş açı 50 MP'de kalıyor ve gece çekimlerinde belirgin şekilde geride düşüyor. Ana kamerada f/1.5 diyafram ve OIS, telefotoda da OIS var. Yanlarına renk doğruluğu için 3,2 MP'lik bir multispektral sensör eklenmiş. Video tarafında 8K 30 fps, 4K 120 fps ve 4K Dolby Vision kaydı destekleniyor.",
+   "Find X10 Pro Max'i diğer amiral gemilerinden ayıran şey arka kameradaki eşitlik. Ultra geniş açı, ana kamera ve telefoto üçü de 200 MP. Çoğu rakipte ultra geniş açı 50 MP'de kalıyor. Ana kamerada f/1.5 diyafram ve OIS, telefotoda da OIS var. Yanlarına renk doğruluğu için 3,2 MP'lik bir multispektral sensör eklenmiş. Video tarafında 8K 30 fps, 4K 120 fps ve 4K Dolby Vision kaydı destekleniyor.",
    "Ekran 6,78 inç, 2772 x 1272 çözünürlüklü bir AMOLED panel. Günlük kullanımda 1-120 Hz arasında uyarlanıyor; 144 Hz ise yalnızca bazı oyunlarda devreye giriyor, bunu bilmekte fayda var. Tipik HBM parlaklığı 2.000 nit. Parmak izi okuyucu ultrasonik, yani ıslak parmakla da daha tutarlı çalışması bekleniyor.",
    "Pil 8.000 mAh. Bu kapasite, 233-235 gramlık ağırlığın ve 8,4 mm kalınlığın da başlıca sebebi. Şarjda 80 W SUPERVOOC kablolu ve 50 W AIRVOOC kablosuz destek var; kutudan şarj cihazı ve kılıf çıkıyor. IP66, IP68 ve IP69 sertifikaları telefonu yalnızca suya batırmaya değil, basınçlı ve sıcak suya karşı da koruma altına alıyor.",
    "Donanımın geri kalanı da üst segment: MediaTek Dimensity 9600 Pro işlemci, LPDDR5X bellek, UFS 4.1 depolama, Wi-Fi 7, Bluetooth 6.2, eSIM ve kızılötesi kumanda. Hafıza kartı desteği yok; Türkiye'de satılan tek sürüm 12 GB RAM ve 512 GB depolamalı olduğu için bu çoğu kullanıcı için sorun olmayacaktır.",
-   "Türkiye fiyatı 154.999 TL. Aynı ailenin Find X10 modeli 99.999 TL. Aradaki 40 bin TL'lik fark esas olarak 200 MP ultra geniş açıya ve daha büyük ekrana ödeniyor. Bu değerlendirme OPPO'nun resmî teknik verilerine dayanıyor; cihazı elimizde test etmedik."
+   "Türkiye lansman fiyatı 154.999 TL, 25 Aralık 2026'da Akakçe'de en düşük fiyatı 133.999 TL idi. Aynı ailenin Find X10 modeli 99.999 TL. Aradaki fark esas olarak 200 MP ultra geniş açıya ve daha büyük ekrana ödeniyor. Bu değerlendirme OPPO'nun resmî teknik verilerine dayanıyor; cihazı elimizde test etmedik."
   ],
   "kimler": "Telefonu öncelikle kamera olarak kullananlar, özellikle ultra geniş açı ve telefotoyu sık kullananlar için. Hafif ve tek elle kullanılabilecek bir telefon arıyorsanız ya da bütçeniz sınırlıysa Find X10 daha mantıklı bir tercih."
  },
@@ -2106,28 +2106,28 @@
   "kimler": "Şarjı sık unutan, çok telefon görüşmesi yapan ve uygun fiyatlı, uzun pilli bir kulak üstü kulaklık arayanlar için."
  },
  "t51": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "metin": [
    "Lenovo Idea Tab, bütçe tabletlerin genellikle zayıf kaldığı yerde, ekranda iddialı. 11 inçlik ekranı 2560x1600 çözünürlükte; bu fiyat bandında çoğu rakip 1920x1200'de kalıyor. 90 Hz yenileme hızıyla kaydırma da standart 60 Hz ekranlardan daha akıcı. Film, dizi ve e-kitap için keskin bir görüntü sunuyor.",
-   "MediaTek Dimensity 6300 işlemci ve 8 GB RAM; internet, video, ders uygulamaları ve basit oyunlar için yeterli, ama ağır 3D oyunlar için zayıf kalıyor. 128 GB depolama ve 7040 mAh pil var; 475 gramlık ağırlık elde tutmak için rahat.",
-   "Ayrı satılan Tab Pen desteği, çocukların ödev ve çizim yapmasına imkân veriyor; opsiyonel klavyeyle basit belge işleri de yapılabiliyor. Android 14 ile geliyor ve Wi-Fi 6 destekliyor; SIM kart girişi yok."
+   "MediaTek Dimensity 6300 işlemci ve 8 GB RAM; internet, video, ders uygulamaları ve basit oyunlar için yeterli, ama ağır 3D oyunlar için zayıf kalıyor. 128 GB depolama ve 7040 mAh pil var; 480 gramlık ağırlık 11 inç bir tablet için olağan.",
+   "Ayrı satılan Tab Pen desteği, çocukların ödev ve çizim yapmasına imkân veriyor; opsiyonel klavyeyle basit belge işleri de yapılabiliyor. Android 15 ile geliyor, kablosuz bağlantısı ise Wi-Fi 5'te kalıyor; SIM kart girişi yok."
   ],
   "kimler": "Aile için, çocukların ders ve video kullanımı için keskin ekranlı, uygun fiyatlı bir tablet arayanlar için. Oyun için değil."
  },
  "t32": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "metin": [
-   "HONOR Pad 10'un en güçlü yanı ekran ve pil ikilisi. 12,1 inçlik ekran 2560x1600 çözünürlükte ve 120 Hz; film izlerken ve yan yana iki uygulamayla çalışırken ferah bir alan sağlıyor. 10.100 mAh pil uzun dizi maratonlarına ve tam bir ders gününe rahatça yetiyor.",
-   "Snapdragon 7 Gen 3 işlemci ve 8 GB RAM, orta segmentte iyi bir performans seviyesi: çoklu görev, video düzenleme uygulamaları ve çoğu oyun akıcı çalışıyor. 256 GB depolama bol. 525 g ağırlık ve 6,29 mm kalınlık, bu büyüklükteki bir tablet için makul.",
+   "HONOR Pad 10'un en güçlü yanı ekran ve pil ikilisi. 12,1 inçlik ekran 2560x1600 çözünürlükte ve 120 Hz; film izlerken ve yan yana iki uygulamayla çalışırken ferah bir alan sağlıyor. 10.100 mAh pil bu fiyat bandı için büyük; 12,1 inçlik HONOR Pad 9'da kapasite 8.300 mAh.",
+   "Snapdragon 7 Gen 3 işlemci ve 8 GB RAM, orta segment bir donanım: çoklu görev ve hafif video düzenleme için uygun, ağır oyunlarda en yüksek ayarı beklememek gerekir. 256 GB depolama bol. 525 g ağırlık ve 6,29 mm kalınlık, bu büyüklükteki bir tablet için makul.",
    "MagicOS 9'daki çoklu pencere özellikleri ve ayrı satılan Magic Pencil ile klavye, tableti not alma ve hafif ofis işleri için de kullanılabilir hâle getiriyor. Sadece Wi-Fi'lı; SIM kart desteği yok."
   ],
   "kimler": "Büyük ekranda film izlemek, ders çalışmak ve uzun pil süresi isteyenler için dengeli bir orta segment tablet."
  },
  "t26": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy Tab A11+, Samsung'un uygun fiyatlı A serisinin geniş ekranlı modeli. 11 inç ve 90 Hz ekran video ve günlük kullanım için yeterince akıcı, ama 1920x1200 çözünürlük daha pahalı tabletlerin keskinliğine ulaşmıyor.",
-   "Asıl avantajı hafıza: 8 GB RAM ve 256 GB depolama, bu fiyat bandında cömert. Uygulama, oyun ve indirilen dizilerle hafızanın dolması uzun sürüyor. 7040 mAh pil ve 477 gramlık hafif gövde ile evde ve yolculukta rahat taşınıyor. 5G'li bir sürümü de var.",
+   "Türkiye'de iki sürümü satılıyor: 6 GB RAM ve 128 GB depolamalı olan ile 8 GB ve 256 GB'lık. Sipariş verirken hangisini aldığınıza bakın, bu sayfadaki fiyat ilkine ait. microSD kart takılabiliyor. 7040 mAh pil ve 477 gramlık hafif gövde ile evde ve yolculukta rahat taşınıyor. 5G'li bir sürümü de var.",
    "Samsung'un uzun yazılım desteği, Google uygulamalarının tamamı ve Türkiye'deki geniş servis ağı aile tableti için güven veriyor. Kalem desteği yok; not almak ya da çizim yapmak için bu modeli almayın."
   ],
   "kimler": "Aile ve çocuk kullanımı için bol depolamalı, güvenilir bir Samsung tablet isteyenler için. Kalem kullananlar için değil."
@@ -2196,10 +2196,10 @@
   "kimler": "Mobil oyun oynayan ve en yüksek performansı amiral gemisi fiyatı ödemeden almak isteyenler için."
  },
  "z4": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-30",
   "metin": [
-   "General Mobile GM 26 Pro 5G, yerli markanın orta segmentteki 5G modeli. 6,7 inç 120 Hz AMOLED ekran, bu fiyat bandında aranan akıcılığı ve canlı renkleri sunuyor. MediaTek Dimensity 7060, 8 GB RAM ve 256 GB depolama günlük kullanım, sosyal medya ve hafif oyunlar için yeterli.",
-   "50 MP ana kamera gün ışığında başarılı fotoğraflar çekiyor, ultra geniş açılı lens yok. Arkadaki 1,6 inç ikinci ekran saat, bildirim ve özçekim için kullanılıyor. 5000 mAh pil ve 182 gramlık hafif gövde dengeli. IP54 sertifikası sıçramalara karşı koruma sağlıyor ama suya dayanıklı değil. Hafıza kartıyla 1 TB'a kadar ek depolama eklenebiliyor.",
+   "General Mobile GM 26 Pro 5G, yerli markanın orta segmentteki 5G modeli. 6,7 inç 120 Hz AMOLED ekran, bu fiyat bandında aranan iki özelliği, yüksek yenileme hızını ve OLED paneli bir araya getiriyor. MediaTek Dimensity 7060, 8 GB RAM ve 256 GB depolama günlük kullanım, sosyal medya ve hafif oyunlar için yeterli.",
+   "Arkada 50 MP ana kamera ile 2 MP yardımcı lens var, ultra geniş açılı lens yok. Arkadaki 1,6 inç ikinci ekran saat, bildirim ve özçekim için kullanılıyor. 5000 mAh pil ve 182 gramlık, 7,55 mm kalınlığında bir gövdesi var. IP54 sertifikası sıçramalara karşı koruma sağlıyor ama suya dayanıklı değil. Hafıza kartıyla 1 TB'a kadar ek depolama eklenebiliyor.",
    "Türkiye'deki servis ağı ve yedek parça erişimi markanın en büyük avantajı. Öte yandan aynı fiyata Samsung ve Xiaomi modelleri daha güçlü işlemci ve daha uzun yazılım desteği sunabiliyor."
   ],
   "kimler": "Yerli marka tercih eden, servis kolaylığı isteyen ve günlük kullanım için 5G'li bir orta segment telefon arayanlar için."
@@ -2250,10 +2250,10 @@
   "kimler": "Uygun fiyata büyük ekran, iyi bir ana kamera, uzun pil ve suya dayanıklılık isteyenler için."
  },
  "xiaomi-17-2026": {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-30",
   "metin": [
    "Xiaomi 17, Xiaomi'nin kompakt amiral gemisi ve en büyük başarısı boyut ile pil dengesi. 6,3 inçlik ekranına ve 191 gramlık gövdesine rağmen 6.330 mAh'lik bir pil sığdırıyor; bu, büyük ekranlı birçok telefondan daha fazla.",
-   "Snapdragon 8 Elite Gen 5 işlemci ve 12 GB RAM ile en ağır uygulamalar ve oyunlar akıcı çalışıyor. Leica ile geliştirilen üçlü arka kamera sistemi ve 50 MP ön kamera, hem fotoğrafta hem selfie'de üst seviye sonuç hedefliyor. 120 Hz OLED ekran, ultrasonik parmak izi okuyucu ve Wi-Fi 7 de paketin parçası.",
+   "Snapdragon 8 Elite Gen 5 işlemci ve 12 GB RAM ile kâğıt üzerinde en ağır uygulama ve oyunları hedefliyor. Küçük gövdede uzun süreli yükün ısıyı nasıl etkilediğini görmek için bağımsız testlere bakın. Leica ile geliştirilen üçlü arka kamera sistemi ve 50 MP ön kamera, hem fotoğrafta hem selfie'de üst seviye sonuç hedefliyor. 120 Hz OLED ekran, ultrasonik parmak izi okuyucu ve Wi-Fi 7 de paketin parçası.",
    "256 GB depolama ile geliyor; çok video çeken kullanıcılar için yeterli olmayabilir, hafıza kartı desteği de yok."
   ],
   "kimler": "Tek elle kullanılabilen, ama pil süresinden ve performanstan taviz vermeyen bir amiral gemisi arayanlar için."
@@ -2306,10 +2306,10 @@
   "kimler": "Uygun bütçeyle Mini LED görüntü kalitesi isteyen, ağırlıklı olarak film ve dizi izleyenler için."
  },
  "t29": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
-   "Xiaomi Pad 8, orta segment fiyatına çok güçlü bir işlemci getiriyor. Snapdragon 8s Gen 4, bir önceki nesil Pad 7'deki Snapdragon 7+ Gen 3'ün belirgin şekilde üstünde; oyun, video düzenleme ve ağır çoklu görevde fark hissediliyor.",
-   "11,2 inçlik 3200x2136 ekran 144 Hz ile hem keskin hem çok akıcı. Asıl şaşırtan gövde: 5,75 mm kalınlık ve 485 gram ağırlık, bu ekran boyutunda oldukça hafif. 9200 mAh pil, Wi-Fi 7 ve HyperOS 3 de listede.",
+   "Xiaomi Pad 8, orta segment fiyatına çok güçlü bir işlemci getiriyor. Snapdragon 8s Gen 4, bir önceki nesil Pad 7'deki Snapdragon 7+ Gen 3'ün bir sınıf üstünde; fark en çok oyun, video düzenleme ve ağır çoklu görevde işe yarar.",
+   "11,2 inçlik 3200x2136 ekran 144 Hz, piksel yoğunluğu 345 PPI. Asıl dikkat çeken gövde: 5,75 mm kalınlık ve 485 gram ağırlık, bu ekran boyutunda oldukça hafif. 9200 mAh pil, Wi-Fi 7 ve HyperOS 3 de listede.",
    "Focus Pen Pro kalem ve ayrı satılan klavye desteği tableti not alma ve hafif ofis işleri için de kullanılabilir kılıyor. Pad 8 Pro'ya göre işlemci ve kamera daha mütevazı, ama çoğu kullanıcı için standart model fazlasıyla yeterli."
   ],
   "kimler": "Performans, keskin ekran ve hafiflik isteyen; tablette oyun oynayan ve not alan öğrenciler için."
@@ -2369,11 +2369,11 @@
   "kimler": "Android telefon kullanan, ANC ve yüksek çözünürlüklü ses isteyen ama bütçesini zorlamak istemeyenler için."
  },
  "n60": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
-   "Soundcore Space One, kulak üstü ANC'li kulaklıklarda Sony ve Bose'un çok altındaki bir fiyatla ciddi bir gürültü engelleme sunmayı hedefliyor. Gürültü engelleme ortama göre otomatik ayarlanıyor; uçakta ve açık ofiste etkili.",
-   "Pil süresi çok iyi: ANC açıkken 40, kapalıyken 55 saat. LDAC desteği Android telefonlarda yüksek çözünürlüklü ses sağlıyor. 265 gramlık katlanabilir gövde seyahatte taşımayı kolaylaştırıyor.",
-   "Bluetooth 5.0 bağlantısı ve ses karakteri üst segment kulaklıkların gerisinde; mikrofon kalitesi de görüşmelerde ortalama. Ama ANC ve pil süresinin fiyata oranı, onu bu bütçenin en dengeli seçeneklerinden biri yapıyor."
+   "Soundcore Space One, kulak üstü ANC'li kulaklıklarda Sony ve Bose'un çok altındaki bir fiyatla ciddi bir gürültü engelleme sunmayı hedefliyor. Gürültü engelleme ortama göre otomatik ayarlanıyor; hedefi uçak ve açık ofis gibi sürekli uğultulu ortamlar.",
+   "Pil süresi ANC açıkken 40, kapalıyken 55 saat. LDAC desteği Android telefonlarda yüksek çözünürlüklü ses sağlıyor. 265 gramlık katlanabilir gövde seyahatte taşımayı kolaylaştırıyor.",
+   "Bluetooth sürümü 5.0, bugünün modellerine göre eski. Kablosuz şarj ve su direnci de yok. Bunları sorun etmiyorsanız ANC, LDAC ve 40 saat pili bu bütçede bir arada bulmak kolay değil. Ses ve mikrofon için karar vermeden önce bağımsız testlere göz atın."
   ],
   "kimler": "Uçakta ve toplu taşımada gürültüden kaçmak isteyen, üst segment fiyat ödemeden iyi ANC arayanlar için."
  },
@@ -2387,9 +2387,9 @@
   "kimler": "Orta segmentte dayanıklı, uzun pilli ve iyi kameralı bir telefon arayan, performansı da önemseyenler için."
  },
  "n49": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
-   "JBL Tune Buds 2, JBL'in Tune ailesinin kulak içi ANC'li modeli. Kulaklıkların tanesi 4,5 gram; küçük kulaklarda bile rahat oturması önemli bir artı. Gürültü engelleme ortam sesine göre uyarlanıyor.",
+   "JBL Tune Buds 2, JBL'in Tune ailesinin kulak içi ANC'li modeli. Kulaklıkların tanesi 5,5 gram, yani sınıfının ortalamasında. Gürültü engelleme ortam sesine göre uyarlanıyor.",
    "Bluetooth 5.3 ve LE Audio altyapısı ileride Auracast özelliklerine hazırlık sağlıyor. Kulaklıkta 10 saat, kutuyla 48 saate kadar pil süresi var. IP54 ile ter ve hafif yağmura dayanıklı.",
    "JBL Headphones uygulamasından ekolayzır ve dokunma kontrolleri ayarlanabiliyor. Ses karakteri JBL'e özgü bas ağırlıklı. ANC'nin etkisi üst segment modeller kadar güçlü değil ama günlük kullanım için yeterli."
   ],
@@ -2414,19 +2414,19 @@
   "kimler": "Gece ve düşük ışıkta aksiyon çekimi yapanlar, bisiklet, motosiklet ve seyahat vlogu çekenler için."
  },
  "tv37": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
-   "LG OLED65G64LW, LG'nin Gallery (G) serisinin 2026 modeli. G serisi, C serisine göre daha yüksek parlaklık ve duvara tablo gibi düz montaja uygun ince bir gövde sunuyor. OLED'in kendinden aydınlatmalı pikselleri mükemmel siyahlar ve sınırsız kontrast anlamına geliyor.",
-   "144 Hz'e kadar yenileme hızı oyun için çok güçlü bir artı. Dolby Vision, webOS arayüzü ve dahili uydu alıcısı var. 60 W ses çıkışı bu boy için ortalamanın üzerinde.",
+   "LG OLED65G64LW, LG'nin Gallery (G) serisinin 2026 modeli. G serisi, C serisine göre daha yüksek parlaklık ve duvara tablo gibi düz montaja uygun ince bir gövde sunuyor. OLED'in kendinden aydınlatmalı pikselleri siyah alanda tamamen kapanıyor; OLED'in kontrast üstünlüğü buradan geliyor.",
+   "144 Hz'e kadar yenileme hızı özellikle bilgisayar bağlayacak oyuncular için bir artı. Dolby Vision, webOS arayüzü ve dahili uydu alıcısı var. 60 W ses çıkışı bu boy için ortalamanın üzerinde.",
    "Fiyatı C serisinin belirgin şekilde üstünde. Duvara montaj yapmayacaksanız ve parlak bir salonda izlemiyorsanız C serisi benzer görüntü kalitesini daha uygun fiyata verebilir."
   ],
   "kimler": "65 inçte en iyi OLED görüntüyü, duvara montaj tasarımını ve yüksek parlaklığı isteyenler için."
  },
  "sam_s9feplus": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy Tab S9 FE+, Samsung'un geniş ekranlı FE tableti. 12,4 inçlik 2560x1600 ekran film izlemek ve iki uygulamayı yan yana açmak için ferah bir alan sunuyor. Kutudan S Pen çıkıyor ve IP68 sertifikasıyla suya ve toza dayanıklı; bu ikisi bu fiyat aralığında nadir.",
-   "Exynos 1380 işlemci ve 8 GB RAM günlük işler, ders uygulamaları ve video için yeterli, ağır oyunlarda ise sınırlı kalıyor. 10.090 mAh pil uzun süre dayanıyor. Ekran 90 Hz.",
+   "Exynos 1380 işlemci ve 8 GB RAM günlük işler, ders uygulamaları ve video için yeterli, ağır oyunlar için ise sınırlı bir donanım. Pil 10.090 mAh, ekran 90 Hz, ağırlık 627 gram.",
    "Daha yeni Galaxy Tab S10 FE+ daha güçlü bir işlemci ve daha büyük ekran getiriyor. S9 FE+ fiyatı belirgin şekilde düştüyse hâlâ mantıklı bir seçim."
   ],
   "kimler": "Kutudan çıkan kalemle not almak ve büyük ekranda video izlemek isteyen öğrenciler ve aileler için."
@@ -2459,11 +2459,11 @@
   "kimler": "65 inç OLED görüntü kalitesini ikinci elde daha düşük bütçeyle almak isteyen, filmi karanlık odada izleyenler için."
  },
  "tr_lg_oled65b46la": {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-30",
   "metin": [
    "LG OLED65B4, LG'nin 2024 yılındaki en uygun fiyatlı 65 inç OLED'iydi. LG Türkiye'nin resmî mağazasında artık fiyatı listelenmiyor; yerini B5 serisi aldı.",
    "B4'ü öne çıkaran şey bağlantı. Dört HDMI girişinin dördü de 4K 120 Hz destekliyor; birden fazla oyun konsolu ya da oyun bilgisayarı bağlayacaksanız bu ciddi bir kolaylık. G-Sync ve FreeSync uyumluluğu da bilgisayar oyuncuları için artı. Dolby Vision ve Dolby Atmos ikisi birden var.",
-   "B serisi, C serisine göre daha az parlak; çok aydınlık bir salonda gündüz izlerken bu fark hissedilir. İkinci elde alırken OLED yanması kontrolünü mutlaka yapın."
+   "B serisi, C serisine göre daha az parlak; çok aydınlık bir salonda gündüz izleyecekseniz bunu hesaba katın. İkinci elde alırken OLED yanması kontrolünü mutlaka yapın."
   ],
   "kimler": "Oyun için birden fazla 4K 120 Hz HDMI isteyen ve Dolby Vision içeriği izleyen OLED arayanlar için."
  },
@@ -2477,9 +2477,9 @@
   "kimler": "RTX 5070 sınıfında oyun performansını ince ve hafif bir kasada isteyen, RAM ve SSD'yi ileride büyütmeyi düşünenler için."
  },
  "amazon_20260924_005": {
-  "tarih": "2026-12-10",
+  "tarih": "2026-12-30",
   "metin": [
-   "15 inçlik Air'in asıl avantajı, geniş ekranı 1,51 kg ağırlıkla bir arada sunması. 11,5 mm kalınlığında ve 2880 x 1864 çözünürlüklü ekran 500 nit parlaklığa çıkıyor. İki pencereyi yan yana açıp çalışmak için bu boyut 13 inçlik modellere göre belirgin şekilde rahat.",
+   "15 inçlik Air'in asıl avantajı, geniş ekranı 1,51 kg ağırlıkla bir arada sunması. 11,5 mm kalınlığında ve 2880 x 1864 çözünürlüklü ekran 500 nit parlaklığa çıkıyor. İki pencereyi yan yana açıp çalışmak için bu boyut 13 inçlik modellere göre daha fazla yer veriyor.",
    "16 GB birleşik bellek ve 1 TB depolamayla geliyor. Mac'lerde bellek ve depolama sonradan artırılamadığı için bu konfigürasyon uzun vadeli kullanım açısından mantıklı. Wi-Fi 7, Thunderbolt/USB4, 1080p kamera, Touch ID ve aydınlatmalı klavye de pakette. 40 W adaptör günlük kullanım için yeterli; ağır video kurgusu yapacaksanız Pro serisine bakın."
   ],
   "kimler": "Geniş ekranlı, hafif ve yıllarca kullanacağı bir günlük laptop arayanlar için. Yoğun video kurgusu ya da 3D iş yükü olanlar Pro serisine yönelmeli."
@@ -2989,10 +2989,10 @@
   "kimler": "Sessiz, hafif ve büyük ekranlı bir Mac isteyen öğrenci ve ofis kullanıcıları için; bellek ihtiyacı yüksek işler yapanlar için uygun değil."
  },
  "monster_20260904": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
    "Tulpar T7 V26.5.4, 17,3 inç 2560x1440 165 Hz IPS ekranıyla geniş bir görüntü alanı veriyor. Core Ultra 9 185H işlemci ve 115 W RTX 5070 var. 16 GB DDR5 RAM ve 1 TB SSD taşıyor; iki M.2 yuvası ve yükseltilebilir RAM sayesinde genişletmeye açık. Klavye RGB aydınlatmalı, düzen Türkçe Q.",
-   "Pil 54 Wh, 2,65 kg bir cihaz için küçük kalıyor ve oyunda prize bağlı kullanmak gerekecek. Kalınlık 26,8 mm. FreeDOS ile geliyor, Windows ayrıca kurulmalı. Bellek 16 GB olduğu için yükseltmeyi düşünebilirsiniz. Wi-Fi 6E ve Bluetooth 5.3 var."
+   "Pil 54 Wh, 2,65 kg bir cihaz için küçük kalıyor ve oyunda prize bağlı kullanmak gerekecek. Kalınlık 26,8 mm. FreeDOS ile geliyor, Windows ayrıca kurulmalı. Bellek 16 GB olduğu için yükseltmeyi düşünebilirsiniz. Wi-Fi 6E ve Bluetooth 5.3 var. Aynı donanımın Windows 11 yüklü sürümü (V26.5.1) 25 Aralık 2026'da Monster mağazasında aynı fiyataydı, önce ona bakın."
   ],
   "kimler": "Geniş ekranda yüksek ayarlı oyun isteyen, ileride RAM ve depolamayı büyütmeyi planlayan oyuncular için."
  },
@@ -3229,10 +3229,10 @@
   "kimler": "Yüksek ekran kartı gücü ile geniş depolamayı aynı anda isteyen oyuncular için; hafif ve ince bir cihaz arayanlar başka segmente bakmalı."
  },
  "monster_20260905": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
    "Monster Tulpar T7 V26.5.2, 17,3 inçlik 2560x1440 IPS ekranı Core Ultra 9 185H ve 115 W RTX 5070 ile eşliyor. Ekran 165 Hz, bellek 32 GB DDR5 5600 MHz, depolama 1 TB. İki M.2 yuvası olduğu için SSD eklemek kolay, RAM de yükseltilebilir. Klavye RGB aydınlatmalı ve Türkçe Q düzeninde.",
-   "Pil 54 Wh, oyun oynarken priz yakınında kalmak gerekecek. Ağırlık 2,65 kg. Cihaz FreeDOS ile geliyor, Windows kurulumu size kalıyor. Ekran kartı 8 GB GDDR7 belleğe sahip, 1440p çözünürlükte yüksek ayarlarda bellek sınırı gündeme gelebilir."
+   "Pil 54 Wh, oyun oynarken priz yakınında kalmak gerekecek. Ağırlık 2,65 kg. Cihaz FreeDOS ile geliyor, Windows kurulumu size kalıyor. Ekran kartı 8 GB GDDR7 belleğe sahip, 1440p çözünürlükte yüksek ayarlarda bellek sınırı gündeme gelebilir. Aynı donanımın Windows 11 yüklü sürümü (V26.5.5) 25 Aralık 2026'da Monster mağazasında aynı fiyataydı, önce ona bakın."
   ],
   "kimler": "Büyük ekranda oyun oynayacak ve ek SSD takmayı düşünen kullanıcılar için; pille uzun süre çalışmak isteyenler için değil."
  },
@@ -3845,9 +3845,9 @@
   "kimler": "ROG Ally ya da başka ROG cihazlarla birlikte kullanacak oyunculara uygun; ortam sesini kesen bir kulaklık arayanlar için değil."
  },
  "g21": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
-   "Atlas Air, kulağa değmeyen ve kulak kepçesinin üzerinde duran açık arkalı bir tasarım kullanıyor. Bu yapı kulakta ısınmayı azaltıyor ve ses sahnesini kapalı kulaklıklara göre daha geniş, doğal kılıyor. Bağlantı olarak 2.4 GHz alıcı ve Bluetooth var, rengi siyah.",
+   "Atlas Air, kulağa değmeyen ve kulak kepçesinin üzerinde duran açık arkalı bir tasarım kullanıyor. Açık arkalı yapı hava geçirdiği için kapalı yastıklara göre daha az ısı tutar; bu tür kulaklıklar daha geniş bir ses sahnesi için tercih edilir. Bağlantı olarak 2.4 GHz alıcı ve Bluetooth 5.2 var, ağırlığı 301 gram.",
    "Açık yapının bedeli yalıtımsızlık: dış ses içeri giriyor, sizin dinlediğiniz ses de çevreye yayılıyor. Ortak bir odada ya da gürültülü bir ortamda oynuyorsanız rahatsız edebilir. ANC yok, hızlı şarj ve kablosuz şarj da yok."
   ],
   "kimler": "Sessiz bir odada uzun süre oynayıp konforu yalıtıma tercih eden PC oyuncuları için; kalabalık ortamda kullanacaklara uygun değil."
@@ -3997,12 +3997,12 @@
   "kimler": "Yolda video izleyen ve uzun pil arayan, ANC'yi makul fiyata isteyenler için; en iyi ses kalitesini arayanlara göre değil."
  },
  "rz03": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
-   "BlackShark V2 Pro (2023), esporda sıkça kullanılan kulaklığın güncellenmiş sürümü. Yenilenen HyperClear Super Wideband mikrofon sesi net aktarıyor. 2.4 GHz HyperSpeed alıcıya Bluetooth da eklenmiş. Pil ömrü 70 saate kadar çıkıyor, ağırlığı 320 gram, hızlı şarj var. Siyah ve beyaz seçenekleri bulunuyor.",
-   "ANC yok, ama kulağı iyi saran yastıklar pasif olarak dış sesi azaltıyor. 320 gram çok uzun oturumlarda hissedilebilir. Kablosuz şarj ve su direnci yok. Rekabetçi oyun dışında Bluetooth ile müzik dinleme amacıyla alınacaksa daha uygun alternatifler olabilir."
+   "BlackShark V2 Pro (2023), esporda sıkça kullanılan kulaklığın güncellenmiş sürümü. Mikrofonu yenilenmiş; Razer buna HyperClear Super Wideband adını veriyor. 2.4 GHz HyperSpeed alıcıya Bluetooth da eklenmiş. Pil ömrü 70 saate kadar çıkıyor, ağırlığı 320 gram, hızlı şarj var. Siyah ve beyaz seçenekleri bulunuyor.",
+   "ANC yok, kapalı yastıklar dış sesi yalnızca pasif olarak azaltabilir. Yeni BlackShark V3 270 gram, yani bu model ondan 50 gram ağır. Kablosuz şarj ve su direnci yok. Rekabetçi oyun dışında Bluetooth ile müzik dinleme amacıyla alınacaksa daha uygun alternatifler olabilir."
   ],
-  "kimler": "Rekabetçi FPS oyuncuları ve net mikrofon arayanlar için; ANC ya da hafif gövde isteyenler için değil."
+  "kimler": "Rekabetçi FPS oyuncuları ve uzun pil arayanlar için; ANC ya da hafif gövde isteyenler için değil."
  },
  "rz09": {
   "tarih": "2026-12-13",
@@ -4213,10 +4213,10 @@
   "kimler": "Koşu ve yürüyüşte çevresini duymak isteyenler için; kalabalık ve gürültülü yerde ses yalıtımı arayanlara göre değil."
  },
  "p01": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
    "Redmi Buds 8 Pro, ANC'li ve uygun fiyatlı TWS'ler arasında yer alıyor. Aktif gürültü engelleme ve şeffaf mod var, Xiaomi telefonlarla hızlı eşleşme bekleniyor. Tanesi 5,5 gram, IP54 korumalı ve Bluetooth 5.4 kullanıyor.",
-   "Kulaklıkta 8,5, kutuyla 36 saate kadar dayanıyor, hızlı şarj var. Kablosuz şarj yok. Buds 5 Pro'nun yerini alıyor. Xiaomi dışı telefonlarda eşleşme kolaylığı ve uygulama özellikleri değişebilir, bunu kontrol etmekte fayda var. Bluetooth 5.4 ve IP54 koruması bu fiyat sınıfında hoş bir ayrıntı. Renk seçenekleri siyah, beyaz ve mor olarak listelenmiş."
+   "ANC kapalıyken kulaklıkta 8, kutuyla 33 saate kadar dayanıyor, hızlı şarj var. Kablosuz şarj yok. Buds 5 Pro'nun yerini alıyor. Xiaomi dışı telefonlarda eşleşme kolaylığı ve uygulama özellikleri değişebilir, bunu kontrol etmekte fayda var. Bluetooth 5.4 ve IP54 koruması bu fiyat sınıfında hoş bir ayrıntı. Renk seçenekleri siyah, beyaz ve mor olarak listelenmiş."
   ],
   "kimler": "ANC'li bir kulaklığı bütçeyi zorlamadan almak isteyen Android kullanıcıları için; kablosuz şarj arayanlar başka modellere bakmalı."
  },
@@ -4301,10 +4301,10 @@
   "kimler": "Telefonla ve laptopla gündelik kullanımda Predator görünümü isteyenlere uygun; turnuva düzeyinde düşük gecikme arayanlara göre değil."
  },
  "ac07": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
-   "Predator Galea 311, 3,5 mm jaklı, tamamen pasif çalışan giriş seviyesi bir oyun kulaklığı. Sürücü, yazılım ya da şarj gerektirmiyor. PlayStation ve Xbox kolu, Switch, telefon ya da laptopa takıp doğrudan kullanılıyor. Bükülebilir mikrofonu oyun içi sesli sohbet için yeterli.",
-   "Kablosuz bağlantı ve aktif gürültü engelleme yok; ses ayarı, ekolayzır ya da mekansal ses gibi yazılım tarafı özellikler de beklememek gerekir. Kablo her cihazda sorunsuz çalışır ama hareket özgürlüğünü kısıtlar. Alırken kolunuzun ya da telefonunuzun 3,5 mm girişi olduğundan emin olun."
+   "Predator Galea 311, 3,5 mm jaklı, tamamen pasif çalışan giriş seviyesi bir oyun kulaklığı. Sürücü, yazılım ya da şarj gerektirmiyor. PlayStation ve Xbox kolu, Switch, telefon ya da laptopa takıp doğrudan kullanılıyor. Oyun içi sesli sohbet için bükülebilir bir mikrofonu var.",
+   "Kablosuz bağlantı ve aktif gürültü engelleme yok; ses ayarı, ekolayzır ya da mekansal ses gibi yazılım tarafı özellikler de beklememek gerekir. Kablo, 3,5 mm girişi olan her cihazla uyum demek ama hareket özgürlüğünü kısıtlar. Alırken kolunuzun ya da telefonunuzun 3,5 mm girişi olduğundan emin olun."
   ],
   "kimler": "İlk oyun kulaklığını arayan öğrenciler için basit bir başlangıç; kablosuz rahatlık isteyenler başka modele bakmalı."
  },
@@ -4341,10 +4341,10 @@
   "kimler": "Oyunun yanında müzik de dinleyen ve ses kalitesinden taviz vermek istemeyenler için; hafif ve ucuz bir kulaklık arayanlar için değil."
  },
  "g19": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
    "HS80 MAX Wireless'ın en güçlü yanı 65 saate kadar çıkan pil ömrü. 2.4 GHz SLIPSTREAM bağlantısı ile Bluetooth bir arada, PC'de Dolby Atmos destekleniyor. Askılı kafa bandı ve nefes alan kumaş yastıklar uzun oturumlarda sıcaklığı azaltmaya yönelik. Mikrofon yukarı çevrilince sessize alınıyor.",
-   "Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da bulunmuyor, ama pil ömrü zaten haftalarca şarj düşünmeyi gerektirmiyor. Dolby Atmos desteği PC ile sınırlı olduğundan konsolda aynı deneyimi beklemeyin."
+   "Aktif gürültü engelleme yok. Hızlı şarj ve kablosuz şarj da bulunmuyor, ama 65 saat, günde üç saat oynayan biri için kabaca üç hafta demek. Dolby Atmos desteği PC ile sınırlı olduğundan konsolda aynı deneyimi beklemeyin."
   ],
   "kimler": "Virtuoso MAX bütçesine çıkmadan Corsair'in kablosuz kulaklığını isteyen, uzun pil arayan oyuncular için; ANC isteyenler için değil."
  },
@@ -4429,9 +4429,9 @@
   "kimler": "Ses kalitesi her şeyden önce gelen ve uyumlu Android telefonu olanlar için; bütçe odaklı alıcılar için değil."
  },
  "n36": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
-   "Sony WF-1000XM6, XM5'in halefi olan Sony TWS modeli. Seride öne çıkan alanlar güçlü aktif gürültü engelleme, Android'de LDAC ile yüksek çözünürlüklü ses ve gelişmiş arama kalitesi. Bluetooth 5.3, kablosuz şarj ve IPX4 koruma var.",
+   "Sony WF-1000XM6, XM5'in halefi olan Sony TWS modeli. Aktif gürültü engelleme ve Android'de LDAC ile yüksek çözünürlüklü ses destekleniyor; kodek listesinde SBC, AAC ve LC3 de var. Bluetooth 5.3, kablosuz şarj ve IPX4 koruma sunuyor, tanesi 6,5 gram.",
    "LDAC faydası yalnızca uyumlu Android telefonlarda görülür. Fiyatı yüksek; Bose QuietComfort Ultra Earbuds ve AirPods Pro ile aynı sınıfta yarışıyor, bu yüzden kulağa oturuşunu ve ses karakterini kıyaslamak gerekir. Mümkünse deneyip kulak uçlarının size uyup uymadığına bakın, çünkü ANC başarısı sızdırmaz oturuşa bağlıdır."
   ],
   "kimler": "Kulak içi formda ANC ve ses kalitesini birlikte isteyenler için; bütçesi sınırlı olanlar ya da basit bir kulaklık arayanlar için değil."
@@ -4517,12 +4517,12 @@
   "kimler": "Razer'ın rekabetçi kulaklık tasarımını düşük fiyatla almak isteyenler için; ANC ya da stüdyo kalitesinde mikrofon isteyenler için değil."
  },
  "rz06": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
    "Razer Barracuda Pro, hibrit ANC'li, oyuncu kulaklığına benzemeyen sade bir tasarıma sahip. Uçakta, ofiste ve oyun masasında aynı kulaklık kullanılabiliyor. Biyo-selülozik sürücüler ve THX Spatial Audio desteği var. 2.4 GHz alıcı ve Bluetooth aynı anda çalışıyor, pil ömrü 40 saate kadar. Hızlı şarj da var.",
    "340 gram ağırlığıyla uzun süre takınca hissedilebilir. Kablosuz şarj ve su direnci yok. Fiyatı yüksek; yalnızca oyun oynayacaksanız daha ucuz ve oyun odaklı modeller yeterli olabilir."
   ],
-  "kimler": "Sony ya da Bose yerine oyunu da iyi yapan ANC'li bir kulaklık isteyenler için; hafif kulaklık arayanlar için değil."
+  "kimler": "Sony ya da Bose yerine 2.4 GHz alıcısıyla oyunda da kullanabileceği ANC'li bir kulaklık isteyenler için; hafif kulaklık arayanlar için değil."
  },
  "rz11": {
   "tarih": "2026-12-13",
@@ -4629,12 +4629,12 @@
   "kimler": "Hafif ve renkli bir kablosuz oyun kulaklığı isteyen PC ve PlayStation oyuncularına göre; telefonla da kullanmak isteyenlere göre değil."
  },
  "g35": {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-30",
   "metin": [
-   "PULSE 3D, Sony'nin PlayStation 5 için kendi tasarladığı kablosuz kulaklık. PS5'in Tempest 3D Audio sistemiyle uyumlu çalışıyor ve oyunlarda yön algısını güçlendiriyor. Çift gürültü önleyici mikrofonu var, konsolla kurulumu kolay. USB alıcıyla PS5 ve PC'de kullanılıyor.",
-   "Bluetooth olmadığı için telefona bağlanmıyor. 292 gram ağırlığı ve 12 saatlik pil ömrü rakiplerine göre kısa kalıyor, hızlı şarj bunu kısmen telafi ediyor. Aktif gürültü engelleme yok. Yeni nesil PULSE Elite çıktığı için güncel fiyatı karşılaştırmakta fayda var."
+   "PULSE 3D, Sony'nin PlayStation 5 için kendi tasarladığı kablosuz kulaklık. PS5'in Tempest 3D Audio sistemiyle uyumlu çalışıyor; bu sistem oyundaki seslerin yönünü duyurmak için geliştirilmiş. Çift gürültü önleyici mikrofonu var. USB alıcıyla PS5 ve PC'de kullanılıyor.",
+   "Bluetooth olmadığı için telefona bağlanmıyor. Ağırlığı 292 gram. 12 saatlik pil ömrü 70 saat veren BlackShark V3 gibi rakiplere göre çok kısa, hızlı şarj bunu kısmen telafi ediyor. Aktif gürültü engelleme yok. Yeni nesil PULSE Elite çıktığı için güncel fiyatı karşılaştırmakta fayda var."
   ],
-  "kimler": "PS5'te sorunsuz, resmî bir kablosuz kulaklık isteyenlere uygun; telefonla da kullanmak ya da uzun pil bekleyenler için değil."
+  "kimler": "PS5 için Sony'nin kendi kablosuz kulaklığını isteyenlere uygun; telefonla da kullanmak ya da uzun pil bekleyenler için değil."
  },
  "g44": {
   "tarih": "2026-12-13",
@@ -4878,10 +4878,10 @@
   "kimler": "Eski Apple ürünlerini seven koleksiyoncular. Kullanmak için saat arıyorsanız Apple Watch SE çok daha doğru."
  },
  "s6": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
-   "Series 11'in 42 mm sürümü ince bilekler için yapılmış, 34 gram ağırlığı uyurken rahatsız etmiyor. Apple bu nesilde pil süresini 24 saate çıkardı, akşam duşta şarj edip gece uykuyu takip ettirmek artık mümkün.",
-   "Elinizde Series 9 ya da 10 varsa geçmek için güçlü bir neden yok. SE'den ya da Series 6 ve öncesinden geliyorsanız ekran parlaklığı ve şarj hızı fark edilir. Hücresel sürüm için operatörünüzün saat paketi sunduğunu baştan öğrenin."
+   "Series 11'in 42 mm sürümü ince bilekler için yapılmış, ağırlığı 34 gram, kalınlığı 9,7 mm. Apple bu nesilde pil süresini 24 saate çıkardı, akşam duşta şarj edip gece uykuyu takip ettirmek artık mümkün.",
+   "Elinizde Series 9 ya da 10 varsa geçmek için güçlü bir neden yok. SE'den ya da Series 6 ve öncesinden geliyorsanız hem şarj hızında hem pil süresinde ilerleme var: Series 6'nın 18 saatine karşılık 24 saat. Hücresel sürüm için operatörünüzün saat paketi sunduğunu baştan öğrenin."
   ],
   "kimler": "iPhone kullanan, sağlık takibini ve bildirimleri bileğinde isteyenler için. Birkaç gün şarjsız kalmak isteyenlere uymaz."
  },
@@ -4950,18 +4950,18 @@
   "kimler": "Sokak fotoğrafı ve CCD renklerini sevenler. Spor, kuş ya da video çekecekler başka kameraya bakmalı."
  },
  "tvpop027": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
-   "Philips'i diğer 75 inçlerden ayıran şey arkadan duvara yansıyan Ambilight ışığı. Film izlerken ekranı olduğundan geniş hissettiriyor ve karanlık odada gözü daha az yoruyor.",
-   "Titan OS sade ve hızlı, fakat uygulama mağazası Google TV kadar geniş değil. Kullandığınız yerli yayın uygulamasının bulunduğundan emin olun, yoksa ayrı bir medya oynatıcı almanız gerekir. Tüm HDR biçimlerini desteklemesi artı. Aynı bütçede TCL 75P8L panel tarafında daha güçlü."
+   "Philips'i diğer 75 inçlerden ayıran şey arkadan duvara yansıyan Ambilight ışığı. Işık, ekrandaki renkleri duvara taşıyarak görüntüyü olduğundan geniş göstermeyi amaçlıyor. Televizyonu duvara yakın koymayacaksanız bu özelliğin bir anlamı kalmaz.",
+   "İşletim sistemi Titan OS, uygulama mağazası Google TV kadar geniş değil. Kullandığınız yerli yayın uygulamasının bulunduğundan emin olun, yoksa ayrı bir medya oynatıcı almanız gerekir. Tüm HDR biçimlerini desteklemesi artı. Mini LED'li TCL 75P8L ise 25 Aralık 2026'da Akakçe'de 74.587 TL idi, Philips'in fiyatı aynı gün 96.600 TL."
   ],
   "kimler": "Ambilight'ı seven ve karanlık odada film izleyen büyük salon sahipleri."
  },
  "poco-x4-pro-5g": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
    "2022'nin bu orta sınıf telefonu 67 W şarj ve 120 Hz AMOLED ekranla ikinci elde hâlâ aranan modellerden. Kulaklık girişi ve microSD desteği de bugün aynı fiyata yeni telefonda bulunmayan ayrıntılar.",
-   "Zayıf yanı işlemcisi. Snapdragon 695, önceki nesil X3 Pro'dan bile yavaş kalıyor ve ağır oyunlarda ısınmadan değil güçten yoruluyor. MIUI 13 ile çıktı, büyük güncellemelerinin sonuna geldi. Alırken ekranın yeşile dönüp dönmediğine karanlıkta bakın."
+   "Zayıf yanı işlemcisi. Snapdragon 695, önceki nesil X3 Pro'daki işlemciden daha alt bir sınıfta, bu yüzden ağır oyunlar için uygun değil. MIUI 13 ile çıktı, büyük güncellemelerinin sonuna geldi. Alırken ekranın yeşile dönüp dönmediğine karanlıkta bakın."
   ],
   "kimler": "Uygun fiyata AMOLED ekran isteyen, oyunla arası olmayanlar."
  },
@@ -5046,9 +5046,9 @@
   "kimler": "Depo, saha servisi, inşaat ve araç içi kullanım. Ev ve okul için gereksiz."
  },
  "t39": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
-   "S11 Ultra çıktıktan sonra S10 Ultra daha mantıklı hale geldi. Ekran boyutu aynı, yansıma önleyici kaplama var, S Pen kutuda ve fiyat belirgin düşük.",
+   "S10 Ultra'yı bugün almak için iyi bir indirim gerekiyor: 25 Aralık 2026'da Akakçe'de yeni S11 Ultra ile aynı fiyata, 59.999 TL'ye listeleniyordu. Ekran boyutu aynı, yansıma önleyici kaplama var ve S Pen kutudan çıkıyor.",
    "14,6 inç ekranı iki pencereyi yan yana açıp çalışmak için ideal, ama 718 gram gövde klavyeyle dizüstü ağırlığına çıkıyor. Ekranın üstündeki çentik video izlerken göze batmıyor. Bilgisayar yerine kullanacaksanız DeX modunu mağazada on dakika deneyin, alışkanlığınıza uymayabilir."
   ],
   "kimler": "Büyük ekranda çizim, nota ve belgeyle çalışanlar. Yatakta kitap okuyacaklar için fazla büyük."
@@ -5182,10 +5182,10 @@
   "kimler": "Kamera için telefon alan ve Huawei saat, kulaklık ya da bilgisayar kullananlar."
  },
  "n2": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
-   "iPhone 13 bugün en çok ikinci el ve yenilenmiş pazarında konuşuluyor. A15 işlemcisi günlük kullanımda hiç zorlanmıyor, bu yüzden dört beş yaşındaki telefona göre genç hissettiriyor.",
-   "Sıfır fiyatı yeni modellere fazla yakın, o parayı vermeyin. Yenilenmiş alırken Ticaret Bakanlığı belgeli satıcı ve en az bir yıl garanti arayın. Lightning girişi var, USB-C kablolarınız uymaz. 60 Hz ekranı Android'den gelenler ilk gün fark eder."
+   "iPhone 13 bugün en çok ikinci el ve yenilenmiş pazarında konuşuluyor. A15 işlemcisi günlük uygulamalar için hâlâ yeterli bir donanım, 4 GB RAM ise bugünün iPhone'larının gerisinde.",
+   "Sıfır fiyatı yeni modellere fazla yakın, o parayı vermeyin. Yenilenmiş alırken Ticaret Bakanlığı belgeli satıcı ve en az bir yıl garanti arayın. Lightning girişi var, USB-C kablolarınız uymaz. Ekranı 60 Hz; 120 Hz bir Android'den geçiyorsanız önce mağazada kaydırıp bakın."
   ],
   "kimler": "Uygun fiyata güvenilir iPhone isteyenler, yenilenmiş üründe."
  },
@@ -5254,10 +5254,10 @@
   "kimler": "Sade kullanım için güncel iPhone isteyenler, MagSafe aksesuarı olanlar."
  },
  "apple-iphone-18-pro-max": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
    "249 gramla Apple'ın en ağır telefonlarından. Bu ağırlığın karşılığında serinin en uzun pil ömrünü ve en büyük ekranını alıyorsunuz, ama kılıfla 280 gramı bulan bir telefonu her gün taşımak herkese göre değil.",
-   "17 Pro Max'ten geçmek için acele etmeyin, günlük kullanımda benzer hissettiriyor. Üç yıl ve daha eski bir Pro Max'ten geliyorsanız kamera ve pil farkı belirgin. Pil kapasitesi ve RAM'i Apple açıklamadığı için tabloda boş bıraktık."
+   "17 Pro Max'ten geçmek için acele etmeyin; ekran boyutu, 120 Hz ve gövde ölçüleri iki modelde aynı, yenisi 18 gram daha ağır. Üç yıl ve daha eski bir Pro Max'ten geliyorsanız kamera ve pil tarafındaki yenilikler geçişi daha kolay gerekçelendirir. Pil kapasitesi ve RAM'i Apple açıklamadığı için tabloda boş bıraktık."
   ],
   "kimler": "Büyük ekran ve uzun pil isteyen, telefonuyla çok video çeken Apple kullanıcıları."
  },
@@ -5270,10 +5270,10 @@
   "kimler": "En yeni iPhone'u makul boyutta isteyen ve bütçesi rahat olanlar."
  },
  "apple-iphone-duo": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
    "Apple'ın ilk katlanabilir telefonu. Açıldığında 7,6 inçlik iPad mini'ye yakın bir alan veriyor, uygulamaları yan yana kullanabiliyorsunuz.",
-   "İlk nesil ürün almanın riskini bilin: menteşe ve katlanan ekranın yıllar içinde nasıl yaşlanacağını kimse henüz bilmiyor. AppleCare+ bu telefonda lüks değil ihtiyaç. İki arka kamera var, telefoto yok; bu fiyata Pro modellerin kamerasını beklemeyin. 254 gram ağırlığı da cepte hissediliyor."
+   "İlk nesil ürün almanın riskini bilin: menteşe ve katlanan ekranın yıllar içinde nasıl yaşlanacağını kimse henüz bilmiyor. AppleCare+ bu telefonda lüks değil ihtiyaç. İki arka kamera var, telefoto yok; bu fiyata Pro modellerin kamerasını beklemeyin. Ağırlığı 254 gram, iPhone 18 Pro Max'ten bile 5 gram fazla."
   ],
   "kimler": "Apple ekosisteminde kalıp katlanabilir deneyimi yaşamak isteyenler. Beklemeyi göze alanlar için ikinci nesil daha güvenli olur."
  },
@@ -5446,10 +5446,10 @@
   "kimler": "Hafif ve ince telefon seven, uzun güncelleme isteyenler."
  },
  "s7": {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-30",
   "metin": [
    "Galaxy S24, 167 gramlık küçük bir amiral gemisi ve Samsung yedi yıl güncelleme sözünü bu nesille başlattı. 2031'e kadar destek alacak olması ikinci elde de değerini koruyor.",
-   "Türkiye'de Exynos 2400'lü sürümü satıldı, günlük kullanımda sorunsuz, uzun oyunda ısınıyor. 4.000 mAh pil orta düzeyde. Kataloğumuzdaki sıfır fiyatı S25'in yalnızca dört bin lira altında, o farkı verip S25 almak daha doğru. İkinci elde ise S24 çok mantıklı."
+   "Türkiye'de Exynos 2400'lü sürümü satıldı, uzun oyun oynuyorsanız bu sürümle yapılmış ısı testlerine bakın. Pil 4.000 mAh, küçük gövdenin bedeli bu. Kataloğumuzdaki sıfır fiyatı S25'in yalnızca dört bin lira altında, o farkı verip S25 almak daha doğru. İkinci elde ise S24 çok mantıklı."
   ],
   "kimler": "Küçük telefon isteyen ve temiz ikinci el bulanlar."
  },
@@ -5829,10 +5829,10 @@
   "kimler": "Anne baba için, iş hattı için ya da yedek telefon olarak düşünülebilir. Telefonu gün içinde hızlı şarj etmeniz gerekiyorsa uygun değil."
  },
  "apple-iphone-16-pro-max": {
-  "tarih": "2026-12-29",
+  "tarih": "2026-12-30",
   "metin": [
    "iPhone 16 Pro Max hâlâ sıfır satılıyor ve Epey'de en düşük fiyatı 29 Aralık 2026'da 97.788 TL idi. Yeni nesil iPhone 17 Pro Max kataloğumuzda 109.999 TL. Fark 12 bin TL civarında. Apple Türkiye garantisi yazan ilanlar ise 122.850 TL'den başlıyordu, bu durumda yeni modeli almak daha mantıklı.",
-   "Telefonun kendisi yaşlanmış sayılmaz. 6,9 inç 120 Hz ekran, A18 Pro ve 5x telefoto günlük kullanımda eksik bırakmıyor. 227 gram ağırlığı ve boyutu elde hissediliyor, almadan önce mağazada tutmanızda yarar var."
+   "Telefonun kendisi yaşlanmış sayılmaz. 6,9 inç 120 Hz ekran, A18 Pro ve 5x telefoto bugün de üst sınıf bir donanım listesi. Ağırlığı 227 gram, almadan önce mağazada tutmanızda yarar var."
   ],
   "kimler": "Büyük ekranlı iPhone isteyip indirimli ve garantisi net bir ilan bulanlar için. Fiyat 110 bin TL'ye yaklaşıyorsa 17 Pro Max'e geçin."
  },

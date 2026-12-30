@@ -1,0 +1,26 @@
+-- 30 Aralık 2026: fiyat yenileme (Epey, en az 2 satıcı, sıfır ürün).
+begin;
+update products set specs = specs || '{"Fiyat (₺)": "3639", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'p_huawei_2022_huawei_watch_fit_2';
+update products set specs = specs || '{"Fiyat (₺)": "75269", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tvpop014';
+update products set specs = specs || '{"Fiyat (₺)": "98880", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tvpop008';
+update products set specs = specs || '{"Fiyat (₺)": "70380", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tv4';
+update products set specs = specs || '{"Fiyat (₺)": "74400", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tv8';
+update products set specs = specs || '{"Fiyat (₺)": "59599", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tv15';
+update products set specs = specs || '{"Fiyat (₺)": "84548", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tv11';
+update products set specs = specs || '{"Fiyat (₺)": "100071", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tv44';
+update products set specs = specs || '{"Fiyat (₺)": "19550", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 't34';
+update products set specs = specs || '{"Fiyat (₺)": "52999", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 't41';
+update products set specs = specs || '{"Fiyat (₺)": "12999", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'lenovo-tab-p11-plus';
+update products set specs = specs || '{"Fiyat (₺)": "121999", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'xiaomi-18-pro-max';
+update products set specs = specs || '{"Fiyat (₺)": "59999", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'p_1787680633621_70';
+update products set specs = specs || '{"Fiyat (₺)": "28199", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'p_1787680633621_73';
+update products set specs = specs || '{"Fiyat (₺)": "22747", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'z4';
+update products set specs = specs || '{"Fiyat (₺)": "1395", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'p17';
+update products set specs = specs || '{"Fiyat (₺)": "400898", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'laptop_20260924_008';
+update products set specs = specs || '{"Fiyat (₺)": "69949", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'comp_20260924_13';
+update products set specs = specs || '{"Fiyat (₺)": "42479", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'amazon_20260924_latest_006';
+update products set specs = specs || '{"Fiyat (₺)": "167999", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'trend_2026090501';
+update products set specs = specs || '{"Fiyat (₺)": "87400", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'amazon_20260924_013';
+update products set specs = specs || '{"Fiyat (₺)": "24799", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'amazon_20260924_latest_025';
+update products set specs = specs || '{"Fiyat (₺)": "25499", "Fiyat Kaynağı": "Epey en düşük fiyat, 30 Aralık 2026"}'::jsonb, updated_at = now() where id = 'tvsearch061';
+commit;

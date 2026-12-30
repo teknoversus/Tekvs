@@ -801,6 +801,33 @@
    "yerine_ad": "Garmin fēnix 8",
    "tarih": "2026-12-26",
    "neden": "çift kayıt"
+  },
+  {
+   "id": "retro10",
+   "name": "Fujifilm FinePix JV310",
+   "cat": "Kamera",
+   "yerine": "retro09",
+   "yerine_ad": "Fujifilm FinePix F31fd",
+   "tarih": "2026-12-30",
+   "neden": "model doğrulanamadı"
+  },
+  {
+   "id": "trend_2026090559",
+   "name": "Lenovo LOQ 17IRX10 83JE012MTR",
+   "cat": "Dizüstü",
+   "yerine": "trend_2026090505",
+   "yerine_ad": "Lenovo LOQ 15IRX10 83JE00K1TR",
+   "tarih": "2026-12-30",
+   "neden": "kayıt yanlış: kod 15 inç RTX 5050 modele ait"
+  },
+  {
+   "id": "tr_samsung_tab_a11_plus",
+   "name": "Samsung Galaxy Tab A11 Plus",
+   "cat": "Tablet",
+   "yerine": "t26",
+   "yerine_ad": "Samsung Galaxy Tab A11+",
+   "tarih": "2026-12-30",
+   "neden": "çift kayıt"
   }
  ]
 }

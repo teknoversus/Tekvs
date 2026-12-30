@@ -148,5 +148,13 @@
       "u": "https://support.apple.com/tr-tr/HT3302"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-30",
+  "video": {
+    "src": "/assets/video/telefon-suya-dustu-animasyon.mp4",
+    "poster": "/assets/video/telefon-suya-dustu-animasyon.jpg",
+    "ad": "Telefon suya düştü: ilk 10 dakikada ne yapmalı?",
+    "aciklama": "Suya düşen telefonu kapatma, silme, durulama ve kurutma adımlarını gösteren sessiz çizim animasyonu.",
+    "sure": "PT34S",
+    "tarih": "2026-12-31"
+  }
 }

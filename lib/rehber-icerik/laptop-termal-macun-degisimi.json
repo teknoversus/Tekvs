@@ -173,5 +173,13 @@
       "u": "https://armut.com/fiyatlari/fan-temizligi-ve-termal-macun-degisimi_188"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-30",
+  "video": {
+    "src": "/assets/video/termal-macun-animasyon.mp4",
+    "poster": "/assets/video/termal-macun-animasyon.jpg",
+    "ad": "Laptopta termal macun ne işe yarar, nasıl yenilenir?",
+    "aciklama": "Termal macunun görevini, neden kuruduğunu ve yenileme adımlarını gösteren sessiz çizim animasyonu.",
+    "sure": "PT37S",
+    "tarih": "2026-12-31"
+  }
 }

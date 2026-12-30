@@ -216,5 +216,13 @@
       "u": "https://www.hizmetgo.app/fiyatlari/televizyon-tamiri/istanbul"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-30",
+  "video": {
+    "src": "/assets/video/tv-ses-var-goruntu-yok-animasyon.mp4",
+    "poster": "/assets/video/tv-ses-var-goruntu-yok-animasyon.jpg",
+    "ad": "TV'de ses var görüntü yok: arıza iki testle nasıl bulunur?",
+    "aciklama": "Ses tuşu ve fener testini, ardından tamir ile yeni TV kararını gösteren sessiz çizim animasyonu.",
+    "sure": "PT33S",
+    "tarih": "2026-12-31"
+  }
 }

@@ -3621,6 +3621,7 @@ hon_pad_x9b_max|poco_pad_c1	honor-pad-x9b-max-vs-poco-pad-c1-173f5dab3c1b.html
 hon_pad_x9b_max|poco_pad_m1	honor-pad-x9b-max-vs-poco-pad-m1-8ed01c5241e8.html
 hon_pad_x9b_max|ree_m10blue	honor-pad-x9b-max-vs-reeder-m10-blue-max-lte-bdb3ab5eb389.html
 hon_pad_x9b_max|ree_t71	honor-pad-x9b-max-vs-reeder-t71-4660ff7bce9f.html
+hon_pad_x9b_max|t26	honor-pad-x9b-max-vs-samsung-galaxy-tab-a11-4e0b1a46baf5.html
 hon_pad_x9b_max|tr_samsung_tab_a11_plus	honor-pad-x9b-max-vs-samsung-galaxy-tab-a11-plus-e9b4d095e2ef.html
 hon_pad_x9b_max|sam_a8	honor-pad-x9b-max-vs-samsung-galaxy-tab-a8-9de7a56efc15.html
 hon_pad_x9b_max|y46	honor-pad-x9b-max-vs-samsung-galaxy-tab-a9-f0005114861e.html
@@ -3968,6 +3969,7 @@ hua1152025pm|t53	huawei-matepad-11-5-2025-papermatt-vs-lenovo-tab-k11-gen-2-1fad
 hua1152025pm|y47	huawei-matepad-11-5-2025-papermatt-vs-lenovo-yoga-tab-11-e5d232225730.html
 hua1152025pm|poco_pad_x1	huawei-matepad-11-5-2025-papermatt-vs-poco-pad-x1-5f0bd0be44d3.html
 hua1152025pm|ree_t71	huawei-matepad-11-5-2025-papermatt-vs-reeder-t71-987e7f826c45.html
+hua1152025pm|t26	huawei-matepad-11-5-2025-papermatt-vs-samsung-galaxy-tab-a11-af5335eab672.html
 hua1152025pm|t36	huawei-matepad-11-5-2025-papermatt-vs-samsung-galaxy-tab-a11-fe9bcbc8e663.html
 hua1152025pm|tr_samsung_tab_a11_plus	huawei-matepad-11-5-2025-papermatt-vs-samsung-galaxy-tab-a11-plus-48751182ac44.html
 hua1152025pm|tcl_10l2	huawei-matepad-11-5-2025-papermatt-vs-tcl-tab-10l-gen-2-5f5ded420a28.html
@@ -6261,6 +6263,7 @@ h13|lenovo-ideapad-slim-3-14arp10-83k6006jtr	macbook-pro-14-m3-vs-lenovo-ideapad
 h13|trend_2026090530	macbook-pro-14-m3-vs-lenovo-thinkbook-16p-g6-21u00014tx-cbf8ea15c883.html
 h13|h15	macbook-pro-14-m3-vs-macbook-pro-14-m1-pro-99becf6e1938.html
 h11|trend_2026090531	macbook-pro-14-m4-vs-acer-nitro-v-15-anv15-52a7-09fb9610816b.html
+h11|laptop_20260924_007	macbook-pro-14-m4-vs-acer-predator-helios-neo-16-ai-phn-4b8b5c62fb14.html
 h11|y21	macbook-pro-14-m4-vs-apple-macbook-pro-16-m3-pro-076ec3284d4c.html
 h11|x12	macbook-pro-14-m4-vs-asus-vivobook-15-x1504va-nj009w-5c8169ec01cb.html
 h11|p_2026090509	macbook-pro-14-m4-vs-hp-victus-16-s0065nt-09294ec5e572.html
@@ -9923,6 +9926,7 @@ retro04|retro11	sony-cyber-shot-dsc-t9-vs-casio-exilim-ex-z4-c60f2640b8f8.html
 retro04|retro10	sony-cyber-shot-dsc-t9-vs-fujifilm-finepix-jv310-6bc6bd41e714.html
 retro04|y39	sony-cyber-shot-dsc-t9-vs-panasonic-lumix-g100-068e84b355ce.html
 retro04|trend10	sony-cyber-shot-dsc-t9-vs-sjcam-sj30-d9e66923a2a0.html
+retro04|retro06	sony-cyber-shot-dsc-t9-vs-sony-cyber-shot-dsc-tx9-f4edeacaf96a.html
 retro04|retro05	sony-cyber-shot-dsc-t9-vs-sony-cyber-shot-dsc-w110-e698359d17ac.html
 retro06|retro10	sony-cyber-shot-dsc-tx9-vs-fujifilm-finepix-jv310-a18b622e8089.html
 retro05|retro10	sony-cyber-shot-dsc-w110-vs-fujifilm-finepix-jv310-97cdfa98fb27.html
@@ -10926,6 +10930,7 @@ tcl_10gen2|xia_redmipro	tcl-tab-10-gen-2-vs-xiaomi-redmi-pad-pro-85ccc28ae067.ht
 tcl_10l2|tr_samsung_tab_a11_plus	tcl-tab-10l-gen-2-vs-samsung-galaxy-tab-a11-plus-b4ccef847a2c.html
 tcl_10l2|xia_redmise87	tcl-tab-10l-gen-2-vs-xiaomi-redmi-pad-se-8-7-aef56625aa6f.html
 tcl_11gen2|y49	tcl-tab-11-gen2-vs-amazon-fire-hd-10-644f599dce4d.html
+tcl_11gen2|xia_6spro	tcl-tab-11-gen2-vs-xiaomi-pad-6s-pro-12-4-642084375125.html
 tcl_tab_a1_plus_nxtpaper|xiaomi-pad-6-pro	tcl-tab-a1-plus-nxtpaper-vs-xiaomi-pad-6-pro-38481e5abde0.html
 p_1787680633621_75|z4	tecno-camon-30-premier-vs-general-mobile-gm-26-pro-5g-8651d7407e23.html
 p_1787680633621_75|p_1787680633621_84	tecno-camon-30-premier-vs-oppo-reno-12-pro-32bfbe6aacb3.html
@@ -11701,6 +11706,7 @@ p_recent_2026_008|p_zeblaze_009	xiaomi-watch-s5-vs-zeblaze-stratos-4-653736f1863
 final05|retro10	yashica-tank-vs-fujifilm-finepix-jv310-ae5b5eb7e49f.html
 final05|kodak-pixpro-fz55	yashica-tank-vs-kodak-pixpro-fz55-94632abab125.html
 final05|retro06	yashica-tank-vs-sony-cyber-shot-dsc-tx9-194359565619.html
+final05|retro05	yashica-tank-vs-sony-cyber-shot-dsc-w110-a05184e8ce62.html
 p_zeblaze_012|p_zeblaze_013	zeblaze-ares-2-vs-zeblaze-ares-3-0e00f80f8530.html
 p_zeblaze_012|p_zeblaze_016	zeblaze-ares-2-vs-zeblaze-ares-gps-e4d8e043c460.html
 p_zeblaze_012|p_zeblaze_077	zeblaze-ares-2-vs-zeblaze-swim-18bcbb01bd4f.html

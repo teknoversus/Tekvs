@@ -4728,6 +4728,7 @@ tvpop019|tvsearch076	iffalcon-43u65-vs-sunny-sn55leds-w03m-c996ae74a730.html
 tvpop019|tvsearch075	iffalcon-43u65-vs-sunny-sn75ledb252-2ccee2e44155.html
 tvpop019|tvsearch026	iffalcon-43u65-vs-toshiba-70ua5d63dt-84c2ea140504.html
 tvpop019|tvsearch005	iffalcon-43u65-vs-vestel-55ug9760-ae34d51fc27b.html
+tvpop019|x36	iffalcon-43u65-vs-vestel-65ua9500-951251f7bd5d.html
 tv19|tvsearch085	iffalcon-50u95a-vs-dijitsu-50dg22000-febf64ee2995.html
 tv19|tvbrand022	iffalcon-50u95a-vs-dijitsu-50dg29000-b0235dc0a76c.html
 tv19|tvsearch081	iffalcon-50u95a-vs-dijitsu-75dg22000-f02dec9afb6b.html
@@ -4780,12 +4781,15 @@ tv5|y61	iffalcon-55u95a-vs-grundig-55-gua-9200-3df3402a342c.html
 tv5|y60	iffalcon-55u95a-vs-hisense-55u7-af099c02b282.html
 tv5|tvpop016	iffalcon-55u95a-vs-iffalcon-55u85a-c2749b1cbad7.html
 tv5|tvpop018	iffalcon-55u95a-vs-iffalcon-75u85a-f9fda865720b.html
+tv5|tvpop035	iffalcon-55u95a-vs-philips-55mled810-3d9a18b464b2.html
 tv5|tvbrand005	iffalcon-55u95a-vs-profilo-55pa545eqg-7913d3942356.html
 tv5|tvsearch047	iffalcon-55u95a-vs-regal-43a11750-7f639c6e19fa.html
 tv5|y57	iffalcon-55u95a-vs-samsung-43q60d-61593041433b.html
+tv5|tv55r85h	iffalcon-55u95a-vs-samsung-55r85h-1d1d31452f52.html
 tv5|tvbrand035	iffalcon-55u95a-vs-seg-65sbu740-cd0ebedaecdf.html
 tv5|tv50	iffalcon-55u95a-vs-tcl-55c6k-76973de3dbd3.html
 tv5|y59	iffalcon-55u95a-vs-tcl-65c655-8ef41722fbf3.html
+tv5|tv7	iffalcon-55u95a-vs-tcl-75p8l-712c60aaa311.html
 tv5|tvbrand015	iffalcon-55u95a-vs-xiaomi-tv-a-65-2026-c5fe002349b0.html
 tv5|tvsearch060	iffalcon-55u95a-vs-xiaomi-tv-max-85-2025-998bf16ef427.html
 tv5|tvsearch059	iffalcon-55u95a-vs-xiaomi-tv-s-pro-mini-led-75-2026-01e3fa2deff1.html
@@ -10494,6 +10498,7 @@ tv50|tvsearch026	tcl-55c6k-vs-toshiba-70ua5d63dt-cbfb5ba4472d.html
 tv50|tvsearch003	tcl-55c6k-vs-vestel-50qt9850-f9b3a118db1e.html
 tv50|tvsearch002	tcl-55c6k-vs-vestel-55qt9850-ea08b5df7c56.html
 tv50|x36	tcl-55c6k-vs-vestel-65ua9500-1335210f3803.html
+tv50|tvbrand016	tcl-55c6k-vs-xiaomi-tv-a-pro-75-2026-f45ab9c61aa1.html
 tv46|tvbrand003	tcl-55p8k-vs-beko-b55-e-895-a-37e8d1d5f17c.html
 tv46|tvbrand007	tcl-55p8k-vs-grundig-55-gku-700-4800bda58e45.html
 tv46|tvbrand030	tcl-55p8k-vs-hi-level-hl65qumln-w02s-26e17cac11d3.html
@@ -10535,8 +10540,10 @@ tv35|tv39	tcl-55q6c-vs-grundig-55-gq-850a-a42d07558158.html
 tv35|tv43	tcl-55q6c-vs-grundig-65-gq-950a-7c8634cacae1.html
 tv35|tvpop016	tcl-55q6c-vs-iffalcon-55u85a-3c41e02bda70.html
 tv35|tv5	tcl-55q6c-vs-iffalcon-55u95a-35d94a84bb7a.html
+tv35|tv85idwp14	tcl-55q6c-vs-next-ye-85idwp14-f87c0d69e4e8.html
 tv35|tvbrand032	tcl-55q6c-vs-onvo-65ovf9000uq-68b14594d4a3.html
 tv35|tvbrand006	tcl-55q6c-vs-profilo-55pa535esg-2ac259ac33a4.html
+tv35|tv75m1eh	tcl-55q6c-vs-samsung-75m1eh-35f927a8f62e.html
 tv35|tvsearch104	tcl-55q6c-vs-skytech-43st3203-287d997d1b3d.html
 tv35|tv50	tcl-55q6c-vs-tcl-55c6k-f65c1c51c3a1.html
 tv35|tv36	tcl-55q6c-vs-tcl-55p8l-487b6229d177.html
@@ -10595,6 +10602,7 @@ n8|tvsearch104	tcl-65c6k-vs-skytech-43st3203-d502a8b31323.html
 n8|tv34	tcl-65c6k-vs-tcl-50p7l-4fbdc1ec2c28.html
 n8|tv46	tcl-65c6k-vs-tcl-55p8k-2717dd9deb5b.html
 n8|tv35	tcl-65c6k-vs-tcl-55q6c-e1771953f71b.html
+n8|tv14	tcl-65c6k-vs-tcl-55t8c-ff48833b6c3e.html
 n8|y59	tcl-65c6k-vs-tcl-65c655-46d59f68545b.html
 n8|tr_tcl_65c7l	tcl-65c6k-vs-tcl-65c7l-ec1e1bea567c.html
 n8|tv4	tcl-65c6k-vs-tcl-65p8l-f92b8bd69a9b.html
@@ -10807,6 +10815,7 @@ tr_tcl_85p8l|tvpop030	tcl-85p8l-vs-philips-55pus9000-600dd1b55023.html
 tr_tcl_85p8l|tvsearch047	tcl-85p8l-vs-regal-43a11750-368bc4da5840.html
 tr_tcl_85p8l|tv6	tcl-85p8l-vs-samsung-55qn70f-61f51fd5ef70.html
 tr_tcl_85p8l|x34	tcl-85p8l-vs-tcl-55c655-bc66614e5b06.html
+tr_tcl_85p8l|tv50	tcl-85p8l-vs-tcl-55c6k-f6cb167db054.html
 tr_tcl_85p8l|tv46	tcl-85p8l-vs-tcl-55p8k-f3ba7997746f.html
 tr_tcl_85p8l|tv35	tcl-85p8l-vs-tcl-55q6c-7add3142cf76.html
 tr_tcl_85p8l|tvsearch002	tcl-85p8l-vs-vestel-55qt9850-91385e251274.html

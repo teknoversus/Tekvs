@@ -41,10 +41,10 @@
   "kimler": "İlk ANC'li kulaklığını uygun fiyata almak isteyenler için. Çağrı kalitesi ve güçlü gürültü engelleme önceliğinizse bütçeyi biraz yükseltin."
  },
  "tv29": {
-  "tarih": "2026-11-24",
+  "tarih": "2027-01-02",
   "metin": [
    "65C8L, TCL'nin üst segment Mini LED serisinden ve parlaklık ile kontrastta ciddi bir iddiası var. SQD-Mini LED panel, çok sayıda karartma bölgesiyle HDR içerikte parlak vurguları ve koyu sahneleri aynı karede iyi ayırabiliyor. 144 Hz yenileme hızı ve oyun özellikleri, yeni nesil konsollar için güçlü bir aday yapıyor.",
-   "Ses tarafında entegre ses sistemi televizyonlar için alışılmadık derecede güçlü; birçok kullanıcıya ayrıca soundbar gerekmeyebilir. Fiyatı ise OLED modellerle aynı bölgeye çıkıyor. Bu yüzden seçimi açıklıkla yapmak gerekiyor: aydınlık salonlarda Mini LED'in parlaklığı, karanlık odada OLED'in mükemmel siyahı daha çok öne çıkar."
+   "Ses düzeni Bang & Olufsen imzalı, yine de AVForums testinde bası zayıf bulunmuş ve harici ses sistemi önerilmiş. Fiyatı OLED modellerle aynı bölgeye çıkıyor. Aydınlık salonda Mini LED'in parlaklığı, karanlık odada OLED'in siyahı öne geçer."
   ],
   "kimler": "Gün ışığı alan salonda HDR film izleyenler ve oyuncular için. Karanlık odada film keyfi önceliğinizse aynı bütçeyle OLED modelleri de karşılaştırın."
  },
@@ -73,10 +73,10 @@
   "kimler": "Öğrenciler, aileler ve tableti çoğunlukla video, internet ve hafif işler için kullanacaklar için. Kalemle yoğun çalışacaksanız iPad Air'e bakın."
  },
  "n8": {
-  "tarih": "2026-12-30",
+  "tarih": "2027-01-02",
   "metin": [
    "65C6K, QD-Mini LED teknolojisini orta segment fiyatına indiren modellerden. Bölgesel karartma sayesinde koyu alanların ışığı ayrı kısılabiliyor; sıradan LED televizyonlarda arka aydınlatma bu kadar ayrıntılı kontrol edilemiyor. Dolby Vision ve HDR10+ ile 144 Hz oyun desteği, fiyatına göre zengin bir özellik listesi oluşturuyor.",
-   "Arayüz Google TV, yani Netflix, YouTube ve Disney+ için ayrı bir yayın cihazı almanız gerekmiyor. Uydu alıcısı dahili, ses çıkışı 30 W. Standıyla 19,2 kg geldiği için duvara asacaksanız askıyı bu ağırlığa göre seçin. Panel VA tipinde, bu yapıda yan açılardan bakınca renk ve kontrast düşer. Oturma düzeniniz ekranın karşısındaysa sorun değil."
+   "Arayüz Google TV, yani Netflix, YouTube ve Disney+ için ayrı bir yayın cihazı almanız gerekmiyor. Uydu alıcısı dahili, ses çıkışı 40 W. Standıyla 19,2 kg geldiği için duvara asacaksanız askıyı bu ağırlığa göre seçin. Panel VA tipinde, bu yapıda yan açılardan bakınca renk ve kontrast düşer. Oturma düzeniniz ekranın karşısındaysa sorun değil."
   ],
   "kimler": "Fiyat-performans odaklı, büyük ekranda hem film hem oyun deneyimi isteyenler için güçlü bir orta segment tercih."
  },
@@ -289,12 +289,12 @@
   "kimler": "Şık ve farklı görünen, uygun fiyatlı bir saat isteyenler ve ilk akıllı saatini alanlar için."
  },
  "tv16": {
-  "tarih": "2026-11-24",
+  "tarih": "2027-01-02",
   "metin": [
-   "iFFALCON 55U65A, 55 inçlik QLED televizyonu giriş seviyesi fiyatına sunuyor. Dolby Vision ve HDR10+ desteği, Google TV arayüzü ile birlikte bu fiyatta güçlü bir özellik listesi. Quantum Dot katmanı renkleri standart LED'lere göre daha canlı gösteriyor.",
-   "Panel 50/60 Hz, yani konsollarda 120 Hz oyun modu desteklenmiyor. Bölgesel karartma da yok. HDR desteği olsa da düşük parlaklık nedeniyle HDR etkisi sınırlı kalıyor. Ses 20 W'la standart seviyede."
+   "iFFALCON 55U65A, 55 inçlik 4K LED ekranı giriş seviyesi fiyatına sunuyor. Google TV arayüzü, dahili uydu alıcısı ve üç HDMI girişi günlük kullanım için yeterli. Adı benzeyen 55U65A Pro ise ayrı bir model, QLED ekran ve Dolby Vision onda var.",
+   "Panel 50/60 Hz, konsolda 120 Hz oynanamıyor. HDR10 ve HLG açılıyor ama 270 nit parlaklık HDR etkisini sınırlıyor. Ses 20 W. Aydınlık bir salonda ana televizyon arıyorsanız birkaç bin lira ekleyip QLED bir modele çıkın."
   ],
-  "kimler": "Bütçesi sınırlı, ağırlıkla dizi ve yayın platformlarını kullanan, oyun önceliği olmayanlar için."
+  "kimler": "İkinci televizyon arayan, uydu yayını ve YouTube izleyen, bütçesi sınırlı kullanıcılar için."
  },
  "p_new_047": {
   "tarih": "2026-11-24",
@@ -461,10 +461,10 @@
   "kimler": "Dizi, film ve YouTube için uygun fiyatlı, Google TV'li bir televizyon arayanlar için."
  },
  "tv47": {
-  "tarih": "2026-12-30",
+  "tarih": "2027-01-02",
   "metin": [
    "TCL 65T61C, 65 inçlik QLED ekranı uygun bir fiyata sunuyor. Google TV arayüzü sayesinde Netflix ve YouTube gibi uygulamalar için ek cihaz gerekmiyor. Quantum Dot katmanı standart LED'lere göre daha geniş bir renk aralığı hedefliyor.",
-   "Panel 50/60 Hz, oyun konsollarında 120 Hz modu yok. Dolby Vision ve bölgesel karartma da bulunmuyor; HDR içerikte kontrast sınırlı. 20 W ses 65 inç için zayıf kalabilir. Bütçeyi artırabiliyorsanız Mini LED'li iFFALCON U95A ve 65 inç TCL P8L modellerine de bakın; 55 inç U95A bu televizyona fiyatça daha yakın."
+   "Panel 50/60 Hz, 4K'da 120 Hz oyun modu yok. Bölgesel karartma da bulunmuyor, HDR içerikte kontrast sınırlı. Dolby Vision için kaynaklar farklı bilgi veriyor, sizin için şartsa satın almadan doğrulayın. 20 W ses 65 inç için zayıf kalabilir. 144 Hz'li iFFALCON 65U75A fiyatça bu televizyona çok yakın, ikisini yan yana koymadan karar vermeyin."
   ],
   "kimler": "Büyük ekranı düşük bütçeyle almak isteyen, ağırlıkla TV ve yayın platformu izleyenler için."
  },
@@ -2206,9 +2206,9 @@
   "kimler": "Bütçesini aşmadan RTX 5060 ile Full HD oyun oynamak isteyen öğrenciler ve oyuncular için."
  },
  "laptop_20260924_017": {
-  "tarih": "2026-12-07",
+  "tarih": "2027-01-02",
   "metin": [
-   "ASUS ROG Strix G18 G815LR, masaüstü bilgisayarın yerine geçecek büyüklükte bir oyun dizüstüsü. Intel Core Ultra 9 290HX Plus işlemci ve 140 W güçle çalışan RTX 5070 ekran kartı, 2560x1600 çözünürlükte güncel oyunları yüksek ayarlarda oynatıyor.",
+   "ASUS ROG Strix G18 G815LR, masaüstü bilgisayarın yerine geçecek büyüklükte bir oyun dizüstüsü. Intel Core Ultra 9 290HX Plus işlemci ve 140 W güçle çalışan, 12 GB bellekli RTX 5070 Ti ekran kartı, 2560x1600 çözünürlükte güncel oyunları yüksek ayarlarda oynatıyor.",
    "18 inçlik 240 Hz ekran ve %100 DCI-P3 renk kapsamı, hem rekabetçi oyunlar hem de video düzenleme için geniş ve canlı bir çalışma alanı sağlıyor. 32 GB DDR5 RAM, 2 TB SSD, Wi-Fi 7 ve Thunderbolt bağlantısı uzun yıllar yetecek bir donanım.",
    "3,2 kg ağırlık ve 280 W'lık adaptör, bu bilgisayarın masadan pek kalkmayacağını gösteriyor. 90 Wh pil var, ama oyun sırasında pil süresi kısa olacaktır."
   ],
@@ -2289,13 +2289,13 @@
   "kimler": "Büyük ekran, uzun pil ve en yüksek performansı aynı telefonda isteyenler için. Hafif ve kompakt bir telefon arayanlara 18 Pro daha uygun."
  },
  "tvpop016": {
-  "tarih": "2026-12-08",
+  "tarih": "2027-01-02",
   "metin": [
-   "iFFALCON 55U85A, 55 inçte Mini LED aydınlatmayı en uygun fiyatlı seviyeye indiren modellerden. Mini LED'in getirdiği yerel karartma, karanlık sahnelerde siyahları standart LED televizyonlara göre çok daha derin gösteriyor; akşam ışıklar kapalıyken film izleyenler farkı hemen görür.",
-   "40 W ses çıkışı bu boy ve fiyat için güçlü; çoğu kullanıcı ilk etapta ayrı bir soundbar'a ihtiyaç duymayabilir. Dahili uydu alıcısı ve Android TV arayüzü de var. iFFALCON, TCL'nin kendi markası; aynı üreticinin panel ve görüntü işleme teknolojilerinden yararlanıyor.",
-   "Bir üst model olan 55U95A, 144 Hz panel ve QD-Mini LED ile oyun ve HDR'de daha iddialı. Konsol oyunu oynamıyorsanız ve bütçe öncelikliyse U85A çok mantıklı bir seçim."
+   "iFFALCON 55U85A, 55 inçte Mini LED aydınlatmayı uygun fiyata indiren modellerden. Işık bölge bölge kısıldığı için karanlık sahnelerde siyahlar düz LED televizyonlara göre daha koyu duruyor.",
+   "Üretici sayfası 4K 144 Hz doğal yenileme hızı veriyor, yani konsolda 4K 120 Hz oynanabiliyor. Ses 30 W'lık 2.1 düzen. Dahili uydu alıcısı ve Google TV arayüzü var. iFFALCON, TCL'nin kendi markası.",
+   "Bir üst model 55U95A daha çok karartma bölgesi ve parlaklık vaat ediyor. Aradaki fark 16.000 TL civarındaysa çoğu salon için U85A yeterli."
   ],
-  "kimler": "Uygun bütçeyle Mini LED görüntü kalitesi isteyen, ağırlıklı olarak film ve dizi izleyenler için."
+  "kimler": "Uygun bütçeyle Mini LED görüntü ve 120 Hz konsol desteği isteyenler için."
  },
  "t29": {
   "tarih": "2026-12-30",
@@ -4918,10 +4918,10 @@
   "kimler": "İkinci televizyon arayanlar, öğrenci evleri, yatak odası için."
  },
  "tvpop017": {
-  "tarih": "2026-12-23",
+  "tarih": "2027-01-02",
   "metin": [
-   "65U85A, 50 bin liranın altında kalan 65 inç Mini LED televizyonlardan. Bu bütçede çoğunlukla düz LED ya da QLED bulursunuz, karanlık sahnede fark hemen görünüyor.",
-   "Almadan önce kardeşi 65U95A'nın fiyatına da bakın. Aradaki fark çok kapandığında 144 Hz ve Dolby Vision'ı açıkça sunan U95A daha doğru alım olur. U85A'nın yenileme hızı resmî verilerde net yazmadığı için burada belirtmiyoruz. 40 W ses soundbar ihtiyacını erteletecek düzeyde."
+   "65U85A, 51 bin lira civarında satılan 65 inç bir Mini LED televizyon. Bu bütçede çoğunlukla düz LED ya da QLED bulursunuz, karanlık sahnede fark görünüyor.",
+   "Almadan önce kardeşi 65U95A'nın fiyatına da bakın. iFFALCON iki seri için de 144 Hz doğal yenileme hızı veriyor, fark karartma bölgesi sayısında ve parlaklıkta. Aradaki para azaldıkça U95A daha doğru alım olur."
   ],
   "kimler": "Film ve dizi için büyük ekran isteyen, bütçesini aşmak istemeyen aileler."
  },

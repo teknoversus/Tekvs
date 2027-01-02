@@ -13,16 +13,89 @@
   "sonKarar": "S24 Ultra alınır, ama doğru fiyattan. S25 Ultra veya S26 Ultra ile arasındaki fark belirginse, kamera ve S Pen tarafında çok az şey kaybederek ciddi tasarruf edersiniz."
  },
  "n7": {
-  "tarih": "2026-10-18",
-  "kisa": "iFFALCON 65U95A, QD-Mini LED panel, 144 Hz ve Dolby Vision gibi üst segment özellikleri uygun fiyata getiren 65 inç bir televizyon. Özellikle oyun ve parlak oda kullanımı için iyi bir seçim.",
-  "metin": [
-   "Önce marka sorusu: iFFALCON, TCL'nin kendi markası. 65U95A da TCL'nin QD-Mini LED televizyonlarıyla aynı teknolojiyi kullanıyor ve 2026 modeli olarak satılıyor. 65 inç 4K panel, Mini LED arka aydınlatma sayesinde parlak sahnelerde güçlü HDR görüntü veriyor; Dolby Vision ve HDR10+ desteği var.",
-   "Oyuncular için öne çıkan nokta 144 Hz yenileme hızı ve HDMI 2.1 girişler. PS5, Xbox Series X ya da güçlü bir bilgisayarla akıcı oyun deneyimi alırsınız. Arayüz Google TV; Netflix, YouTube ve Disney+ gibi uygulamalar hazır geliyor. Ses tarafında 30 W çıkış var; diyaloglar net, ama film için güçlü bas istiyorsanız bir soundbar düşünmelisiniz.",
-   "Panel VA tipinde. Karşıdan bakınca kontrast iyi, ama geniş açılardan renkler soluklaşabiliyor. Aynı serinin kullanıcıları karanlık sahnelerde zaman zaman iz kalması bildirdi; sonraki yazılım güncellemeleriyle azaldığı belirtiliyor. Kurulumdan sonra ilk iş güncellemeleri yapmanızı öneririz."
+  "tarih": "2027-01-02",
+  "seoTitle": "iFFALCON 65U95A İncelemesi: Alınır mı, Kaça Alınmalı?",
+  "seoDescription": "iFFALCON 65U95A incelemesi: 144 Hz Mini LED ekran, 2.1 ses, yalnızca iki girişte çalışan 288 Hz modu ve doğru alım fiyatı.",
+  "kisa": "iFFALCON 65U95A, 65 inçte Mini LED ve 144 Hz'i TCL etiketinden ucuza veriyor. Fiyatı sık değişiyor, bu yüzden doğru hafta almak modelin kendisi kadar önemli.",
+  "bolumler": [
+   {
+    "h": "Resmî sayfa ne diyor, ne demiyor?",
+    "p": [
+     "iFFALCON Türkiye sayfası seri için 512'ye kadar karartma bölgesi, HDR'de 1.000 nit ve 5000:1 doğal kontrast veriyor. 65 inçlik modelin kaç bölgesi olduğunu ayrıca yazmıyor. Yansımayı azaltan mat panel de 85 ve 98 inçe özel, 65 inçte standart HVA panel var.",
+     "Camın karşısına koyacaksanız bunu hesaba katın. Parlaklık gündüz izlemeyi kurtarır, ama ekrandaki pencere yansımasını silmez."
+    ]
+   },
+   {
+    "h": "Oyunda hangi girişi kullanmalı?",
+    "p": [
+     "4K 144 Hz destekleniyor. Full HD'de 288 Hz'e çıkan mod yalnızca HDMI 1 ve 2'de çalışıyor. Bilgisayarı bu ikisinden birine, konsolu öbürüne bağlayın. Uydu kutusu ya da soundbar kalan girişlerde dursun."
+    ]
+   },
+   {
+    "h": "Ses düzeni",
+    "p": [
+     "65 inçte ayrı bas kanalı olan 2.1 hoparlör düzeni var. 50 inçlik kardeşinde bu yok, orada iki kanal kullanılıyor. Film için yine de soundbar'ın yerini tutmaz, ama iki kanallı rakiplerinden dolgun."
+    ]
+   },
+   {
+    "h": "Ne zaman alınır?",
+    "p": [
+     "Kataloğumuzdaki son fiyatı 59.999 TL. Epey'in karşılaştırma sayfalarında aynı televizyon için 46.000 TL'ye kadar inen eski teklifler duruyor. Acele etmiyorsanız fiyat alarmı kurun. Aynı 59.999 TL'ye 25 Aralık 2026'da TCL 65T8D de alınabiliyordu."
+    ]
+   }
   ],
-  "kimlerAlmali": "Konsol veya bilgisayarla oyun oynayanlar, gündüz aydınlık odada televizyon izleyenler ve Mini LED görüntüyü makul bütçeyle almak isteyenler.",
-  "kimlerAlmamali": "Televizyonu geniş bir L koltuktan yan açılarla izleyecekler ve karanlık odada OLED seviyesinde siyah bekleyenler. Bu ihtiyaçlar için OLED modellere bakmak daha doğru.",
-  "sonKarar": "65U95A, fiyatına göre çok şey sunan bir televizyon. Kardeş modeli TCL 65C6K ile özellikleri çok yakın; ikisi arasında hangisi daha ucuzsa onu almak mantıklı."
+  "kimlerAlmali": "Karışık kullananlar: akşam dizi ve film, hafta sonu konsol ya da bilgisayar.",
+  "kimlerAlmamali": "Televizyona geniş açıdan bakan kalabalık salonlar ve karanlık odada OLED siyahı bekleyenler.",
+  "sonKarar": "50.000 TL civarında yakalarsanız bekletmeden alın. 60.000 TL'de TCL 65T8D ve Hisense 65E8S ile yan yana koyup karar verin.",
+  "artilar": [
+   "4K 144 Hz ve VRR",
+   "2.1 hoparlör düzeni",
+   "1.000 nite varan HDR parlaklığı (üretici verisi)",
+   "Google TV"
+  ],
+  "eksiler": [
+   "65 inç için bölge sayısı yazılmıyor",
+   "Mat ekran bu boyda yok",
+   "288 Hz yalnızca iki girişte",
+   "Fiyatı çok oynuyor"
+  ],
+  "rakipler": [
+   "tv10",
+   "hisense-65e8s",
+   "n8"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "iFFALCON güvenilir bir marka mı?",
+    "a": "iFFALCON, TCL'nin kendi markası. Arayüz ve görüntü işleme tarafında TCL altyapısını kullanıyor. Servis ve garanti süresini faturadan önce satıcıdan öğrenin."
+   },
+   {
+    "q": "65U95A mı, TCL 65C6K mı?",
+    "a": "İkisi de QD-Mini LED, HVA panelli ve 144 Hz. 30 Aralık 2026'da 65C6K 67.890 TL idi, yani U95A yaklaşık 8.000 TL ucuz. Farkı haklı çıkaran bir özellik göremedik."
+   },
+   {
+    "q": "PS5 ile 120 Hz çalışır mı?",
+    "a": "Evet, 4K 120 Hz desteği var."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "iFFALCON Türkiye: U95A serisi",
+    "url": "https://www.iffalcon.com/tr/en/tvs/u95a"
+   },
+   {
+    "ad": "Epey: 65U95A ve TCL 65T8D karşılaştırması",
+    "url": "https://www.epey.com/televizyon/karsilastir/1041956-1057521/iffalcon-65u95a_tcl-65t8d/"
+   }
+  ]
  },
  "h20": {
   "tarih": "2026-10-18",
@@ -37,16 +110,93 @@
   "sonKarar": "iPad Pro M4 11 inç, ekranı ve gücüyle hâlâ üst sınıfta. M5 modeliyle fiyat farkı belirginse M4'ü almak akıllıca; aksesuar uyumluluğunu kontrol etmeyi unutmayın."
  },
  "n8": {
-  "tarih": "2026-10-18",
-  "kisa": "TCL 65C6K, 2025 yılının fiyat/performans odaklı QD-Mini LED televizyonlarından. 144 Hz, Dolby Vision ve güçlü kontrastı makul fiyata sunuyor; en büyük rakibi kendi kardeş markası iFFALCON.",
-  "metin": [
-   "65C6K, TCL'nin C6K serisinin 65 inç modeli. 4K QD-Mini LED panel kullanıyor; Mini LED arka aydınlatma ekranı bölgeler halinde karartabildiği için koyu sahnelerde siyahı korumak, tek parça aydınlatmalı LED televizyonlara göre daha kolay. TCL bu seride HVA tipi panel kullanıyor; bu panel türü karşıdan bakışta yüksek kontrast için seçiliyor.",
-   "Yenileme hızı 144 Hz ve HDMI 2.1 girişler var; PS5 ve Xbox Series X ile 120 Hz oyun oynanabiliyor. HDR tarafında Dolby Vision ve HDR10+ destekleniyor. Ses sistemi ONKYO imzalı 2.1 kanal ve Dolby Atmos destekli; toplam çıkış 30 W. Salonda sinema sesi arıyorsanız bütçeye bir soundbar ekleyin. Arayüz Google TV.",
-   "VA tipi panellerin ortak özelliği olarak yan açılardan bakınca renkler soluklaşıyor. Geniş bir salon düzeninde herkesin ekranın karşısında oturmadığını düşünüyorsanız bunu göz önünde bulundurun."
+  "tarih": "2027-01-02",
+  "seoTitle": "TCL 65C6K İncelemesi: 2027'de Hâlâ Alınır mı?",
+  "seoDescription": "TCL 65C6K incelemesi: bağımsız ölçümler, görüş açısı sorunu, iki hızlı HDMI girişi ve daha ucuz Mini LED alternatifleri.",
+  "kisa": "TCL 65C6K, 2025 çıkışlı bir QD-Mini LED televizyon ve bugün hâlâ iyi görüntü veriyor. Ama yeni nesil kardeşleri ve iFFALCON 65U95A aynı işi daha ucuza yaptığı için artık otomatik tercih değil.",
+  "bolumler": [
+   {
+    "h": "Testler ne söylüyor?",
+    "p": [
+     "Choose.tv serinin 55 inçlik modelinde 180 karartma bölgesi saydı, HDR'de yaklaşık 600 nit ölçtü. 65 inçte bölge sayısı artıyor, TCL kesin rakam vermeyip seri için 512'ye kadar diyor. O üst sınır 98 inçe ait, 65 inç için beklemeyin.",
+     "Panelin doğal kontrastı 6.000:1 ile 7.000:1 arasında. Loş odada film izlemek bu yüzden keyifli. Aynı test, zor sahnelerde gölge ayrıntısının kaybolabildiğini de yazıyor."
+    ]
+   },
+   {
+    "h": "Oturma düzeninize bakın",
+    "p": [
+     "45 derece açıdan bakınca parlaklığın yüzde 79'u kayboluyor. Köşe koltukta oturan aynı görüntüyü görmez. Herkesin ekranın karşısına oturduğu bir odada bu sorun ortadan kalkar."
+    ]
+   },
+   {
+    "h": "Oyunda iki hızlı giriş",
+    "p": [
+     "Dört HDMI'nin ikisi tam hızlı HDMI 2.1. 120 Hz'de gecikme 10 ms civarında, TechRadar da 13,6 ms ölçüp oyun performansını övüyor. Konsolu ve bilgisayarı bu iki girişe bağlayın, soundbar'ı ses dönüşü olan girişe ayırın."
+    ]
+   },
+   {
+    "h": "Fiyatı artık avantaj değil",
+    "p": [
+     "Epey'de 30 Aralık 2026'da 67.890 TL idi. iFFALCON 65U95A kataloğumuzda 59.999 TL, 2026 modeli TCL 65T8D ise 25 Aralık'ta yine 59.999 TL. C6K stokta kaldıkça indirim görebilir, o zamana kadar yenilere bakın."
+    ]
+   }
   ],
-  "kimlerAlmali": "Bütçesini aşmadan Mini LED görüntü ve 144 Hz oyun desteği isteyenler; filmi ve diziyi genelde ekranın karşısından izleyenler.",
-  "kimlerAlmamali": "Geniş açılardan izleyecek kalabalık aileler ve karanlık odada OLED siyahı bekleyenler.",
-  "sonKarar": "TCL 65C6K, fiyatına göre güçlü bir televizyon ve alınır. Karar vermeden önce iFFALCON 65U95A'nın fiyatına da bakın; iki model özellik olarak çok yakın."
+  "kimlerAlmali": "Ekranın tam karşısından film, dizi ve oyun için kullanan, C6K'yı indirimde yakalayanlar.",
+  "kimlerAlmamali": "Köşe koltuklu kalabalık salonlar ve USB'den kayıt ya da resim içinde resim arayanlar.",
+  "sonKarar": "60.000 TL'nin altında alınır. Bugünkü fiyatında 65T8D ya da 65U95A daha doğru.",
+  "artilar": [
+   "6.000:1 üzeri doğal kontrast",
+   "120 Hz'de yaklaşık 10 ms gecikme",
+   "Dolby Vision ve HDR10+",
+   "40 W 2.1 ONKYO ses"
+  ],
+  "eksiler": [
+   "Yandan bakınca parlaklık hızla düşüyor",
+   "Tam hızlı HDMI sayısı iki",
+   "HDR parlaklığı orta düzeyde",
+   "Yeni modellerden pahalı"
+  ],
+  "rakipler": [
+   "n7",
+   "tv10",
+   "tv4"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "C6K ile P8L arasında hangisi?",
+    "a": "30 Aralık 2026'da 65P8L 70.380 TL, 65C6K 67.890 TL idi. İkisi de QD-Mini LED ve 144 Hz. 2.490 TL'lik farkta daha yeni olan P8L'yi seçeriz."
+   },
+   {
+    "q": "TCL 65C6K 2025 modeli almak mantıklı mı?",
+    "a": "Fiyatı 2026 modellerinin altına indiyse evet. Panel ve oyun özellikleri hâlâ güncel."
+   },
+   {
+    "q": "C6K'da kayıt özelliği var mı?",
+    "a": "Choose.tv USB kaydı ve resim içinde resim bulunmadığını yazıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "TCL Türkiye: 65C6K",
+    "url": "https://www.tcl.com/tr/en/tvs/65c6k"
+   },
+   {
+    "ad": "Choose.tv: TCL C6K testi",
+    "url": "https://www.choose.tv/us/tv/reviews/tcl/tcl-c6k_AFD"
+   },
+   {
+    "ad": "TechRadar: TCL C6K incelemesi",
+    "url": "https://www.techradar.com/televisions/tcl-c6k-review"
+   }
+  ]
  },
  "x28": {
   "tarih": "2026-10-18",
@@ -339,28 +489,185 @@
   "sonKarar": "TCL 75C7L, 75 inçte Mini LED görüntü ve 144 Hz isteyenler için alınır. Satın almadan önce 65 inç sürümüyle fiyat farkını da karşılaştırın."
  },
  "tv47": {
-  "tarih": "2026-10-18",
-  "kisa": "TCL 65T61C, 65 inç büyük ekranı uygun fiyata isteyenler için bütçe dostu bir QLED televizyon. Mini LED ve 120 Hz yok; günlük TV, dizi ve YouTube için yeterli, oyun ve HDR filmler için sınırlı.",
-  "metin": [
-   "65T61C'nin en büyük artısı fiyatına göre sunduğu ekran boyutu. 65 inç 4K QLED panel, standart LED televizyonlara göre daha geniş bir renk aralığı hedefliyor. Google TV arayüzü sayesinde Netflix, YouTube, Disney+ ve diğer uygulamalar hazır geliyor; telefondan Chromecast ile görüntü aktarılabiliyor.",
-   "Sınırları da bilinmeli. Yenileme hızı 60 Hz; konsolda 120 Hz oyun oynanamıyor. HDR tarafında HDR10 ve HLG destekleniyor, Dolby Vision yok. Arka aydınlatma Mini LED değil, bu yüzden karanlık sahnelerde siyahlar üst modellerdeki kadar derin değil. Ses çıkışı 20 W; 65 inçlik ekranın karşısında film izleyecekseniz soundbar için de pay ayırın.",
-   "Arayanların sık sorduğu 'alınır mı' sorusunun cevabı beklentiye bağlı: büyük ekranda TV yayını, dizi ve YouTube izleyecekseniz evet. Oyun ve sinema deneyimi istiyorsanız biraz daha bütçeyle TCL'nin Mini LED'li Q6C veya C6K modellerine bakın."
+  "tarih": "2027-01-02",
+  "seoTitle": "TCL 65T61C Alınır mı? 65 İnç QLED İnceleme ve Rakipleri",
+  "seoDescription": "TCL 65T61C incelemesi: 65 inç QLED ekran, 60 Hz sınırı, Dolby Vision belirsizliği ve aynı fiyata alınabilen 144 Hz'li rakipler.",
+  "kisa": "TCL 65T61C, 65 inçte QLED isteyen ve televizyonu dizi, maç, YouTube için kullanan birine yeter. Sorun rakipleri: Aralık sonunda birkaç bin liraya 144 Hz'li bir model ya da 75 inçlik bir ekran alınabiliyordu.",
+  "bolumler": [
+   {
+    "h": "Bu fiyata başka ne alınıyordu?",
+    "p": [
+     "25 Aralık 2026'da Akakçe'de 65T61C 41.829 TL'den başlıyordu. Bir gün önceki kontrolümüzde aynı ekran boyundaki iFFALCON 65U75A 43.399 TL idi ve 144 Hz'e kadar çıkıyor. 1.570 TL için 60 Hz'de kalmak, ileride konsol alacak biri için zor savunulur.",
+     "Duvarınız genişse Xiaomi TV A Pro 75 2026 da 42.999 TL'den satılıyordu. O da QLED ve 60 Hz. Yani benzer paraya on inç büyük ekran mümkündü."
+    ]
+   },
+   {
+    "h": "60 Hz kimin için sorun?",
+    "p": [
+     "Uydu yayını, dizi ve film için sorun değil. Filmler zaten saniyede 24 kareyle geliyor. Epey'in teknik tablosuna göre televizyon 4K'yı 60 Hz'de, Full HD sinyali 120 Hz'e kadar kabul ediyor. PS5 ya da Xbox Series X'i 4K 120 Hz'de oynamak bu ekranda mümkün değil."
+    ]
+   },
+   {
+    "h": "Dolby Vision var mı, yok mu?",
+    "p": [
+     "Kaynaklar burada ayrışıyor. Epey, Dolby Vision ve HDR10+ yazıyor. Trendyol'daki ürün sayfasında ise yalnızca HDR geçiyor. Kataloğumuzda doğrulayabildiğimiz biçimler HDR10 ve HLG. Sizin için önemliyse kutudaki logoya bakmadan karar vermeyin.",
+     "Logosu olsa bile etkisini büyütmeyin. Arka aydınlatma bölge bölge kısılmıyor, bu yüzden karanlık sahnede siyah ile parlak nesne aynı anda iyi görünmez."
+    ]
+   },
+   {
+    "h": "Ses ve kurulum",
+    "p": [
+     "İki kanal, toplam 20 W. Haber ve dizi diyaloğu için idare eder, 65 inçlik ekranın karşısında film için cılız kalır. Uydu alıcısı içinde, ayrıca kutu gerekmiyor. Google TV arayüzünde Netflix ve YouTube hazır geliyor."
+    ]
+   }
   ],
-  "kimlerAlmali": "Uygun bütçeyle 65 inç akıllı televizyon isteyenler; ağırlıklı olarak TV yayını, dizi ve YouTube izleyenler.",
-  "kimlerAlmamali": "Konsolda 120 Hz oyun oynamak isteyenler ve Dolby Vision ile en iyi HDR film deneyimini arayanlar.",
-  "sonKarar": "TCL 65T61C fiyatına göre alınır. Biraz daha bütçe ayırabilirseniz 144 Hz ve Mini LED'li modeller hem oyunda hem karanlık sahnede bu televizyonun iki eksiğini kapatıyor."
+  "kimlerAlmali": "65 inç ve TCL konusunda kararlı olup televizyonu yayın, dizi ve YouTube için kullananlar.",
+  "kimlerAlmamali": "Konsol sahipleri, karanlık odada film izleyenler ve 1.500 TL fark için pazarlık etmeyecek kadar bütçesi esnek olanlar.",
+  "sonKarar": "Tek başına kötü bir televizyon değil, ama fiyatı 40.000 TL'nin altına inmeden ilk tercihimiz olmaz. Önce 65U75A'nın güncel fiyatına bakın.",
+  "artilar": [
+   "65 inçte QLED panel",
+   "Google TV ve dahili uydu alıcısı",
+   "Full HD sinyalde 120 Hz kabul ediyor"
+  ],
+  "eksiler": [
+   "4K'da 60 Hz",
+   "Bölgesel karartma yok",
+   "144 Hz'li 65U75A çok az daha pahalı",
+   "20 W ses bu boya zayıf"
+  ],
+  "rakipler": [
+   "tv20",
+   "tvsearch062",
+   "tvbrand016"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "TCL 65T61C alınır mı?",
+    "a": "Yalnızca yayın ve dizi için alınır. Oyun da oynuyorsanız iFFALCON 65U75A daha doğru seçim, çünkü 144 Hz'e çıkıyor."
+   },
+   {
+    "q": "65T61C Mini LED mi?",
+    "a": "Hayır. QLED bir renk katmanı, arka aydınlatma ise klasik LED. TCL'de Mini LED isteyen Q6C, C6K ve P8L serilerine bakmalı."
+   },
+   {
+    "q": "PS5 bağlanır mı?",
+    "a": "Bağlanır ve 4K 60 Hz çalışır. 4K 120 Hz desteklemiyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Epey: TCL 65T61C teknik özellikleri",
+    "url": "https://www.epey.com/televizyon/tcl-65t61c.html"
+   },
+   {
+    "ad": "Trendyol: TCL 65T61C ürün sayfası",
+    "url": "https://www.trendyol.com/tcl/65t61c-4k-qled-hdr-google-tv-p-1133183449"
+   }
+  ]
  },
  "tv29": {
-  "tarih": "2026-10-18",
-  "kisa": "TCL 65C8L, TCL'nin üst seviye 65 inç Mini LED televizyonlarından. SQD-Mini LED paneli, 144 Hz yenileme hızı ve güçlü ses sistemiyle OLED'e alternatif arayanlar için iddialı bir seçenek.",
-  "metin": [
-   "C8L, TCL'nin C serisinde C6 ve C7'nin üstünde konumlanıyor. TCL'nin SQD-Mini LED adını verdiği panel, daha fazla karartma bölgesi ve daha yüksek parlaklıkla standart Mini LED modellerden bir adım ileri gidiyor. Sonuç olarak aydınlık odada bile güçlü HDR görüntü ve iyi kontrast elde ediliyor; Dolby Vision ve HDR10+ desteği var.",
-   "144 Hz panel ve HDMI 2.1 girişler oyun için ideal. Ses sistemi bu serinin en güçlü yanlarından; televizyon hoparlörüyle yetinmek isteyenler için iyi bir seçenek. Arayüz Google TV.",
-   "Asıl soru OLED mi, Mini LED mi? Karanlık odada film izliyorsanız OLED hâlâ siyahlarda önde. Gündüz aydınlık bir salonda izliyorsanız C8L gibi parlak bir Mini LED daha iyi sonuç verir ve yanma (burn-in) riski taşımaz."
+  "tarih": "2027-01-02",
+  "seoTitle": "TCL 65C8L İncelemesi: 5.000 Nit Mini LED, OLED'e Karşı",
+  "seoDescription": "TCL 65C8L incelemesi: bağımsız ölçümde 4.970 nit, 2.040 karartma bölgesi, zayıf kalan ses ve aynı fiyattaki OLED televizyonlar.",
+  "kisa": "TCL 65C8L, bağımsız testlerde 5.000 nite yaklaşan parlaklığı ve 2.040 karartma bölgesiyle sınıfının en iddialı Mini LED'lerinden. Ses için ayrı bütçe ayırın, çünkü dahili hoparlörler görüntünün gerisinde.",
+  "bolumler": [
+   {
+    "h": "Kâğıttaki rakam gerçek çıktı",
+    "p": [
+     "TCL 65 inçlik model için 5.000 nit ve 2.040 bölge yazıyor. AVForums ölçümünde ekranın yüzde 5'lik bölümünde 4.970 nit, yüzde 10'luk bölümünde 3.291 nit görüldü. Üretici iddiasının bu kadar tuttuğu televizyon az.",
+     "Bu parlaklık gündüz vakti işe yarar, akşam da HDR sahnede güneşi ya da farı gerçekten parlak gösterir. AVForums karanlık oda performansını da beğenmiş, 10 üzerinden 8,5 vermiş."
+    ]
+   },
+   {
+    "h": "Testçilerin takıldığı noktalar",
+    "p": [
+     "Kutudan çıktığı ayarda beyazlar hafif kırmızıya kayıyor. Film modunda küçük bir ayar gerekiyor. 1.000 nitin üstünde işlenmiş HDR10 içerikte parlak ayrıntıların bir kısmı kaybolabiliyor, ayrıntıyı koruyan ton eşleme seçeneği bunu azaltıyor.",
+     "Yandan izlerken dikkatli olun. 40 derece civarından sonra parlak nesnelerin çevresindeki hale belirginleşiyor."
+    ]
+   },
+   {
+    "h": "Hoparlörde Bang & Olufsen yazıyor ama",
+    "p": [
+     "AVForums 2.1.2 düzeninde bası zayıf, ses sıkıştırmasını agresif bulmuş ve harici ses sistemi önermiş. Katalogdaki yüksek watt değeri sizi yanıltmasın."
+    ]
+   },
+   {
+    "h": "Oyun için tam takım",
+    "p": [
+     "Dört HDMI girişinin dördü de 48 Gbps HDMI 2.1. 4K 60 Hz'de 9,7 ms gecikme ölçülmüş. Birden fazla konsol ve bir bilgisayar için giriş hesabı yapmanız gerekmiyor."
+    ]
+   },
+   {
+    "h": "93.600 TL'ye kimler komşu?",
+    "p": [
+     "25 Aralık 2026'da 65C8L 93.600 TL, kardeşi 65C7L 78.000 TL idi. LG OLED65B65LA 85.553 TL, Samsung 65S90H ise 110.828 TL. Karanlık odada film için OLED'ler, aydınlık salon için C8L önde. C7L ise 15.600 TL tasarruf edip aynı SQD-Mini LED yaklaşımını almak isteyenlere."
+    ]
+   }
   ],
-  "kimlerAlmali": "Aydınlık salonda izleyen, yüksek parlaklık ve güçlü HDR isteyen, konsol veya bilgisayarla oyun oynayan kullanıcılar.",
-  "kimlerAlmamali": "Bütçesi sınırlı olanlar; C6K ve Q6C gibi modeller fiyatın çok altında benzer bir deneyimin büyük kısmını sunuyor.",
-  "sonKarar": "TCL 65C8L, üst seviye Mini LED görüntü isteyenler için alınır. Aynı fiyat aralığındaki OLED modellerle izleme ortamınıza göre karşılaştırın."
+  "kimlerAlmali": "Güneş alan salonda HDR film izleyen, üç dört cihazla oyun oynayan kullanıcılar.",
+  "kimlerAlmamali": "Ses sistemi almayı düşünmeyenler ve ekrana yandan bakan koltukta oturanlar.",
+  "sonKarar": "Parlak odada bu fiyata daha iyisini bulmak zor. Karanlık odada film ağırlıklı izliyorsanız OLED B6 ile hem para kalır hem siyahlar daha derin olur.",
+  "artilar": [
+   "Ölçülmüş 4.970 nit tepe parlaklık",
+   "2.040 karartma bölgesi",
+   "Dört HDMI 2.1 girişi",
+   "Dolby Vision ve HDR10+"
+  ],
+  "eksiler": [
+   "Zayıf bas ve sıkıştırılmış ses",
+   "Fabrika renk ayarında kırmızı kayması",
+   "Yandan bakınca hale belirginleşiyor",
+   "Yüksek fiyat"
+  ],
+  "rakipler": [
+   "tr_tcl_65c7l",
+   "tv33",
+   "tr_samsung_65s90h"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "SQD-Mini LED nedir?",
+    "a": "TCL'nin yeni nesil kuantum nokta katmanı ve renk filtresiyle birlikte kullandığı Mini LED aydınlatmaya verdiği ad. Kendi ışığını üreten bir panel değil, LCD'nin gelişmiş bir türü."
+   },
+   {
+    "q": "65C8L mi, OLED mi?",
+    "a": "Gündüz ve aydınlık odada C8L, akşam karartılmış odada OLED."
+   },
+   {
+    "q": "C8L'de ekran yanması olur mu?",
+    "a": "LCD tabanlı olduğu için OLED'lerdeki kalıcı iz riski yok."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "AVForums: TCL 65C8L testi",
+    "url": "https://www.avforums.com/reviews/tcl-c8l-65c8l-uk-sqd-mini-led-tv-review.24086/"
+   },
+   {
+    "ad": "TCL: 65C8L ürün sayfası",
+    "url": "https://www.tcl.com/eu/en/tvs/65c8l"
+   },
+   {
+    "ad": "BTTR: TCL C8L incelemesi",
+    "url": "https://www.bttr.reviews/tcl-c8l-tv-review/"
+   }
+  ]
  },
  "tv37": {
   "tarih": "2026-10-18",
@@ -375,28 +682,179 @@
   "sonKarar": "LG OLED65G64LW, en iyisini isteyenler için alınır. Parlaklık sizin için kritik değilse C serisiyle aradaki fiyat farkını değerlendirin."
  },
  "tv15": {
-  "tarih": "2026-10-18",
-  "kisa": "LG 55QNED87B6A, Mini LED arka aydınlatmalı, 144 Hz destekli 55 inç bir LG televizyon. webOS arayüzü ve Dolby Vision desteğiyle orta-üst segmentte dengeli bir seçim.",
-  "metin": [
-   "QNED, LG'nin LCD tabanlı televizyonları için kullandığı ad. 55QNED87B6A'da Mini LED arka aydınlatma var; ışık bölge bölge kısılabildiği için karanlık sahnelerde standart LED modellere göre avantajlı. Netflix ve Disney+'taki Dolby Vision içerikler kendi formatında oynuyor; HDR10+ desteği ise yok.",
-   "Yenileme hızı 144 Hz'e kadar çıkıyor; 120 Hz konsollar ve 144 Hz'e çıkabilen bilgisayarlar bu değerden yararlanır. Arayüz LG'nin webOS'u, sihirli kumandası ekranda fare gibi imleç kullanmayı sağlıyor. Ses çıkışı 20 W, sınıfı için mütevazı bir değer.",
-   "Karar verirken aynı fiyat aralığındaki TCL ve iFFALCON Mini LED modelleriyle karşılaştırmanızı öneririz. Onlar genelde benzer paraya daha fazla özellik sunuyor; LG ise marka, arayüz ve servis tercihi olanlar için öne çıkıyor."
+  "tarih": "2027-01-02",
+  "seoTitle": "LG 55QNED87B6A İncelemesi: 60.000 TL'ye Değer mi?",
+  "seoDescription": "LG 55QNED87B6A incelemesi: dört girişte 4K 120 Hz, webOS güncelleme desteği, eksik açıklanan Mini LED verileri ve daha ucuz rakipler.",
+  "kisa": "LG 55QNED87B6A, dört girişinde de 4K 120 Hz kabul eden, webOS'lu bir Mini LED televizyon. Kâğıt üzerindeki en zayıf yanı fiyatı: Aynı boyda Mini LED'li Çinli rakipler 10.000 ile 20.000 TL daha ucuz.",
+  "bolumler": [
+   {
+    "h": "Konsolu ve bilgisayarı olanın işi kolay",
+    "p": [
+     "LG'nin Türkiye sayfası dört HDMI girişinin dördünde de 4K 120 Hz, VRR ve ALLM desteği veriyor. Bu sınıfta çoğu model hızlı girişi ikiyle sınırlıyor, yani iki konsol ve bir bilgisayar arasında kablo değiştirmeniz gerekmiyor.",
+     "Panelin kendi hızı 120 Hz. 144 Hz yalnızca değişken yenileme modunda, uygun bir bilgisayarla geliyor. Reklamlardaki 288 Hz ise Full HD çözünürlükte çalışıyor. LG bunu dipnotta yazıyor."
+    ]
+   },
+   {
+    "h": "LG'nin söylemediği rakam",
+    "p": [
+     "Sayfada Mini LED ve Hassas Karartma geçiyor ama bölge sayısı ve parlaklık yazmıyor. Mini LED'de karanlık sahnenin nasıl görüneceğini bu iki sayı belirler. Mağazada bir kez altyazılı karanlık sahne açtırın, harflerin etrafındaki ışık halesine bakın."
+    ]
+   },
+   {
+    "h": "webOS için fazla ödemek",
+    "p": [
+     "LG, webOS yenileme programında beş yıla kadar sürüm desteğinden söz ediyor ve kutuda sihirli kumanda var. Televizyonu uzun süre değiştirmeyecek biri için bunun değeri var.",
+     "Öte yandan Epey'de 30 Aralık 2026'da 59.599 TL olan bu modele karşılık iFFALCON 55U95A 47.999 TL, bir gün önce Hisense 55E8S 39.999 TL idi. İkisi de Mini LED ve 144 Hz. Aradaki parayı görüntü için değil, arayüz ve marka için veriyorsunuz."
+    ]
+   },
+   {
+    "h": "Duvara asacaklara",
+    "p": [
+     "Ayaksız 15,1 kg ve yalnızca 29,7 mm kalınlığında. VESA ölçüsü 300 x 300. Ses 20 W, iki kanal ve hoparlörler aşağı bakıyor. Duvara asınca altına soundbar koymayı planlayın."
+    ]
+   }
   ],
-  "kimlerAlmali": "LG'nin webOS arayüzünü ve markasını tercih edenler, 55 inçte Mini LED görüntü ve 144 Hz oyun desteği isteyenler.",
-  "kimlerAlmamali": "Yalnızca fiyat/performansa bakanlar ve HDR10+ içerik izleyenler.",
-  "sonKarar": "LG 55QNED87B6A dengeli bir televizyon ve alınır. Fiyat farkı belirginse TCL'nin 55 inç Mini LED modellerine de bakın."
+  "kimlerAlmali": "Birden fazla konsol ya da bilgisayar bağlayanlar, LG arayüzüne ve kumandasına alışkın olanlar.",
+  "kimlerAlmamali": "Fiyat performans arayanlar, HDR10+ içerik izleyenler ve karanlık odada film için televizyon alanlar.",
+  "sonKarar": "İyi donanımlı ama pahalı. 50.000 TL'ye yaklaştığında alın, 60.000 TL'de Hisense 55E8S ya da iFFALCON 55U95A daha mantıklı.",
+  "artilar": [
+   "Dört girişte de 4K 120 Hz",
+   "Beş yıla kadar webOS güncelleme programı",
+   "29,7 mm ince gövde",
+   "Dolby Vision"
+  ],
+  "eksiler": [
+   "Karartma bölgesi sayısı açıklanmıyor",
+   "HDR10+ yok",
+   "20 W iki kanal ses",
+   "Rakiplerinden belirgin pahalı"
+  ],
+  "rakipler": [
+   "tv5",
+   "hisense-55e8s",
+   "tv14"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "55QNED87B6A 144 Hz mi?",
+    "a": "Panel 120 Hz. 144 Hz, değişken yenileme hızıyla bilgisayardan alınabiliyor."
+   },
+   {
+    "q": "QNED, OLED demek mi?",
+    "a": "Hayır. QNED bir LCD panel, arkasında Mini LED aydınlatma var. OLED'de her piksel kendi ışığını kapatır, burada ışık bölge bölge kısılır."
+   },
+   {
+    "q": "55 mi 65 inç mi?",
+    "a": "65 inçlik kardeşi 25 Aralık 2026'da 75.999 TL idi, yani fark yaklaşık 16.000 TL. Koltuk ekrana iki metreyse 55 inç yeter."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LG Türkiye: 55QNED87B6A",
+    "url": "https://www.lg.com/tr/tv-soundbar/qned-evo/55qned87b6a/"
+   },
+   {
+    "ad": "Epey: 55QNED87B6A",
+    "url": "https://www.epey.com/televizyon/lg-55qned87b6a.html"
+   }
+  ]
  },
  "tv16": {
-  "tarih": "2026-10-18",
-  "kisa": "iFFALCON 55U65A, 55 inç 4K QLED ekranı ve Google TV arayüzüyle bütçe dostu bir televizyon. Dolby Vision desteği fiyatına göre artı; 60 Hz panel nedeniyle oyun için sınırlı.",
-  "metin": [
-   "Önce marka sorusu: iFFALCON, TCL'nin kendi markası. 55U65A markanın uygun fiyatlı modeli. 55 inç 4K QLED panel, standart LED televizyonlara göre daha canlı renkler veriyor. Bu fiyat aralığında Dolby Vision ve HDR10+ desteğinin birlikte olması dikkat çekici.",
-   "Google TV arayüzü sayesinde Netflix, YouTube, Disney+ gibi uygulamalar hazır geliyor ve telefondan Chromecast ile görüntü aktarılabiliyor. 20 W ses çıkışı günlük kullanım için yeterli.",
-   "Panel 60 Hz; konsolda 120 Hz oyun oynanamıyor ve Mini LED arka aydınlatma yok. Bu yüzden HDR desteği olsa da parlaklık ve kontrast üst modellerdeki kadar güçlü değil. Oyun önceliğinizse aynı markanın 144 Hz'lik U95A serisine bakın."
+  "tarih": "2027-01-02",
+  "seoTitle": "iFFALCON 55U65A İncelemesi: Pro Modelle Farkı Ne?",
+  "seoDescription": "iFFALCON 55U65A incelemesi: LED ekran, 270 nit parlaklık, QLED'li 55U65A Pro ile farkı ve 3.500 TL fazlasına alınan rakibi.",
+  "kisa": "iFFALCON 55U65A, 22.000 TL civarında Google TV'li sade bir 4K televizyon. Adı çok benzeyen 55U65A Pro ile karıştırmayın: QLED ekran ve Dolby Vision o modelde, bunda yok.",
+  "bolumler": [
+   {
+    "h": "Önce kutudaki adı okuyun",
+    "p": [
+     "İki ürün satılıyor. 55U65A'nın ekranı LED, HDR tarafında HDR10 ve HLG var, parlaklığı 270 nit. 55U65A Pro'da QLED panel, Dolby Vision, HDR10+ ve 350 nit yazıyor. iFFALCON'un Türkiye sayfası da normal model için yalnızca HDR10 diyor.",
+     "Bu sayfada biz de daha önce iki modelin özelliklerini karıştırmıştık, düzelttik. Pazar yerlerindeki ilanlarda da karışabiliyor. Siparişten önce ilandaki model kodunu faturada da isteyin."
+    ]
+   },
+   {
+    "h": "270 nit günlük hayatta ne demek?",
+    "p": [
+     "Akşam ve perdeli odada yeterli. Güneş vuran salonda görüntü soluk kalır. HDR yazısı da bu parlaklıkta pek bir şey değiştirmez, televizyon HDR filmi açar ama parlak sahneler parlamaz. Panel VA tipinde ve 3000:1 kontrastlı, karşıdan bakınca siyahlar fena değil."
+    ]
+   },
+   {
+    "h": "Kime yeter?",
+    "p": [
+     "Yatak odası, yazlık, öğrenci evi ya da ikinci televizyon için gereken her şey var: dahili uydu alıcısı, Wi-Fi, üç HDMI ve Google TV. Panel 60 Hz. Konsol bağlanır ama 120 Hz oyun olmaz."
+    ]
+   },
+   {
+    "h": "3.500 TL eklemeye değer mi?",
+    "p": [
+     "24 Aralık 2026'da 55U65A 21.999 TL idi. Xiaomi TV A Pro 55 2026 ise 30 Aralık'ta 25.499 TL'den satılıyordu. Xiaomi'nin sayfasında QLED ekran ve HDR10+ yazıyor. Ana televizyon olacaksa bu farkı ödeyin. 32.000 TL'ye çıkabilen Mini LED'li iFFALCON 55U85A'ya baksın."
+    ]
+   }
   ],
-  "kimlerAlmali": "Uygun fiyatlı, 55 inç bir akıllı TV arayanlar; ağırlıklı olarak dizi, film ve YouTube izleyenler.",
-  "kimlerAlmamali": "Konsolla oyun oynayanlar ve parlak odada güçlü HDR görüntü isteyenler.",
-  "sonKarar": "iFFALCON 55U65A, fiyatına göre iyi bir televizyon ve alınır. Oyun için biraz daha bütçeyle 55U95A daha doğru tercih."
+  "kimlerAlmali": "İkinci televizyon arayanlar, uydu ve YouTube dışında beklentisi olmayanlar.",
+  "kimlerAlmamali": "Aydınlık salon için ana televizyon alanlar, konsol oyuncuları ve Dolby Vision isteyenler.",
+  "sonKarar": "22.000 TL ve altında, beklentiyi doğru kurarsanız iş görür. 25.000 TL'ye yaklaşan bir ilanda Xiaomi TV A Pro 55 2026'yı seçin.",
+  "artilar": [
+   "Google TV ve dahili uydu alıcısı",
+   "Üç HDMI girişi",
+   "VA panelde 3000:1 kontrast",
+   "Düşük fiyat"
+  ],
+  "eksiler": [
+   "270 nit parlaklık aydınlık odaya yetmiyor",
+   "QLED ve Dolby Vision yok",
+   "60 Hz",
+   "Pro modeliyle kolayca karışıyor"
+  ],
+  "rakipler": [
+   "tvsearch061",
+   "tvpop016",
+   "tv55t6d"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "55U65A ile 55U65A Pro arasında ne fark var?",
+    "a": "Pro modelde QLED ekran, Dolby Vision, HDR10+ ve 350 nit parlaklık var. Normal model LED ekranlı, HDR10 ve HLG destekliyor, parlaklığı 270 nit."
+   },
+   {
+    "q": "55U65A QLED mi?",
+    "a": "Hayır. Epey ve Akakçe ekranı LED olarak listeliyor, iFFALCON'un kendi sayfasında da QLED geçmiyor."
+   },
+   {
+    "q": "PS5 için uygun mu?",
+    "a": "Çalışır, 4K 60 Hz ile sınırlı kalır. 120 Hz için 55U85A'ya çıkmak gerekiyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "iFFALCON Türkiye: U65A serisi",
+    "url": "https://www.iffalcon.com/tr/tr/tvs/u65a"
+   },
+   {
+    "ad": "Epey: 55U65A ve 55U65A Pro karşılaştırması",
+    "url": "https://www.epey.com/televizyon/karsilastir/1052180-1071548/iffalcon-55u65a_iffalcon-55u65a-pro/"
+   },
+   {
+    "ad": "Xiaomi: TV A Pro 55 2026 özellikleri",
+    "url": "https://www.mi.com/global/product/xiaomi-tv-a-pro-55-2026/specs/"
+   }
+  ]
  },
  "p_mid_02": {
   "tarih": "2026-10-18",
@@ -889,28 +1347,194 @@
   "sonKarar": "ASUS TUF Gaming A16 alınır, performans ve yükseltilebilirlik arayan oyuncular için. Taşınabilirlik ve yazılım lisansı öncelikse başka modellere bakın."
  },
  "trend_2026090526": {
-  "tarih": "2026-11-20",
-  "kisa": "Lenovo LOQ 15IRX10 (83JE012LTR), Core i5-14500HX ve RTX 5060 (100 W) ile bu fiyat bandında oyun performansı yüksek bir dizüstü. 300 nit IPS ekran ve FreeDOS işletim sistemi bilinmesi gereken ödünler.",
-  "metin": [
-   "Lenovo LOQ 15IRX10, Intel Core i5-14500HX işlemci ve NVIDIA GeForce RTX 5060 8 GB GDDR7 ekran kartıyla geliyor. Ekran kartının güç sınırı (TGP) 100 W; aynı GPU'nun daha düşük güçte çalıştığı ince modellere göre oyunlarda daha yüksek kare sayısı bekleyebilirsiniz. 16 GB DDR5 RAM ve 512 GB depolama, başlangıç için yeterli ama oyun kütüphanesi büyüdükçe depolamayı artırmanız gerekebilir.",
-   "15,6 inç IPS ekran 1920x1080 çözünürlük, 144 Hz yenileme hızı ve %100 sRGB renk gamı sunuyor; G-SYNC desteği oyunda yırtılmayı azaltır. Parlaklık 300 nit; iç mekanda yeterli, güneşli ortamda zorlanır. Klavye aydınlatması var, bağlantıda Wi-Fi 6 ve Bluetooth 5.2 bulunuyor.",
-   "Gövde 2,4 kg ve 23,9 mm kalınlığında; taşınabilirlikten çok masa başı oyun için tasarlanmış. Pil 60 Wh, bu sınıfta oyun sırasında prizden uzak uzun süre beklenmemeli. İşletim sistemi FreeDOS olarak geliyor, yani Windows lisansı ayrıca gerekecek."
+  "tarih": "2027-01-02",
+  "seoTitle": "Lenovo LOQ 15IRX10 83JE012LTR İncelemesi: Alınır mı?",
+  "seoDescription": "Lenovo LOQ 15IRX10 83JE012LTR incelemesi: 100 W RTX 5060, tek kanal RAM, FreeDOS, pil süresi ve fiyat geçmişi.",
+  "kisa": "Lenovo LOQ 15IRX10 83JE012LTR, 100 W'lık RTX 5060'ı makul paraya veren bir oyun bilgisayarı. Alırken iki masrafı daha hesaba katın: Windows lisansı ve ikinci bir RAM modülü.",
+  "bolumler": [
+   {
+    "h": "Tek RAM modülüyle geliyor",
+    "p": [
+     "Lenovo'nun ürün belgesinde bellek 1 x 16 GB DDR5-5600 olarak geçiyor. Yani iki yuvadan biri boş ve sistem tek kanal çalışıyor. İşlemcinin belleğe erişimi daraldığı için oyunlarda kare kaybı olur. Aynı hızda ikinci bir 16 GB modül hem bunu çözer hem toplamı 32 GB'a, yani makinenin üst sınırına çıkarır.",
+     "Notebookcheck de RTX 5060'lı LOQ 15 testinde ikinci bir bellek modülünün bilgisayara yarayacağını yazdı."
+    ]
+   },
+   {
+    "h": "Full HD için doğru güç",
+    "p": [
+     "RTX 5060 burada 100 W ile çalışıyor ve 8 GB belleği var. Ekran 15,6 inç, 1920 x 1080 ve 144 Hz. Kart ile ekran birbirine denk, çözünürlük yüksek olmadığı için 8 GB bellek de uzun süre yeter.",
+     "Ekranın rengi sRGB'nin tamamını kapsıyor. Parlaklık 300 nit, Notebookcheck'in ölçümü de bu civarda. Pencere kenarında ya da dışarıda rahat görülmez."
+    ]
+   },
+   {
+    "h": "Fişe yakın durun",
+    "p": [
+     "60 Wh pil ve HX sınıfı işlemci iyi bir ikili değil. Gadgets Middle East hafif işlerde yaklaşık dört saat ölçmüş. Notebookcheck fan sesini Performans modunda yüksek buldu, derste ya da ofiste Dengeli modda kullanın. Ağırlık 2,4 kg."
+    ]
+   },
+   {
+    "h": "FreeDOS ve depolama",
+    "p": [
+     "Windows yok. Kurulumu kendiniz yapacak ya da lisansı ayrıca alacaksınız. 512 GB disk üç dört büyük oyunla dolar. Neyse ki Lenovo iki M.2 2280 yuvası belirtiyor, ikinci diski takmak için eskisini sökmeniz gerekmiyor."
+    ]
+   },
+   {
+    "h": "Fiyat geçmişine bakmadan almayın",
+    "p": [
+     "Akakçe'de 75.904 TL'den listeleniyordu. Aynı sayfada 26 Kasım 2026'da 58.999 TL'ye satıldığı da görünüyor. Kampanya dönemine yakınsanız beklemek, ikinci RAM modülünü bedavaya getirir."
+    ]
+   }
   ],
-  "kimlerAlmali": "Bütçe sınırı içinde güçlü oyun performansı arayanlar, masa başında kullanacak öğrenciler ve oyuncular.",
-  "kimlerAlmamali": "Sık taşıyanlar, uzun pil ömrü isteyenler ve kutudan Windows'lu cihaz bekleyenler.",
-  "sonKarar": "Lenovo LOQ 15IRX10 alınır, fiyat-performans odaklı oyuncular için güçlü bir seçenek. Windows lisans maliyetini bütçeye eklemeyi unutmayın."
+  "kimlerAlmali": "Masa başında Full HD oynayan, Windows kurmaktan ve RAM takmaktan çekinmeyen öğrenciler ve oyuncular.",
+  "kimlerAlmamali": "Kutudan açıp kullanmak isteyenler, pille çalışanlar ve güneşli ortamda ekrana bakacak olanlar.",
+  "sonKarar": "70.000 TL'nin altında güçlü bir alım. 76.000 TL'de, 78.167 TL'lik Ryzen'li LOQ 15AHP10'u da düşünün.",
+  "artilar": [
+   "100 W'lık RTX 5060",
+   "Boş RAM ve M.2 yuvası",
+   "Yüzde 100 sRGB ekran",
+   "14 çekirdekli işlemci"
+  ],
+  "eksiler": [
+   "Tek kanal bellek",
+   "Windows yok",
+   "Pil hafif işte yaklaşık dört saat",
+   "Performans modunda fan sesi"
+  ],
+  "rakipler": [
+   "trend_2026090563",
+   "comp_20260924_02",
+   "trend_2026090514"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran (inç)",
+   "Yenileme Hızı (Hz)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "83JE012LTR'ye kaç GB RAM takılır?",
+    "a": "Lenovo en fazla 32 GB belirtiyor. Bir yuvada 16 GB takılı, öbürüne aynı hızda 16 GB eklemeniz yeterli."
+   },
+   {
+    "q": "RTX 5060 kaç watt?",
+    "a": "100 W. Bazı rakiplerinde bu değer 115 W'a çıkıyor, ince bilgisayarlarda ise çok daha düşük olabiliyor."
+   },
+   {
+    "q": "Ders ve iş için uygun mu?",
+    "a": "Gücü fazlasıyla yeter, pil süresi ve ağırlığı ise günlük taşımaya uygun değil."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Lenovo PSREF: 83JE012LTR",
+    "url": "https://psref.lenovo.com/detail/LOQ_15IRX10?M=83JE012LTR"
+   },
+   {
+    "ad": "Notebookcheck: RTX 5060'lı LOQ 15 testi",
+    "url": "https://www.notebookcheck.net/Lenovo-LOQ-15-laptop-review-The-mobile-RTX-5060-celebrates-its-debut.1050248.0.html"
+   },
+   {
+    "ad": "Gadgets Middle East: LOQ 15IRX10 incelemesi",
+    "url": "https://www.gdgtme.com/pc-hardware-reviews/lenovo-loq-15irx10-review/"
+   }
+  ]
  },
  "laptop_20260924_017": {
-  "tarih": "2026-11-20",
-  "kisa": "ASUS ROG Strix G18 G815LR, 18 inç 240 Hz QHD+ ekranı, Core Ultra 9 290HX Plus işlemcisi, 140 W RTX 5070'i ve 32 GB RAM'iyle masaüstü yerine geçebilecek bir oyun dizüstüsü. 3,2 kg ağırlık ve yüksek fiyat en büyük ödünleri.",
-  "metin": [
-   "ROG Strix G18, 18 inç IPS ekranı 2560x1600 çözünürlük ve 240 Hz yenileme hızıyla sunuyor. %100 DCI-P3 renk gamı, oyun dışında fotoğraf ve video düzenleme için de geniş renk alanı demek.",
-   "Donanım tarafında Intel Core Ultra 9 290HX Plus, 140 W TGP'li NVIDIA GeForce RTX 5070, 32 GB DDR5-5600 RAM ve 2 TB depolama var. Bu yapı, yüksek ayarlarda oyun ve yoğun yaratıcı işler için güçlü. Wi-Fi 7, Bluetooth 5.4, Thunderbolt/USB4, 1080p webcam ve klavye aydınlatması mevcut. Windows 11 Home kurulu geliyor.",
-   "Cihaz 3,2 kg ağırlığında ve 280 W adaptörle geliyor; çanta ile taşımak mümkün ama günlük kullanım için ağır. 90 Wh pil, yüksek performanslı donanımla birlikte prizden uzak uzun oyun seanslarına yetmez."
+  "tarih": "2027-01-02",
+  "seoTitle": "ASUS ROG Strix G18 G815LR İncelemesi: RTX 5070 Ti Testleri",
+  "seoDescription": "ASUS ROG Strix G18 G815LR-TT341W incelemesi: RTX 5070 Ti, oyun kare hızları, ısı, ağırlık ve aynı kartlı daha ucuz seçenekler.",
+  "kisa": "ASUS ROG Strix G18 G815LR-TT341W, masaüstünün yerine geçsin diye alınan bir bilgisayar: 24 çekirdek, 12 GB bellekli RTX 5070 Ti, 18 inç ekran. Aynı ekran kartı 16 inç kasalarda 80.000 TL kadar ucuza bulunuyor.",
+  "bolumler": [
+   {
+    "h": "Ekran kartı RTX 5070 değil, 5070 Ti",
+    "p": [
+     "Model kodundaki LR harfleri ASUS'ta RTX 5070 Ti anlamına geliyor. Kart 12 GB GDDR7 bellekle ve 140 W'a kadar çalışıyor. Sayfamızda uzun süre RTX 5070 yazıyordu, ASUS ve Epey verileriyle düzelttik. Fark küçük değil, çünkü düz 5070'in belleği 8 GB."
+    ]
+   },
+   {
+    "h": "Kendi çözünürlüğünde kaç kare?",
+    "p": [
+     "GGWPTech, aynı kasanın 16 GB bellekli sürümünü 2560 x 1600 çözünürlükte ve en yüksek ayarlarda denedi. Doom Eternal 228, Counter-Strike 2 193, Baldur's Gate 3 100 kare verdi. Cyberpunk 2077'de ışın izleme Ultra ayarında, DLSS ve kare üretimi açıkken bile ortalama 54'te kaldı.",
+     "Yani 240 Hz ekranı ancak rekabetçi oyunlar doldurur. Ağır oyunlarda ışın izlemeyi kısmanız gerekir."
+    ]
+   },
+   {
+    "h": "Isı, ses ve taşıma",
+    "p": [
+     "Aynı testte ekran kartı 81 ile 87 derece arasında kaldı, işlemci 94 dereceyi gördü. Üç fanlı soğutma yük altında duyuluyor. Kasa 3,2 kg, kalınlığı 32 mm'ye çıkıyor ve 280 W'lık adaptör de çantaya giriyor. Bunu her gün taşımayı planlamayın."
+    ]
+   },
+   {
+    "h": "Yükseltme payı",
+    "p": [
+     "İki bellek yuvası var, üst sınır 64 GB. İki M.2 yuvası da kullanıcıya açık. 32 GB RAM ve 2 TB SSD ile geldiği için birkaç yıl dokunmanız gerekmeyebilir. İki Thunderbolt 5 girişi, harici ekran ve hızlı disk kullananlar için artı."
+    ]
+   },
+   {
+    "h": "Parası nereye gidiyor?",
+    "p": [
+     "24 Aralık 2026'da Akakçe'de 248.999 TL idi. Aynı sayfa 23 Ekim'de 220.000 TL'yi de görmüş, beklemek işe yarayabilir. RTX 5070 Ti'li ASUS ROG Strix G16 G614PR ise 30 Aralık'ta 167.999 TL'den satılıyordu. Aradaki parayı 18 inç ekrana, daha güçlü işlemciye ve daha geniş diske ödüyorsunuz."
+    ]
+   }
   ],
-  "kimlerAlmali": "Masaüstü yerine güçlü bir taşınabilir oyun bilgisayarı isteyenler, büyük ekranda oyun ve içerik üretimi yapanlar.",
-  "kimlerAlmamali": "Hafif cihaz arayanlar ve bütçesi sınırlı olanlar; benzer oyun performansı daha düşük fiyatlı modellerle de alınabilir.",
-  "sonKarar": "ASUS ROG Strix G18 alınır, en üst seviyede büyük ekranlı oyun deneyimi isteyenler için. Fiyatı ve ağırlığı ihtiyacınızla tartın."
+  "kimlerAlmali": "Masasında tek bilgisayar isteyen, hem oyun hem video kurgu ya da 3B iş yapan ve 18 inç ekranı gerçekten kullanacak olanlar.",
+  "kimlerAlmamali": "Yalnızca oyun oynayanlar, kampüse ya da işe taşıyanlar ve sessiz bilgisayar arayanlar.",
+  "sonKarar": "Büyük ekran ve işlemci gücüne iş için ihtiyacınız varsa 220.000 TL seviyesini kollayın. Sırf oyun içinse 5070 Ti'li 16 inçler çok daha akıllıca.",
+  "artilar": [
+   "12 GB bellekli RTX 5070 Ti, 140 W",
+   "32 GB RAM ve 2 TB SSD",
+   "İki Thunderbolt 5",
+   "İki RAM ve iki M.2 yuvası"
+  ],
+  "eksiler": [
+   "3,2 kg ve 280 W adaptör",
+   "İşlemci yükte 94 dereceye çıkıyor",
+   "Aynı kartlı 16 inçlerden çok pahalı"
+  ],
+  "rakipler": [
+   "trend_2026090501",
+   "trend_2026090575",
+   "trend_2026090513"
+  ],
+  "tabloAlanlari": [
+   "İşlemci",
+   "Ekran Kartı",
+   "RAM (GB)",
+   "Ekran (inç)",
+   "Yenileme Hızı (Hz)",
+   "Ürünün Ağırlığı (g)"
+  ],
+  "sss": [
+   {
+    "q": "G815LR-TT341W'de hangi ekran kartı var?",
+    "a": "NVIDIA GeForce RTX 5070 Ti, 12 GB GDDR7 bellekle. En yüksek gücü 140 W."
+   },
+   {
+    "q": "RAM artırılır mı?",
+    "a": "ASUS iki SO-DIMM yuvası ve 64 GB üst sınır belirtiyor."
+   },
+   {
+    "q": "18 inç ekran çantaya sığar mı?",
+    "a": "Gövde 39,9 x 29,8 cm. Çoğu 17 inç çantasına girmez, 18 inç etiketli bir çanta alın."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "ASUS ROG: Strix G18 (2026) teknik özellikleri",
+    "url": "https://rog.asus.com/laptops/rog-strix/rog-strix-g18-2026/spec/"
+   },
+   {
+    "ad": "Epey: G815LR-TT341W",
+    "url": "https://www.epey.com/laptop/asus-rog-strix-g18-g815lr-tt341w.html"
+   },
+   {
+    "ad": "GGWPTech: ROG Strix G18 (2026) testi",
+    "url": "https://ggwptech.com/pc-hardware-reviews/rog-strix-g18-2026-review-rtx-5070-ti-and-24-cores-tested"
+   }
+  ]
  },
  "amazon_20260924_latest_016": {
   "tarih": "2026-11-20",
@@ -4313,16 +4937,94 @@
   "sonKarar": "POCO C81 Pro, bütçesi sınırlı ve beklentisi temel kullanım olan biri için alınır. 5G, güçlü kamera ya da oyun performansı gerekiyorsa bir üst segmentteki modellere bakmak daha doğru olur."
  },
  "tv24": {
-  "tarih": "2026-12-15",
-  "kisa": "LG 65QNED87B6A, Mini LED aydınlatmayı ve 144 Hz'e kadar yenileme hızını 65 inçte bir araya getiriyor. OLED'e bütçe ayırmadan parlak odada izleyen ve oyun oynayanlar için dengeli bir seçim.",
-  "metin": [
-   "Bu model LG'nin 2026 QNED Mini LED serisinin 65 inçlik versiyonu. Panel 4K (3840x2160), aydınlatma Mini LED, renk katmanı ise LG'nin QNED dediği yapı. Mini LED sayesinde parlak sahnelerde ve gündüz izlemede kontrast klasik LED televizyonlardan daha iyi. Karanlık odada siyahlar OLED kadar derin olmuyor, bunu baştan bilmek lazım.",
-   "HDR tarafında Dolby Vision, HDR10 ve HLG destekleniyor. Yenileme hızı 100, 120 ve 144 Hz seçeneklerini kapsıyor, yani konsol ya da PC bağlayan biri için akıcı bir oyun deneyimi mümkün. Arayüz webOS, dahili ses çıkışı 20 W. Hoparlörler film ve dizi için yeterli, sinema hissi isteyen biri bir soundbar eklemeyi düşünebilir.",
-   "Aynı seride 55 inçlik kardeşi de var. Oda küçükse ya da koltuğa yakın oturuyorsanız 55 inç yeterli olabilir, uzaktan izliyorsanız 65 inç daha rahat. İki boyutun güncel fiyat farkına bakıp karar vermek mantıklı."
+  "tarih": "2027-01-02",
+  "seoTitle": "LG 65QNED87B6A İncelemesi: QNED mi, OLED mi?",
+  "seoDescription": "LG 65QNED87B6A incelemesi: 120 Hz Mini LED panel, LG OLED B6 ile 9.554 TL'lik fark, ağırlık, ses ve hangi salona uygun olduğu.",
+  "kisa": "LG 65QNED87B6A, oyun bağlantıları güçlü ve ince bir Mini LED televizyon. 76.000 TL'de LG'nin kendi OLED'ine yaklaştığı için asıl sorun karşısına kimin çıktığı.",
+  "bolumler": [
+   {
+    "h": "OLED'e kaç lira kaldı?",
+    "p": [
+     "25 Aralık 2026'da 65QNED87B6A 75.999 TL, LG'nin OLED65B65LA modeli 85.553 TL idi. Aradaki 9.554 TL ile karanlık sahnede piksel piksel sönen bir ekran alıyorsunuz. Akşam film izleyen biri için bu farkı ödemek daha mantıklı.",
+     "QNED'in öne geçtiği yer gündüz. Perdesi açık bir salonda, haber ve maç kanalı saatlerce açıksa Mini LED daha rahat kullanılır. Sabit logoların iz bırakması endişesi de olmaz."
+    ]
+   },
+   {
+    "h": "Panel hakkında bilinenler",
+    "p": [
+     "LG Türkiye sayfası Mini LED aydınlatma ve Hassas Karartma yazıyor, bölge sayısını vermiyor. Kitele'nin teknik tablosunda QNED87B 65 inç için 160 bölge, IPS panel ve 1200:1 kontrast geçiyor. Bağımsız ölçüm değil, resmî teyidi de yok.",
+     "Doğruysa tablo net: IPS yandan bakana iyi davranır, karanlık odada ise VA panelli TCL ve iFFALCON'un gerisinde kalır. Geniş koltuk düzeninde birinci özellik, sinema köşesinde ikincisi ağır basar."
+    ]
+   },
+   {
+    "h": "Oyun ve bağlantı",
+    "p": [
+     "Yenileme hızı doğal olarak 120 Hz, VRR ile 144 Hz. Dolby Vision, HDR10 ve HLG destekleniyor, HDR10+ yok. Oyuncu iseniz televizyondaki oyun menüsünden VRR ve ALLM'nin açık olduğunu kontrol edin."
+    ]
+   },
+   {
+    "h": "Ağırlık ve yerleşim",
+    "p": [
+     "Ayaksız 21,5 kg, kalınlığı 29,7 mm. Duvar askısını en az bu ağırlığa göre ve 300 x 300 VESA ölçüsünde alın. Ayakla kuracaksanız 1.456 mm genişliğe ayağın derinliğini ekleyip sehpayı ölçün."
+    ]
+   }
   ],
-  "kimlerAlmali": "Parlak oturma odasında izleyenler, konsolda ya da PC'de 120 Hz ve üzeri oyun oynayanlar, webOS arayüzünü sevenler.",
-  "kimlerAlmamali": "Karanlık odada sinema gibi film izleyip OLED derinliğinde siyah isteyenler, yalnızca yayın izleyip fiyatı öncelikli tutanlar.",
-  "sonKarar": "LG 65QNED87B6A, OLED'e çıkmak istemeyip Mini LED ve 144 Hz isteyenler için alınır. Karanlık oda ve en iyi siyah seviyesi öncelikse OLED modellere, bütçe öncelikliyse daha sade QLED televizyonlara bakmak daha doğru olur."
+  "kimlerAlmali": "Gündüz aydınlık salonda, farklı koltuklardan televizyon izleyen aileler ve LG kumandasından vazgeçmeyenler.",
+  "kimlerAlmamali": "Akşam ışıkları kapatıp film izleyenler. Onlar 10.000 TL ekleyip OLED B6'ya geçmeli.",
+  "sonKarar": "66.000 TL civarındaki kampanyaları Epey'de gördük, o fiyata dengeli bir seçim. 76.000 TL'de OLED65B65LA'yı geçemiyor.",
+  "artilar": [
+   "120 Hz panel, VRR ile 144 Hz",
+   "İnce gövde",
+   "Dolby Vision",
+   "webOS ve sihirli kumanda"
+  ],
+  "eksiler": [
+   "Bölge sayısı resmî olarak açıklanmıyor",
+   "HDR10+ desteği yok",
+   "LG'nin OLED'ine fiyatça çok yakın",
+   "20 W ses"
+  ],
+  "rakipler": [
+   "tv33",
+   "tv10",
+   "tv65m80h"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "LG 65QNED87B6A OLED mi?",
+    "a": "Hayır, Mini LED aydınlatmalı bir LCD. LG'nin OLED modellerinin adı OLED ile başlar."
+   },
+   {
+    "q": "65QNED87B6A mı, Samsung 65M80H mı?",
+    "a": "65M80H aynı gün 57.006 TL idi, üç girişinde 144 Hz destekliyor. Dolby Vision ve webOS şart değilse Samsung çok daha ucuza geliyor."
+   },
+   {
+    "q": "Soundbar gerekir mi?",
+    "a": "Film için evet. 20 W iki kanal, 65 inçlik bir salonda zayıf kalıyor."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "LG Türkiye: 65QNED87B6A",
+    "url": "https://www.lg.com/tr/tv-soundbar/qned-evo/65qned87b6a/"
+   },
+   {
+    "ad": "Kitele: LG 65QNED87 teknik tablosu",
+    "url": "https://www.kitele.com/en/tv-lg-65qned87"
+   },
+   {
+    "ad": "Epey: 65QNED87B6A",
+    "url": "https://www.epey.com/televizyon/lg-65qned87b6a.html"
+   }
+  ]
  },
  "poco-f9-pro-2026": {
   "tarih": "2026-12-15",
@@ -4489,15 +5191,92 @@
   ]
  },
  "tvpop016": {
-  "tarih": "2026-12-23",
-  "kisa": "iFFALCON 55U85A, standart LED fiyatına yakın bir bütçeyle Mini LED'e geçmek isteyenlerin bakacağı 55 inç televizyon. Aynı bantta çoğu rakip hâlâ düz QLED veriyor.",
-  "metin": [
-   "iFFALCON, TCL'nin kendi markası. 55U85A'yı ayıran şey arka aydınlatması: Mini LED, ışığı daha küçük bölgelere ayırdığı için karanlık sahnede siyahlar düz LED televizyonlara göre daha derin durur. Kataloğumuzda bu fiyata yakın 55 inç modellerin çoğunda bu yok, performans puanındaki fark da buradan geliyor.",
-   "Ses çıkışı 40 W ile sınıfına göre yüksek; küçük ve orta boy bir salonda ayrı hoparlör almadan idare eder. Dahili uydu alıcısı da var. Emin olamadığımız nokta yenileme hızı: üretici verisinde net bir değer bulamadığımız için bu alanı boş bıraktık. Konsolla 120 Hz oynamayı planlıyorsanız almadan önce satıcıdan yazılı teyit isteyin ya da değeri açıkça belirtilen U95A'ya bakın."
+  "tarih": "2027-01-02",
+  "seoTitle": "iFFALCON 55U85A İncelemesi: 144 Hz Mini LED Alınır mı?",
+  "seoDescription": "iFFALCON 55U85A incelemesi: 144 Hz doğal yenileme, Mini LED aydınlatma, 2.1 ses, 55U95A ile farkı ve aynı bütçedeki rakipleri.",
+  "kisa": "iFFALCON 55U85A, 32.000 TL'ye Mini LED ve 144 Hz veren nadir televizyonlardan. Daha önce belirsiz dediğimiz yenileme hızını üretici sayfasından teyit ettik: 144 Hz.",
+  "bolumler": [
+   {
+    "h": "Belirsizlik kalktı",
+    "p": [
+     "iFFALCON'un Türkiye sayfası U85A için 4K 144 Hz doğal yenileme hızı yazıyor. Uygun bir bilgisayarla 288 Hz'e çıkan mod da var, Epey'e göre bu mod Full HD'de çalışıyor. PS5 ve Xbox Series X sahipleri 4K 120 Hz için bu televizyonu gönül rahatlığıyla listeye alabilir."
+    ]
+   },
+   {
+    "h": "Mini LED'den ne beklemeli?",
+    "p": [
+     "Işık bölge bölge kısıldığı için karanlık sahnede siyahlar düz LED televizyonlardan koyu görünür. iFFALCON'un sitesinde seri için 384'e kadar bölge geçiyor, ama o sayı en büyük boya ait. 55 inçlik modelin kaç bölgesi olduğu yazmıyor.",
+     "Epey'in tablosunda parlaklık 450 nit, doğal kontrast 5000:1. Gündüz kullanımına yeter. HDR filmde patlayan ışıklar bekliyorsanız bir üst sınıfa çıkmanız gerekir."
+    ]
+   },
+   {
+    "h": "Ses ve donanım",
+    "p": [
+     "ONKYO imzalı 2.1 düzen var ve Epey toplam gücü 30 W olarak veriyor. Sayfamızda önceden 40 W yazıyordu, düzelttik. Dört HDMI, dahili uydu alıcısı ve Google TV ile günlük kullanımda eksik yok. Enerji sınıfı F."
+    ]
+   },
+   {
+    "h": "U95A'ya çıkmaya gerek var mı?",
+    "p": [
+     "30 Aralık 2026'da 55U95A Epey'de 47.999 TL idi. U85A'nın 31.999 TL'lik katalog fiyatıyla arası 16.000 TL. İkisi de 144 Hz ve QD-Mini LED. Aradaki para daha çok karartma bölgesi ve parlaklık için. Çoğu salonda U85A yeter, kalan parayla soundbar alın."
+    ]
+   }
   ],
-  "kimlerAlmali": "Akşamları karartılmış odada film ve dizi izleyenler, 55 inçte bütçesini aşmadan daha iyi siyah isteyenler.",
-  "kimlerAlmamali": "Yeni nesil konsolla 120 Hz oyun oynayacaklar ve Dolby Vision desteğini şart koşanlar.",
-  "sonKarar": "Film ağırlıklı bir ev için bütçesinin hakkını veren bir ekran. Oyun için alıyorsanız önce yenileme hızını netleştirin."
+  "kimlerAlmali": "Konsolu olan, akşam film izleyen ve 35.000 TL'yi geçmek istemeyenler.",
+  "kimlerAlmamali": "Çok aydınlık salonda HDR arayanlar ve düşük elektrik tüketimine öncelik verenler.",
+  "sonKarar": "Bu bütçede 55 inç için ilk bakılacak modellerden. Hisense 55U7 34.000 TL'nin altındaysa ikisini yan yana koyun.",
+  "artilar": [
+   "Resmî olarak 144 Hz doğal yenileme hızı",
+   "Mini LED aydınlatma",
+   "2.1 ONKYO ses",
+   "Dört HDMI girişi"
+  ],
+  "eksiler": [
+   "55 inç için bölge sayısı yazılmıyor",
+   "Parlaklık üst modellerin gerisinde",
+   "Enerji sınıfı F"
+  ],
+  "rakipler": [
+   "y60",
+   "hisense-55e8s",
+   "tv5"
+  ],
+  "tabloAlanlari": [
+   "Ekran (inç)",
+   "Ekran Türü",
+   "Yenileme Hızı (Hz)",
+   "HDR Desteği",
+   "İşletim Sistemi",
+   "Ses Çıkış Gücü (W)"
+  ],
+  "sss": [
+   {
+    "q": "iFFALCON 55U85A kaç Hz?",
+    "a": "144 Hz. Üretici sayfası doğal yenileme hızını böyle veriyor."
+   },
+   {
+    "q": "Dolby Vision destekliyor mu?",
+    "a": "Epey'in teknik tablosunda Dolby Vision ve HDR10+ yazıyor. Sizin için şartsa satın almadan önce kutudaki logoyu kontrol edin."
+   },
+   {
+    "q": "55U85A mı, 55U65A mı?",
+    "a": "Arada yaklaşık 10.000 TL var. Ana televizyon ve oyun için U85A, ikinci televizyon için U65A."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "iFFALCON Türkiye: U85A serisi",
+    "url": "https://www.iffalcon.com/tr/tr/tvs/u85a"
+   },
+   {
+    "ad": "Epey: iFFALCON 55U85A",
+    "url": "https://www.epey.com/televizyon/iffalcon-55u85a.html"
+   },
+   {
+    "ad": "DonanımHaber: U85A Türkiye'de satışa çıktı",
+    "url": "https://www.donanimhaber.com/iffalcon-u85a-serisi-turkiye-de-satisa-cikti--204799"
+   }
+  ]
  },
  "tv12": {
   "tarih": "2026-12-23",

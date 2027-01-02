@@ -102,6 +102,8 @@ ErrorDocument 410 /404.html
 # hem 404 hatası hem de biriken tarama değeri kaybı önleniyor.
 Redirect 301 /marka-karsilastir/vestel-vs-tcl-televizyon.html /marka-karsilastir/tcl-vs-vestel-televizyon.html
 Redirect 301 /kategori/dslr.html /kategori/aynasiz-kamera.html
+# Yıllık endeks sayfası her ocakta yeni yılın adresine geçer, eski yılın adresi yeniye yönlenir.
+Redirect 301 /fiyat-performans-indeksi-2026.html /fiyat-performans-indeksi-2027.html
 # 30 Aralık 2026: aynı içeriği tekrar eden sayfalar tek adreste birleşti
 Redirect 301 /kategori/anc-kulaklik.html /liste/anc-kulaklik.html
 Redirect 301 /inceleme/monster-tulpar-t7-v26-5-1-monster_20260906-inceleme.html /inceleme/monster-tulpar-t7-v26-5-monster_20260907-inceleme.html

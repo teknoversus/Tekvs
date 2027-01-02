@@ -1,11 +1,11 @@
 {
   "slug": "imei-kaydi-nasil-yapilir-yurt-disi-telefon",
   "title": "Yurt Dışı Telefon Kayıt Ücreti 2027: IMEI Harcı Ne Kadar, Nasıl Yapılır?",
-  "description": "2027 IMEI kayıt ücreti yüzde 27,83 artışla yaklaşık 69.358 TL. Hangi telefonu yurt dışından getirmek artık mantıklı değil, kayıt nasıl yapılır?",
-  "tldr": "2026 sonuna kadar kayıt harcı yaklaşık 54.258 TL. 1 Ocak 2027'de yüzde 27,83'lük yeniden değerleme oranıyla 69.358 TL'ye çıkması bekleniyor. Harcı ödeyip cihazı pasaportunuzla kaydettirmezseniz telefon 120 günün sonunda Türk hatlarına kapanır. Bu tutarla yurt dışından telefon getirmek çoğu modelde artık zarar.",
+  "description": "2027 IMEI kayıt ücreti 69.358 TL olarak kesinleşti. Kayıt hakkı, 120 gün ve 365 gün kuralı, adım adım başvuru ve hangi telefonda hesabın tuttuğu.",
+  "tldr": "2027 IMEI kayıt harcı 69.358 TL. Tutar 31 Aralık 2026 tarihli Resmî Gazete'de yayımlandı ve 1 Ocak'ta yürürlüğe girdi. Yurt dışından getirdiğiniz telefonu kayıtsız en fazla 120 gün kullanabilir, kaydı yurda girişten itibaren 365 gün içinde yaptırabilirsiniz. Bu harçla yurt dışından telefon getirmek çoğu modelde artık zarar.",
   "intro": [
     "Yurt dışında daha uygun fiyata telefon görmek cazip, ama Türkiye'ye döndüğünüzde işin bir de kayıt tarafı var. Türkiye'de kullanılan her cep telefonu IMEI numarasıyla Bilgi Teknolojileri ve İletişim Kurumu'nun (BTK) kayıt sistemine işlenmiş olmak zorunda. Resmî yollarla ithal edilip satılan telefonlar bu sisteme zaten kayıtlıdır; yurt dışından getirdiğiniz cihazın kaydını ise sizin yaptırmanız gerekir.",
-    "Bu rehberde kaydın nasıl yapıldığını, 2027'de ne kadar tutacağını ve hangi telefonda hesabın tuttuğunu anlattık. 2027 rakamı, 24 Kasım 2026'da Resmî Gazete'de yayımlanan orana göre hesaplandı. Ödemeden önce Gelir İdaresi'ndeki güncel tutara bakın."
+    "Bu rehberde kaydın nasıl yapıldığını, 2027'de ne kadar tuttuğunu ve hangi telefonda hesabın tuttuğunu anlattık. Harç tutarını 100 seri numaralı Harçlar Kanunu Genel Tebliği'nden, kayıt kurallarını BTK ve e-Devlet sayfalarından aldık."
   ],
   "sections": [
     {
@@ -18,8 +18,8 @@
     {
       "h": "2027 IMEI kayıt ücreti ne kadar?",
       "p": [
-        "Harç her yıl yeniden değerleme oranı kadar artıyor. 2027 oranı yüzde 27,83 olarak kesinleşti. Bugünkü tutara uygulanınca yaklaşık 15.100 TL zam çıkıyor.",
-        "Ödemeyi hangi tarihte yaptığınız önemli. Telefonu 2026'da getirdiyseniz ve harcı 31 Aralık 2026'ya kadar öderseniz eski tutar geçerli."
+        "2027 tutarı 69.358 TL. Geçen yıl 54.258 TL'ydi, yani 15.100 TL arttı. Artış, yüzde 27,83'lük yeniden değerleme oranının harca olduğu gibi uygulanmasından geliyor.",
+        "Yeni tarife 1 Ocak 2027'de başladı. Tebliğde bu kalem \"yolcu beraberinde getirilen telefon kullanım izin harcı\" adıyla geçiyor. Ödeme ekranında da aynı ifadeyi arayın."
       ],
       "table": {
         "head": [
@@ -36,7 +36,7 @@
             "54.258 TL"
           ],
           [
-            "2027 (hesaplanan)",
+            "2027 (kesinleşen)",
             "69.358 TL"
           ]
         ]
@@ -93,17 +93,19 @@
     {
       "h": "Adım adım IMEI kaydı",
       "ol": [
-        "Telefonun IMEI numarasını öğrenin (*#06#). Çift SIM'li telefonlarda iki IMEI görünür; ikisi de kayıt için gereklidir.",
-        "Harcı ödeyin. Ödeme vergi dairesine, anlaşmalı bankalara veya Gelir İdaresi Başkanlığı'nın internet vergi dairesine yapılabiliyor. Ödeme sırasında pasaport bilgileriniz ve IMEI numarası istenir.",
-        "Harç makbuzunu, pasaportunuzu ve telefonu alarak operatörünüzün mağazasına gidin ya da e-Devlet'teki ilgili hizmetten başvurun.",
-        "Kayıt onaylandıktan sonra telefonunuzu herhangi bir operatörle süresiz kullanabilirsiniz."
+        "Önce hakkınız var mı bakın. e-Devlet'teki IMEI kayıt hakkı sorgulama hizmeti bunu birkaç saniyede gösterir. Hakkınız yoksa harcı ödemeyin.",
+        "Telefonda *#06# tuşlayıp IMEI numarasını öğrenin. Çift hatlı telefonda iki numara çıkar. BTK'ya göre makbuzda bunlardan birinin yazması yeterli.",
+        "Harcı Gelir İdaresi'nin Dijital Vergi Dairesi'nden, vergi dairesinden ya da bu ödemeyi alan bir bankadan yatırın. Makbuzda adınız, T.C. kimlik numaranız ve IMEI yer almalı.",
+        "e-Devlet'te \"IMEI Kaydet\" hizmetine girip başvuruyu tamamlayın. Belge yüklemeniz istenmez, kontrol elektronik yapılır. Başvuru bitince bir takip numarası verilir, onu saklayın."
       ]
     },
     {
       "h": "Bilmeniz gereken kurallar",
       "list": [
-        "Kayıt, pasaportunuza işlenmiş yurt dışı giriş kaydına bağlıdır; yurt dışına çıkmadan kargoyla getirtilen cihazlar bu kapsamda kayıt ettirilemez.",
-        "Pasaport başına kayıt hakkı sınırlıdır ve belirli bir süre içinde yalnızca bir cihaz kaydedilebilir. Başvurudan önce güncel kuralı operatörünüze veya e-Devlet'e sorun.",
+        "Kayıt, telefonu yurt dışından kendisi getiren yolcu içindir. Posta, kargo ya da internet siparişiyle gelen cihaz bu yolla kaydedilemez.",
+        "Üç takvim yılında bir telefon kaydedebilirsiniz. BTK, kaydı yaptığınız yılı ve sonraki iki yılı sayıyor. 2024'te kayıt yaptıran biri için yeni hak 1 Ocak 2027'de doğuyor. Kesin sonuç için e-Devlet sorgusuna bakın.",
+        "Süreler karıştırılıyor. Kayıtsız kullanım en fazla 120 gün. Kayıt başvurusu için süre ise yurda girişten itibaren 365 gün. Hat 120 günün sonunda kapansa bile 365 gün dolmadıysa kayıt yaptırabilirsiniz.",
+        "Kayıt hakkı başkasına devredilemez.",
         "Yurt dışında yaşayan vatandaşlar, kayıt yaptırmadan kullanma süresini e-Devlet üzerinden uzatabilir. Bu düzenleme Türkiye'ye geçici olarak gelenler içindir.",
         "Kayıt harcı iade edilmez. Telefonu kaydettirdikten sonra satsanız bile kayıt cihazla birlikte kalır.",
         "Kayıtsız iPhone'a Apple servisi yapılmıyor. Apple'ın Türkiye sayfası, onarım için cihazın BTK'da kayıtlı olmasını şart koşuyor."
@@ -127,10 +129,10 @@
     {
       "h": "En sık yapılan hatalar",
       "list": [
-        "Harcı ödeyip operatöre başvurmayı unutmak: Ödeme tek başına kayıt değildir, başvuruyu da tamamlamanız gerekir.",
-        "Çift SIM'li telefonda yalnızca bir IMEI bildirmek: İkinci SIM yuvası kayıt dışı kalabilir.",
-        "Başkasının pasaportuyla kayıt yaptırmak için telefonu 'emanet' getirtmek: Kayıt, cihazı getiren kişinin pasaportuna yapılır ve bu kişinin kayıt hakkını kullanır.",
-        "Yıl değişimine yakın ödemeyi ertelemek: Ocak ayında harç tutarı yeniden değerleme oranıyla artar."
+        "Harcı ödeyip işi bitti sanmak: Ödeme tek başına kayıt değildir, e-Devlet'teki başvuruyu da tamamlamanız gerekir.",
+        "İkinci IMEI yerine başka bir telefonun numarasını yazmak: BTK bunu fark ederse o numarayı kayıttan çıkarıyor ve 120 gün sonra kapatıyor.",
+        "Telefonu bir tanıdığa getirtip kendi adına kaydettirmeyi beklemek: Kayıt, cihazı getiren kişinin hakkından düşer.",
+        "Hakkını sorgulamadan harç yatırmak: Son üç takvim yılında kayıt yaptırdıysanız başvuru kabul edilmez."
       ]
     },
     {
@@ -144,19 +146,23 @@
   "faq": [
     {
       "q": "IMEI kaydı yapılmazsa ne olur?",
-      "a": "Telefon 120 gün sonunda Türk operatörlerinin şebekesine kapanır. Wi-Fi ile kullanılabilir ama arama ve mobil veri çalışmaz."
+      "a": "Telefon 120 gün sonunda Türk operatörlerinin şebekesine kapanır. Wi-Fi ile kullanılabilir ama arama ve mobil veri çalışmaz. Yurda girişin üstünden 365 gün geçmediyse kaydı yine de yaptırabilirsiniz."
     },
     {
       "q": "2027'de IMEI kayıt ücreti ne kadar?",
-      "a": "Yüzde 27,83'lük yeniden değerleme oranına göre yaklaşık 69.358 TL. 2026 tutarı 54.258 TL'ydi. Kesin rakam için ödeme günü Gelir İdaresi'nin sayfasına bakın."
+      "a": "69.358 TL. Tutar, 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'nin 5. mükerrer sayısında yayımlandı, 1 Ocak 2027'den beri geçerli. 2026'da 54.258 TL'ydi."
+    },
+    {
+      "q": "1 Ocak'ta kayıtsız telefonlar yeniden açılıyor mu?",
+      "a": "BTK'nın sayfasında 120 günlük sürenin yılbaşında sıfırlandığına dair bir bilgi yok. Yılbaşında yenilenen şey, son kaydının üstünden üç takvim yılı geçenlerin kayıt hakkı."
     },
     {
       "q": "IMEI kaydı nereden yapılır?",
-      "a": "Harcı ödedikten sonra makbuz, pasaport ve telefonla operatör mağazasına gidebilir ya da e-Devlet üzerinden başvurabilirsiniz."
+      "a": "Harcı ödedikten sonra e-Devlet'teki \"IMEI Kaydet\" hizmetinden. Yabancı kimlik numarası olanlar da aynı hizmeti kullanabilir. Takıldığınız yerde BTK'nın 120 numaralı hattını arayabilirsiniz."
     },
     {
       "q": "Çift SIM'li telefonda iki kez harç mı ödenir?",
-      "a": "Hayır, bir cihaz için tek harç ödenir. Ancak başvuruda iki IMEI numarasının da bildirilmesi gerekir."
+      "a": "Hayır, bir cihaz için tek harç ödenir. Makbuzda iki IMEI'den birinin yazması yeterli."
     },
     {
       "q": "Yurt dışından getirdiğim telefonun garantisi Türkiye'de geçerli mi?",
@@ -168,26 +174,34 @@
     },
     {
       "q": "Hediye olarak gelen telefon kaydettirilebilir mi?",
-      "a": "Kayıt, cihazı yurt dışından getiren kişinin pasaportuna yapılır. Kargoyla gönderilen cihazlarda farklı kurallar uygulanır; başvurmadan önce resmî kanallardan bilgi alın."
+      "a": "Yurt dışından gelen kişi telefonu yanında getirdiyse kaydı kendi hakkıyla yapabilir. Posta ya da kargoyla gönderilen telefon bu yolla kaydedilemez."
     }
   ],
   "sources": [
     {
+      "t": "Resmî Gazete: Harçlar Kanunu Genel Tebliği (Seri No: 100)",
+      "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-18.pdf"
+    },
+    {
+      "t": "BTK Tüketici: Merkezi Cihaz Kayıt Sistemi kuralları",
+      "u": "https://tuketici.btk.gov.tr/merkezi-cihaz-kayit-sistemi"
+    },
+    {
+      "t": "Gelir İdaresi, Dijital Vergi Dairesi: Telefon kullanım izin harcı ödemesi",
+      "u": "https://dijital.gib.gov.tr/hizliOdemeler/digerHarcOdemeleri"
+    },
+    {
+      "t": "BTK: e-Devlet IMEI Kaydet bildirimleri hakkında duyuru",
+      "u": "https://www.btk.gov.tr/duyurular/e-devlet-imei-kaydet-hizmeti-kapsaminda-yapilan-bildirimlere-iliskin-bilgilendirme"
+    },
+    {
       "t": "Webrazzi: 2026 yılı IMEI kayıt ücreti",
       "u": "https://webrazzi.com/2025/12/31/imei-kayit-ucreti-2026-yili-icin-54-bin-257-tl-oldu/"
-    },
-    {
-      "t": "NTV: Yurt dışından getirilen telefonlarda kullanım süresi düzenlemesi",
-      "u": "https://www.ntv.com.tr/ntvpara/yurt-disindan-getirilen-cep-telefonlari-icin-yeni-duzenleme-sure-degisti,hsdTFXotd021GXdLr2XdkA"
-    },
-    {
-      "t": "Habertürk: 2027 yeniden değerleme oranı ve IMEI kayıt harcı hesabı",
-      "u": "https://www.haberturk.com/bilgi/foto/imei-kayit-ucreti-2027-yurt-disi-telefon-kayit-ucreti-ne-kadar-oldu-imei-kaydetme-kac-tl-3937234"
     },
     {
       "t": "Apple Destek Türkiye: iPhone servisi ve tahmini ücretler",
       "u": "https://support.apple.com/tr-tr/iphone/repair"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2027-01-02"
 }
